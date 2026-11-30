@@ -21,8 +21,8 @@
       type="font/woff2"
       crossorigin
     />
-    <script type="module" crossorigin src="/assets/index-DLnJhl0U.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-D-7Gs6kN.css">
+    <script type="module" crossorigin src="/assets/index-DNqI7vcu.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-wZPObfVY.css">
   </head>
   <body>
     <header id="site-header">
@@ -32,7 +32,10 @@
       </div>
       <nav id="lang-switcher"></nav>
       <div class="header-end">
-        <a id="account-login" href="/" hidden></a>
+        <div class="account-doors" id="account-doors" hidden>
+          <a id="account-login" href="/"></a>
+          <a class="account-sign-up" id="account-sign-up" href="/"></a>
+        </div>
         <div id="account-menu" hidden>
           <button id="account-toggle" type="button" aria-expanded="false" aria-controls="account-panel"></button>
           <div id="account-panel" role="menu" hidden>
@@ -43,6 +46,7 @@
             <div class="menu-group">
               <a id="account-review" class="menu-item" role="menuitem" href="/" hidden></a>
               <a id="account-statistics" class="menu-item" role="menuitem" href="/" hidden></a>
+              <a id="account-contributions" class="menu-item" role="menuitem" href="/"></a>
               <a id="account-invoices" class="menu-item" role="menuitem" href="/"></a>
               <a id="account-settings" class="menu-item" role="menuitem" href="/"></a>
               <a id="account-emails" class="menu-item" role="menuitem" href="/" hidden></a>
@@ -62,43 +66,31 @@
         <section class="hero">
           <h1 id="hero-title"></h1>
           <p class="lede" id="hero-body"></p>
-          <p class="lede" id="hero-clubs"></p>
-        </section>
-
-        <section class="band">
-          <p class="eyebrow" id="directory-eyebrow"></p>
-          <h2 id="directory-heading"></h2>
-          <p class="lede" id="directory-body"></p>
-          <p class="free">
-            <strong id="free-headline"></strong>
-            <span id="free-note"></span>
-          </p>
-        </section>
-
-        <section class="band band-alt">
-          <p class="eyebrow" id="community-eyebrow"></p>
-          <h2 id="community-heading"></h2>
-          <p class="lede" id="community-body"></p>
-          <ul class="features">
-            <li>
-              <h3 id="community-add-title"></h3>
-              <p id="community-add-body"></p>
+          <ul class="landing-cards">
+            <li class="panel">
+              <h2 id="landing-browse-title"></h2>
+              <p id="landing-browse-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-button" id="landing-search"></a>
+                <a class="icon-button" id="landing-map"></a>
+              </p>
             </li>
-            <li>
-              <h3 id="community-fix-title"></h3>
-              <p id="community-fix-body"></p>
+            <li class="panel">
+              <h2 id="landing-contribute-title"></h2>
+              <p id="landing-contribute-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-button" id="landing-contribute"></a>
+              </p>
             </li>
-            <li>
-              <h3 id="community-review-title"></h3>
-              <p id="community-review-body"></p>
+            <li class="panel">
+              <h2 id="landing-free-title"></h2>
+              <p id="landing-free-body"></p>
+            </li>
+            <li class="panel">
+              <h2 id="landing-paid-title"></h2>
+              <p id="landing-paid-body"></p>
             </li>
           </ul>
-        </section>
-
-        <section class="band invite">
-          <p class="eyebrow" id="invite-eyebrow"></p>
-          <h2 id="invite-heading"></h2>
-          <p class="lede" id="invite-body"></p>
         </section>
       </article>
 
@@ -107,68 +99,7 @@
         <p class="lede" id="home-body"></p>
         <div id="home-actions"></div>
 
-        <section id="my-clubs-section" hidden>
-          <h2 id="my-clubs-heading"></h2>
-          <ul id="my-clubs-list"></ul>
-        </section>
-
         <div id="my-children-clubs"></div>
-
-        <section id="timeline-section" hidden>
-          <h2 id="timeline-heading"></h2>
-          <p id="timeline-tally"></p>
-          <ul id="timeline-list"></ul>
-        </section>
-      </section>
-
-      <section id="page-add-club" hidden>
-        <h1 id="add-club-heading"></h1>
-        <p class="lede" id="add-club-body"></p>
-        <p class="notice" id="add-club-review"></p>
-
-        <form id="add-club-form" class="form-sections" novalidate>
-          <fieldset class="panel">
-            <label id="club-name-label" for="club-name"></label>
-            <p class="field-hint" id="club-name-hint"></p>
-            <div class="typeahead">
-              <div class="field-line" id="club-name-field">
-                <input id="club-name" name="name" type="text" required
-                       autocomplete="off" role="combobox" aria-expanded="false"
-                       aria-autocomplete="list" aria-controls="club-suggestions" />
-                <em class="new-note" id="club-name-new" role="status"></em>
-              </div>
-              <ul class="tag-suggestions" id="club-suggestions" role="listbox" hidden></ul>
-            </div>
-
-            <div id="club-new-fields" hidden>
-              <label id="website-label" for="website"></label>
-              <div class="field-line" id="website-field">
-                <span class="field-prefix" id="website-prefix" aria-hidden="true"></span>
-                <input id="website" name="website" type="text" inputmode="url" />
-              </div>
-              <p class="field-error" id="website-error" role="alert"></p>
-            </div>
-
-            <div id="club-known-website" hidden></div>
-          </fieldset>
-
-          <fieldset class="panel" id="club-classes" hidden>
-            <legend id="club-classes-heading"></legend>
-            <ul class="class-list" id="club-classes-list"></ul>
-            <p id="club-classes-empty" hidden></p>
-          </fieldset>
-
-          <p class="form-status" id="add-club-status" role="alert"></p>
-          <button type="submit" id="add-club-submit"></button>
-        </form>
-
-        <div id="class-slot"></div>
-
-
-        <div id="add-club-done" hidden>
-          <p class="form-status" id="add-club-done-message" data-state="ok"></p>
-          <button type="button" class="button-send" id="add-club-again"></button>
-        </div>
       </section>
 
       <div id="class-form-home" hidden>
@@ -238,6 +169,24 @@
         </h1>
         <p class="form-status" id="place-page-status" role="alert" hidden></p>
         <div id="place-page-body" hidden></div>
+      </section>
+
+      <section id="page-contributor" hidden>
+        <h1 id="contributor-name"></h1>
+        <p class="form-status" id="contributor-status" role="alert" hidden></p>
+        <div id="contributor-body" hidden></div>
+      </section>
+
+      <section id="page-listing" hidden>
+        <div class="listing-page-top">
+          <h1 id="listing-page-name"></h1>
+          <div class="listing-page-actions">
+            <a class="button-quiet" id="listing-page-change" hidden></a>
+            <button class="button-quiet" id="listing-page-report" type="button" hidden></button>
+          </div>
+        </div>
+        <p class="form-status" id="listing-page-status" role="alert" hidden></p>
+        <div id="listing-page-body" hidden></div>
       </section>
 
       <section id="page-club-settings" hidden>
@@ -311,50 +260,23 @@
         </form>
       </section>
 
-      <section id="page-add-place" hidden>
-        <h1 id="add-place-heading"></h1>
-        <p class="lede" id="add-place-body"></p>
-        <p class="notice" id="add-place-review"></p>
+      <section id="page-contribute" hidden>
+        <h1 id="contribute-heading"></h1>
+        <div class="tabs-row" id="contribute-tabs-row">
+          <nav class="club-tabs" id="contribute-tabs"></nav>
+        </div>
+        <p class="lede" id="contribute-about"></p>
+        <p class="notice" id="contribute-review"></p>
 
-        <form id="add-place-form" class="form-sections" novalidate>
-          <fieldset class="panel">
-            <label id="place-name-label" for="place-name"></label>
-            <input id="place-name" name="name" type="text" required />
-
-            <label id="place-website-label" for="place-website"></label>
-            <div class="field-line" id="place-website-field">
-              <span class="field-prefix" id="place-website-prefix" aria-hidden="true"></span>
-              <input id="place-website" name="website" type="text" inputmode="url" />
-            </div>
-            <p class="field-error" id="place-website-error" role="alert"></p>
-
-            <label id="place-phone-label" for="place-phone"></label>
-            <input id="place-phone" name="phone" type="text" inputmode="tel" />
-            <p class="field-warning" id="place-phone-warning" role="status"></p>
-
-            <label id="place-category-label" for="place-category-input"></label>
-            <p class="field-hint" id="place-category-hint"></p>
-            <div class="typeahead">
-              <div class="field-line" id="place-category-field">
-                <input id="place-category-input" type="text" autocomplete="off"
-                       role="combobox" aria-expanded="false"
-                       aria-autocomplete="list" aria-controls="place-category-suggestions" />
-                <em class="new-note" id="place-category-new" role="status"></em>
-              </div>
-              <ul class="tag-suggestions" id="place-category-suggestions" role="listbox" hidden></ul>
-            </div>
-
-            <label id="place-where-label" for="place-where-address"></label>
-            <div id="place-where-field"></div>
-          </fieldset>
-
-          <p class="form-status" id="add-place-status" role="alert"></p>
-          <button type="submit" id="add-place-submit"></button>
+        <form id="contribute-form" class="form-sections" novalidate>
+          <div id="contribute-fields"></div>
+          <div id="contribute-check"></div>
+          <p class="form-status" id="contribute-status" role="alert"></p>
+          <button type="submit" id="contribute-submit"></button>
         </form>
 
-        <div id="add-place-done" hidden>
-          <p class="form-status" id="add-place-done-message" data-state="ok"></p>
-          <button type="button" class="button-send" id="add-place-again"></button>
+        <div id="contribute-done" hidden>
+          <p class="form-status" id="contribute-done-message" data-state="ok"></p>
         </div>
       </section>
 
@@ -368,6 +290,19 @@
         <div id="club-kind"></div>
         <p id="club-where"></p>
         <div id="club-credit"></div>
+        <section class="panel" id="club-next-steps" hidden>
+          <h2 id="club-next-steps-heading"></h2>
+          <ol class="next-steps">
+            <li>
+              <button type="button" class="link-button" id="club-next-classes"></button>
+              <span id="club-next-classes-why"></span>
+            </li>
+            <li>
+              <a id="club-next-members"></a>
+              <span id="club-next-members-why"></span>
+            </li>
+          </ol>
+        </section>
         <p class="form-status" id="club-status" role="alert" hidden></p>
         <div id="club-body" hidden>
           <div class="button-group" id="club-view" role="group"></div>
@@ -393,11 +328,7 @@
 
         <p id="search-status" role="status"></p>
 
-        <h2 id="search-results-heading" hidden></h2>
-        <ul id="search-results"></ul>
-
-        <h2 id="search-places-heading" hidden></h2>
-        <ul id="search-places"></ul>
+        <ul id="search-listings"></ul>
       </section>
 
       <section id="page-map" hidden>
@@ -419,6 +350,8 @@
 
         <h2 id="review-places-heading" hidden></h2>
         <ul id="review-places"></ul>
+
+        <ul id="review-listings"></ul>
       </section>
 
       <section id="page-statistics" hidden>
@@ -440,10 +373,16 @@
         </form>
       </section>
 
+      <section id="page-confirm-email" hidden>
+        <h1 id="confirm-email-heading"></h1>
+        <p class="form-status" id="confirm-email-status" role="alert"></p>
+      </section>
+
       <section id="page-privacy" hidden>
         <h1 id="privacy-heading"></h1>
         <p class="lede" id="privacy-collect"></p>
         <p class="lede" id="privacy-contributions"></p>
+        <p class="lede" id="privacy-free"></p>
       </section>
 
       <section id="page-settings" hidden>
@@ -453,13 +392,28 @@
           <strong id="settings-email"></strong>
         </p>
 
-        <section class="panel" id="invited-panel">
-          <h2 id="invited-heading"></h2>
-          <p class="lede" id="invited-body"></p>
-          <p id="invited-who"></p>
-          <p id="invited-left"></p>
-          <div id="invite-controls"></div>
-          <p><a id="invited-tree-link" href="/"></a></p>
+        <section class="panel" id="children-panel" hidden>
+          <h2 id="children-heading"></h2>
+          <p class="lede" id="children-body"></p>
+          <div id="children-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2 id="name-heading"></h2>
+          <form id="name-form" novalidate>
+            <label id="first-name-label" for="first-name"></label>
+            <input id="first-name" name="firstName" type="text" autocomplete="given-name" />
+            <p class="field-error" id="first-name-error" role="alert"></p>
+            <label id="last-name-label" for="last-name"></label>
+            <input id="last-name" name="lastName" type="text" autocomplete="family-name" />
+            <p class="field-error" id="last-name-error" role="alert"></p>
+            <label id="name-label" for="display-name"></label>
+            <p class="field-hint" id="name-hint"></p>
+            <input id="display-name" name="displayName" type="text" autocomplete="username" />
+            <p class="field-error" id="display-name-error" role="alert"></p>
+            <p class="form-status" id="name-status" role="status"></p>
+            <button type="submit" id="name-submit"></button>
+          </form>
         </section>
 
         <section class="panel" id="details-panel">
@@ -475,31 +429,6 @@
           <h2 id="details-clubs-heading"></h2>
           <p class="lede" id="details-clubs-body"></p>
           <div id="details-clubs-list"></div>
-        </section>
-
-        <section class="panel" id="children-panel" hidden>
-          <h2 id="children-heading"></h2>
-          <p class="lede" id="children-body"></p>
-          <div id="children-list"></div>
-        </section>
-
-        <section class="panel">
-          <h2 id="name-heading"></h2>
-          <p id="name-left"></p>
-          <form id="name-form" novalidate>
-            <label id="first-name-label" for="first-name"></label>
-            <input id="first-name" name="firstName" type="text" autocomplete="given-name" />
-            <p class="field-error" id="first-name-error" role="alert"></p>
-            <label id="last-name-label" for="last-name"></label>
-            <input id="last-name" name="lastName" type="text" autocomplete="family-name" />
-            <p class="field-error" id="last-name-error" role="alert"></p>
-            <label id="name-label" for="display-name"></label>
-            <p class="field-hint" id="name-hint"></p>
-            <input id="display-name" name="displayName" type="text" autocomplete="username" />
-            <p class="field-error" id="display-name-error" role="alert"></p>
-            <p class="form-status" id="name-status" role="status"></p>
-            <button type="submit" id="name-submit"></button>
-          </form>
         </section>
 
         <section class="panel">
@@ -532,13 +461,6 @@
         </section>
       </section>
 
-      <section id="page-tree" hidden>
-        <h1 id="tree-heading"></h1>
-        <p class="lede" id="tree-body"></p>
-        <p id="tree-status" role="status"></p>
-        <div id="tree-root"></div>
-      </section>
-
       <section id="page-login" hidden>
         <h1 id="login-heading"></h1>
         <form id="login-form" class="form-wide" novalidate>
@@ -552,6 +474,13 @@
           <button type="submit" id="login-submit"></button>
         </form>
         <p><a id="login-forgot" href="/"></a></p>
+        <p><a id="login-sign-up" href="/"></a></p>
+      </section>
+
+      <section id="page-sign-up" hidden>
+        <h1 id="sign-up-heading"></h1>
+        <div class="form-wide" id="sign-up-slot"></div>
+        <p class="form-status" id="sign-up-done" data-state="ok" hidden></p>
       </section>
 
       <section id="page-forgot" hidden>
@@ -592,6 +521,17 @@
       <section id="page-join" hidden>
         <h1 id="join-heading"></h1>
         <p class="lede" id="join-body"></p>
+        <form id="join-code-form" class="form-wide" novalidate hidden>
+          <label id="join-code-email-label" for="join-code-email"></label>
+          <input id="join-code-email" name="email" type="email" autocomplete="email" required />
+          <p class="field-error" id="join-code-email-error" role="alert"></p>
+          <label id="join-code-label" for="join-code"></label>
+          <input id="join-code" name="code" type="text" autocomplete="one-time-code" required />
+          <p class="field-error" id="join-code-error" role="alert"></p>
+          <p class="form-status" id="join-code-status" role="alert"></p>
+          <button type="submit" id="join-code-submit"></button>
+        </form>
+
         <form id="join-form" class="form-wide" novalidate hidden>
           <label id="join-email-label" for="join-email"></label>
           <input id="join-email" name="email" type="email" autocomplete="email" readonly />
@@ -617,6 +557,8 @@
         <p class="lede" id="notfound-body"></p>
       </section>
     </main>
+
+    <div id="feedback-row"><a id="feedback" target="_blank" rel="noopener"></a></div>
 
     <footer id="site-footer">
       <p id="footer-note"></p>
@@ -648,6 +590,7 @@
         <div id="relationship-other-row" hidden>
           <label id="relationship-other-label" for="relationship-other"></label>
           <textarea id="relationship-other" name="relationshipOther" rows="3"></textarea>
+          <p class="field-error" id="relationship-other-error" role="alert"></p>
         </div>
         <div class="dialog-buttons">
           <button type="submit" id="relationship-submit"></button>
@@ -658,6 +601,7 @@
 
     <div id="toasts" role="region" aria-live="polite"></div>
 
-    <!-- cd1a -->
+
+    <!-- 230d -->
   </body>
 </html>
