@@ -1,12 +1,18 @@
 # Pattinaggio su Ojou: Senza indirizzo
 
-> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 117 annunci, ordinati per codice postale.
+> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 130 annunci, ordinati per codice postale.
 
 ### Bülacher Eislaufclub - BEC (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Bülach
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bulach/149/276881
 - Su Ojou: https://ojou.ch/it/scheda/?id=xyp4Owf4rbhRUy_nSDy15A
+
+### Bülacher Eislaufclub BEC (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Niederglatt
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/niederglatt/269/143472
+- Su Ojou: https://ojou.ch/it/scheda/?id=BNxm_DBn8hAp2NrncozDdA
 
 ### CAD - CP Alternative Diving (società o organizzazione)
 - Attività: Pattinaggio
@@ -269,6 +275,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/tavannes/1489/293558
 - Su Ojou: https://ojou.ch/it/scheda/?id=pzmzpCeBoDYh_P9eewynEg
 
+### CP-Workout (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Horgen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/horgen/625/184084
+- Su Ojou: https://ojou.ch/it/scheda/?id=GFPznjde5GkBmeJcRiYKIQ
+
 ### Dübendorfer Eislaufclub (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Dübendorf
@@ -341,6 +353,18 @@
 - Descrizione: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=dmHcxyiinm_n617cEN1khw
 
+### Eislauf Club Heuried Zürich (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278869
+- Su Ojou: https://ojou.ch/it/scheda/?id=wtFBir8kFSgo9Lmwc5W32Q
+
+### Eislauf Club Kloten (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Kloten
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kloten/189/151328
+- Su Ojou: https://ojou.ch/it/scheda/?id=fx2nvh0G8H0sQgk-j1DrQA
+
 ### Eislauf Club Küssnacht (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Küssnacht (SZ)
@@ -359,17 +383,41 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/aeugst-am-albis/25/192848
 - Su Ojou: https://ojou.ch/it/scheda/?id=zR8yAyHrrQywV0u63QTsKw
 
+### Eislauf Club Zürich (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278853
+- Su Ojou: https://ojou.ch/it/scheda/?id=bjpsBcUt-Bl9-R5ih9Harg
+
 ### Eislauf-Club Bäretswil (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Bäretswil
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/baretswil/337/153852
 - Su Ojou: https://ojou.ch/it/scheda/?id=rgCzw_FyAMOa1gtBYqxClA
 
+### Eislauf-Club Bäretswil (Hittnau) (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Hittnau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/hittnau/437/153852
+- Su Ojou: https://ojou.ch/it/scheda/?id=FVjFv6yQtRPtAYG72oBZ9g
+
 ### Eislauf-Club Burgdorf (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Burgdorf
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/285099
 - Su Ojou: https://ojou.ch/it/scheda/?id=FOrB7faRW5oJvm7Ck3VKBg
+
+### Eislauf-Club Kloten (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Kloten
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kloten/189/285259
+- Su Ojou: https://ojou.ch/it/scheda/?id=8ckwc9CLXebP5UumbaKD5A
+
+### Eislauf-Club Küsnacht (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Küsnacht (ZH)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/177928
+- Su Ojou: https://ojou.ch/it/scheda/?id=pwapF6eXBhbizACLBxnBHQ
 
 ### Eislauf-Club Rorschach (società o organizzazione)
 - Attività: Pattinaggio
@@ -383,11 +431,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/thun/1933/282995
 - Su Ojou: https://ojou.ch/it/scheda/?id=SvBlD_SBtgwk0sDTfO82ZQ
 
+### Eislauf-Club Urdorf (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Urdorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/urdorf/617/285103
+- Su Ojou: https://ojou.ch/it/scheda/?id=MPg7QYGwxRQ6Vik4-gI6qQ
+
 ### Eislauf-Hockey-Schule Stadtbären St. Gallen (società o organizzazione)
 - Attività: Hockey su ghiaccio, Pattinaggio
 - Indirizzo: St. Gallen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196580
 - Su Ojou: https://ojou.ch/it/scheda/?id=kj2CQcvOSOBTNvkZ8RBdeg
+
+### Eislauf−Club Thalwil (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Thalwil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/thalwil/397/183368
+- Su Ojou: https://ojou.ch/it/scheda/?id=5gxD7uprl_om6IE1jutbCA
 
 ### Eislaufclub (società o organizzazione)
 - Attività: Pattinaggio
@@ -424,6 +484,12 @@
 - Indirizzo: Ilanz/Glion
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129076
 - Su Ojou: https://ojou.ch/it/scheda/?id=_7ex_SxFlkRuntrxdtLhhA
+
+### Eislaufclub Illnau-Effretikon ECIE (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Illnau-Effretikon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/illnau-effretikon/677/152348
+- Su Ojou: https://ojou.ch/it/scheda/?id=_YfEGR3gxFHWQP-hJPrJ5g
 
 ### Eislaufclub Ischzyt (società o organizzazione)
 - Attività: Pattinaggio
@@ -577,6 +643,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/unterlangenegg/1877/31036
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZaLmZsjf99FYkuL21HmQWg
 
+### Eislaufschule Wallisellen (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Volketswil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/volketswil/529/171904
+- Su Ojou: https://ojou.ch/it/scheda/?id=j19uL-4mGLZRynuXQFdjYg
+
 ### Eislaufverein Dreibünden Chur (società o organizzazione)
 - Attività: Pattinaggio
 - Indirizzo: Chur
@@ -594,6 +666,12 @@
 - Indirizzo: Widnau
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/widnau/4333/209480
 - Su Ojou: https://ojou.ch/it/scheda/?id=4Q2yOGAhaqPCp8Dhjk7Czw
+
+### Elzo Eislaufclub Zürcher Oberland (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Wetzikon (ZH)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/174792 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Su Ojou: https://ojou.ch/it/scheda/?id=LiJcmbNUei5aMGoTW5lv-A
 
 ### Glarner Eislauf-Club (società o organizzazione)
 - Attività: Pattinaggio

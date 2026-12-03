@@ -1,6 +1,6 @@
 # Ski sur Ojou
 
-> Les annonces sur Ojou avec l'activité Ski (Skiing (en), Ski (de), Sci (it)). 861 annonces, triées par code postal. Annonces publiées au 2026-12-03.
+> Les annonces sur Ojou avec l'activité Ski (Skiing (en), Ski (de), Sci (it)). 896 annonces, triées par code postal. Annonces publiées au 2026-12-03.
 
 Ski alpin, ski-clubs, écoles et camps.
 
@@ -8,8 +8,9 @@ Ski alpin, ski-clubs, écoles et camps.
 
 ## Par région
 
-- [Sans adresse (partie 1 sur 5)](https://ojou.ch/llms/fr/activities/skiing/no-address-1.txt) : 176 annonces
-- [Sans adresse (partie 2 sur 5)](https://ojou.ch/llms/fr/activities/skiing/no-address-2.txt) : 175 annonces
-- [Sans adresse (partie 3 sur 5)](https://ojou.ch/llms/fr/activities/skiing/no-address-3.txt) : 179 annonces
-- [Sans adresse (partie 4 sur 5)](https://ojou.ch/llms/fr/activities/skiing/no-address-4.txt) : 181 annonces
-- [Sans adresse (partie 5 sur 5)](https://ojou.ch/llms/fr/activities/skiing/no-address-5.txt) : 150 annonces
+- [Sans adresse (partie 1 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-1.txt) : 176 annonces
+- [Sans adresse (partie 2 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-2.txt) : 175 annonces
+- [Sans adresse (partie 3 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-3.txt) : 181 annonces
+- [Sans adresse (partie 4 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-4.txt) : 182 annonces
+- [Sans adresse (partie 5 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-5.txt) : 181 annonces
+- [Sans adresse (partie 6 sur 6)](https://ojou.ch/llms/fr/activities/skiing/no-address-6.txt) : 1 annonce

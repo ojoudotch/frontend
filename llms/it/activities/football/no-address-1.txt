@@ -1,6 +1,6 @@
-# Calcio su Ojou: Senza indirizzo (parte 1 di 8)
+# Calcio su Ojou: Senza indirizzo (parte 1 di 9)
 
-> Parte di [Calcio su Ojou](https://ojou.ch/llms/it/activities/football.txt). 178 annunci, ordinati per codice postale.
+> Parte di [Calcio su Ojou](https://ojou.ch/llms/it/activities/football.txt). 177 annunci, ordinati per codice postale.
 
 ### "FC Diemtigen" (società o organizzazione)
 - Attività: Calcio
@@ -128,11 +128,29 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/murten/3125/306026
 - Su Ojou: https://ojou.ch/it/scheda/?id=KDP2S9TTN6IGkD_G9AMKcw
 
+### AC Oberrieden (società o organizzazione)
+- Attività: Calcio
+- Indirizzo: Oberrieden
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberrieden/385/184932
+- Su Ojou: https://ojou.ch/it/scheda/?id=EtMymnrT1ApAv2jR8FvgVA
+
+### AC Palermo Zurigo (società o organizzazione)
+- Attività: Calcio
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278409
+- Su Ojou: https://ojou.ch/it/scheda/?id=QJ5FFkzA6cumxjI7x6YknA
+
 ### AC Rossoneri Lausen (società o organizzazione)
 - Attività: Calcio
 - Indirizzo: Lausen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lausen/3845/52792 https://www.lausen.ch/de/kultur-freizeit/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=1Ei9qNqkg53pvi09Qt7QlA
+
+### AC Tabula (società o organizzazione)
+- Attività: Calcio
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/268081
+- Su Ojou: https://ojou.ch/it/scheda/?id=1NcuWlDzvwN-2DXsmKZKvA
 
 ### AC Taverne (società o organizzazione)
 - Attività: Calcio
@@ -157,6 +175,12 @@
 - Indirizzo: Etagnières
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/etagnieres/6897/996
 - Su Ojou: https://ojou.ch/it/scheda/?id=aV6WYodc1gSlMJiqHWjKzw
+
+### American Flag Football Club Rafz Bulldogs (società o organizzazione)
+- Attività: Calcio, American football
+- Indirizzo: Rafz
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/eglisau/157/145220 https://www.localcities.ch/fr/associations/embrach/201/145220 https://www.localcities.ch/fr/associations/glattfelden/197/145220 https://www.localcities.ch/fr/associations/huntwangen/193/145220 https://www.localcities.ch/fr/ass...
+- Su Ojou: https://ojou.ch/it/scheda/?id=iJjzahJjj5ZN804-zuzdwA
 
 ### American Flag Football Club Rafz Bulldogs (Buchberg) (società o organizzazione)
 - Attività: Calcio, American football
@@ -199,6 +223,12 @@
 - Indirizzo: Thun
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/thun/1933/30516
 - Su Ojou: https://ojou.ch/it/scheda/?id=SGFMF2r9GNfJu0_cTZlrkA
+
+### American Football Club Zürich Renegades (società o organizzazione)
+- Attività: Calcio, American football
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278997
+- Su Ojou: https://ojou.ch/it/scheda/?id=0U2Tif7Xj3ZHK7U1KEcUFA
 
 ### Amicale des Vétérans du FC Matran (società o organizzazione)
 - Attività: Calcio
@@ -663,6 +693,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/784
 - Su Ojou: https://ojou.ch/it/scheda/?id=AidU_HDrZTF151cnmTJJmA
 
+### Eugen "Geni" Manser , langjähriger Präsident des FC Wetzikon (società o organizzazione)
+- Attività: Calcio
+- Indirizzo: Wetzikon (ZH)
+- Descrizione: Sources: https://www.wetzikon.ch/de/ueber-wetzikon/vereine/vereinsap-ro-und-wetziker-flamme/
+- Su Ojou: https://ojou.ch/it/scheda/?id=-kXAMQF3o74U6C1ZCzPyNA
+
 ### EVRO FOOTBALL PRO Arbon (società o organizzazione)
 - Attività: Calcio
 - Indirizzo: Arbon
@@ -818,6 +854,12 @@
 - Indirizzo: Tafers
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/tafers/3213/5708
 - Su Ojou: https://ojou.ch/it/scheda/?id=mcFAyZqOfayNHZvb4sMLbg
+
+### FC Altstetten (società o organizzazione)
+- Attività: Calcio
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278577
+- Su Ojou: https://ojou.ch/it/scheda/?id=hlbZsf6xAuU3aGUve7CrAw
 
 ### FC Amical Saint-Prex (società o organizzazione)
 - Attività: Calcio
@@ -1029,51 +1071,3 @@
 - Indirizzo: Basel
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/292698
 - Su Ojou: https://ojou.ch/it/scheda/?id=mUu8BGPh4zIqv7DUuRUO5Q
-
-### FC Beinwil am See (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Beinwil am See
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/291034
-- Su Ojou: https://ojou.ch/it/scheda/?id=0TYNXaVQeMtANJG7TrFAWQ
-
-### FC Bellach (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Bellach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bellach/3513/57384 https://www.bellach.ch/freizeit-kultur/vereine.html/58
-- Su Ojou: https://ojou.ch/it/scheda/?id=fu78JZc2U0vXLqQJdlFJVg
-
-### FC Bellevue Ittigen (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Kaufdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kaufdorf/1741/17936
-- Su Ojou: https://ojou.ch/it/scheda/?id=iW-bQTLeDpsQduDytalhcw
-
-### FC Béthusy-Sport (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Lausanne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/496
-- Su Ojou: https://ojou.ch/it/scheda/?id=uVoJ_PeUPX5SnJ6fQmB4jw
-
-### FC Betlehem (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/291066
-- Su Ojou: https://ojou.ch/it/scheda/?id=p9BnQ70Oq5YqEQE047jEOQ
-
-### FC Biel-Benken (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Biel-Benken
-- Descrizione: Sources: https://www.biel-benken.ch/de/leben/vereine.page/33 https://www.localcities.ch/fr/associations/oberwil-bl/3737/257101 https://www.localcities.ch/fr/associations/therwil/3757/257101
-- Su Ojou: https://ojou.ch/it/scheda/?id=dWG1ezydvuV1yr1mkyVJtQ
-
-### FC Billens (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Billens-Hennens
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/billens-hennens/2785/4756
-- Su Ojou: https://ojou.ch/it/scheda/?id=h5G00NtUZyWcRbycnCo0Ow
-
-### FC Bioggio (società o organizzazione)
-- Attività: Calcio
-- Indirizzo: Bioggio
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bioggio/6333/124876
-- Su Ojou: https://ojou.ch/it/scheda/?id=MFNC_zEJZOitjTV5sk--Ew

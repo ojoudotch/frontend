@@ -1,6 +1,6 @@
 # Badminton sur Ojou
 
-> Les annonces sur Ojou avec l'activité Badminton (Badminton (en), Badminton (de), Badminton (it)). 339 annonces, triées par code postal. Annonces publiées au 2026-12-03.
+> Les annonces sur Ojou avec l'activité Badminton (Badminton (en), Badminton (de), Badminton (it)). 367 annonces, triées par code postal. Annonces publiées au 2026-12-03.
 
 Sport de raquette avec un volant, pratiqué en salle.
 
@@ -9,5 +9,6 @@ Sport de raquette avec un volant, pratiqué en salle.
 ## Par région
 
 - [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/badminton/1.txt) : 6 annonces
-- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/badminton/no-address-1.txt) : 171 annonces
-- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/badminton/no-address-2.txt) : 162 annonces
+- [Sans adresse (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/badminton/no-address-1.txt) : 171 annonces
+- [Sans adresse (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/badminton/no-address-2.txt) : 175 annonces
+- [Sans adresse (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/badminton/no-address-3.txt) : 15 annonces

@@ -1,6 +1,6 @@
 # Tiro su Ojou
 
-> Gli annunci su Ojou con l'attività Tiro (Shooting (en), Tir (fr), Schiessen (de)). 4513 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-03.
+> Gli annunci su Ojou con l'attività Tiro (Shooting (en), Tir (fr), Schiessen (de)). 4951 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-03.
 
 Società e poligoni di tiro, soprattutto fucile e pistola, a volte arco.
 
@@ -8,29 +8,32 @@ Società e poligoni di tiro, soprattutto fucile e pistola, a volte arco.
 
 ## Per regione
 
-- [Senza indirizzo (parte 1 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-1.txt): 174 annunci
-- [Senza indirizzo (parte 2 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-2.txt): 175 annunci
-- [Senza indirizzo (parte 3 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-3.txt): 174 annunci
-- [Senza indirizzo (parte 4 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-4.txt): 174 annunci
-- [Senza indirizzo (parte 5 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-5.txt): 178 annunci
-- [Senza indirizzo (parte 6 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-6.txt): 174 annunci
-- [Senza indirizzo (parte 7 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-7.txt): 173 annunci
-- [Senza indirizzo (parte 8 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-8.txt): 173 annunci
-- [Senza indirizzo (parte 9 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-9.txt): 175 annunci
-- [Senza indirizzo (parte 10 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-10.txt): 173 annunci
-- [Senza indirizzo (parte 11 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-11.txt): 178 annunci
-- [Senza indirizzo (parte 12 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-12.txt): 174 annunci
-- [Senza indirizzo (parte 13 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-13.txt): 176 annunci
-- [Senza indirizzo (parte 14 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-14.txt): 174 annunci
-- [Senza indirizzo (parte 15 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-15.txt): 173 annunci
-- [Senza indirizzo (parte 16 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-16.txt): 175 annunci
-- [Senza indirizzo (parte 17 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-17.txt): 178 annunci
-- [Senza indirizzo (parte 18 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-18.txt): 174 annunci
-- [Senza indirizzo (parte 19 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-19.txt): 178 annunci
-- [Senza indirizzo (parte 20 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-20.txt): 180 annunci
-- [Senza indirizzo (parte 21 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-21.txt): 172 annunci
-- [Senza indirizzo (parte 22 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-22.txt): 165 annunci
-- [Senza indirizzo (parte 23 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-23.txt): 175 annunci
-- [Senza indirizzo (parte 24 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-24.txt): 172 annunci
-- [Senza indirizzo (parte 25 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-25.txt): 172 annunci
-- [Senza indirizzo (parte 26 di 26)](https://ojou.ch/llms/it/activities/shooting/no-address-26.txt): 154 annunci
+- [Senza indirizzo (parte 1 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-1.txt): 174 annunci
+- [Senza indirizzo (parte 2 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-2.txt): 175 annunci
+- [Senza indirizzo (parte 3 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-3.txt): 174 annunci
+- [Senza indirizzo (parte 4 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-4.txt): 175 annunci
+- [Senza indirizzo (parte 5 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-5.txt): 176 annunci
+- [Senza indirizzo (parte 6 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-6.txt): 176 annunci
+- [Senza indirizzo (parte 7 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-7.txt): 174 annunci
+- [Senza indirizzo (parte 8 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-8.txt): 173 annunci
+- [Senza indirizzo (parte 9 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-9.txt): 177 annunci
+- [Senza indirizzo (parte 10 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-10.txt): 175 annunci
+- [Senza indirizzo (parte 11 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-11.txt): 175 annunci
+- [Senza indirizzo (parte 12 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-12.txt): 178 annunci
+- [Senza indirizzo (parte 13 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-13.txt): 174 annunci
+- [Senza indirizzo (parte 14 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-14.txt): 175 annunci
+- [Senza indirizzo (parte 15 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-15.txt): 174 annunci
+- [Senza indirizzo (parte 16 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-16.txt): 173 annunci
+- [Senza indirizzo (parte 17 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-17.txt): 176 annunci
+- [Senza indirizzo (parte 18 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-18.txt): 177 annunci
+- [Senza indirizzo (parte 19 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-19.txt): 177 annunci
+- [Senza indirizzo (parte 20 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-20.txt): 175 annunci
+- [Senza indirizzo (parte 21 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-21.txt): 180 annunci
+- [Senza indirizzo (parte 22 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-22.txt): 180 annunci
+- [Senza indirizzo (parte 23 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-23.txt): 164 annunci
+- [Senza indirizzo (parte 24 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-24.txt): 173 annunci
+- [Senza indirizzo (parte 25 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-25.txt): 174 annunci
+- [Senza indirizzo (parte 26 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-26.txt): 173 annunci
+- [Senza indirizzo (parte 27 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-27.txt): 172 annunci
+- [Senza indirizzo (parte 28 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-28.txt): 172 annunci
+- [Senza indirizzo (parte 29 di 29)](https://ojou.ch/llms/it/activities/shooting/no-address-29.txt): 60 annunci

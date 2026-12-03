@@ -1,6 +1,6 @@
 # Wandern auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Wandern (Hiking (en), Randonnée (fr), Escursionismo (it)). 153 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
+> Einträge auf Ojou mit der Aktivität Wandern (Hiking (en), Randonnée (fr), Escursionismo (it)). 173 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
 
 Wandergruppen und Wanderungen.
 
@@ -66,6 +66,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Adresse: Mont-Noble
 - Beschreibung: Sources: https://www.mont-noble.ch/vie-locale/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UJk-HvtR9ddFGIaAc5Xy5A
+
+### Club Escursionistico Sciisitico Italiano Uster (CESIU) (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Uster
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uster/513/173016
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oaIHOYz9uQVvko_fM_jRPg
 
 ### der Albanischen Auswanderer Vaterland (Verein oder Organisation)
 - Aktivitäten: Wandern
@@ -228,11 +234,23 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16936
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bWN-44ew_P6HevZ28Po0Ag
 
+### Senioren Wandergruppe Adliswil (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/138176
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LI73GDLwySHvc5KhDXQZwg
+
 ### Senioren Wandergruppe Heimiswil (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Heimiswil
 - Beschreibung: Sources: https://www.heimiswil.ch/de/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yg8qHQxde_zpp_WOh5Vr2A
+
+### Senioren Wandergruppe Hittnau (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Hittnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hittnau/437/153960
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ylOi0gEUx3cEVYy-QfComA
 
 ### Senioren Wandergruppe Inwil (Verein oder Organisation)
 - Aktivitäten: Wandern
@@ -246,11 +264,23 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.kaltbrunn.ch/kultur-und-freizeit/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lfmziSWmwNAzL-KGJsgY5A
 
+### Senioren Wanderungen Ossingen (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Truttikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/truttikon/173/161432
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f4EA62iUDrfsdR6X9nBxQQ
+
 ### Senioren-Wandergruppe Heiden (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Heiden
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/heiden/4209/207424
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Lyd2b1Sr8Ywm-474K1xZ-Q
+
+### Senioren-Wandergruppe Knonau (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Knonau
+- Beschreibung: Sources: https://www.knonau.ch/dorfleben/freizeit-sport/vereine.html/398
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pqh9ZVLSg7MewGvgoJS_3w
 
 ### Senioren-Wandergruppe Mellingen (Verein oder Organisation)
 - Aktivitäten: Wandern
@@ -276,6 +306,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dMRrQxG0v575xn6jlSGBdw
 
+### Seniorenwandergruppe Knonau (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Knonau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/knonau/17/193700
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jb_A3nTw2LAtjkmNBpL8tg
+
 ### Seniorenwandergruppe Münsingen (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Münsingen
@@ -288,17 +324,35 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/181300
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cxBaYzyR5nz_6OkaUfEQZg
 
+### Seniorenwandergruppe Turbenthal (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Turbenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/turbenthal/569/162812 https://www.turbenthal.ch/freizeit/vereinsverzeichnis.html/35
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pJNb_ygums07jYF3E854lQ
+
 ### Seniorenwandergruppe Wängi (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Wängi
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangi/6077/215716
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NdPWAdjkPi4MjPzYt_Ir0g
 
+### Seniorenwandergruppe Wiesendangen (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Wiesendangen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wiesendangen/661/165828
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1MSrapYwh_PftPA3RbjPPw
+
 ### Seniorenwandergruppe Wynigen (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Wynigen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/wynigen/969/28216
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4MV1LiDeEQr5Mh472Nua0A
+
+### Seniorenwanderungen Ossingen Neunforn und Umgebung (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Truttikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/truttikon/173/243426
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Xa4QAAz7DVGXB1O-3gMKJg
 
 ### Ski- und Wanderclub Linden (Verein oder Organisation)
 - Aktivitäten: Ski, Wandern
@@ -547,6 +601,18 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/17064
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oBTa8BOKOfAPyQ6djQSdxQ
 
+### Wanderfreunde Regensdorf (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Regensdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/regensdorf/277/139784
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F7O6bdCP8AMCuC3aOo3Y-w
+
+### Wanderfreunde Stammertal (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Stammheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stammheim/8886/162088
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4LSPUzOV8Ng0Z7IE8mcEjQ
+
 ### Wanderfreunde Surbtal (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Endingen
@@ -631,6 +697,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85756
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=o-lKjibzf2vccuysS22uoA
 
+### Wandergruppe Bummlerinnen, Stammheim (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Stammheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stammheim/8886/162004
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LKURZ9uXCi6CVqot1IKCFA
+
 ### Wandergruppe Dachsen (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Dachsen
@@ -673,6 +745,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/luterkofen-ichertswil/3341/60476
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3QUMbfOIETc2WskCX_oSvg
 
+### Wandergruppe Hagenbuch (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Hagenbuch
+- Beschreibung: Sources: https://www.hagenbuch-zh.ch/freizeit/vereine.html/105
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nDDkobUBag24pZ6SqC1K0g
+
 ### Wandergruppe Hasenmatt, Lommiswil (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Lommiswil
@@ -697,6 +775,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/zell-lu/2381/100528
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0iBx2gOCJKnuvPWz5TF9UA
 
+### Wandergruppe Maur (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Maur
+- Beschreibung: Sources: https://www.maur.ch/themen/freizeit-mobilitaet/vereine.html/402
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_g_GGWdbOZfZbQrtayXWGg
+
 ### Wandergruppe Möiderangscht Wolhusen (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Romoos
@@ -715,6 +799,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/luthern/2353/100856
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PyW9vq_Hk0VH0uE2SjYcLA
 
+### Wandergruppe Neerach (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Neerach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/neerach/261/143716
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s9ZcIEY_Kk8om9bRMrLXqw
+
 ### Wandergruppe Neuenkirch (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Neuenkirch
@@ -732,6 +822,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Adresse: Köniz
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/19260
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M9627g4Hvdt2l8YyiMAUqw
+
+### Wandergruppe Oberrieden (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Oberrieden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberrieden/385/193900
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fJd81mc9Mq0rm2eR2hccvQ
 
 ### Wandergruppe Pro Senctute Speicher (Verein oder Organisation)
 - Aktivitäten: Wandern
@@ -786,6 +882,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Adresse: Altishofen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105556
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=09YQaSVWGY8Jov3QUiuzYA
+
+### Wandergruppe Rüti (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Rüti (ZH)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruti-zh/357/175680
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ajDtqFNvRwYAjG7MxjzNRg
 
 ### Wandergruppe Säublüemli Eschlikon (Verein oder Organisation)
 - Aktivitäten: Wandern
@@ -865,6 +967,18 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/baretswil/337/154640
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fBRf59jVrnykLZz_ANLs2w
 
+### Wandergruppen I, II und III (Pro Senectute) (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Grüningen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gruningen/365/175292
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mKzHn5jv52EYqL_UjgKOzQ
+
+### Wandern für Senioren (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Wettswil am Albis
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192236
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2302icxRSkqGlX8eAjRnSg
+
 ### Wandertouren-Finder rund um Lauerz (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Lauerz
@@ -877,6 +991,12 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Adresse: Allschwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44732 https://www.allschwil.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xWvTlpyioa3TbdvJl4L0Ow
+
+### Wanderverein Au-Wädenswil (Verein oder Organisation)
+- Aktivitäten: Wandern
+- Adresse: Wädenswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wadenswil/389/186740
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iAkW6ZTFY4j2Sg3JEwlEDA
 
 ### Wanderverein Emmen (Verein oder Organisation)
 - Aktivitäten: Wandern

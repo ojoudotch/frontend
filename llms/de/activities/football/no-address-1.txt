@@ -1,6 +1,6 @@
-# Fussball auf Ojou: Ohne Adresse (Teil 1 von 8)
+# Fussball auf Ojou: Ohne Adresse (Teil 1 von 9)
 
-> Teil von [Fussball auf Ojou](https://ojou.ch/llms/de/activities/football.txt). 174 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fussball auf Ojou](https://ojou.ch/llms/de/activities/football.txt). 173 Einträge, nach Postleitzahl sortiert.
 
 ### "FC Diemtigen" (Verein oder Organisation)
 - Aktivitäten: Fussball
@@ -128,11 +128,29 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/murten/3125/306026
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KDP2S9TTN6IGkD_G9AMKcw
 
+### AC Oberrieden (Verein oder Organisation)
+- Aktivitäten: Fussball
+- Adresse: Oberrieden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberrieden/385/184932
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EtMymnrT1ApAv2jR8FvgVA
+
+### AC Palermo Zurigo (Verein oder Organisation)
+- Aktivitäten: Fussball
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/278409
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QJ5FFkzA6cumxjI7x6YknA
+
 ### AC Rossoneri Lausen (Verein oder Organisation)
 - Aktivitäten: Fussball
 - Adresse: Lausen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausen/3845/52792 https://www.lausen.ch/de/kultur-freizeit/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1Ei9qNqkg53pvi09Qt7QlA
+
+### AC Tabula (Verein oder Organisation)
+- Aktivitäten: Fussball
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/268081
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1NcuWlDzvwN-2DXsmKZKvA
 
 ### AC Taverne (Verein oder Organisation)
 - Aktivitäten: Fussball
@@ -157,6 +175,12 @@
 - Adresse: Etagnières
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/etagnieres/6897/996
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aV6WYodc1gSlMJiqHWjKzw
+
+### American Flag Football Club Rafz Bulldogs (Verein oder Organisation)
+- Aktivitäten: Fussball, American football
+- Adresse: Rafz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/eglisau/157/145220 https://www.localcities.ch/fr/associations/embrach/201/145220 https://www.localcities.ch/fr/associations/glattfelden/197/145220 https://www.localcities.ch/fr/associations/huntwangen/193/145220 https://www.localcities.ch/fr/ass...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iJjzahJjj5ZN804-zuzdwA
 
 ### American Flag Football Club Rafz Bulldogs (Buchberg) (Verein oder Organisation)
 - Aktivitäten: Fussball, American football
@@ -199,6 +223,12 @@
 - Adresse: Thun
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/30516
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SGFMF2r9GNfJu0_cTZlrkA
+
+### American Football Club Zürich Renegades (Verein oder Organisation)
+- Aktivitäten: Fussball, American football
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/278997
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0U2Tif7Xj3ZHK7U1KEcUFA
 
 ### Amicale des Vétérans du FC Matran (Verein oder Organisation)
 - Aktivitäten: Fussball
@@ -663,6 +693,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/784
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AidU_HDrZTF151cnmTJJmA
 
+### Eugen "Geni" Manser , langjähriger Präsident des FC Wetzikon (Verein oder Organisation)
+- Aktivitäten: Fussball
+- Adresse: Wetzikon (ZH)
+- Beschreibung: Sources: https://www.wetzikon.ch/de/ueber-wetzikon/vereine/vereinsap-ro-und-wetziker-flamme/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-kXAMQF3o74U6C1ZCzPyNA
+
 ### EVRO FOOTBALL PRO Arbon (Verein oder Organisation)
 - Aktivitäten: Fussball
 - Adresse: Arbon
@@ -818,6 +854,12 @@
 - Adresse: Tafers
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/tafers/3213/5708
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mcFAyZqOfayNHZvb4sMLbg
+
+### FC Altstetten (Verein oder Organisation)
+- Aktivitäten: Fussball
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/278577
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hlbZsf6xAuU3aGUve7CrAw
 
 ### FC Amical Saint-Prex (Verein oder Organisation)
 - Aktivitäten: Fussball
@@ -1005,51 +1047,3 @@
 - Adresse: Bavois
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bavois/7501/266197
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zPnfRdb88NWShGObo3jPjw
-
-### FC Bazenheid (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Kirchberg (SG)
-- Beschreibung: Sources: https://www.kirchberg.ch/freizeit/vereine.html/40
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kJw4cgbdz1IcT4QkbtmI3g
-
-### FC Bäzi Mattstetten (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Mattstetten
-- Beschreibung: Sources: https://www.mattstetten.ch/de/vereinsverzeichnis/index.php
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JrfBEj5dRBCrBGlByQjIQA
-
-### FC Bäzi Mattstetten (Aefligen) (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Aefligen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aefligen/889/26984
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZHLZlVNIfBduHWiwsK3QVw
-
-### FC BCO Alemannia Basel (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/292698
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mUu8BGPh4zIqv7DUuRUO5Q
-
-### FC Beinwil am See (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Beinwil am See
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/291034
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0TYNXaVQeMtANJG7TrFAWQ
-
-### FC Bellach (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Bellach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellach/3513/57384 https://www.bellach.ch/freizeit-kultur/vereine.html/58
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fu78JZc2U0vXLqQJdlFJVg
-
-### FC Bellevue Ittigen (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Kaufdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaufdorf/1741/17936
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iW-bQTLeDpsQduDytalhcw
-
-### FC Béthusy-Sport (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/496
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uVoJ_PeUPX5SnJ6fQmB4jw

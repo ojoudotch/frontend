@@ -1,6 +1,6 @@
 # Badminton on Ojou
 
-> Listings on Ojou with the activity Badminton (Badminton (fr), Badminton (de), Badminton (it)). 339 listings, sorted by postal code. Published listings as of 2026-12-03.
+> Listings on Ojou with the activity Badminton (Badminton (fr), Badminton (de), Badminton (it)). 367 listings, sorted by postal code. Published listings as of 2026-12-03.
 
 Racket sport with a shuttlecock, played indoors.
 
@@ -9,5 +9,6 @@ Also look at: [Tennis](https://ojou.ch/llms/en/activities/tennis.txt), [Table te
 ## By region
 
 - [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/badminton/1.txt): 6 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/badminton/no-address-1.txt): 177 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/badminton/no-address-2.txt): 156 listings
+- [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/badminton/no-address-1.txt): 176 listings
+- [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/badminton/no-address-2.txt): 181 listings
+- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/badminton/no-address-3.txt): 4 listings
