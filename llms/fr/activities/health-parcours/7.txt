@@ -1,6 +1,6 @@
 # Parcours Santé sur Ojou : Codes postaux 7000-7999 : Grisons
 
-> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 37 annonces, triées par code postal.
+> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 33 annonces, triées par code postal.
 
 ### Helsana-Trails Chur GR (lieu)
 - Activités : Parcours Santé
@@ -44,6 +44,13 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ItGDjl47G8lYTbWiSlfZsw
 
+### Zurich vitaparcours Ilanz (lieu)
+- Activités : Parcours Santé
+- Adresse : Ilanz
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/e4ec95c6-8bf1-40c4-b783-0ee9cca6aad8
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=F0TNRn_XvnpKBJOGVeo-Fg
+
 ### Zurich vitaparcours Vals (lieu)
 - Activités : Parcours Santé
 - Adresse : Vals
@@ -64,13 +71,6 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3b3ebd7d-3675-40cf-be38-97c2100b8149
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QxaQOshzQkprf9hcgwYg4g
-
-### Zurich vitaparcours Ilanz (lieu)
-- Activités : Parcours Santé
-- Adresse : Ilanz
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/e4ec95c6-8bf1-40c4-b783-0ee9cca6aad8
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=F0TNRn_XvnpKBJOGVeo-Fg
 
 ### Helsana-Trails Sumvitg GR (lieu)
 - Activités : Parcours Santé
@@ -100,19 +100,19 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UBBUuhacxMr6A6SuKSErgQ
 
-### Helsana-Trails Davos GR (lieu)
-- Activités : Parcours Santé
-- Adresse : 7270 Davos GR
-- Site web : https://www.helsana.ch/fr/prives/services/trails.html
-- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=U_a5ZwQDFKI9jh2XwqW36g
-
 ### Zurich vitaparcours Davos (lieu)
 - Activités : Parcours Santé
 - Adresse : Davos
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/86545f50-dc2e-46d3-87fd-5542e36c295b
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4gSKNrff50BtS6zBzA2pnw
+
+### Helsana-Trails Davos GR (lieu)
+- Activités : Parcours Santé
+- Adresse : 7270 Davos GR
+- Site web : https://www.helsana.ch/fr/prives/services/trails.html
+- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=U_a5ZwQDFKI9jh2XwqW36g
 
 ### Zurich vitaparcours Igis / Landquart (lieu)
 - Activités : Parcours Santé
@@ -121,40 +121,12 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EyZy31DZU6jHHZIcvwxSLg
 
-### Zurich vitaparcours Balzers (Kurzparcours) (lieu)
-- Activités : Parcours Santé
-- Adresse : Balzers (Kurzparcours)
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4e9e2ab0-c9f0-4665-b3cb-610520d70bb1
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QVdQ1gsgzmigXR2LM11Q3Q
-
-### Zurich vitaparcours Flums (lieu)
-- Activités : Parcours Santé
-- Adresse : Flums
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/80e7304f-83f5-4b69-b0e7-1b96d029ff5b
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=U6U9cjqlAa-JQFCUgFEoog
-
 ### Zurich vitaparcours Mels - Sargans - Vilters-Wangs (lieu)
 - Activités : Parcours Santé
 - Adresse : Mels - Sargans - Vilters-Wangs
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/11f2794d-89ac-4678-b271-de0c56eb60de
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BPMqkCUc0iAvdBU35K6yLg
-
-### Zurich vitaparcours Triesen (lieu)
-- Activités : Parcours Santé
-- Adresse : Triesen
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/29b299c2-efe4-4606-9e7d-197173aeb181
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=20JVTO_RgyTInlIOFfz0KQ
-
-### Zurich vitaparcours Wartau - Weite (lieu)
-- Activités : Parcours Santé
-- Adresse : Wartau - Weite
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ab5dbbb3-1070-4e90-bbfa-46f4b5af4f77
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IWH-8swre9H1elo9jwFYBA
 
 ### Helsana-Trails Scharans GR (lieu)
 - Activités : Parcours Santé
@@ -240,19 +212,19 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_3uH_0d0V3WHZsmGbuc89Q
 
-### Zurich vitaparcours Samnaun (lieu)
-- Activités : Parcours Santé
-- Adresse : Samnaun
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4d99b821-0f4e-4683-8b26-42bcd4fbbe75
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mclvmBXPyCeIovPiY1XqtQ
-
 ### Zurich vitaparcours Sent (lieu)
 - Activités : Parcours Santé
 - Adresse : Sent
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/0dd1305b-f750-4d87-9757-35dc5991ce42
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZFF4MSp9CC_JVtVNcvjCdw
+
+### Zurich vitaparcours Samnaun (lieu)
+- Activités : Parcours Santé
+- Adresse : Samnaun
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4d99b821-0f4e-4683-8b26-42bcd4fbbe75
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mclvmBXPyCeIovPiY1XqtQ
 
 ### Zurich vitaparcours Poschiavo (lieu)
 - Activités : Parcours Santé

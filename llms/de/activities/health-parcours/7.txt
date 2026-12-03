@@ -1,6 +1,6 @@
 # Fitnessparcours auf Ojou: Postleitzahlen 7000-7999: Graubünden
 
-> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 37 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 33 Einträge, nach Postleitzahl sortiert.
 
 ### Helsana-Trails Chur GR (Ort)
 - Aktivitäten: Fitnessparcours
@@ -44,6 +44,13 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ItGDjl47G8lYTbWiSlfZsw
 
+### Zurich vitaparcours Ilanz (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Ilanz
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/e4ec95c6-8bf1-40c4-b783-0ee9cca6aad8
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F0TNRn_XvnpKBJOGVeo-Fg
+
 ### Zurich vitaparcours Vals (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Vals
@@ -64,13 +71,6 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/3b3ebd7d-3675-40cf-be38-97c2100b8149
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QxaQOshzQkprf9hcgwYg4g
-
-### Zurich vitaparcours Ilanz (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Ilanz
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/e4ec95c6-8bf1-40c4-b783-0ee9cca6aad8
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=F0TNRn_XvnpKBJOGVeo-Fg
 
 ### Helsana-Trails Sumvitg GR (Ort)
 - Aktivitäten: Fitnessparcours
@@ -100,19 +100,19 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UBBUuhacxMr6A6SuKSErgQ
 
-### Helsana-Trails Davos GR (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: 7270 Davos GR
-- Website: https://www.helsana.ch/de/private/services/trails.html
-- Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=U_a5ZwQDFKI9jh2XwqW36g
-
 ### Zurich vitaparcours Davos (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Davos
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/86545f50-dc2e-46d3-87fd-5542e36c295b
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4gSKNrff50BtS6zBzA2pnw
+
+### Helsana-Trails Davos GR (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: 7270 Davos GR
+- Website: https://www.helsana.ch/de/private/services/trails.html
+- Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=U_a5ZwQDFKI9jh2XwqW36g
 
 ### Zurich vitaparcours Igis / Landquart (Ort)
 - Aktivitäten: Fitnessparcours
@@ -121,40 +121,12 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EyZy31DZU6jHHZIcvwxSLg
 
-### Zurich vitaparcours Balzers (Kurzparcours) (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Balzers (Kurzparcours)
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4e9e2ab0-c9f0-4665-b3cb-610520d70bb1
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QVdQ1gsgzmigXR2LM11Q3Q
-
-### Zurich vitaparcours Flums (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Flums
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/80e7304f-83f5-4b69-b0e7-1b96d029ff5b
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=U6U9cjqlAa-JQFCUgFEoog
-
 ### Zurich vitaparcours Mels - Sargans - Vilters-Wangs (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Mels - Sargans - Vilters-Wangs
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/11f2794d-89ac-4678-b271-de0c56eb60de
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BPMqkCUc0iAvdBU35K6yLg
-
-### Zurich vitaparcours Triesen (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Triesen
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/29b299c2-efe4-4606-9e7d-197173aeb181
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=20JVTO_RgyTInlIOFfz0KQ
-
-### Zurich vitaparcours Wartau - Weite (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Wartau - Weite
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ab5dbbb3-1070-4e90-bbfa-46f4b5af4f77
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IWH-8swre9H1elo9jwFYBA
 
 ### Helsana-Trails Scharans GR (Ort)
 - Aktivitäten: Fitnessparcours
@@ -240,19 +212,19 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_3uH_0d0V3WHZsmGbuc89Q
 
-### Zurich vitaparcours Samnaun (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Samnaun
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4d99b821-0f4e-4683-8b26-42bcd4fbbe75
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mclvmBXPyCeIovPiY1XqtQ
-
 ### Zurich vitaparcours Sent (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Sent
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/0dd1305b-f750-4d87-9757-35dc5991ce42
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZFF4MSp9CC_JVtVNcvjCdw
+
+### Zurich vitaparcours Samnaun (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Samnaun
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4d99b821-0f4e-4683-8b26-42bcd4fbbe75
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mclvmBXPyCeIovPiY1XqtQ
 
 ### Zurich vitaparcours Poschiavo (Ort)
 - Aktivitäten: Fitnessparcours

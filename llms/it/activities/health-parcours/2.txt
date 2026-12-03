@@ -1,6 +1,6 @@
 # Percorso fitness su Ojou: Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne
 
-> Parte di [Percorso fitness su Ojou](https://ojou.ch/llms/it/activities/health-parcours.txt). 39 annunci, ordinati per codice postale.
+> Parte di [Percorso fitness su Ojou](https://ojou.ch/llms/it/activities/health-parcours.txt). 41 annunci, ordinati per codice postale.
 
 ### Helsana-Trails Neuenburg NE (luogo)
 - Attività: Percorso fitness
@@ -16,26 +16,12 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=lUYFOwOE5MM7V0frz1yedA
 
-### Zurich vitaparcours Saint-Blaise (luogo)
+### Zurich vitaparcours La Tène (luogo)
 - Attività: Percorso fitness
-- Indirizzo: Saint-Blaise
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/8d43a7cb-d812-4cbc-be4f-755972342322
+- Indirizzo: La Tène
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/517ada62-dc26-4a3d-9b96-c8c6bf8e524e
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=KRWp83DAckAzX7i48tbcfg
-
-### Zurich vitaparcours Bevaix (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Bevaix
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=KQsVq19PN3Yuefv1i1irlA
-
-### Zurich vitaparcours Gletterens (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Gletterens
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=3L9towmnxMN66A7axnChLQ
+- Su Ojou: https://ojou.ch/it/scheda/?id=vU7bCVpa1KBm-AigTSI7Rw
 
 ### Zurich vitaparcours Les Geneveys-sur-Coffrane (luogo)
 - Attività: Percorso fitness
@@ -51,12 +37,26 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=y4HcMqHrZ0ipPZfMwhDTmg
 
-### Helsana-Trails Val-de-Ruz (luogo)
+### Zurich vitaparcours Saint-Blaise (luogo)
 - Attività: Percorso fitness
-- Indirizzo: 2056 Dombresson
-- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
-- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
-- Su Ojou: https://ojou.ch/it/scheda/?id=kzRJiwNfU2XzAOEdh64WqQ
+- Indirizzo: Saint-Blaise
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/8d43a7cb-d812-4cbc-be4f-755972342322
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=KRWp83DAckAzX7i48tbcfg
+
+### Zurich vitaparcours Gletterens (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Gletterens
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=3L9towmnxMN66A7axnChLQ
+
+### Zurich vitaparcours Bevaix (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Bevaix
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=KQsVq19PN3Yuefv1i1irlA
 
 ### Zurich vitaparcours Fontainemelon (luogo)
 - Attività: Percorso fitness
@@ -64,6 +64,13 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/6c3bd561-9ee6-4136-98bc-daa8ac66436b
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=CLdGyTLAQu4nd7YBdoiCDQ
+
+### Helsana-Trails Val-de-Ruz (luogo)
+- Attività: Percorso fitness
+- Indirizzo: 2056 Dombresson
+- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
+- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=kzRJiwNfU2XzAOEdh64WqQ
 
 ### Helsana-Trails Couvet NE (luogo)
 - Attività: Percorso fitness
@@ -177,6 +184,13 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=HSI7EDcH0w2kuVVWVEK3og
 
+### Zurich vitaparcours Pieterlen (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Pieterlen
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/c1b84f11-e078-44af-a3f7-106d8aa3a5d9
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=hpxCkVUmDIKiZ5CaF_4suw
+
 ### Zurich vitaparcours Orpund (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Orpund
@@ -254,19 +268,19 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=Y2gzg3wxoNL5MIiw-e0Dvw
 
-### Helsana-Trails Alle JU (luogo)
-- Attività: Percorso fitness
-- Indirizzo: 2942 Alle JU
-- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
-- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
-- Su Ojou: https://ojou.ch/it/scheda/?id=yQ9EmQpv_tooWJi7QdAy0A
-
 ### Zurich vitaparcours Boncourt (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Boncourt
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/9f62636e-6179-4c1f-aa35-83193ed6ccb0
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=QY2p2zqmH9P-F8T1Q-GjUg
+
+### Helsana-Trails Alle JU (luogo)
+- Attività: Percorso fitness
+- Indirizzo: 2942 Alle JU
+- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
+- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=yQ9EmQpv_tooWJi7QdAy0A
 
 ### Zurich vitaparcours Cornol (luogo)
 - Attività: Percorso fitness

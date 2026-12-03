@@ -46,7 +46,7 @@ Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. 
 - [Rugby](https://ojou.ch/llms/de/activities/rugby.txt) (58 Einträge): Rugbyclubs und Mannschaften. In anderen Sprachen: Rugby (en), Rugby (fr), Rugby (it).
 - [Schach](https://ojou.ch/llms/de/activities/chess.txt) (266 Einträge): Schachklubs und Schachunterricht. In anderen Sprachen: Chess (en), Échecs (fr), Scacchi (it).
 - [Schiessen](https://ojou.ch/llms/de/activities/shooting.txt) (4951 Einträge): Schützenvereine und Schiessanlagen, meist Gewehr und Pistole, teils Bogen. In anderen Sprachen: Shooting (en), Tir (fr), Tiro (it).
-- [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt) (401 Einträge): Schwimmbäder, Schwimmclubs und Kurse. In anderen Sprachen: Swimming (en), Natation (fr), Nuoto (it). Siehe auch: Wasserball, Triathlon.
+- [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt) (1066 Einträge): Schwimmbäder, Schwimmclubs und Kurse. In anderen Sprachen: Swimming (en), Natation (fr), Nuoto (it). Siehe auch: Wasserball, Triathlon.
 - [Segeln](https://ojou.ch/llms/de/activities/sailing.txt) (180 Einträge): Segelclubs und Segelschulen. In anderen Sprachen: Sailing (en), Voile (fr), Vela (it). Siehe auch: Rudern, Kanu.
 - [Skatepark](https://ojou.ch/llms/de/activities/skate-park.txt) (230 Einträge): Skateparks mit Rampen und Bowls für Skateboards, Trottinette und BMX. In anderen Sprachen: Skate park (en), Skatepark (fr), Skatepark (it). Siehe auch: Pumptrack.
 - [Ski](https://ojou.ch/llms/de/activities/skiing.txt) (896 Einträge): Ski alpin, Skiclubs, Skischulen und Lager. In anderen Sprachen: Skiing (en), Ski (fr), Sci (it). Siehe auch: Snowboard, Langlauf.
@@ -56,12 +56,12 @@ Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. 
 - [Tennis](https://ojou.ch/llms/de/activities/tennis.txt) (1067 Einträge): Tennisclubs, Plätze und Unterricht. In anderen Sprachen: Tennis (en), Tennis (fr), Tennis (it). Siehe auch: Badminton, Tischtennis.
 - [Theater](https://ojou.ch/llms/de/activities/theatre.txt) (852 Einträge): Theatergruppen und Schauspielkurse. In anderen Sprachen: Theatre (en), Théâtre (fr), Teatro (it). Siehe auch: Musik, Tanz, Zauberei.
 - [Tischtennis](https://ojou.ch/llms/de/activities/table-tennis.txt) (299 Einträge): Tischtennisclubs und öffentliche Tische. In anderen Sprachen: Table tennis (en), Tennis de table (fr), Tennis da tavolo (it). Siehe auch: Badminton, Tennis.
-- [Triathlon](https://ojou.ch/llms/de/activities/triathlon.txt) (41 Einträge): Schwimmen, Velofahren und Laufen nacheinander. In anderen Sprachen: Triathlon (en), Triathlon (fr), Triathlon (it). Siehe auch: Schwimmen, Radsport, Laufen.
+- [Triathlon](https://ojou.ch/llms/de/activities/triathlon.txt) (44 Einträge): Schwimmen, Velofahren und Laufen nacheinander. In anderen Sprachen: Triathlon (en), Triathlon (fr), Triathlon (it). Siehe auch: Schwimmen, Radsport, Laufen.
 - [Turnen](https://ojou.ch/llms/de/activities/gymnastics.txt) (8477 Einträge): Kunstturnen und Turnvereine. In anderen Sprachen: Gymnastics (en), Gymnastique (fr), Ginnastica (it). Siehe auch: Tanz, Leichtathletik.
 - [Unihockey](https://ojou.ch/llms/de/activities/floorball.txt) (609 Einträge): Hallenhockey mit Plastikball und leichten Stöcken (Unihockey). In anderen Sprachen: Floorball (en), Unihockey (fr), Unihockey (it). Siehe auch: Eishockey.
 - [Volleyball](https://ojou.ch/llms/de/activities/volleyball.txt) (1067 Einträge): Volleyball in der Halle und im Sand. In anderen Sprachen: Volleyball (en), Volleyball (fr), Pallavolo (it). Siehe auch: Basketball, Handball.
 - [Wandern](https://ojou.ch/llms/de/activities/hiking.txt) (173 Einträge): Wandergruppen und Wanderungen. In anderen Sprachen: Hiking (en), Randonnée (fr), Escursionismo (it). Siehe auch: Bergsteigen, Fitnessparcours, Orientierungslauf.
-- [Wasserball](https://ojou.ch/llms/de/activities/water-polo.txt) (12 Einträge): Mannschaftssport mit Ball im Schwimmbecken. In anderen Sprachen: Water polo (en), Water-polo (fr), Pallanuoto (it). Siehe auch: Schwimmen.
+- [Wasserball](https://ojou.ch/llms/de/activities/water-polo.txt) (20 Einträge): Mannschaftssport mit Ball im Schwimmbecken. In anderen Sprachen: Water polo (en), Water-polo (fr), Pallanuoto (it). Siehe auch: Schwimmen.
 - [Yoga](https://ojou.ch/llms/de/activities/yoga.txt) (51 Einträge): Yogakurse. In anderen Sprachen: Yoga (en), Yoga (fr), Yoga (it). Siehe auch: Pilates.
 - [Zauberei](https://ojou.ch/llms/de/activities/magic.txt) (1 Eintrag): Zauberkunst, Shows, Clubs und Kurse. In anderen Sprachen: Magic (en), Magie (fr), Magia (it). Siehe auch: Theater, Geburtstagsfeiern.
 
@@ -72,6 +72,7 @@ Aktivitäten, die jemand in eigenen Worten eingetragen hat und die in der Liste 
 - [Adaptive sports](https://ojou.ch/llms/de/activities/adaptive-sports.txt) (90 Einträge)
 - [Air sports](https://ojou.ch/llms/de/activities/air-sports.txt) (109 Einträge)
 - [American football](https://ojou.ch/llms/de/activities/american-football.txt) (17 Einträge)
+- [Aqua fitness](https://ojou.ch/llms/de/activities/aqua-fitness.txt) (157 Einträge)
 - [Archery](https://ojou.ch/llms/de/activities/archery.txt) (110 Einträge)
 - [Art](https://ojou.ch/llms/de/activities/art.txt) (30 Einträge)
 - [Baseball](https://ojou.ch/llms/de/activities/baseball.txt) (27 Einträge)
@@ -96,6 +97,7 @@ Aktivitäten, die jemand in eigenen Worten eingetragen hat und die in der Liste 
 - [Nordic walking](https://ojou.ch/llms/de/activities/nordic-walking.txt) (50 Einträge)
 - [Pontoniers](https://ojou.ch/llms/de/activities/pontoniers.txt) (78 Einträge)
 - [Roller sports](https://ojou.ch/llms/de/activities/roller-sports.txt) (37 Einträge)
+- [Scuba diving](https://ojou.ch/llms/de/activities/scuba-diving.txt) (24 Einträge)
 - [Squash and padel](https://ojou.ch/llms/de/activities/squash-and-padel.txt) (103 Einträge)
 - [Tai chi](https://ojou.ch/llms/de/activities/tai-chi.txt) (21 Einträge)
 - [Water sports](https://ojou.ch/llms/de/activities/water-sports.txt) (75 Einträge)

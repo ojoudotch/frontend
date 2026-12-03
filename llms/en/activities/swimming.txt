@@ -1,6 +1,6 @@
 # Swimming on Ojou
 
-> Listings on Ojou with the activity Swimming (Natation (fr), Schwimmen (de), Nuoto (it)). 401 listings, sorted by postal code. Published listings as of 2026-12-03.
+> Listings on Ojou with the activity Swimming (Natation (fr), Schwimmen (de), Nuoto (it)). 1066 listings, sorted by postal code. Published listings as of 2026-12-03.
 
 Swimming pools, swimming clubs, and lessons.
 
@@ -8,6 +8,17 @@ Also look at: [Water polo](https://ojou.ch/llms/en/activities/water-polo.txt), [
 
 ## By region
 
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/swimming/1-1.txt): 111 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/swimming/1-2.txt): 2 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/swimming/2.txt): 30 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/swimming/3.txt): 89 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/swimming/4.txt): 64 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/swimming/5.txt): 45 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/swimming/6.txt): 67 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/swimming/7.txt): 26 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 2)](https://ojou.ch/llms/en/activities/swimming/8-1.txt): 124 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 2)](https://ojou.ch/llms/en/activities/swimming/8-2.txt): 49 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/swimming/9.txt): 56 listings
 - [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/swimming/no-address-1.txt): 176 listings
 - [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/swimming/no-address-2.txt): 171 listings
-- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/swimming/no-address-3.txt): 54 listings
+- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/swimming/no-address-3.txt): 56 listings

@@ -38,7 +38,7 @@ Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune
 - [Lutte](https://ojou.ch/llms/fr/activities/wrestling.txt) (304 annonces) : Lutte, y compris la lutte suisse. Dans les autres langues : Wrestling (en), Ringen (de), Lotta (it). Voir aussi : Judo, Boxe.
 - [Magie](https://ojou.ch/llms/fr/activities/magic.txt) (1 annonce) : Magie et prestidigitation, spectacles, clubs et cours. Dans les autres langues : Magic (en), Zauberei (de), Magia (it). Voir aussi : Théâtre, Fêtes d'anniversaire.
 - [Musique](https://ojou.ch/llms/fr/activities/music.txt) (8606 annonces) : Écoles de musique, cours, chorales et groupes. Dans les autres langues : Music (en), Musik (de), Musica (it). Voir aussi : Danse, Théâtre.
-- [Natation](https://ojou.ch/llms/fr/activities/swimming.txt) (401 annonces) : Piscines, clubs de natation et cours. Dans les autres langues : Swimming (en), Schwimmen (de), Nuoto (it). Voir aussi : Water-polo, Triathlon.
+- [Natation](https://ojou.ch/llms/fr/activities/swimming.txt) (1066 annonces) : Piscines, clubs de natation et cours. Dans les autres langues : Swimming (en), Schwimmen (de), Nuoto (it). Voir aussi : Water-polo, Triathlon.
 - [Parcours Santé](https://ojou.ch/llms/fr/activities/health-parcours.txt) (611 annonces) : Parcours de fitness gratuits en plein air, avec des postes d'exercice le long d'un chemin forestier (parcours vita). Dans les autres langues : Health Parcours (en), Fitnessparcours (de), Percorso fitness (it). Voir aussi : Fitness en plein air, Course à pied, Randonnée.
 - [Patinage](https://ojou.ch/llms/fr/activities/ice-skating.txt) (277 annonces) : Patinage public, patinage artistique et cours. Dans les autres langues : Ice skating (en), Eislaufen (de), Pattinaggio (it). Voir aussi : Patinoire, Hockey sur glace.
 - [Patinoire](https://ojou.ch/llms/fr/activities/ice-rink.txt) (168 annonces) : Les patinoires elles-mêmes, publiques ou non. La plupart proposent du patinage public et accueillent du hockey. Dans les autres langues : Ice rink (en), Eisbahn (de), Pista di ghiaccio (it). Voir aussi : Patinage, Hockey sur glace, Hockey sur glace libre, Curling.
@@ -57,12 +57,12 @@ Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune
 - [Tennis de table](https://ojou.ch/llms/fr/activities/table-tennis.txt) (299 annonces) : Clubs de tennis de table (ping-pong) et tables publiques. Dans les autres langues : Table tennis (en), Tischtennis (de), Tennis da tavolo (it). Voir aussi : Badminton, Tennis.
 - [Théâtre](https://ojou.ch/llms/fr/activities/theatre.txt) (852 annonces) : Troupes et cours de théâtre. Dans les autres langues : Theatre (en), Theater (de), Teatro (it). Voir aussi : Musique, Danse, Magie.
 - [Tir](https://ojou.ch/llms/fr/activities/shooting.txt) (4951 annonces) : Sociétés de tir et stands de tir, surtout au fusil et au pistolet, parfois à l'arc. Dans les autres langues : Shooting (en), Schiessen (de), Tiro (it).
-- [Triathlon](https://ojou.ch/llms/fr/activities/triathlon.txt) (41 annonces) : Natation, vélo et course à pied, l'un après l'autre. Dans les autres langues : Triathlon (en), Triathlon (de), Triathlon (it). Voir aussi : Natation, Cyclisme, Course à pied.
+- [Triathlon](https://ojou.ch/llms/fr/activities/triathlon.txt) (44 annonces) : Natation, vélo et course à pied, l'un après l'autre. Dans les autres langues : Triathlon (en), Triathlon (de), Triathlon (it). Voir aussi : Natation, Cyclisme, Course à pied.
 - [Unihockey](https://ojou.ch/llms/fr/activities/floorball.txt) (609 annonces) : Hockey en salle avec une balle en plastique et des cannes légères (unihockey). Dans les autres langues : Floorball (en), Unihockey (de), Unihockey (it). Voir aussi : Hockey sur glace.
 - [Voile](https://ojou.ch/llms/fr/activities/sailing.txt) (180 annonces) : Clubs et écoles de voile. Dans les autres langues : Sailing (en), Segeln (de), Vela (it). Voir aussi : Aviron, Canoë.
 - [Volleyball](https://ojou.ch/llms/fr/activities/volleyball.txt) (1067 annonces) : Volleyball en salle et sur sable. Dans les autres langues : Volleyball (en), Volleyball (de), Pallavolo (it). Voir aussi : Basketball, Handball.
 - [VTT](https://ojou.ch/llms/fr/activities/mountain-biking.txt) (168 annonces) : VTT sur les sentiers et clubs de VTT. Dans les autres langues : Mountain biking (en), Mountainbike (de), Mountain bike (it). Voir aussi : Cyclisme, Pumptrack.
-- [Water-polo](https://ojou.ch/llms/fr/activities/water-polo.txt) (12 annonces) : Sport d'équipe avec ballon, joué en piscine. Dans les autres langues : Water polo (en), Wasserball (de), Pallanuoto (it). Voir aussi : Natation.
+- [Water-polo](https://ojou.ch/llms/fr/activities/water-polo.txt) (20 annonces) : Sport d'équipe avec ballon, joué en piscine. Dans les autres langues : Water polo (en), Wasserball (de), Pallanuoto (it). Voir aussi : Natation.
 - [Yoga](https://ojou.ch/llms/fr/activities/yoga.txt) (51 annonces) : Cours de yoga. Dans les autres langues : Yoga (en), Yoga (de), Yoga (it). Voir aussi : Pilates.
 
 ## Ajoutées par les contributeur·rices
@@ -72,6 +72,7 @@ Des activités qu'un·e contributeur·rice a écrites avec ses propres mots, et 
 - [Adaptive sports](https://ojou.ch/llms/fr/activities/adaptive-sports.txt) (90 annonces)
 - [Air sports](https://ojou.ch/llms/fr/activities/air-sports.txt) (109 annonces)
 - [American football](https://ojou.ch/llms/fr/activities/american-football.txt) (17 annonces)
+- [Aqua fitness](https://ojou.ch/llms/fr/activities/aqua-fitness.txt) (157 annonces)
 - [Archery](https://ojou.ch/llms/fr/activities/archery.txt) (110 annonces)
 - [Art](https://ojou.ch/llms/fr/activities/art.txt) (30 annonces)
 - [Baseball](https://ojou.ch/llms/fr/activities/baseball.txt) (27 annonces)
@@ -96,6 +97,7 @@ Des activités qu'un·e contributeur·rice a écrites avec ses propres mots, et 
 - [Nordic walking](https://ojou.ch/llms/fr/activities/nordic-walking.txt) (50 annonces)
 - [Pontoniers](https://ojou.ch/llms/fr/activities/pontoniers.txt) (78 annonces)
 - [Roller sports](https://ojou.ch/llms/fr/activities/roller-sports.txt) (37 annonces)
+- [Scuba diving](https://ojou.ch/llms/fr/activities/scuba-diving.txt) (24 annonces)
 - [Squash and padel](https://ojou.ch/llms/fr/activities/squash-and-padel.txt) (103 annonces)
 - [Tai chi](https://ojou.ch/llms/fr/activities/tai-chi.txt) (21 annonces)
 - [Water sports](https://ojou.ch/llms/fr/activities/water-sports.txt) (75 annonces)

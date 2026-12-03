@@ -1,6 +1,6 @@
 # Parcours Santé sur Ojou : Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne
 
-> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 39 annonces, triées par code postal.
+> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 41 annonces, triées par code postal.
 
 ### Helsana-Trails Neuenburg NE (lieu)
 - Activités : Parcours Santé
@@ -16,26 +16,12 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lUYFOwOE5MM7V0frz1yedA
 
-### Zurich vitaparcours Saint-Blaise (lieu)
+### Zurich vitaparcours La Tène (lieu)
 - Activités : Parcours Santé
-- Adresse : Saint-Blaise
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/8d43a7cb-d812-4cbc-be4f-755972342322
+- Adresse : La Tène
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/517ada62-dc26-4a3d-9b96-c8c6bf8e524e
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KRWp83DAckAzX7i48tbcfg
-
-### Zurich vitaparcours Bevaix (lieu)
-- Activités : Parcours Santé
-- Adresse : Bevaix
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KQsVq19PN3Yuefv1i1irlA
-
-### Zurich vitaparcours Gletterens (lieu)
-- Activités : Parcours Santé
-- Adresse : Gletterens
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3L9towmnxMN66A7axnChLQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vU7bCVpa1KBm-AigTSI7Rw
 
 ### Zurich vitaparcours Les Geneveys-sur-Coffrane (lieu)
 - Activités : Parcours Santé
@@ -51,12 +37,26 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=y4HcMqHrZ0ipPZfMwhDTmg
 
-### Helsana-Trails Val-de-Ruz (lieu)
+### Zurich vitaparcours Saint-Blaise (lieu)
 - Activités : Parcours Santé
-- Adresse : 2056 Dombresson
-- Site web : https://www.helsana.ch/fr/prives/services/trails.html
-- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kzRJiwNfU2XzAOEdh64WqQ
+- Adresse : Saint-Blaise
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/8d43a7cb-d812-4cbc-be4f-755972342322
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KRWp83DAckAzX7i48tbcfg
+
+### Zurich vitaparcours Gletterens (lieu)
+- Activités : Parcours Santé
+- Adresse : Gletterens
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3L9towmnxMN66A7axnChLQ
+
+### Zurich vitaparcours Bevaix (lieu)
+- Activités : Parcours Santé
+- Adresse : Bevaix
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KQsVq19PN3Yuefv1i1irlA
 
 ### Zurich vitaparcours Fontainemelon (lieu)
 - Activités : Parcours Santé
@@ -64,6 +64,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/6c3bd561-9ee6-4136-98bc-daa8ac66436b
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CLdGyTLAQu4nd7YBdoiCDQ
+
+### Helsana-Trails Val-de-Ruz (lieu)
+- Activités : Parcours Santé
+- Adresse : 2056 Dombresson
+- Site web : https://www.helsana.ch/fr/prives/services/trails.html
+- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kzRJiwNfU2XzAOEdh64WqQ
 
 ### Helsana-Trails Couvet NE (lieu)
 - Activités : Parcours Santé
@@ -177,6 +184,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HSI7EDcH0w2kuVVWVEK3og
 
+### Zurich vitaparcours Pieterlen (lieu)
+- Activités : Parcours Santé
+- Adresse : Pieterlen
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c1b84f11-e078-44af-a3f7-106d8aa3a5d9
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hpxCkVUmDIKiZ5CaF_4suw
+
 ### Zurich vitaparcours Orpund (lieu)
 - Activités : Parcours Santé
 - Adresse : Orpund
@@ -254,19 +268,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Y2gzg3wxoNL5MIiw-e0Dvw
 
-### Helsana-Trails Alle JU (lieu)
-- Activités : Parcours Santé
-- Adresse : 2942 Alle JU
-- Site web : https://www.helsana.ch/fr/prives/services/trails.html
-- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=yQ9EmQpv_tooWJi7QdAy0A
-
 ### Zurich vitaparcours Boncourt (lieu)
 - Activités : Parcours Santé
 - Adresse : Boncourt
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/9f62636e-6179-4c1f-aa35-83193ed6ccb0
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QY2p2zqmH9P-F8T1Q-GjUg
+
+### Helsana-Trails Alle JU (lieu)
+- Activités : Parcours Santé
+- Adresse : 2942 Alle JU
+- Site web : https://www.helsana.ch/fr/prives/services/trails.html
+- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yQ9EmQpv_tooWJi7QdAy0A
 
 ### Zurich vitaparcours Cornol (lieu)
 - Activités : Parcours Santé

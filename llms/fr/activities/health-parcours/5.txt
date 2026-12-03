@@ -16,19 +16,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=og10W6eYPfQ-RhiHtSuIUA
 
-### Zurich vitaparcours Küttigen (lieu)
-- Activités : Parcours Santé
-- Adresse : Küttigen
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4639c01a-aa45-40c3-8da5-eca4187b0991
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qDpYq9Dow4hV2noKQ2XnuQ
-
 ### Zurich vitaparcours Schönenwerd (lieu)
 - Activités : Parcours Santé
 - Adresse : Schönenwerd
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/a9248381-21bc-4192-9d89-d1cd884d4586
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UyWRPWbYxvqr3Tu93pUxrg
+
+### Zurich vitaparcours Küttigen (lieu)
+- Activités : Parcours Santé
+- Adresse : Küttigen
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4639c01a-aa45-40c3-8da5-eca4187b0991
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qDpYq9Dow4hV2noKQ2XnuQ
 
 ### Zurich vitaparcours Buchs AG (lieu)
 - Activités : Parcours Santé
@@ -51,19 +51,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u9VEEIJ7GeAv5N7g5wCXVw
 
-### Zurich vitaparcours Oberkulm (lieu)
-- Activités : Parcours Santé
-- Adresse : Oberkulm
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ca35b120-43f4-4e89-92bf-19399ecd5130
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=sodaxVCk6o1qrw2q6CV1BQ
-
 ### Zurich vitaparcours Schöftland (lieu)
 - Activités : Parcours Santé
 - Adresse : Schöftland
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/504d93a2-01e8-4aca-846b-efee7dc827d4
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lnmmhdi8y4Q91cTi6cBU9g
+
+### Zurich vitaparcours Gontenschwil (Kurzparcours) (lieu)
+- Activités : Parcours Santé
+- Adresse : Gontenschwil (Kurzparcours)
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c0d88b7e-ef61-441c-83b9-019a92f4e1f5
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0ZlOKir14CFMBXMKcyj8HQ
 
 ### Helsana-Trails Bözen AG (lieu)
 - Activités : Parcours Santé
@@ -233,12 +233,12 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CZSpDy-5IrFYpPA7CCN6vg
 
-### Zurich vitaparcours Gontenschwil (Kurzparcours) (lieu)
+### Zurich vitaparcours Oberkulm (lieu)
 - Activités : Parcours Santé
-- Adresse : Gontenschwil (Kurzparcours)
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c0d88b7e-ef61-441c-83b9-019a92f4e1f5
+- Adresse : Oberkulm
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ca35b120-43f4-4e89-92bf-19399ecd5130
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0ZlOKir14CFMBXMKcyj8HQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sodaxVCk6o1qrw2q6CV1BQ
 
 ### Helsana-Trails Menziken AG (lieu)
 - Activités : Parcours Santé

@@ -1,6 +1,6 @@
 # Parcours Santé sur Ojou : Codes postaux 6000-6999 : Suisse centrale et Tessin
 
-> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 97 annonces, triées par code postal.
+> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 95 annonces, triées par code postal.
 
 ### Zurich vitaparcours Luzern - Bireggwald (lieu)
 - Activités : Parcours Santé
@@ -71,6 +71,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c91882d2-20c4-4946-8502-d342c114a911
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=w6H7aKhPPdIplIX1f4fF2g
+
+### Zurich vitaparcours Willisau (lieu)
+- Activités : Parcours Santé
+- Adresse : Willisau
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3eaac059-4752-4dfb-805f-9b85dd4d8ea1
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VzA5TqqM_YyqK0i9ZTU2AA
 
 ### Zurich vitaparcours Perlen (lieu)
 - Activités : Parcours Santé
@@ -149,13 +156,6 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8j62VUc-4tB0xP3oKghZMw
 
-### Zurich vitaparcours Schwanden bei Brienz (lieu)
-- Activités : Parcours Santé
-- Adresse : Schwanden bei Brienz
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/a3db2de0-f686-40ac-abde-5e47a1326add
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QeG8bijWZ3z7_IplNGVZFg
-
 ### Zurich vitaparcours Schwarzenberg (lieu)
 - Activités : Parcours Santé
 - Adresse : Schwarzenberg
@@ -170,20 +170,6 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=G3UKLwdenCC_nygkv-1hFQ
 
-### Zurich vitaparcours Willisau (lieu)
-- Activités : Parcours Santé
-- Adresse : Willisau
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3eaac059-4752-4dfb-805f-9b85dd4d8ea1
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VzA5TqqM_YyqK0i9ZTU2AA
-
-### Zurich vitaparcours Grossdietwil (lieu)
-- Activités : Parcours Santé
-- Adresse : Grossdietwil
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c1f00bb7-cf2b-4297-82fa-7be4fc4255d1
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3RfazPPg2dQsJjwYKF8pCQ
-
 ### Zurich vitaparcours Zell LU (lieu)
 - Activités : Parcours Santé
 - Adresse : Zell LU
@@ -191,19 +177,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=P9zZsHcfTvvDJBGcWiHMgg
 
-### Zurich vitaparcours Flühli (lieu)
-- Activités : Parcours Santé
-- Adresse : Flühli
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/be09a976-cf59-4e9e-bbb5-717b0a17572a
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hQay75xGQF9zHue2zP6V0A
-
 ### Zurich vitaparcours Schüpfheim (lieu)
 - Activités : Parcours Santé
 - Adresse : Schüpfheim
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3c88f973-e312-4970-a145-30f8f3b51e24
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3UEakhQxinu3wzGE0kMWdQ
+
+### Zurich vitaparcours Flühli (lieu)
+- Activités : Parcours Santé
+- Adresse : Flühli
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/be09a976-cf59-4e9e-bbb5-717b0a17572a
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hQay75xGQF9zHue2zP6V0A
 
 ### Zurich vitaparcours Sempach (lieu)
 - Activités : Parcours Santé
@@ -282,13 +268,6 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AA9NIxRo7mdg--NcWUIYZw
 
-### Zurich vitaparcours Rotkreuz (lieu)
-- Activités : Parcours Santé
-- Adresse : Rotkreuz
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/87bec63f-2a26-429d-b69e-3bd6532170c2
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=TigH_J2V3e9uEvo2NBa-Iw
-
 ### Zurich vitaparcours Baar (lieu)
 - Activités : Parcours Santé
 - Adresse : Baar
@@ -302,6 +281,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/9890d8ac-6fa5-4ecc-b25d-947ddb80cf4e
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wNYRcDw4zEoigpK3h33EaA
+
+### Zurich vitaparcours Rotkreuz (lieu)
+- Activités : Parcours Santé
+- Adresse : Rotkreuz
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/87bec63f-2a26-429d-b69e-3bd6532170c2
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TigH_J2V3e9uEvo2NBa-Iw
 
 ### Helsana-Trails Weggis LU (lieu)
 - Activités : Parcours Santé
@@ -330,6 +316,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/449ec70f-32bc-4a2d-9407-9ca155be4d9d
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pJimHm6y6UDFIxAZSoda9A
+
+### Zurich vitaparcours Seelisberg (lieu)
+- Activités : Parcours Santé
+- Adresse : Seelisberg
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3110adc5-b911-4c1f-81d3-ef2d038bc67f
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AUlA8BbpamZaUl8mcyxBBQ
 
 ### Helsana-Trails Engelberg OW (lieu)
 - Activités : Parcours Santé
@@ -414,13 +407,6 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/2f95530e-83ae-4d2a-91d2-829bbc1566a4
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EY6fPo5FSB3Ul006Yj6Bwg
-
-### Zurich vitaparcours Seelisberg (lieu)
-- Activités : Parcours Santé
-- Adresse : Seelisberg
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3110adc5-b911-4c1f-81d3-ef2d038bc67f
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=AUlA8BbpamZaUl8mcyxBBQ
 
 ### Zurich vitaparcours Seedorf (lieu)
 - Activités : Parcours Santé
@@ -520,19 +506,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=PlH7hAZVm1FdZ7k4965Jfg
 
-### Zurich vitaparcours Cevio (lieu)
-- Activités : Parcours Santé
-- Adresse : Cevio
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/00d614e9-9086-4dfc-8767-61c62fa34439
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=XxA37F7L5mXvduMyac_CFA
-
 ### Zurich vitaparcours Ronchini di Aurigeno (lieu)
 - Activités : Parcours Santé
 - Adresse : Ronchini di Aurigeno
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/95eac069-32f6-4b11-b180-19b798f3b4a3
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=WSNBwz3Bquun6n_CEcENNg
+
+### Zurich vitaparcours Cevio (lieu)
+- Activités : Parcours Santé
+- Adresse : Cevio
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/00d614e9-9086-4dfc-8767-61c62fa34439
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XxA37F7L5mXvduMyac_CFA
 
 ### Zurich vitaparcours Iragna (lieu)
 - Activités : Parcours Santé
@@ -618,6 +604,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6b1lQ4nQZ3YvsrsredhieA
 
+### Zurich vitaparcours Bigogno di Agra (lieu)
+- Activités : Parcours Santé
+- Adresse : Bigogno di Agra
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/2b8be23d-1d86-4b14-be45-9ce6754bdc7a
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4eWO4TBExQ-Vbb_RZok_YA
+
 ### Helsana-Trails Cademario TI (lieu)
 - Activités : Parcours Santé
 - Adresse : 6936 Cademario TI
@@ -631,6 +624,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/a0d4ca02-8f5d-4357-8de8-8d65ba0a3d00
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=M326Bb3MwNGEkYXEcmjt6A
+
+### Zurich vitaparcours Lamone (lieu)
+- Activités : Parcours Santé
+- Adresse : Lamone
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/1bf8ed2e-8f40-4781-8d3e-a4e28bf54c7d
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9LulZfQEhccGM92wkLse1g
 
 ### Helsana-Trails Tesserete TI (lieu)
 - Activités : Parcours Santé
@@ -646,20 +646,6 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=31sI3raTuK3jkJRENRe9RQ
 
-### Zurich vitaparcours Lamone (lieu)
-- Activités : Parcours Santé
-- Adresse : Lamone
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/1bf8ed2e-8f40-4781-8d3e-a4e28bf54c7d
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9LulZfQEhccGM92wkLse1g
-
-### Zurich vitaparcours Bigogno di Agra (lieu)
-- Activités : Parcours Santé
-- Adresse : Bigogno di Agra
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/2b8be23d-1d86-4b14-be45-9ce6754bdc7a
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4eWO4TBExQ-Vbb_RZok_YA
-
 ### Zurich vitaparcours Cassina d'Agno (lieu)
 - Activités : Parcours Santé
 - Adresse : Cassina d'Agno
@@ -667,16 +653,16 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=R7Zf8bNKN_4zdh7BqQf7BQ
 
-### Zurich vitaparcours Monteggio (lieu)
-- Activités : Parcours Santé
-- Adresse : Monteggio
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/b0c9558e-6d19-4bda-ba7d-d39ae6264bdc
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HIKwPWYTaOM6XR3SUIbMlg
-
 ### Zurich vitaparcours Pura (lieu)
 - Activités : Parcours Santé
 - Adresse : Pura
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/09c6d681-20b1-4e96-a421-b5dcac408510
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=E5VpNXDCAvzfTnI3PJySGw
+
+### Zurich vitaparcours Monteggio (lieu)
+- Activités : Parcours Santé
+- Adresse : Monteggio
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/b0c9558e-6d19-4bda-ba7d-d39ae6264bdc
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HIKwPWYTaOM6XR3SUIbMlg
