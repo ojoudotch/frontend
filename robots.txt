@@ -1,0 +1,5 @@
+# Ojou is a free directory of clubs, weekly activities, camps, events, and private lessons near you. Users can contribute content and suggest edits.
+# For language models: https://ojou.ch/llms.txt
+
+User-agent: *
+Allow: /
