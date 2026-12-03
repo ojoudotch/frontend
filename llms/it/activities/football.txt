@@ -1,6 +1,6 @@
 # Calcio su Ojou
 
-> Gli annunci su Ojou con l'attività Calcio (Football (en), Football (fr), Fussball (de)). 744 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-03.
+> Gli annunci su Ojou con l'attività Calcio (Football (en), Football (fr), Fussball (de)). 1370 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-03.
 
 Società, squadre e campi di calcio.
 
@@ -8,8 +8,11 @@ Società, squadre e campi di calcio.
 
 ## Per regione
 
-- [Senza indirizzo (parte 1 di 5)](https://ojou.ch/llms/it/activities/football/no-address-1.txt): 177 annunci
-- [Senza indirizzo (parte 2 di 5)](https://ojou.ch/llms/it/activities/football/no-address-2.txt): 176 annunci
-- [Senza indirizzo (parte 3 di 5)](https://ojou.ch/llms/it/activities/football/no-address-3.txt): 181 annunci
-- [Senza indirizzo (parte 4 di 5)](https://ojou.ch/llms/it/activities/football/no-address-4.txt): 174 annunci
-- [Senza indirizzo (parte 5 di 5)](https://ojou.ch/llms/it/activities/football/no-address-5.txt): 36 annunci
+- [Senza indirizzo (parte 1 di 8)](https://ojou.ch/llms/it/activities/football/no-address-1.txt): 178 annunci
+- [Senza indirizzo (parte 2 di 8)](https://ojou.ch/llms/it/activities/football/no-address-2.txt): 176 annunci
+- [Senza indirizzo (parte 3 di 8)](https://ojou.ch/llms/it/activities/football/no-address-3.txt): 178 annunci
+- [Senza indirizzo (parte 4 di 8)](https://ojou.ch/llms/it/activities/football/no-address-4.txt): 176 annunci
+- [Senza indirizzo (parte 5 di 8)](https://ojou.ch/llms/it/activities/football/no-address-5.txt): 169 annunci
+- [Senza indirizzo (parte 6 di 8)](https://ojou.ch/llms/it/activities/football/no-address-6.txt): 175 annunci
+- [Senza indirizzo (parte 7 di 8)](https://ojou.ch/llms/it/activities/football/no-address-7.txt): 176 annunci
+- [Senza indirizzo (parte 8 di 8)](https://ojou.ch/llms/it/activities/football/no-address-8.txt): 142 annunci

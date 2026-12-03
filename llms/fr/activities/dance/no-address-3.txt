@@ -1,810 +1,1087 @@
-# Danse sur Ojou : Sans adresse (partie 3 sur 3)
+# Danse sur Ojou : Sans adresse (partie 3 sur 6)
 
-> Fait partie de [Danse sur Ojou](https://ojou.ch/llms/fr/activities/dance.txt). 133 annonces, triées par code postal.
+> Fait partie de [Danse sur Ojou](https://ojou.ch/llms/fr/activities/dance.txt). 179 annonces, triées par code postal.
 
-### Trachtengruppe Ostermundigen (club ou organisation)
+### Swiss Smiley Dancers (club ou organisation)
 - Activités : Danse
-- Adresse : Ostermundigen
-- Description : Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15272 https://www.ostermundigen.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_XkmyfRYTlNRg0SoU5cDnw
+- Adresse : Dietlikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dietlikon/161/152264
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=T05x5g452PzBRv1tA0i1eg
 
-### Trachtengruppe Pany (club ou organisation)
+### Take it easy - Rock'n Roll Club (club ou organisation)
 - Activités : Danse
-- Adresse : Luzein
-- Description : Sources: https://www.localcities.ch/fr/associations/luzein/4909/131816
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=D3voEKRqEmdysLs1m8o_3Q
+- Adresse : Entlebuch
+- Description : Sources: https://www.entlebuch.ch/freizeit/vereine.html/165
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4WCUdZ8zFd1eBmTfkuOcbA
 
-### Trachtengruppe Pfaffnau-Roggliswil (club ou organisation)
+### Tango Fribourg (club ou organisation)
 - Activités : Danse
-- Adresse : Pfaffnau
-- Description : Sources: https://www.localcities.ch/fr/associations/pfaffnau/2369/106324 https://www.pfaffnau.ch/freizeit/vereine.html/96
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zWtj1NuwOGJoBXytQEy4zw
+- Adresse : Fribourg
+- Description : Sources: https://www.localcities.ch/fr/associations/fribourg/3025/5200
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wlUPmxbnn5whpylYRj0Isg
 
-### Trachtengruppe Port Kt. Bern (club ou organisation)
+### Tangoverein Schaffhausen Salon Para Baile (club ou organisation)
 - Activités : Danse
-- Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8884
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zak9UU_TSDWMwud2g-6Vtg
+- Adresse : Schaffhausen
+- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/145796
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iv4Z9MjxK7-gMPZnX2fqwg
 
-### Trachtengruppe Pratteln (club ou organisation)
+### Tanz Club Pilatus Kriens (club ou organisation)
 - Activités : Danse
-- Adresse : Pratteln
-- Description : Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45972
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dCConlaBifVE_GIYfBiVrQ
+- Adresse : Kriens
+- Description : Sources: https://www.localcities.ch/fr/associations/kriens/2189/91584
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=otXbttb1ITdJEHRWTxUXfA
 
-### Trachtengruppe Reichenbach (club ou organisation)
+### Tanz erleben - Einfache Kreistänze, St. Gallen (club ou organisation)
 - Activités : Danse
-- Adresse : Reichenbach im Kandertal
-- Description : Sources: https://www.localcities.ch/fr/associations/reichenbach-im-kandertal/1193/34188 https://www.reichenbach.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=K4nS_HA9o1LDkUZARNrEpg
+- Adresse : St. Gallen
+- Description : Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196972
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ltRFd35HQ32V-2eA3LXxng
 
-### Trachtengruppe Reiden (club ou organisation)
+### Tanz Sport Bern (club ou organisation)
 - Activités : Danse
-- Adresse : Reiden
-- Description : Sources: https://www.localcities.ch/fr/associations/reiden/2345/106176
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tIHKieE2VgtuLdxTvjY-2g
+- Adresse : Deisswil bei Münchenbuchsee
+- Description : Sources: https://www.localcities.ch/fr/associations/deisswil-bei-munchenbuchsee/1109/244974
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Mf8turQXV3JEiuPBJHNqtQ
 
-### Trachtengruppe Reutigen (club ou organisation)
+### Tanz Sport Club 65 Basel (club ou organisation)
 - Activités : Danse
-- Adresse : Reutigen
-- Description : Sources: https://www.localcities.ch/fr/associations/reutigen/1657/32152
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=rlPNdHFaXh0ockj8xDEj6Q
+- Adresse : Diepflingen
+- Description : Sources: https://www.localcities.ch/fr/associations/diepflingen/3861/54488
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ceOV5GQTdcV2wwsgeVrNOw
 
-### Trachtengruppe Rickenbach (club ou organisation)
-- Activités : Danse
-- Adresse : Rickenbach (LU)
-- Description : Sources: https://www.rickenbach.ch/rickenbacher/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZdRqk8YzJ04VOywW5Gwifg
-
-### Trachtengruppe Rickenbach LU (club ou organisation)
-- Activités : Danse
-- Adresse : Beromünster
-- Description : Sources: https://www.localcities.ch/fr/associations/beromunster/2253/104720
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cbhTp7Z6r9y6nMF5RdVWWw
-
-### Trachtengruppe Riehen-Bettingen (club ou organisation)
+### Tanz Sport Club Riehen (TSCR) (club ou organisation)
 - Activités : Danse
 - Adresse : Riehen
-- Description : Sources: https://www.riehen.ch/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=25Zg9El9U1aCl3q9MnGLBQ
+- Description : Sources: https://www.localcities.ch/fr/associations/riehen/3705/44992 https://www.riehen.ch/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z65MSbY4gBAro-Am1SoReA
 
-### Trachtengruppe Riggisberg und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Riggisberg
-- Description : Sources: https://www.localcities.ch/fr/associations/riggisberg/1789/18168 https://www.riggisberg.ch/de/riggisberg_erleben/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3DgdF6R-ExKm2Xuqepajqg
-
-### Trachtengruppe Riken (club ou organisation)
-- Activités : Danse
-- Adresse : Murgenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/murgenthal/5681/66904
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YAc0Mjp-7QvhzQUFnj1tHA
-
-### Trachtengruppe Rohrbach und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Rohrbach
-- Description : Sources: https://www.localcities.ch/fr/associations/rohrbach/753/68704 https://www.rohrbach-be.ch/leben-in-rohrbach/freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=24hF9t6brGK6e4j4Y--9Qw
-
-### Trachtengruppe Römerswil (club ou organisation)
-- Activités : Danse
-- Adresse : Römerswil
-- Description : Sources: https://www.localcities.ch/fr/associations/romerswil/2125/289746
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1GdbB9DEZz7FMLxlz4eEWA
-
-### Trachtengruppe Romoos (club ou organisation)
-- Activités : Danse
-- Adresse : Romoos
-- Site web : http://www.trachtengruppe-romoos.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/romoos/2065/99644 https://www.romoos.ch/gemeinde/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RWPPRmpndhxkDnfT0ZxUEw
-
-### Trachtengruppe Rothenburg (club ou organisation)
+### Tanz und Bewegung (club ou organisation)
 - Activités : Danse
 - Adresse : Rothenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93508
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wQ7xeozu5Ni-eh2d5YAvcw
+- Description : Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93488
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2FSdc0iL2SOb46GgOLNlSA
 
-### Trachtengruppe Rothrist (club ou organisation)
+### Tanz- und Fitness Träffponkt Zetzwil (club ou organisation)
+- Activités : Danse, Fitness
+- Adresse : Zetzwil
+- Description : Sources: https://www.localcities.ch/fr/associations/zetzwil/5417/88448 https://www.zetzwil.ch/freizeit/vereine.html/21
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=S1FkSKA8mCjBYLU8EN_-DQ
+
+### Tanz-Plousch Lüscherz (club ou organisation)
 - Activités : Danse
-- Adresse : Rothrist
-- Description : Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66760
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FWu9MBCClvIJsENgP9zKtQ
+- Adresse : Lüscherz
+- Description : Sources: https://www.localcities.ch/fr/associations/luscherz/1101/283700 https://www.luescherz.ch/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dKn_FPOW2fVCDOabj7oljQ
 
-### Trachtengruppe Rüschegg (club ou organisation)
+### Tanz-Sport-Club Rothenburg (club ou organisation)
 - Activités : Danse
-- Adresse : Rüschegg
-- Description : Sources: https://www.localcities.ch/fr/associations/ruschegg/1713/18924 https://www.rueschegg.ch/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ha6p0-XpqUcSyYQuZvHxWA
+- Adresse : Ebikon
+- Description : Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94268
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lkFC2yeCUMLVXINNeUUdbg
 
-### Trachtengruppe Ruswil (club ou organisation)
+### Tanz-Sport-Gruppe Münchwilen (club ou organisation)
 - Activités : Danse
-- Adresse : Ruswil
-- Description : Sources: https://www.localcities.ch/fr/associations/ruswil/2277/92436
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bFDGHGx9b593nH-3Hjzpdw
+- Adresse : Münchwilen (TG)
+- Description : Sources: https://www.localcities.ch/fr/associations/munchwilen-tg/6065/215512
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BHcCESUNh4I5HdGGi6mJgQ
 
-### Trachtengruppe Schangnau (club ou organisation)
+### Tanzbüro Basel IG Tanz (club ou organisation)
 - Activités : Danse
-- Adresse : Schangnau
-- Description : Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102492
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vzuuISfKi5lb9KFuIU6Rbw
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/41888
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4W6Ys3eS0E7K2eCkpCriiA
 
-### Trachtengruppe Scheuenberg und Umgebung · (club ou organisation)
+### Tanzclub 90 Gränichen (club ou organisation)
 - Activités : Danse
-- Adresse : Rapperswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/21512
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=AUOUE9ntFSqPNB69UizZ4g
+- Adresse : Gränichen
+- Description : Sources: https://www.localcities.ch/fr/associations/granichen/5013/86932 https://www.graenichen.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NZFzO0MQgv5VJ8wBI83p-w
 
-### Trachtengruppe Scheunenberg und Umgebung (club ou organisation)
+### Tanzclub Crocodile (club ou organisation)
 - Activités : Danse
-- Adresses : Rapperswil (BE); Wengi
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/21500 https://wengi-be.ch/dorfleben/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=DbaWXt0CgVDImteOjq4prw
+- Adresse : Balgach
+- Description : Sources: https://www.localcities.ch/fr/associations/balgach/4317/209240
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=R-dr9aULuLZNmTRa-2blVg
 
-### Trachtengruppe Schiers (club ou organisation)
+### Tanzclub Habibi (club ou organisation)
 - Activités : Danse
-- Adresse : Schiers
-- Description : Sources: https://www.localcities.ch/fr/associations/schiers/4933/131536
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=U-TaTSrr4sMwtVyUSfsDRw
+- Adresse : Kradolf-Schönenberg
+- Description : Sources: https://kradolf-schoenenberg.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rDNqV1UUkLuuB0hL5FZEug
 
-### Trachtengruppe Schinznach (club ou organisation)
+### Tanzclub Happy Dance (club ou organisation)
 - Activités : Danse
-- Adresse : Schinznach
-- Description : Sources: https://www.localcities.ch/fr/associations/schinznach/5293/75152 https://www.schinznach.ch/freizeit/vereine.html/286
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lpSpDmRN-3qDPVG_j3pP4A
+- Adresse : Düdingen
+- Description : Sources: https://www.localcities.ch/fr/associations/dudingen/3177/19984
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QULz5whBtC0Gvy1qzgv_5w
 
-### Trachtengruppe Schmitten (club ou organisation)
+### Tanzclub Moonlight Schinznach-Dorf (club ou organisation)
 - Activités : Danse
-- Adresse : Schmitten (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/schmitten-fr/3189/19908
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lZWxN_K8fscMIBKZg-INpw
+- Adresse : Brugg
+- Description : Sources: https://www.localcities.ch/fr/associations/brugg/5265/75968
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x-ZTw6Ku5OpMw6-3t5L-fw
 
-### Trachtengruppe Schönenwerd (club ou organisation)
+### Tanzclub New Time Ipsach (club ou organisation)
 - Activités : Danse
-- Adresse : Uerkheim
-- Description : Sources: https://www.localcities.ch/fr/associations/uerkheim/5757/66492
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZwvhQqe0hNJciIwBuQyIog
+- Adresse : Ipsach
+- Site web : https://tanzclubipsach.wixsite.com/tanzclub-newtime
+- Description : Sources: https://www.ipsach.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=73DM2Iyj0wXoag3JwV9nPA
 
-### Trachtengruppe Schötz (club ou organisation)
+### Tanzclub Samedan Oberengadin (club ou organisation)
 - Activités : Danse
-- Adresse : Schötz
-- Description : Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105476 https://www.schoetz.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6rNnpPTLNmtJ4WiDikB7OA
+- Adresse : Samedan
+- Description : Sources: https://www.localcities.ch/fr/associations/samedan/4785/136208
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZHoDu4M__q21IhERCVLgIQ
 
-### Trachtengruppe Schüpbach (club ou organisation)
+### Tanzclup Pilatus (club ou organisation)
 - Activités : Danse
-- Adresse : Signau
-- Description : Sources: https://www.localcities.ch/fr/associations/signau/1773/29384
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1isM6uH7oQAll5ldK5ovbg
+- Adresse : Kriens
+- Description : Sources: https://www.localcities.ch/fr/associations/kriens/2189/91560
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bpTmeaN93G9Ah8qMe_C1DQ
 
-### Trachtengruppe Schüpfen (club ou organisation)
+### Tanzen Intenational Luzern (TIL) (club ou organisation)
 - Activités : Danse
-- Adresse : Rapperswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/21844 https://www.rapperswil-be.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PKqatZoF36iIwEzgX7iJhQ
+- Adresse : Horw
+- Description : Sources: https://www.localcities.ch/fr/associations/horw/2197/90852
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gLqVvTxnbvmmrYWse1L8Pg
 
-### Trachtengruppe Schüpfen und Umgebung (club ou organisation)
+### Tanzen International Luzern (TIL) (club ou organisation)
 - Activités : Danse
-- Adresse : Schüpfen
-- Description : Sources: https://www.schuepfen.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dnYqEVeJ__vzEGmzZ8lRRw
+- Adresse : Horw
+- Description : Sources: https://www.localcities.ch/fr/associations/horw/2197/90848
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RBTZeut9px2P-SWqaW6gPQ
 
-### Trachtengruppe Schwadernau - Scheuren und Umgebung (club ou organisation)
+### Tanzen-luzern.ch SVKT (club ou organisation)
 - Activités : Danse
-- Adresses : Scheuren; Schwadernau
-- Description : Sources: https://www.localcities.ch/fr/associations/scheuren/1605/283480 https://scheuren.ch/leben-freizeit/bildung-soziales-freizeit/ https://www.localcities.ch/fr/associations/schwadernau/1581/283480 https://www.schwadernau.ch/freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=TXf0iM9inTOnpcUUzVM9Cw
+- Adresse : Luzern
+- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/265533
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Qy3G8dJiLuF6jrU2n6j8MQ
 
-### Trachtengruppe Schwadernau-Scheuren und Umgebung (club ou organisation)
+### Tanzgruppe Gampelen (club ou organisation)
 - Activités : Danse
-- Adresse : Scheuren
-- Description : Sources: https://www.localcities.ch/fr/associations/scheuren/1605/10488
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RHd-nFxS28DIUmlCAw5Oyg
+- Adresse : Ins
+- Description : Sources: https://www.localcities.ch/fr/associations/ins/1077/20688
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-d-pM8KtuQ3G9IfmnkUXKg
 
-### Trachtengruppe Schwanden (club ou organisation)
+### Tanzgruppe Haldenbühl (club ou organisation)
 - Activités : Danse
-- Adresse : Rüderswil
-- Description : Sources: https://www.localcities.ch/fr/associations/ruderswil/1777/27376 https://www.ruederswil.ch/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bEX_AcfmTFgEq63FB1OndA
+- Adresse : Gossau (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/gossau-sg/4573/271425
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3M1ZLvURvqJXOfIu68BoMw
 
-### Trachtengruppe Schwarzenegg (club ou organisation)
+### Tanzgruppe highwood dancers (club ou organisation)
 - Activités : Danse
-- Adresse : Unterlangenegg
-- Description : Sources: https://www.localcities.ch/fr/associations/unterlangenegg/1877/31032
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dPJWZAriHyfclsoJQhezQw
+- Adresse : Hochwald
+- Description : Sources: https://www.localcities.ch/fr/associations/hochwald/3361/46892 https://www.hochwald.ch/de/freizeit--kultur/vereinskartell-hobel.html https://www.hochwald.ch/de/freizeit--kultur/verein-800-joor-hobel.html https://www.hochwald.ch/de/freizeit--kultur/turnverein.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9GkvWyMpM55lkjOdcHFezQ
 
-### Trachtengruppe Schwellbrunn (club ou organisation)
+### Tanzgruppe Joy (Gampel-Bratsch) (club ou organisation)
 - Activités : Danse
-- Adresse : Schwellbrunn
-- Description : Sources: https://www.localcities.ch/fr/associations/schwellbrunn/4181/200236
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=A74BPB-_98nknXnCqdMIww
+- Adresse : Gampel-Bratsch
+- Description : Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/291754
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zs7_lG14zyhniKI0YhN0WQ
 
-### Trachtengruppe Seengen (club ou organisation)
+### Tanzgruppe Joy (Steg-Hohtenn) (club ou organisation)
 - Activités : Danse
-- Adresse : Seengen
-- Description : Sources: https://www.localcities.ch/fr/associations/seengen/5505/87220
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_P1mVySST1rNDx_JvLVEDw
+- Adresse : Steg-Hohtenn
+- Description : Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/291754
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_zT0VfiNewWbYGixirElbg
 
-### Trachtengruppe Senseflüeh (club ou organisation)
+### Tanzgruppe Niederscherli (club ou organisation)
 - Activités : Danse
-- Adresse : Heitenried
-- Description : Sources: https://www.localcities.ch/fr/associations/heitenried/3153/5632
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3BOU0VjRXNZyZSs3XNWQlw
+- Adresse : Köniz
+- Description : Sources: https://www.localcities.ch/fr/associations/koniz/821/18288
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=y1AlCXSyQt92ph7Rxviv7A
 
-### Trachtengruppe Sigriswil (club ou organisation)
+### Tanzgruppe Rägeboge (Senioren) (club ou organisation)
 - Activités : Danse
-- Adresse : Sigriswil
-- Description : Sources: https://www.localcities.ch/fr/associations/sigriswil/1885/32500 https://www.sigriswil.ch/de/vereinsverzeichnis/?navid=782857782857
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Xb50H5ysx4opfJpZ0OeWBg
+- Adresse : Meggen
+- Description : Sources: https://www.meggen.ch/directories/vereinsliste
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kShGdycEvddiguSWsc9oJg
 
-### Trachtengruppe Sins und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Sins
-- Description : Sources: https://www.localcities.ch/fr/associations/sins/5617/86636
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7E280NKfCQAEuO4y_tlorQ
-
-### Trachtengruppe Sissach + Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Zunzgen
-- Description : Sources: https://www.localcities.ch/fr/associations/zunzgen/3985/55496
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=T_pc8hF2g7r_f1gjXH2dbA
-
-### Trachtengruppe Sörenberg (club ou organisation)
-- Activités : Danse
-- Adresse : Flühli
-- Description : Sources: https://www.localcities.ch/fr/associations/fluhli/2073/101872
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=T2fE2zRUV1lGuidaPCKg9A
-
-### Trachtengruppe Speicher-Trogen (club ou organisation)
-- Activités : Danse
-- Adresses : Speicher; Trogen
-- Description : Sources: https://www.localcities.ch/fr/associations/speicher/4185/197956 https://www.trogen.ch/html/53
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7xTVUzSAAAWiXVPko4dl3g
-
-### Trachtengruppe Spiez (club ou organisation)
-- Activités : Danse
-- Adresse : Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/33724 https://www.spiez.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=I6K0AkNCScizvXWe61G27g
-
-### Trachtengruppe Spreitenbach (club ou organisation)
+### Tanzgruppe RINIA (club ou organisation)
 - Activités : Danse
 - Adresse : Spreitenbach
-- Description : Sources: https://www.localcities.ch/fr/associations/spreitenbach/5101/195124
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IMWw0wVt2rl41qm_Nr8xqw
+- Description : Sources: https://www.spreitenbach.ch/leben/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yn_7hEFITczK9TgvMjry9A
 
-### Trachtengruppe Steffisburg (club ou organisation)
+### Tanzgruppe Ticalli (club ou organisation)
 - Activités : Danse
-- Adresse : Steffisburg
-- Description : Sources: https://www.localcities.ch/fr/associations/steffisburg/1969/30948 https://www.steffisburg.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=-32aSph0p-4oxIzW4wuh-A
+- Adresse : Embrach
+- Description : Sources: https://www.localcities.ch/fr/associations/embrach/201/159836
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QSi3pviFB941jjYY6UELSA
 
-### Trachtengruppe Suhr (club ou organisation)
+### TANZINOLTEN (club ou organisation)
 - Activités : Danse
-- Adresse : Suhr
-- Description : Sources: https://www.localcities.ch/fr/associations/suhr/5065/71900
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zKj2553gLMX6QXipnxo2kg
+- Adresse : Olten
+- Description : Sources: https://www.localcities.ch/fr/associations/olten/3617/61172
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Nkd1pSy5UxssdgEUFx3xzw
 
-### Trachtengruppe Sursee (club ou organisation)
+### Tanzklub Brigerbärg (club ou organisation)
 - Activités : Danse
-- Adresse : Schenkon
-- Description : Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104244
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ha4H0cle1Ii8AIHC3ErOvg
+- Adresse : Brig-Glis
+- Description : Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/12692
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fWJwHs3Tiq9lLueMe8jG9g
 
-### Trachtengruppe Tafers (club ou organisation)
+### Tanzmusik Sound Club Diepflingen (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Sissach
+- Description : Sources: https://www.localcities.ch/fr/associations/sissach/3957/55064
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sZkG61oDLkR9L1aniqXLTw
+
+### Tanzplausch rugi (club ou organisation)
 - Activités : Danse
-- Adresse : Tafers
-- Description : Sources: https://www.localcities.ch/fr/associations/tafers/3213/5484
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lIl1Yerxh1FLTDIkEZrnog
+- Adresse : Ipsach
+- Description : Sources: https://www.localcities.ch/fr/associations/ipsach/1541/10988
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WN9AFi_yzlzxl1ooK7kjFQ
 
-### Trachtengruppe Täuffelen-Gerolfingen (club ou organisation)
+### Tanzschule dTn Theler Nicole (club ou organisation)
 - Activités : Danse
-- Adresse : Hagneck
-- Description : Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11304
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Sll2B-9KPXTvzGzzEEX1-g
+- Adresse : Naters
+- Description : Sources: https://www.naters.ch/entdecken-erleben/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LPr8FR-3-0pbnOKEchLbVw
 
-### Trachtengruppe Thierachern (club ou organisation)
+### Tanzschule FLASH FOR FANTASY, Bally Areal (club ou organisation)
 - Activités : Danse
-- Adresse : Thierachern
-- Description : Sources: https://www.localcities.ch/fr/associations/thierachern/1965/31788
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Eq8a51GxIxJqK51vylNqHQ
+- Adresse : Aarau
+- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/69796
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GzS9KwrhDQcpCo3TAK83Gg
 
-### Trachtengruppe Thörishaus (club ou organisation)
+### Tanzschule Steps (club ou organisation)
 - Activités : Danse
-- Adresse : Neuenegg
-- Description : Sources: https://www.localcities.ch/fr/associations/neuenegg/1421/19356 https://www.neuenegg.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QeTiqoskjAh0gVxL34WLoQ
+- Adresse : Konolfingen
+- Description : Sources: https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IXRik3dPziA_9GHkcqT4ZA
 
-### Trachtengruppe Toffen (club ou organisation)
+### Tanzschule Vaz/Obervaz (club ou organisation)
 - Activités : Danse
-- Adresse : Toffen
-- Description : Sources: https://www.localcities.ch/fr/associations/toffen/1801/17944
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=n3XlyiXKLlvIyCqkJDn4AA
+- Adresse : Vaz/Obervaz
+- Description : Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128804
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SkDGB07g3J-ezlaD4KaO1w
 
-### Trachtengruppe Trachtengruppe (club ou organisation)
+### Tanzsport Club Zug (TSCZ) (club ou organisation)
 - Activités : Danse
-- Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/127052
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PoKR445VVtTpmR5iec3CcA
+- Adresse : Cham
+- Description : Sources: https://www.localcities.ch/fr/associations/cham/2681/245002
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SmdsNVBcbdNTQ6W3DxeGvg
 
-### Trachtengruppe Trimbach (club ou organisation)
+### Tanzsportclub Basilisk (TSB) (club ou organisation)
 - Activités : Danse
-- Adresse : Oftringen
-- Description : Sources: https://www.localcities.ch/fr/associations/oftringen/5729/63928
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=iEVUOLy5uBxOKDnrxccYrA
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/244970
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TkUMUiO_KaLS3ZtWKQqhZg
 
-### Trachtengruppe Trub (club ou organisation)
+### Tanzsportclub Biel-Bienne + Loco Tango (club ou organisation)
 - Activités : Danse
-- Adresse : Signau
-- Description : Sources: https://www.localcities.ch/fr/associations/signau/1773/29304
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qN_Z17wBoGPrgzniEHLj1w
+- Adresse : Biel/Bienne
+- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/9024
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8M0Xqd5ZM9WM5TRYKzZNew
 
-### Trachtengruppe Trubschachen (club ou organisation)
+### Tanzsportclub Frauenfeld TSCF (club ou organisation)
 - Activités : Danse
-- Adresse : Bowil
-- Description : Sources: https://www.localcities.ch/fr/associations/bowil/1329/29264
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YjT-l7cYIqSDD77RxGSHRw
+- Adresse : Frauenfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164320
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=w6ffr2gSENV2JVO6w5xlUA
 
-### Trachtengruppe Twann-Tüscherz (club ou organisation)
+### Tanzsportclub Luzern (club ou organisation)
 - Activités : Danse
-- Adresse : Plateau de Diesse
-- Description : Sources: https://www.localcities.ch/fr/associations/plateau-de-diesse/1549/9164
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RzPVQGVPQtP7qiF5krT_oA
+- Adresse : Hochdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/244982
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UPi_F9Nx0D7N3g-7B3mHJA
 
-### Trachtengruppe Uetendorf (club ou organisation)
-- Activités : Danse
-- Adresse : Uetendorf
-- Description : Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/32788
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YvvZtWaCzNmSlZ3BgSUQXA
-
-### Trachtengruppe Unspunnen (club ou organisation)
-- Activités : Danse
-- Adresse : Aeschi bei Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/33928
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JeWWZ58VVMe5giCCntz1IQ
-
-### Trachtengruppe Unterkulm (club ou organisation)
-- Activités : Danse
-- Adresse : Unterkulm
-- Description : Sources: https://www.localcities.ch/fr/associations/unterkulm/5377/88032
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ziflzuor8aRkbDm7N4yh2g
-
-### Trachtengruppe Urnäsch (club ou organisation)
-- Activités : Danse
-- Adresse : Hundwil
-- Description : Sources: https://www.localcities.ch/fr/associations/hundwil/4149/199528
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=fC51-PVMrsXEbGoLBSKUjA
-
-### Trachtengruppe Utzenstorf und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Wiler bei Utzenstorf
-- Site web : http://www.trachtengruppe-utzenstorf.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/wiler-bei-utzenstorf/1177/27204 https://www.wiler.ch/leben-freizeit/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9PFIrOddDv_DVizGGUzujg
-
-### Trachtengruppe Utzigen (club ou organisation)
-- Activités : Danse
-- Adresse : Vechigen
-- Description : Sources: https://www.localcities.ch/fr/associations/vechigen/825/15024
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ltCE2RDzMPXwL0W2b4uB4g
-
-### Trachtengruppe Val Müstair (club ou organisation)
-- Activités : Danse
-- Adresse : Val Müstair
-- Description : Sources: https://www.localcities.ch/fr/associations/val-mustair/4845/136868
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=snbrGwRffyGwzO_BAx6zeA
-
-### Trachtengruppe Vals (club ou organisation)
-- Activités : Danse
-- Adresse : Vals
-- Description : Sources: https://www.localcities.ch/fr/associations/vals/4593/129240
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dOagndVG_SK41PgVFJIrNQ
-
-### Trachtengruppe Villmergen (club ou organisation)
-- Activités : Danse
-- Adresse : Villmergen
-- Description : Sources: https://www.localcities.ch/fr/associations/villmergen/5217/84632
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vf7FchMMl57VJvV4gZolCQ
-
-### Trachtengruppe Wahlern (club ou organisation)
-- Activités : Danse
-- Adresse : Schwarzenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18400 https://www.schwarzenburg.ch/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FZssUVK2hcF8cTY0z3h53w
-
-### Trachtengruppe Waldenburgertal (club ou organisation)
-- Activités : Danse
-- Adresses : Bennwil; Niederdorf
-- Site web : https://www.trachtenvereinigung-bl.ch/ortsgruppen/waldenburgertal/
-- Description : Sources: https://www.localcities.ch/fr/associations/bennwil/3973/53756 https://www.niederdorf.ch/freizeit-kultur/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hNAcAhBd-owMML0fqCj1tg
-
-### Trachtengruppe Walterswil BE (club ou organisation)
-- Activités : Danse
-- Adresse : Walterswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/walterswil-be/1941/68680 https://walterswil-be.ch/dorfleben/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=fOE0-I4lcD3Vo9TsLNncYA
-
-### Trachtengruppe Wangen an der Aare (club ou organisation)
-- Activités : Danse
-- Adresse : Wangen an der Aare
-- Description : Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25324
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OykeFGIHGd6FvnyvcXBCLw
-
-### Trachtengruppe Wangen und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Wangen an der Aare
-- Description : Sources: https://www.wangen-a-a.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GnhzfV9M_1FL6EUd6zvEDw
-
-### Trachtengruppe Wasen (club ou organisation)
-- Activités : Danse
-- Adresse : Sumiswald
-- Site web : http://www.trachtengruppe-wasen-eriswil.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/sumiswald/2009/27964 https://www.sumiswald.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4zkkbYWt8dCVR0fVxdqh9g
-
-### Trachtengruppe Wattenwil (club ou organisation)
-- Activités : Danse
-- Adresse : Wattenwil
-- Description : Sources: https://www.localcities.ch/fr/associations/wattenwil/1817/33076
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ODKtiDQIKe4WuJmXlXvPuQ
-
-### Trachtengruppe Weggis (club ou organisation)
-- Activités : Danse
-- Adresse : Greppen
-- Description : Sources: https://www.localcities.ch/fr/associations/greppen/2145/114060
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=q_7Gh5qM6kc-BfpVWxS0Iw
-
-### Trachtengruppe Weissenburg-Därtetten (club ou organisation)
-- Activités : Danse, Darts
-- Adresse : St. Stephan
-- Description : Sources: https://www.localcities.ch/fr/associations/st-stephan/1641/35444
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=-lnrC3IuQWevZ1Pq3A8DAw
-
-### Trachtengruppe Wettingen (club ou organisation)
-- Activités : Danse
-- Adresse : Wettingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wettingen/5141/81044
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=llWatmziwYZVFJWqiOvzMQ
-
-### Trachtengruppe Wikartswil und Umgebung (club ou organisation)
-- Activités : Danse
-- Adresse : Worb
-- Description : Sources: https://www.localcities.ch/fr/associations/worb/1341/15876
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ujs_g4EINOGw-laD27T_rw
-
-### Trachtengruppe Wohlen AG (club ou organisation)
-- Activités : Danse
-- Adresse : Wohlen (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/84332
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VMcICLL1Mjx32ZxXZ1TBVw
-
-### Trachtengruppe Wohlen b. Bern (club ou organisation)
-- Activités : Danse
-- Adresse : Wohlen bei Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/wohlen-bei-bern/829/13508
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vnIap5GNEADrumxGdFXiXA
-
-### Trachtengruppe Wohlen-Meikirch (club ou organisation)
-- Activités : Danse
-- Adresse : Wohlen bei Bern
-- Description : Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=BgHnfvnBYtQj3_hiLGW9jQ
-
-### Trachtengruppe Worb (club ou organisation)
-- Activités : Danse
-- Adresse : Worb
-- Site web : http://www.trachtengruppe-worb.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/worb/1341/15892 https://www.worb.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=H4iNkEtu1pMGmDOcbz0kZA
-
-### Trachtengruppe Worben (club ou organisation)
-- Activités : Danse
-- Adresse : Worben
-- Description : Sources: https://www.localcities.ch/fr/associations/worben/1649/21568
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q__8_0imm9oEzEVVTJ0eAg
-
-### Trachtengruppe Würenlos (club ou organisation)
-- Activités : Danse
-- Adresse : Würenlos
-- Description : Sources: https://www.localcities.ch/fr/associations/wettingen/5141/81048 https://www.wuerenlos.ch/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=p80fpunY1JKmKlacpTUTaQ
-
-### Trachtengruppe Wynental (club ou organisation)
-- Activités : Danse
-- Adresse : Reinach (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/88736
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1kJyzZ3vldmiOCPqiabR9w
-
-### Trachtengruppe Wynigen (club ou organisation)
-- Activités : Danse
-- Adresse : Wynigen
-- Description : Sources: https://www.localcities.ch/fr/associations/wynigen/969/28196
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=E2p1egoJ6IsluCTHksHa_g
-
-### Trachtengruppe Zimmerwald (club ou organisation)
-- Activités : Danse
-- Adresses : Bern; Wald (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/13044 https://www.wald-be.ch/de/gesellschaft/freizeit
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=iHlCSh3rRWJwcB75QkbtaQ
-
-### Trachtengruppe Zofingen (club ou organisation)
-- Activités : Danse
-- Adresse : Strengelbach
-- Description : Sources: https://www.localcities.ch/fr/associations/strengelbach/5725/66048
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5j16KevvAfrdXdv4kaKlHA
-
-### Trachtengruppe Zollikofen-Münchenbuchsee (club ou organisation)
+### Tanzsportclub Münchenbuchsee TSCM (club ou organisation)
 - Activités : Danse
 - Adresse : Münchenbuchsee
 - Description : Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ILr6g2DENN3TDwKrjBjEaA
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ei1AiDZRpPwk50FGuBbl-A
 
-### Trachtengruppe Zollikofen-Münchenbuchsee (Rapperswil (BE)) (club ou organisation)
+### Tanzsportclub Region Rorschach (club ou organisation)
 - Activités : Danse
-- Adresse : Rapperswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14260
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5jyaUxGibSOba0ho1CP4Fw
+- Adresse : Rheineck
+- Description : Sources: https://www.localcities.ch/fr/associations/rheineck/4313/207900
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-T0q9Pz4FLd44YJGVohSZg
 
-### Trachtengruppe Zurzach (club ou organisation)
+### Tanzsportverein "TREFF" Cham (club ou organisation)
 - Activités : Danse
-- Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78644
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oDUqK3URp_cPeDyybq6EqQ
+- Adresse : Cham
+- Description : Sources: https://www.localcities.ch/fr/associations/cham/2681/110012
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IYHaKePxAqM6Eg6xrv1kAQ
 
-### Trachtentanzgruppe Obervaz (club ou organisation)
+### Tanzsportverein TSV Mythen Schwyz (club ou organisation)
 - Activités : Danse
-- Adresse : Vaz/Obervaz
-- Description : Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128900
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wncc3wedhipU_fo8pLm8EA
+- Adresse : Schwyz
+- Description : Sources: https://www.localcities.ch/fr/associations/schwyz/2573/115296
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HHldVo5WjTnPqk49JbTyWw
 
-### Trachtentanzgruppe Peist (club ou organisation)
+### Tanzstudio Sabina - Zumba Fitness (club ou organisation)
+- Activités : Danse, Fitness
+- Adresse : Eppenberg-Wöschnau
+- Description : Sources: https://www.localcities.ch/fr/associations/eppenberg-woschnau/3577/70340
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=v116i758zQu_tht9w3ub3Q
+
+### Tanzstudio und Tanzclub Cubason (club ou organisation)
+- Activités : Danse
+- Adresse : Widnau
+- Description : Sources: https://www.localcities.ch/fr/associations/widnau/4333/209708
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=myc5Le41jULqCGCWJkS3aw
+
+### Tanztreff Gebenstorf (club ou organisation)
+- Activités : Danse
+- Adresse : Gebenstorf
+- Description : Sources: https://www.localcities.ch/fr/associations/gebenstorf/5069/79604
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8DbSiBW_OU3fTaMZzldEfw
+
+### Tanzverein Allschwil (club ou organisation)
+- Activités : Danse
+- Adresse : Allschwil
+- Description : Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r11KaVEUzcmgs6wOA7UGZQ
+
+### Tanzverein Dance Together Wangen bei Olten (club ou organisation)
+- Activités : Danse
+- Adresse : Wangen bei Olten
+- Site web : http://www.dancetogether.ch/
+- Description : Sources: https://www.wangenbo.ch/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lrFJSlO_Yb48yYbblbQDtA
+
+### Tanzverein Kreuzlingen (club ou organisation)
+- Activités : Danse
+- Adresse : Kreuzlingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/151040
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0IcPOgDEZcfxI-A0cpl-8w
+
+### Tanzverein Latino (club ou organisation)
+- Activités : Danse
+- Adresse : St. Margrethen
+- Description : Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/208664
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MasrgiDvbk0LshQzz5qrqw
+
+### Tanzverein Solothurn (club ou organisation)
+- Activités : Danse
+- Adresse : Solothurn
+- Description : Sources: https://www.localcities.ch/fr/associations/solothurn/3625/57252
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BSRdxrBGDshMrtiI_sxtWw
+
+### Tanzwerk _ club (club ou organisation)
+- Activités : Danse
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42796
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=i88tsDL_9ujm6wxftKvJgQ
+
+### Tanzwerk Bern (club ou organisation)
+- Activités : Danse
+- Adresse : Bern
+- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12360
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RyiUhZMGM-3vV-MacHy-LA
+
+### Tanzzentrum im Tonwerk (club ou organisation)
+- Activités : Danse
+- Adresse : Schaffhausen
+- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/145784
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bhVfvcKVJkY1L0TvzVRcNQ
+
+### Tanzzentrum Mobile-Verein für Tanz und Bewegung, Schönbühl (club ou organisation)
+- Activités : Danse
+- Adresse : Urtenen-Schönbühl
+- Description : Sources: https://www.localcities.ch/fr/associations/urtenen-schonbuhl/1153/24144
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7ADfjgm_2qTpaZn4fAPkHg
+
+### Tanzzunft Rapperswil-Jona (club ou organisation)
+- Activités : Danse
+- Adresse : Freienbach
+- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/177076
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V-Sa1HWHFW460MC9XXFecA
+
+### Team Color (Breakdance) (club ou organisation)
+- Activités : Danse
+- Adresse : Hünenberg
+- Description : Sources: https://www.localcities.ch/fr/associations/hunenberg/2697/220321
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UTVSce5XsPFObZ-0coDYlA
+
+### Teen Dance Club Frauenfeld (club ou organisation)
+- Activités : Danse
+- Adresse : Frauenfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164328
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sAADlmmIuUEje0f2vZIRpQ
+
+### The Dance Aerobics Company (club ou organisation)
+- Activités : Danse, Gymnastique, Fitness
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/304
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cMwEI4sH8XF7kUbfNsWPUQ
+
+### The Dance Aerobics Company Köniz (club ou organisation)
+- Activités : Danse, Gymnastique, Fitness
+- Adresse : Köniz
+- Description : Sources: https://www.localcities.ch/fr/associations/koniz/821/16368
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MTbHNYCpBYEvjaBdx6O9Wg
+
+### The Dance Aerobics Company Lauperswil (club ou organisation)
+- Activités : Danse, Gymnastique, Fitness
+- Adresse : Freimettigen
+- Description : Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28836
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YqdorptkQ5HngzdCAlxF1g
+
+### The Jailhouse Dancers Freienbach (club ou organisation)
+- Activités : Danse
+- Adresse : Bubikon
+- Description : Sources: https://www.localcities.ch/fr/associations/bubikon/317/172896
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TlvhCBuRHZ9lyqWJk4bn3A
+
+### Ticino Dance Sport Club (TDSC) (club ou organisation)
+- Activités : Danse
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/244990
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z9Rm6gp-xuDj3uWNdXUXSg
+
+### TKVO Tanz und Kulturverein Ostschweiz, Wil SG (club ou organisation)
+- Activités : Danse
+- Adresse : Wil (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/213856
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kh77-XDYZUaKtRUWTDDuBw
+
+### To Dance Shows (club ou organisation)
+- Activités : Danse
+- Adresse : Degersheim
+- Site web : http://www.todance.ch/
+- Description : Sources: https://www.degersheim.ch/DE/53/Vereine.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TrtXVkEvH1FsicJP0YRjJg
+
+### Trachten- und Kindertanzgruppe Risch-Rotkreuz (club ou organisation)
+- Activités : Danse
+- Adresse : Risch
+- Site web : https://www.tsv2001rotkreuz.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/risch/2673/110496 https://www.zg.ch/behoerden/gemeinden/risch-rotkreuz/gemeinde/freizeit-und-sport/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eOSD4Wid9J7sq7SOwAxMig
+
+### Trachten- und Volkstanzgruppe Frauenfeld (club ou organisation)
+- Activités : Danse
+- Adresse : Thundorf
+- Description : Sources: https://www.localcities.ch/fr/associations/thundorf/5953/165052
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rtsseb_r09qCN67aVorq7A
+
+### Trachten- und Volkstanzgruppe Gossau (club ou organisation)
+- Activités : Danse
+- Adresse : Uzwil
+- Description : Sources: https://www.localcities.ch/fr/associations/uzwil/4545/204108
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ut0cwRpLRDQa-W2UFHV-5w
+
+### Trachtenchor Bubikon und Umgebung (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Bubikon
+- Description : Sources: https://www.localcities.ch/fr/associations/bubikon/317/175884
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=34dgN28pO1wqC2QTv6jBXA
+
+### Trachtenchor Ermenswil (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Eschenbach (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/181248
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-9-VNiFGFnRpB4cwMw6wCA
+
+### Trachtenchor Grosswangen (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Grosswangen
+- Description : Sources: https://www.localcities.ch/fr/associations/grosswangen/2213/93184
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V_giCfJ2yEOs46ICCRLmdw
+
+### Trachtenchor Heiden (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Heiden
+- Description : Sources: https://www.localcities.ch/fr/associations/heiden/4209/207504
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=As9jd7EvtYKkce27vLGFPg
+
+### Trachtenchor Hildisrieden (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Hildisrieden
+- Description : Sources: https://www.localcities.ch/fr/associations/hildisrieden/2257/93684
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8SvOFhUWm-W11mwunpAL-A
+
+### Trachtenchor Röthenbach (Eriz) (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Eriz
+- Description : Sources: https://www.localcities.ch/fr/associations/eriz/1861/31224
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EeQdi3AWCa6ePlmuqBlarw
+
+### Trachtenchor Röthenbach (Röthenbach im Emmental) (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Röthenbach im Emmental
+- Site web : https://www.trachtenchor-roethenbach.ch/
+- Description : Sources: https://www.roethenbach.ch/freizeitkulturtourismus/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=P2Z3zRf5OP1BQP4ggwQ5TQ
+
+### Trachtenchor Schüpfheim (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Schüpfheim
+- Site web : http://www.trachtenchor-schuepfheim.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/101660 https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SbeaET3lCuG3cEUOYd7zKg
+
+### Trachtenchor Seetal, Dürrenäsch (club ou organisation)
+- Activités : Musique, Danse
+- Adresse : Dürrenäsch
+- Description : Sources: https://www.localcities.ch/fr/associations/durrenasch/5329/87876
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GFkMeiztOfUJgoeQiPBt_w
+
+### Trachtenchörli "Sunneschy" Goldingen (club ou organisation)
+- Activités : Danse
+- Adresse : Eschenbach (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/180692
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jVHrhvXQJxYYchPtxmeiNw
+
+### Trachtenchörli Oberhelfenschwil (club ou organisation)
+- Activités : Danse
+- Adresse : Bütschwil-Ganterschwil
+- Description : Sources: https://www.localcities.ch/fr/associations/butschwil-ganterschwil/4517/216976
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UU_iRa0xgTy6UXp8h_pYQg
+
+### Trachtenchörli Thal (club ou organisation)
+- Activités : Danse
+- Adresse : Thal
+- Description : Sources: https://www.localcities.ch/fr/associations/thal/4329/208052
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ndm2J94_uPvL5sFUth82XQ
+
+### Trachtenchörli Thierachern (club ou organisation)
+- Activités : Danse
+- Adresse : Thierachern
+- Description : Sources: https://www.thierachern.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bcth3G-JWZMQxjYgoiDA8w
+
+### Trachtenchörli Thierachern (Wimmis) (club ou organisation)
+- Activités : Danse
+- Adresse : Wimmis
+- Description : Sources: https://www.localcities.ch/fr/associations/wimmis/1629/34788
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=O1O7myFqFmXJ3T17qz0zEA
+
+### Trachtenfrauen Tuggen (club ou organisation)
+- Activités : Danse
+- Adresse : Tuggen
+- Description : Sources: https://www.localcities.ch/fr/associations/tuggen/2505/189240
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YpiauzklQZRigwFmgQxUNA
+
+### Trachtengruppe (club ou organisation)
+- Activités : Danse
+- Adresse : Gams
+- Description : Sources: https://www.localcities.ch/fr/associations/gams/4373/212152
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=D5LFnrS4InF7hXOznGuNcQ
+
+### Trachtengruppe 'Waldlüt vo Einsiedle' (club ou organisation)
+- Activités : Danse
+- Adresse : Einsiedeln
+- Description : Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187320
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=m2K129qaH510lNKr2J-OJw
+
+### Trachtengruppe (PDF, 6.2 MB) (club ou organisation)
+- Activités : Danse
+- Adresse : Niederbipp
+- Description : Sources: https://www.niederbipp.ch/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Fx4O4ZyNMfPQKTF--Pi_3Q
+
+### Trachtengruppe Aadorf (club ou organisation)
+- Activités : Danse
+- Adresse : Aadorf
+- Description : Sources: https://www.localcities.ch/fr/associations/aadorf/5969/215652 https://www.waengi.ch/leben/freizeit/vereine.html/64
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3u9OtLO0H3ZUJPR8x1WIjQ
+
+### Trachtengruppe Aarau (club ou organisation)
+- Activités : Danse
+- Adresse : Aarau
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173 https://www.localcities.ch/fr/associations/kuttigen/5029/71232
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zIdM6gg_YTeaJuHXrdb-AQ
+
+### Trachtengruppe Adelboden (club ou organisation)
+- Activités : Danse
+- Adresse : Adelboden
+- Description : Sources: https://www.localcities.ch/fr/associations/adelboden/1137/34508
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LnI7kEsLvd1eY0UkiKvG9g
+
+### Trachtengruppe Adligenswil (club ou organisation)
+- Activités : Danse
+- Adresse : Adligenswil
+- Description : Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95344 https://www.adligenswil.ch/adligenswil.html/18
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2_c0gX2yRfEmmClyfDJhLg
+
+### Trachtengruppe Aegerital (club ou organisation)
+- Activités : Danse
+- Adresse : Oberägeri
+- Description : Sources: https://www.localcities.ch/fr/associations/oberageri/2689/109228
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xwZ1zPp526jVZTdc5Hgt5w
+
+### Trachtengruppe Aesch (club ou organisation)
+- Activités : Danse
+- Adresse : Aesch (LU)
+- Description : Sources: https://www.localcities.ch/fr/associations/aesch-lu/2089/107508
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SNY27m1E1yda6AfhQrnWjg
+
+### Trachtengruppe Aeschi (club ou organisation)
+- Activités : Danse
+- Adresse : Aeschi bei Spiez
+- Description : Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/33924
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eQvMvJi4mw_fjPQhjTF8Pw
+
+### Trachtengruppe Affoltern i.E. (club ou organisation)
+- Activités : Danse
+- Adresse : Affoltern im Emmental
+- Description : Sources: https://www.localcities.ch/fr/associations/affoltern-im-emmental/1921/26400 https://www.affolternimemmental.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G_Lyhvrzrg8ZvtW1M_iEwg
+
+### Trachtengruppe Alpnach (club ou organisation)
+- Activités : Danse
+- Adresse : Alpnach
+- Description : Sources: https://www.localcities.ch/fr/associations/alpnach/2533/96812
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FVEnmVs2nVUgQBQMtbTRtA
+
+### Trachtengruppe Altdorf (club ou organisation)
+- Activités : Danse
+- Adresses : Altdorf (UR); Isenthal
+- Site web : http://www.trachten-uri.ch/trachtengruppe-altdorf/
+- Description : Sources: https://altdorf.ch/themen/kultur-sport-freizeit/vereine https://www.localcities.ch/fr/associations/isenthal/2397/117764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xVUR3Aj3e0fJszDJ1LfQgA
+
+### Trachtengruppe Am Birsfall (club ou organisation)
+- Activités : Danse
+- Adresses : Laufen; Wahlen
+- Description : Sources: https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252 https://www.localcities.ch/fr/associations/wahlen/3805/222175
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zEg6jGTMNGxBqqIn6D7q5A
+
+### Trachtengruppe Appenberg (club ou organisation)
+- Activités : Danse
+- Adresse : Mirchel
+- Description : Sources: https://www.localcities.ch/fr/associations/mirchel/1325/29200
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RXsseWyd4fiSuey0N_bS1Q
+
+### Trachtengruppe Aristau (club ou organisation)
+- Activités : Danse
+- Adresse : Aristau
+- Description : Sources: https://www.localcities.ch/fr/associations/aristau/5557/85780
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=184p48KMFSE2CpAXHJkyBw
+
+### Trachtengruppe Arosa (club ou organisation)
 - Activités : Danse
 - Adresse : Arosa
-- Description : Sources: https://www.localcities.ch/fr/associations/arosa/4921/128192
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zXdPtgvxUyvro_8QydDg3A
+- Description : Sources: https://www.localcities.ch/fr/associations/arosa/4921/128440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=B5C0WIy8hXnGvQftp9zztw
 
-### Trachtentanzgruppe Römerswil (club ou organisation)
+### Trachtengruppe Attiswil und Umgebung (club ou organisation)
 - Activités : Danse
-- Adresse : Hitzkirch
-- Description : Sources: https://www.localcities.ch/fr/associations/hitzkirch/2117/107420
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FyYUePbCIJpLHMuHJ5-ohw
+- Adresse : Flumenthal
+- Description : Sources: https://www.localcities.ch/fr/associations/flumenthal/3565/58412
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8c0Ui3Af9v7R6CnaUnv8iw
 
-### Trachtentanzgruppe Schüpfheim (club ou organisation)
+### Trachtengruppe Baar (club ou organisation)
 - Activités : Danse
-- Adresse : Schüpfheim
-- Site web : http://www.trachtentanzgruppe.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/101688 https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gNihhgehTnC4TnT0Zz4zCg
+- Adresse : Baar
+- Description : Sources: https://www.localcities.ch/fr/associations/baar/2685/110192
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ymh_Y-hjawCbTJGVfR6NOA
 
-### Trachtentanzgruppe Trimmis (club ou organisation)
+### Trachtengruppe Bächli (club ou organisation)
 - Activités : Danse
-- Adresse : Landquart
-- Description : Sources: https://www.localcities.ch/fr/associations/landquart/4945/131112
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tUZQA-ZyK3H5s7xs12SeIw
+- Adresse : Neckertal
+- Description : Sources: https://www.neckertal.ch/de/Leben-im-Neckertal/Vereine-und-Kirchen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rZgQEIQGNOIqaudtl_Ksug
 
-### Trachtentanzlüüt Chloschterdorf Muri (club ou organisation)
+### Trachtengruppe Bächli Heimberg (club ou organisation)
 - Activités : Danse
-- Adresse : Muri (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/muri-ag/5585/86056
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MCqeE2FI6wmpaM7Spaqmrw
+- Adresse : Nesslau
+- Description : Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218208
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2_kLncDNrgcOpEQvSgG-KA
 
-### Trachtenverein Boniswil (club ou organisation)
+### Trachtengruppe Baden (club ou organisation)
 - Activités : Danse
-- Adresse : Birrwil
-- Description : Sources: https://www.localcities.ch/fr/associations/birrwil/5345/87304
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=yVKTdcAXZE11Xi-y6ZctZw
+- Adresse : Baden
+- Description : Sources: https://www.localcities.ch/fr/associations/baden/5057/79132
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WG5tkGOPKQjI5XNN9JJdGg
 
-### Trachtenverein Boswil-Kallern (club ou organisation)
+### Trachtengruppe Ballwil (club ou organisation)
 - Activités : Danse
-- Adresse : Kallern
-- Description : Sources: https://www.kallern.ch/leben/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lPUZwoG3_-zrJ7z89TFtFA
+- Adresse : Hochdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/107164
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VUTmF41VDKchWW2pxcvNZQ
 
-### Trachtenverein Gurmels (club ou organisation)
+### Trachtengruppe Bargen BE (club ou organisation)
 - Activités : Danse
-- Adresse : Gurmels
-- Description : Sources: https://www.localcities.ch/fr/associations/gurmels/3121/20388
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zV93rphLD0TnI8vk2XAWmQ
+- Adresse : Bargen (BE)
+- Description : Sources: https://www.localcities.ch/fr/associations/bargen-be/689/22604
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VndE3KWcx7l9dKXXvb6RBg
 
-### Trachtenverein Hellbühl (club ou organisation)
+### Trachtengruppe Bärglüt am Morgartä (club ou organisation)
 - Activités : Danse
-- Adresse : Neuenkirch
-- Description : Sources: https://www.localcities.ch/fr/associations/neuenkirch/2241/102992 https://www.neuenkirch.ch/bildung-kultur/vereine.html/77
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nsB_MhYBDygol9x7VJVn9g
+- Adresse : Sattel
+- Description : Sources: https://www.localcities.ch/fr/associations/sattel/2585/114768
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IDehFEHU9nihYr3_gRu4ug
 
-### Trachtenverein Scuol (club ou organisation)
+### Trachtengruppe Bärglüt vom Rotä-Turä (club ou organisation)
 - Activités : Danse
-- Adresse : Scuol
-- Description : Sources: https://www.localcities.ch/fr/associations/scuol/4769/137200
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LunvMZuGZ7cliMaiCLPaoQ
+- Adresse : Rothenthurm
+- Description : Sources: https://www.localcities.ch/fr/associations/rothenthurm/2593/114932
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zYd-umY3_jjfXXUcu0ZQFA
 
-### Trachtenverein Ueberstorf (club ou organisation)
+### Trachtengruppe Bärschwil (club ou organisation)
 - Activités : Danse
-- Adresse : Ins
-- Description : Sources: https://www.localcities.ch/fr/associations/ins/1077/20684
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=CzpB-5IlNPrb9RnlJRKsFQ
+- Adresse : Bärschwil
+- Description : Sources: https://www.localcities.ch/fr/associations/barschwil/3661/49376
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=usosGbT6VOh7RdSmB0MNGw
 
-### Trachtenverein Vrenelisgärtli (club ou organisation)
+### Trachtengruppe Bassersdorf, Kloten und Umgebung (club ou organisation)
 - Activités : Danse
-- Adresse : Glarus
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus/2661/182620
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ykOfMphR9yg-ZqqW_nRWZQ
+- Adresse : Bassersdorf
+- Description : Sources: https://www.bassersdorf.ch/leben-standort/lebenslagen/vereine-und-interessengruppen.html/90
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tGd5d51b9LLHwI2iPVBhNw
 
-### Trachtenvereinigung Appenzell Innerrhoden (club ou organisation)
+### Trachtengruppe Bätterkinden (club ou organisation)
 - Activités : Danse
-- Adresse : Schwende-Rüte
-- Description : Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198576
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=BEtusSOJUPQve62i-KpJYQ
+- Adresse : Bätterkinden
+- Description : Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/23900
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lsiagRHNOT7nYYZ81ifNdQ
 
-### Trachtenvereinigung des Kantons Glarus (club ou organisation)
+### Trachtengruppe Beatenberg (club ou organisation)
 - Activités : Danse
-- Adresse : Glarus
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus/2661/182664
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=S_548zmZ1O4aooSpsSXGsw
+- Adresse : Beatenberg
+- Description : Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36480
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KpHSB_ouQ6pkUKhw3reCLw
 
-### Trachtenvereinigung des Kantons Glarus Mitlödi (club ou organisation)
+### Trachtengruppe Beinwil am See (club ou organisation)
 - Activités : Danse
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182684
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qkhMy3q4ULN3crNsxSFyfQ
+- Adresse : Menziken
+- Description : Sources: https://www.localcities.ch/fr/associations/menziken/5369/88840
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=00UAKvONpOHtNiU-Z5iqWg
 
-### Trend Dancers Rothenburg (club ou organisation)
+### Trachtengruppe Belp (club ou organisation)
 - Activités : Danse
-- Adresse : Rothenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93552
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FAw1txoJ_rNnZ2-BHWdtpw
+- Adresse : Mirchel
+- Description : Sources: https://www.localcities.ch/fr/associations/mirchel/1325/29164
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FX1htNDXHvF9oU_WpwnVnw
 
-### ValDanza Tanzverein Gelfingen (club ou organisation)
+### Trachtengruppe Berg-Gräslikon (club ou organisation)
 - Activités : Danse
-- Adresse : Hitzkirch
-- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nozg8tvhnUtzg_sLIRv1KA
+- Adresse : Berg am Irchel
+- Description : Sources: https://www.localcities.ch/fr/associations/berg-am-irchel/65/159240 https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gGQCl6tt7yRZFBSXWGEgiw
 
-### Variation Dancers (club ou organisation)
-- Activités : Danse
-- Adresse : Rothenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93560
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZhdgbjjU_5EdlyTdo2w_zQ
-
-### Verein Ballettschule Theater Basel (club ou organisation)
-- Activités : Danse, Théâtre
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/41884
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6e0d5DFdrY9CI3PHi_3rTw
-
-### Verein der Tanzfreunde Bad Zurzach (club ou organisation)
-- Activités : Danse
-- Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78668
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RZi7kZ8SaNPH6DYJraCiHQ
-
-### Verein der Tanzmusikgruppe "Ideal Worb" (club ou organisation)
-- Activités : Musique, Danse
-- Adresse : Worb
-- Description : Sources: https://www.localcities.ch/fr/associations/worb/1341/15668
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gffB_xcEOeYnqklYRyG6Fg
-
-### Verein Tango Münsingen (club ou organisation)
-- Activités : Danse
-- Adresse : Münsingen
-- Description : Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MQwKjH2CZkbkrshKQD_tzw
-
-### Verein Tanz und Bewegung, Muri b. Bern (club ou organisation)
-- Activités : Danse
-- Adresse : Muri bei Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/15544
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1g4S3qV98zuW7WssexcEGg
-
-### Viva Vita -Art of Living - Seminare ? Yoga ? Musik ? Tanz (club ou organisation)
-- Activités : Musique, Danse, Yoga
-- Adresse : Trogen
-- Description : Sources: https://www.localcities.ch/fr/associations/trogen/4193/198040 https://www.trogen.ch/html/53
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LI4a1NwtJbhT7WMwJkNmXw
-
-### Volkstanz Gipf-Oberfrick (club ou organisation)
-- Activités : Danse
-- Adresse : Gipf-Oberfrick
-- Description : Sources: https://www.localcities.ch/fr/associations/gipf-oberfrick/5393/73812
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=sKLswyxzi6hdrs0Vv1wnDw
-
-### Volkstanz Mattelüt Bern (club ou organisation)
+### Trachtengruppe Bern-Stadt (club ou organisation)
 - Activités : Danse
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12484
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UmKrqDvBJQSQ6DuRWcA-ig
+- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/13188
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FhJmWRZRCYDn1FVSZMgwpA
 
-### Volkstanzgruppe Eggenwil (club ou organisation)
+### Trachtengruppe Beromünster (club ou organisation)
 - Activités : Danse
-- Adresse : Eggenwil
-- Description : Sources: https://www.localcities.ch/fr/associations/eggenwil/5165/81960 https://www.eggenwil.ch/gesellschaft/vereine-freizeit-kultur/vereine-org-gruppen.html/191
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Aq_OZc9fNZT1RzqcdNhRFA
+- Adresse : Beromünster
+- Description : Sources: https://www.localcities.ch/fr/associations/beromunster/2253/104692
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UEXvy57KbIRF7nHjq0T9NA
 
-### Volkstanzgruppe Engiadina (club ou organisation)
+### Trachtengruppe Bezirksvereinigung Sarganserland (club ou organisation)
 - Activités : Danse
-- Adresse : Silvaplana
-- Description : Sources: https://www.localcities.ch/fr/associations/silvaplana/4813/136512
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wCcm7HW5Q-moVcEBtIn_gw
+- Adresse : Mels
+- Description : Sources: https://www.localcities.ch/fr/associations/mels/4389/190848
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9uWcf2tmZsMlcH7ZBGYNMA
 
-### Volkstanzgruppe Freiburg (club ou organisation)
+### Trachtengruppe Biberist (club ou organisation)
 - Activités : Danse
-- Adresse : Fribourg
-- Description : Sources: https://www.localcities.ch/fr/associations/fribourg/3025/5208
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ANE8es037Dwa9GYAubSe8A
+- Adresse : Biberist
+- Description : Sources: https://www.localcities.ch/fr/associations/biberist/3457/59932 https://www.biberist.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=y18F8IwC5tqP8_NhTBxLaw
 
-### Volkstanzgruppe Lindenberg (club ou organisation)
+### Trachtengruppe Biel und Umgebung (club ou organisation)
 - Activités : Danse
-- Adresse : Kallern
-- Site web : http://www.volkstanzgruppe-lindenberg-boswil.ch/index.html
-- Description : Sources: https://www.kallern.ch/leben/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=I6QSwLUWUzDYjLHfBEok3Q
+- Adresse : Biel/Bienne
+- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/9120
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0J7BxHm8n1Y65vcpuE0M5Q
 
-### Volkstanzgruppe Lindenberg Boswil (club ou organisation)
+### Trachtengruppe Biglen (club ou organisation)
+- Activités : Danse
+- Adresse : Oberthal
+- Description : Sources: https://www.localcities.ch/fr/associations/oberthal/1389/29080
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bRGVOELWljYyprfo8MST5g
+
+### Trachtengruppe Birmenstorf (club ou organisation)
+- Activités : Danse
+- Adresse : Birmenstorf (AG)
+- Site web : http://www.trachtengruppe-birmenstorf.ch/
+- Description : Sources: https://www.birmenstorf.ch/leben/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V4-pUFYLFF_dsxpYzvbeUg
+
+### Trachtengruppe Bleienbach (club ou organisation)
+- Activités : Danse
+- Adresse : Bleienbach
+- Description : Sources: https://www.bleienbach.ch/leben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MjJk9SIY5hIKhgAUY42R7Q
+
+### Trachtengruppe Bleienbach (Biberist) (club ou organisation)
+- Activités : Danse
+- Adresse : Biberist
+- Description : Sources: https://www.localcities.ch/fr/associations/biberist/3457/59968
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rjMeq1LsMoHctt40_dDyTw
+
+### Trachtengruppe Blumenstein (club ou organisation)
+- Activités : Danse
+- Adresse : Blumenstein
+- Description : Sources: https://www.blumenstein.ch/dorfleben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3DWv_uDnxsICicPY2J6lZA
+
+### Trachtengruppe Blumenstein (Riggisberg) (club ou organisation)
+- Activités : Danse
+- Adresse : Riggisberg
+- Description : Sources: https://www.localcities.ch/fr/associations/riggisberg/1789/18200
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=g_UWjmrwdOXbiIZG7-JSwA
+
+### Trachtengruppe Bodensee, Kesswil (club ou organisation)
+- Activités : Danse
+- Adresse : Lengwil
+- Description : Sources: https://www.localcities.ch/fr/associations/lengwil/5989/168164
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MkukfPODakifSnf4A0GKqQ
+
+### Trachtengruppe Bönigen (club ou organisation)
+- Activités : Danse
+- Adresse : Bönigen
+- Description : Sources: https://www.localcities.ch/fr/associations/bonigen/1181/36792 https://boenigen.ch/home-2/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4a63nmXiEfb-3Lw5X8-KlQ
+
+### Trachtengruppe Boswil-Kallern (club ou organisation)
 - Activités : Danse
 - Adresse : Boswil
-- Site web : http://www.volkstanzgruppe-lindenberg-boswil.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/boswil/5589/85572 https://www.boswil.ch/freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FizWHw5-W4duvLrFhf2goA
+- Site web : http://www.trachtengruppe-boswilkallern.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/boswil/5589/85560 https://www.boswil.ch/freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=u842FXten4c9pCM3RY0Puw
 
-### Volkstanzgruppe Mettauertal (club ou organisation)
+### Trachtengruppe Bowil (club ou organisation)
 - Activités : Danse
-- Adresse : Mettauertal
-- Description : Sources: https://www.localcities.ch/fr/associations/mettauertal/5437/77020
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=r9wXM2OFJ5Z-MdgAroAfGA
+- Adresse : Bowil
+- Description : Sources: https://www.bowil.ch/gemeinde-bowil/freizeit/vereine https://www.localcities.ch/fr/associations/oberthal/1389/29084
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xVq42zAX077Jr0IIxlLhdA
 
-### Volkstanzgruppe Oberengadin (club ou organisation)
+### Trachtengruppe Brienz (club ou organisation)
 - Activités : Danse
-- Adresse : Silvaplana
-- Description : Sources: https://www.localcities.ch/fr/associations/silvaplana/4813/136496
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Mbn7hZdLwIdItKkUkzJWNw
+- Adresse : Brienz (BE)
+- Description : Sources: https://www.localcities.ch/fr/associations/brienz-be/1209/37696
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VZyt2Npt5dxq3T7OgajZBw
 
-### Volkstanzgruppe Rabiosa (club ou organisation)
+### Trachtengruppe Brittnau (club ou organisation)
 - Activités : Danse
-- Adresse : Churwalden
-- Description : Sources: https://www.localcities.ch/fr/associations/churwalden/4881/128604
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9CWnTJyOcCS1eWv8lfN0FA
+- Adresse : Wikon
+- Description : Sources: https://www.localcities.ch/fr/associations/wikon/2377/66396
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IwbFN0wzPzF2n08PqNivDQ
 
-### Volkstanzgruppe Reusstal (club ou organisation)
+### Trachtengruppe Brunnen (club ou organisation)
 - Activités : Danse
-- Adresse : Hendschiken
-- Description : Sources: https://www.localcities.ch/fr/associations/hendschiken/5517/83588
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HQjInNeucD48B7RIiZoehw
+- Adresse : Morschach
+- Description : Sources: https://www.localcities.ch/fr/associations/morschach/2565/117040
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8A9irfgE54POAgbdD_e3Cg
 
-### Volkstanzkreis Bern (club ou organisation)
+### Trachtengruppe Buch am Irchel (club ou organisation)
+- Activités : Danse
+- Adresse : Berg am Irchel
+- Description : Sources: https://www.localcities.ch/fr/associations/berg-am-irchel/65/159224
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=J1FA64_PYDPKTwXN0LRuuw
+
+### Trachtengruppe Buchs-Werdenberg (club ou organisation)
+- Activités : Danse
+- Adresse : Grabs
+- Description : Sources: https://www.localcities.ch/fr/associations/grabs/4361/244318
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5yuO_cVBOnjnuWK1m2154Q
+
+### Trachtengruppe Buechibärg (club ou organisation)
+- Activités : Danse
+- Adresse : Buchegg
+- Description : Sources: https://www.localcities.ch/fr/associations/buchegg/3385/60696
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8BK_gqGaeuSbi68RjyJN_g
+
+### Trachtengruppe Büetigen (club ou organisation)
+- Activités : Danse
+- Adresse : Büetigen
+- Description : Sources: https://www.localcities.ch/fr/associations/buetigen/865/21860
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JARZyTPBKeZzb-dtbB3O5w
+
+### Trachtengruppe Bülach (club ou organisation)
+- Activités : Danse
+- Adresse : Bülach
+- Description : Sources: https://www.localcities.ch/fr/associations/bulach/149/144056
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ft7fvgKvejpuaPbIvlPHew
+
+### Trachtengruppe Bümpliz (club ou organisation)
 - Activités : Danse
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12440
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dxuF0-bRTCKNxS9pGTrefw
+- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12648
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9Uy32KeRY3W2n3k5CHl_dg
 
-### Volkstanzkreis Chur (club ou organisation)
+### Trachtengruppe Bünzen (club ou organisation)
 - Activités : Danse
-- Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/127112
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mlEKr9H4XANB9XTCuJJrgw
+- Adresse : Bünzen
+- Description : Sources: https://www.localcities.ch/fr/associations/bunzen/5581/85672
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QOfCRBqOC-7SJZvM2aejtQ
 
-### Volkstanzkreis Laupen (club ou organisation)
+### Trachtengruppe Buochs (club ou organisation)
 - Activités : Danse
-- Adresse : Laupen
-- Description : Sources: https://www.localcities.ch/fr/associations/laupen/1413/19592
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WaztdXPkzDtI1z7UIQyMMA
+- Adresse : Dallenwil
+- Description : Sources: https://www.localcities.ch/fr/associations/dallenwil/2613/113068
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5HIAMC4ViSScyV9LVKyYvQ
 
-### Volkstanzmusik Gunzwil (club ou organisation)
-- Activités : Musique, Danse
-- Adresse : Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/33736
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=acNNnuJ6xYcFXh1WrIvfEA
-
-### Wardance (club ou organisation)
+### Trachtengruppe Burgdorf - Oberburg (club ou organisation)
 - Activités : Danse
-- Adresse : Satigny
-- Description : Sources: https://www.localcities.ch/fr/associations/satigny/8641/1872
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=x0lkrEyWGknaAN9RxIRv7A
+- Adresse : Burgdorf
+- Description : Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HeDFWHz7-z-a98EuesV9gg
 
-### Zumba mit Yuselita (club ou organisation)
+### Trachtengruppe Burgdorf und Umgebung (club ou organisation)
 - Activités : Danse
-- Adresse : Konolfingen
-- Site web : https://www.zumba.com/de-DE/p/yusel-borer/2176636
-- Description : Sources: https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HC8bCO21PEFPYeww8A8gnw
+- Adresse : Trachselwald
+- Description : Sources: https://www.localcities.ch/fr/associations/trachselwald/1957/27884
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LdPd29rY67-eESxvEhhW8Q
+
+### Trachtengruppe Burgistein (club ou organisation)
+- Activités : Danse
+- Adresse : Seftigen
+- Description : Sources: https://www.localcities.ch/fr/associations/seftigen/1761/32880
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eqBMpfNUuywh2vVLtE9fHQ
+
+### Trachtengruppe Bürglen (club ou organisation)
+- Activités : Danse
+- Adresse : Altdorf (UR)
+- Description : Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117700
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GJmBlxilA30MHh4BHUEs7w
+
+### Trachtengruppe Buttisholz (club ou organisation)
+- Activités : Danse
+- Adresse : Buttisholz
+- Description : Sources: https://www.localcities.ch/fr/associations/buttisholz/2201/92668
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HKGjo9yEHVjSMbEoQOtpUw
+
+### Trachtengruppe Buttwil (club ou organisation)
+- Activités : Danse
+- Adresse : Muri (AG)
+- Description : Sources: https://www.localcities.ch/fr/associations/muri-ag/5585/86032
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LZaepYK36JxiRl_2lGRjow
+
+### Trachtengruppe Chilspel-Surbtal (club ou organisation)
+- Activités : Danse
+- Adresse : Böttstein
+- Description : Sources: https://www.localcities.ch/fr/associations/bottstein/5781/77908
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=foPmhtwi4ddwO3lqJImLwg
+
+### Trachtengruppe Cholfirst Benken (club ou organisation)
+- Activités : Danse
+- Adresse : Benken (ZH)
+- Description : Sources: https://www.benken-zh.ch/dorfleben/vereine.html/122
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uAyTVCd5ho0Salh__R5rIQ
+
+### Trachtengruppe Dagmersellen (club ou organisation)
+- Activités : Danse
+- Adresse : Dagmersellen
+- Description : Sources: https://dagmersellen.ch/freizeit/vereine/ https://www.localcities.ch/fr/associations/willisau/2337/100440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hBKGoiUg4fJPEIEVmR78Rg
+
+### Trachtengruppe Dättlikon (club ou organisation)
+- Activités : Danse
+- Adresse : Dättlikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dattlikon/537/159476
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WWPwMZ0q-qekcCYiuUhLfg
+
+### Trachtengruppe Davos (club ou organisation)
+- Activités : Danse
+- Adresse : Davos
+- Description : Sources: https://www.localcities.ch/fr/associations/davos/4861/132556
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oqGgdwqMfOl4M02bljw0Uw
+
+### Trachtengruppe Degersheim (club ou organisation)
+- Activités : Danse
+- Adresse : Degersheim
+- Description : Sources: https://www.degersheim.ch/DE/53/Vereine.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OFEcznU5_GL7k0SbjoQD-A
+
+### Trachtengruppe Deitingen (club ou organisation)
+- Activités : Danse
+- Adresse : Deitingen
+- Site web : https://www.sogenda.ch/de/kulturschaffende/deitingen/vereine-gruppen-und-kulturschaffende/trachtengruppe-deitingen_AubkB9c
+- Description : Sources: https://www.deitingen.ch/leben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BXzIQJ0PtOL6ZK0Jdq8LXQ
+
+### Trachtengruppe der Stadt Zug (club ou organisation)
+- Activités : Danse
+- Adresse : Cham
+- Description : Sources: https://www.localcities.ch/fr/associations/cham/2681/109732
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=j6tZdyjjTHaZJ6NjLhCqgg
+
+### Trachtengruppe Derendingen (club ou organisation)
+- Activités : Danse
+- Adresse : Derendingen
+- Description : Sources: https://www.localcities.ch/fr/associations/derendingen/3449/59316
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mZIvFvKDJOAcOxpRtSSxxA
+
+### Trachtengruppe Diessbach b. Büren (club ou organisation)
+- Activités : Danse
+- Adresse : Grossaffoltern
+- Description : Sources: https://www.localcities.ch/fr/associations/grossaffoltern/673/21784
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2BRFwY4hCnGZzbQtodKjCw
+
+### Trachtengruppe Diessenhofen (club ou organisation)
+- Activités : Danse
+- Adresse : Diessenhofen
+- Description : Sources: https://www.diessenhofen.ch/staedtlileben/vereine.html/107 https://www.localcities.ch/fr/associations/wagenhausen/6121/148612
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UZpkfc1WXNlqQdoh5R_kIw
+
+### Trachtengruppe Dietikon (club ou organisation)
+- Activités : Danse
+- Adresse : Dietikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dietikon/629/194704
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VpXiB_ReKHavSPjxNzyGxA
+
+### Trachtengruppe Dulliken (club ou organisation)
+- Activités : Danse
+- Adresse : Dulliken
+- Description : Sources: https://www.localcities.ch/fr/associations/dulliken/3585/63460
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ogxA-js_TvYTtQbxw0t-AQ
+
+### Trachtengruppe Ebikon (club ou organisation)
+- Activités : Danse
+- Adresse : Ebikon
+- Description : Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94260 https://www.ebikon.ch/directories/vereinsverzeichnis
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_qTRp2cTEJz4CF_emUX4Ew
+
+### Trachtengruppe Ebnat-Kappel (club ou organisation)
+- Activités : Danse
+- Adresse : Ebnat-Kappel
+- Description : Sources: https://www.localcities.ch/fr/associations/ebnat-kappel/4457/218124
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5g4s5f5ioh9yuWiKKOzQfg
+
+### Trachtengruppe Effingen (club ou organisation)
+- Activités : Danse
+- Adresse : Böztal
+- Description : Sources: https://www.localcities.ch/fr/associations/boztal/8938/73980
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G_smP7ehBD8AdClwaFx0QA
+
+### Trachtengruppe Egerkingen (club ou organisation)
+- Activités : Danse
+- Adresse : Egerkingen
+- Description : Sources: https://www.localcities.ch/fr/associations/egerkingen/3269/62084
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QjYvh0E6G0YAra9dXUuVhw
+
+### Trachtengruppe Eggiwil (club ou organisation)
+- Activités : Danse
+- Adresse : Eggiwil
+- Description : Sources: https://www.eggiwil.ch/leben-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z4vQbPFWZ-rzHQN0Ktkiew
+
+### Trachtengruppe Eggiwil (Bowil) (club ou organisation)
+- Activités : Danse
+- Adresse : Bowil
+- Description : Sources: https://www.localcities.ch/fr/associations/bowil/1329/29252
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zvYmdknKo2sRLS0TZkDbsQ
+
+### Trachtengruppe Egnach (club ou organisation)
+- Activités : Danse
+- Adresse : Egnach
+- Description : Sources: https://www.localcities.ch/fr/associations/egnach/5857/205416
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pMvJlFY1Quqeanl7CbFThA
+
+### Trachtengruppe Egolzwil-Wauwil (club ou organisation)
+- Activités : Danse
+- Adresse : Altishofen
+- Description : Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105488
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JNraNjDGBHNJb-pXekZz0Q
+
+### Trachtengruppe Eigenamt (club ou organisation)
+- Activités : Danse
+- Adresses : Lupfig; Birr
+- Description : Sources: https://www.localcities.ch/fr/associations/lupfig/5261/76632 https://www.lupfig.ch/kultur/vereine.html/36 https://www.birr.ch/freizeit/vereine.html/246
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qZewOMXob2oeTQZ68btzKg

@@ -1,6 +1,6 @@
 # Football on Ojou
 
-> Listings on Ojou with the activity Football (Football (fr), Fussball (de), Calcio (it)). 744 listings, sorted by postal code. Published listings as of 2026-12-03.
+> Listings on Ojou with the activity Football (Football (fr), Fussball (de), Calcio (it)). 1370 listings, sorted by postal code. Published listings as of 2026-12-03.
 
 Football (soccer) clubs, teams, and pitches.
 
@@ -8,8 +8,11 @@ Football (soccer) clubs, teams, and pitches.
 
 ## By region
 
-- [No address (part 1 of 5)](https://ojou.ch/llms/en/activities/football/no-address-1.txt): 182 listings
-- [No address (part 2 of 5)](https://ojou.ch/llms/en/activities/football/no-address-2.txt): 181 listings
-- [No address (part 3 of 5)](https://ojou.ch/llms/en/activities/football/no-address-3.txt): 185 listings
-- [No address (part 4 of 5)](https://ojou.ch/llms/en/activities/football/no-address-4.txt): 180 listings
-- [No address (part 5 of 5)](https://ojou.ch/llms/en/activities/football/no-address-5.txt): 16 listings
+- [No address (part 1 of 8)](https://ojou.ch/llms/en/activities/football/no-address-1.txt): 183 listings
+- [No address (part 2 of 8)](https://ojou.ch/llms/en/activities/football/no-address-2.txt): 179 listings
+- [No address (part 3 of 8)](https://ojou.ch/llms/en/activities/football/no-address-3.txt): 182 listings
+- [No address (part 4 of 8)](https://ojou.ch/llms/en/activities/football/no-address-4.txt): 182 listings
+- [No address (part 5 of 8)](https://ojou.ch/llms/en/activities/football/no-address-5.txt): 173 listings
+- [No address (part 6 of 8)](https://ojou.ch/llms/en/activities/football/no-address-6.txt): 182 listings
+- [No address (part 7 of 8)](https://ojou.ch/llms/en/activities/football/no-address-7.txt): 180 listings
+- [No address (part 8 of 8)](https://ojou.ch/llms/en/activities/football/no-address-8.txt): 109 listings

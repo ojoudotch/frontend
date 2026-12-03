@@ -1,6 +1,6 @@
-# Ginnastica su Ojou: Senza indirizzo (parte 1 di 24)
+# Ginnastica su Ojou: Senza indirizzo (parte 1 di 43)
 
-> Parte di [Ginnastica su Ojou](https://ojou.ch/llms/it/activities/gymnastics.txt). 183 annunci, ordinati per codice postale.
+> Parte di [Ginnastica su Ojou](https://ojou.ch/llms/it/activities/gymnastics.txt). 180 annunci, ordinati per codice postale.
 
 ### "Alter und Sport" Turnen (società o organizzazione)
 - Attività: Ginnastica
@@ -13,6 +13,12 @@
 - Indirizzo: Auswil
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/auswil/697/68724
 - Su Ojou: https://ojou.ch/it/scheda/?id=sKL4oWztv7adfx4qhO081g
+
+### Aadorf FR STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Aadorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/262477
+- Su Ojou: https://ojou.ch/it/scheda/?id=uKkOmm8Pgr-b48fqH7euUg
 
 ### Aarau BTV STV (società o organizzazione)
 - Attività: Ginnastica
@@ -74,11 +80,29 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/aarwangen/705/258153
 - Su Ojou: https://ojou.ch/it/scheda/?id=W6Z111RwV72VefryBBkr6g
 
+### Abtwil-St.Josefen TV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Gaiserwald
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/gaiserwald/4537/261021
+- Su Ojou: https://ojou.ch/it/scheda/?id=swHuEUWlV21pPQrb-N0FHA
+
 ### Achti-Turnen Gipf-Oberfrick (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Gipf-Oberfrick
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/gipf-oberfrick/5393/73620
 - Su Ojou: https://ojou.ch/it/scheda/?id=zz6ioTtBKW-PYwRjb_Dpjg
+
+### Adliswil TV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Adliswil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/adliswil/361/264009
+- Su Ojou: https://ojou.ch/it/scheda/?id=165PieH5bSYjnKdNPbmoBA
+
+### Aero-Gym Dietikon (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Dietikon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/dietikon/629/194304
+- Su Ojou: https://ojou.ch/it/scheda/?id=qOp0XWksDkUta-5hCouofg
 
 ### Aerobic (società o organizzazione)
 - Attività: Ginnastica, Fitness
@@ -86,11 +110,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/arni-be/1281/284423
 - Su Ojou: https://ojou.ch/it/scheda/?id=-DLHYElO7X4s8gTqvINioA
 
+### Aerobic Au SG (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Au (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208748
+- Su Ojou: https://ojou.ch/it/scheda/?id=tNYJ_GOFv_rgkKm4ZDbH4g
+
 ### Aérobic Dance Lully (società o organizzazione)
 - Attività: Danza, Ginnastica, Fitness
 - Indirizzo: Lully (FR)
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lully-fr/2725/2512
 - Su Ojou: https://ojou.ch/it/scheda/?id=7ry7xrvnWD2T8b427m7agg
+
+### Aerobic Kids (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Niederbuchsiten
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/niederbuchsiten/3277/62352
+- Su Ojou: https://ojou.ch/it/scheda/?id=OUtSnO9mO6eiJXvElGWbrw
 
 ### Aerobic Tamins (società o organizzazione)
 - Attività: Ginnastica, Fitness
@@ -98,11 +134,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/tamins/4737/127816
 - Su Ojou: https://ojou.ch/it/scheda/?id=-v5R5t3Brue63tIHy24NuQ
 
+### Aerobic Tobel-Tägerschen (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Affeltrangen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216080
+- Su Ojou: https://ojou.ch/it/scheda/?id=6KeJoQINn664N1Q9Otuqkw
+
 ### AEROBIC Verein Schafisheim (società o organizzazione)
 - Attività: Ginnastica, Fitness
 - Indirizzo: Schafisheim
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/82456
 - Su Ojou: https://ojou.ch/it/scheda/?id=CS3IIjkg_2n0ceAWqJ34GA
+
+### Aerobic-Gruppe Bischofszell (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Waldkirch
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/waldkirch/4613/202144
+- Su Ojou: https://ojou.ch/it/scheda/?id=vQAieHTEQwvYH75jFuXAfw
 
 ### Aerobic-Gymnastik Wallbach (società o organizzazione)
 - Attività: Ginnastica, Fitness
@@ -122,6 +170,18 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/uezwil/5213/243454
 - Su Ojou: https://ojou.ch/it/scheda/?id=4yxGfB-FlCVWbFcAhOQlvg
 
+### Aerobicgruppe Lohn (Erwachsene) (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Büttenhardt
+- Descrizione: Sources: https://buettenhardt.ch/gesellschaft/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=nzQ1L5Rhtcypev0LOePUIg
+
+### Aerobics Herdern (società o organizzazione)
+- Attività: Ginnastica, Fitness
+- Indirizzo: Herdern
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/herdern/6069/165484
+- Su Ojou: https://ojou.ch/it/scheda/?id=21JtTS_VCDg_dAF8DaFu3A
+
 ### Aerogym, Gymnastik, Power Yoga Leuzigen (società o organizzazione)
 - Attività: Ginnastica, Yoga
 - Indirizzo: Leuzigen
@@ -140,11 +200,65 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/258393
 - Su Ojou: https://ojou.ch/it/scheda/?id=1iM-KnSlLxX2Oc_ZkE_kDw
 
+### Affeltrangen DTV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affeltrangen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/262773
+- Su Ojou: https://ojou.ch/it/scheda/?id=0yfs8VPIkcjOzvvUe4-Dow
+
+### Affeltrangen FTV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affeltrangen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/262761
+- Su Ojou: https://ojou.ch/it/scheda/?id=q48VWLAPNmIDsOauawYlKA
+
+### Affeltrangen STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affeltrangen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216160 https://www.affeltrangen.ch/gesellschaft-kultur/vereine.html/76
+- Su Ojou: https://ojou.ch/it/scheda/?id=egwOf8FaumN6wLvwYm2L4w
+
+### Affoltern a/A FTV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affoltern am Albis
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/264401
+- Su Ojou: https://ojou.ch/it/scheda/?id=R1SuxQPLEbJ8tDVYa-1wgA
+
+### Affoltern am Albis MTV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affoltern am Albis
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/264365
+- Su Ojou: https://ojou.ch/it/scheda/?id=qiZUmmZiJlGpkBVSZZpBdQ
+
+### Agarn TV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Agarn
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/agarn/7993/263489
+- Su Ojou: https://ojou.ch/it/scheda/?id=vkmFCYsVNlFhlIeOok-jMg
+
+### Ägelsee TV (Rickenbach-Wilen) (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Wilen (TG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wilen-tg/6117/262685
+- Su Ojou: https://ojou.ch/it/scheda/?id=iT9TW36dKWPb_OaFkU_Dlw
+
+### Aigle-Alliance Sté de gym. FSG (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Aigle
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aigle/6605/263913
+- Su Ojou: https://ojou.ch/it/scheda/?id=KYBu5JVhqm4Q-oaEYcR5Sg
+
 ### Aïre-Le Lignon FSG (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Vernier
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/vernier/8673/259089
 - Su Ojou: https://ojou.ch/it/scheda/?id=nc4vbJqzSapLoX6g9jm9tA
+
+### Airolo Società Federale Ginnastica (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Airolo
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/airolo/6177/263185 https://www.comuneairolo.ch/associazioni_airolo.jsp
+- Su Ojou: https://ojou.ch/it/scheda/?id=DssJJ_TThbfjO28AJwTz7A
 
 ### AJ TV Landquart (società o organizzazione)
 - Attività: Ginnastica
@@ -164,6 +278,30 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/266109
 - Su Ojou: https://ojou.ch/it/scheda/?id=W-YKfLPnNAm1Ek39_dbyRQ
 
+### Aktiv Mixed STV Kirchberg (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/243082
+- Su Ojou: https://ojou.ch/it/scheda/?id=a5F2pzXjsoFyPWMkTjHbIw
+
+### Aktiv Turnverein Bronschhofen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Tobel-Tägerschen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/tobel-tagerschen/6057/216008
+- Su Ojou: https://ojou.ch/it/scheda/?id=iqEaKwUkC1Ak97w8S5BCjw
+
+### Aktiv Turnverein Wängi (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Wängi
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155084 https://www.waengi.ch/leben/freizeit/vereine.html/64
+- Su Ojou: https://ojou.ch/it/scheda/?id=gIFh4pmqyqdz6cWItUrOoA
+
+### Aktivriege Dettighofen-Lanzenneunforn (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Pfyn
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/pfyn/6109/164600
+- Su Ojou: https://ojou.ch/it/scheda/?id=vOio3N4ny2dgq5boiinQ2w
+
 ### Aktivriege Ettingen (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Ettingen
@@ -176,11 +314,41 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/boztal/8938/73944
 - Su Ojou: https://ojou.ch/it/scheda/?id=tloAuZxrWPJWoKAx5x4-4Q
 
+### Aktivriege Hüttwilen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Frauenfeld
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163448
+- Su Ojou: https://ojou.ch/it/scheda/?id=lWgNwgGyXyXgLxTExO_8IQ
+
+### Aktivriege Jonschwil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Oberbüren
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberburen/4525/201960
+- Su Ojou: https://ojou.ch/it/scheda/?id=66-pVHSOfiiD3uPbuGowyw
+
+### Aktivriege Mixed Turnverein Bazenheid (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/243086 https://www.kirchberg.ch/freizeit/vereine.html/40
+- Su Ojou: https://ojou.ch/it/scheda/?id=xnqNTQPOXaAK_VWqcPFQ_A
+
 ### Aktivriege STV Schenkon (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Schenkon
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104060 https://www.schenkon.ch/freizeit/vereine.html/62
 - Su Ojou: https://ojou.ch/it/scheda/?id=XFofeL8erRpjaHVEf4K2CQ
+
+### Aktivriege TV Gähwil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/243090
+- Su Ojou: https://ojou.ch/it/scheda/?id=VtFzk4kQdomevHBL5S0Uzg
+
+### Aktivriege Weggis (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Weggis
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/weggis/2217/110640
+- Su Ojou: https://ojou.ch/it/scheda/?id=CSyNlVNkMVvanP47ByceoA
 
 ### Aktivturnverein STV Neuenkirch (società o organizzazione)
 - Attività: Ginnastica
@@ -200,6 +368,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/alle/8809/259893
 - Su Ojou: https://ojou.ch/it/scheda/?id=uO_qzfKp8shRdpCQanIwvA
 
+### Allenwinden TV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Baar
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/baar/2685/264041
+- Su Ojou: https://ojou.ch/it/scheda/?id=Z6UfRxIKr66TfY2UOAa8aA
+
 ### Allmendingen TV STV (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Thun
@@ -217,6 +391,18 @@
 - Indirizzo: Allschwil
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/257097 https://www.allschwil.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=lceU7n4bBFizg6pBlWay_w
+
+### Alpnach MR STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Alpnach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/alpnach/2533/260417
+- Su Ojou: https://ojou.ch/it/scheda/?id=HntUn-Dv4zf7PwpGgiPvlA
+
+### Alpnach TV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Alpnach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/alpnach/2533/260437
+- Su Ojou: https://ojou.ch/it/scheda/?id=gQWM06ya_BxhN2Ar7-g9aA
 
 ### Altbüron FR STV (società o organizzazione)
 - Attività: Ginnastica
@@ -236,11 +422,71 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/altburon/2297/260021
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZW0E9j0wmOaQQBkk4XICdQ
 
+### Altdorf DTV STV (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Altdorf (UR)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/263213 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=M0gLYwHMPQQBl9bNtbyxYw
+
+### Altdorf Turn- und Sportverein (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Altdorf (UR)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/263193 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=RtjB-IKi5wHz_rEBHJ2ZAg
+
+### Alter Zürichkrieg und Burgunderkriege (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Solothurn
+- Descrizione: Sources: https://www.stadt-solothurn.ch/stadtportrait
+- Su Ojou: https://ojou.ch/it/scheda/?id=1KXoelQLADpp0wUy6z7VWw
+
+### Alters- und Gesundheitsturnen Bazenheid (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/214772
+- Su Ojou: https://ojou.ch/it/scheda/?id=3F_D7vGvxW--fBwtBTXsUA
+
+### Alters- und Seniorenriege Staad (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Thal
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/thal/4329/207680
+- Su Ojou: https://ojou.ch/it/scheda/?id=4TFytFhmxgFfIy5-7iOayA
+
+### Altersturnen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Berneck
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/berneck/4321/207448
+- Su Ojou: https://ojou.ch/it/scheda/?id=7gpJ8bjyAGDgF161ACwpKQ
+
+### Altersturnen / Pro Senectute (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Sargans
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sargans/4385/133604
+- Su Ojou: https://ojou.ch/it/scheda/?id=DwCH2hGtzAILKQccx0XIZA
+
+### Altersturnen Altendorf (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Altendorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/altendorf/2453/187864
+- Su Ojou: https://ojou.ch/it/scheda/?id=SM1cAQwGoJvZcMO5nERUvQ
+
 ### Altersturnen Arboldswil (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Arboldswil
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/arboldswil/3993/53584
 - Su Ojou: https://ojou.ch/it/scheda/?id=cTCJM6hGCllmVC4tDnt7fQ
+
+### Altersturnen Azmoos-Trübbach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Wartau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wartau/4393/212472
+- Su Ojou: https://ojou.ch/it/scheda/?id=d7Ja0qaApsbZIdzcTMfnQQ
+
+### Altersturnen Benken (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Benken (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/benken-sg/4425/179920
+- Su Ojou: https://ojou.ch/it/scheda/?id=Yhw2pEHpYIv4uZjE7QNNHw
 
 ### Altersturnen Böckten (società o organizzazione)
 - Attività: Ginnastica
@@ -278,17 +524,83 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/roschenz/3849/49132
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ux7u2-hcbR0ebPzlGZpRgw
 
+### Altersturnen Dorf Sachseln (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Sachseln
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sachseln/2609/97764
+- Su Ojou: https://ojou.ch/it/scheda/?id=4dt_PWkY--IwxBGzhZ1gxA
+
+### Altersturnen Dussnang (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Fischingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/fischingen/6041/156084
+- Su Ojou: https://ojou.ch/it/scheda/?id=nEUlVD5uCvBELuFo0J0kPQ
+
+### Altersturnen Egnach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Egnach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/egnach/5857/205856
+- Su Ojou: https://ojou.ch/it/scheda/?id=UpiwmbQg-iZ9ncJ_6Z28JA
+
+### Altersturnen Engelburg (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Gaiserwald
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/gaiserwald/4537/197256
+- Su Ojou: https://ojou.ch/it/scheda/?id=s2E7bkROXbdpW6iJ_D_hiQ
+
+### Altersturnen Ennetbühl (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Nesslau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218404
+- Su Ojou: https://ojou.ch/it/scheda/?id=luc_xAwnpT042iLkWjcKvg
+
 ### Altersturnen Fideris (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Fideris
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/fideris/4857/131660
 - Su Ojou: https://ojou.ch/it/scheda/?id=V9nHm7oR6kMlYV2PaV5f7Q
 
+### Altersturnen Fischingen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Fischingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/fischingen/6041/156244 https://www.fischingen.ch/leben/vereine/vereine.html/193
+- Su Ojou: https://ojou.ch/it/scheda/?id=lFnQHL9auzWmxfJ28F_GXw
+
+### Altersturnen Flüeli-Ranft (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Sachseln
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sachseln/2609/98016
+- Su Ojou: https://ojou.ch/it/scheda/?id=MudArSTzjhD_uhh64-2aiQ
+
+### Altersturnen Frauen Diessenhofen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Diessenhofen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/diessenhofen/5925/148240
+- Su Ojou: https://ojou.ch/it/scheda/?id=OfwSKLkEDQ_8fBGBCCQcJg
+
 ### Altersturnen Frauen, Bözberg (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Bözberg
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bozberg/5337/76088
 - Su Ojou: https://ojou.ch/it/scheda/?id=ByRCJSCMjWqI_loN4M6H7g
+
+### Altersturnen für Frauen Adliswil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Adliswil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/adliswil/361/141364
+- Su Ojou: https://ojou.ch/it/scheda/?id=UZ8b0QA8IbhS61EH5jLJ3w
+
+### Altersturnen Gähwil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Jonschwil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/203860
+- Su Ojou: https://ojou.ch/it/scheda/?id=o6pLk07u8Q4QAsfKtzKJiQ
+
+### Altersturnen Gettnau (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Willisau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/willisau/2337/100344
+- Su Ojou: https://ojou.ch/it/scheda/?id=7r3S7PtZWw9ahYiobNeU6A
 
 ### Altersturnen Geuensee (società o organizzazione)
 - Attività: Ginnastica
@@ -302,11 +614,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/greppen/2145/113940
 - Su Ojou: https://ojou.ch/it/scheda/?id=KWsVO5Wz2YBPjM-QHzMN1Q
 
+### Altersturnen Grindel (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Grindel
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/grindel/3645/49340
+- Su Ojou: https://ojou.ch/it/scheda/?id=SEAr4lqXl2TSyTcbxKViIw
+
 ### Altersturnen Grub (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Heiden
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/heiden/4209/207240
 - Su Ojou: https://ojou.ch/it/scheda/?id=gx8w4YHVsnKL4e47DJdrxw
+
+### Altersturnen Hägendorf (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Hägendorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/hagendorf/3605/61536
+- Su Ojou: https://ojou.ch/it/scheda/?id=3Shfbk792JqlXnmWUGXACg
 
 ### Altersturnen Heiligenschwendi - Frauen (società o organizzazione)
 - Attività: Ginnastica
@@ -350,11 +674,35 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/innertkirchen/1633/37884
 - Su Ojou: https://ojou.ch/it/scheda/?id=eQzhtuZNRL3qM8BD6PUy5A
 
+### Altersturnen Jonschwil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Jonschwil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/203896
+- Su Ojou: https://ojou.ch/it/scheda/?id=q7Y8bizG-rZhjSBGXEpwTQ
+
 ### Altersturnen Kerenzen (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Glarus Nord
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/190292
 - Su Ojou: https://ojou.ch/it/scheda/?id=l1_Zs4yw4LZ5L39rDtrCQw
+
+### Altersturnen Kirchberg (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/214796
+- Su Ojou: https://ojou.ch/it/scheda/?id=0YR56_z-pDbucCt6OvjTGA
+
+### Altersturnen Krummenau (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Nesslau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218168
+- Su Ojou: https://ojou.ch/it/scheda/?id=i3u2XGhPsKN4Zo-NCw70cA
+
+### Altersturnen Langendorf (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Langendorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/langendorf/3529/57540
+- Su Ojou: https://ojou.ch/it/scheda/?id=DeTDA4PEA4T1OlAnRTdUmg
 
 ### Altersturnen Laufen (società o organizzazione)
 - Attività: Ginnastica
@@ -392,6 +740,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/wohlenschwil/5137/82908
 - Su Ojou: https://ojou.ch/it/scheda/?id=hrjx6xxps1ooDBWKTBfBQw
 
+### Altersturnen Männer Dättlikon (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Dättlikon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/dattlikon/537/159416
+- Su Ojou: https://ojou.ch/it/scheda/?id=vGqO_rUOF7LMnDjGupL8yg
+
 ### Altersturnen Männer, Bözberg (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Bözberg
@@ -404,11 +758,53 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/35860
 - Su Ojou: https://ojou.ch/it/scheda/?id=p0_OPVeYYa24e11EBraPXg
 
+### Altersturnen Mauensee (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Sursee
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103316
+- Su Ojou: https://ojou.ch/it/scheda/?id=zweAKUDLEyws3Ka9M0ZgMQ
+
+### Altersturnen Metzerlen-Mariastein (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Metzerlen-Mariastein
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/metzerlen-mariastein/3345/44260
+- Su Ojou: https://ojou.ch/it/scheda/?id=mR3NBfF6Wdfgf-xtdoUJ7w
+
+### Altersturnen Müselbach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Kirchberg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kirchberg-sg/4509/216288
+- Su Ojou: https://ojou.ch/it/scheda/?id=JXB0-cMLOSMyOCgUNvMNYA
+
+### Altersturnen Nesslau-Neu St. Johann (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Nesslau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218412
+- Su Ojou: https://ojou.ch/it/scheda/?id=l6bJeGdbqfTuvpJVGklU3g
+
+### Altersturnen Neuendorf (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Neuendorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/neuendorf/3265/62140
+- Su Ojou: https://ojou.ch/it/scheda/?id=s2p78O_MLOit1qxCDZaqmw
+
 ### Altersturnen Neuenkirch (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Neuenkirch
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/neuenkirch/2241/102804
 - Su Ojou: https://ojou.ch/it/scheda/?id=BGcTLrMw2uw0DteXpwAwFA
+
+### Altersturnen Neukirch-Egnach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Egnach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/egnach/5857/205252
+- Su Ojou: https://ojou.ch/it/scheda/?id=kYHr6LxGbzi9hvrPsudLog
+
+### Altersturnen Nussbaumen TG (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Hüttwilen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/huttwilen/6085/165648
+- Su Ojou: https://ojou.ch/it/scheda/?id=ssBaYJKzkIXErkV6kuzZrQ
 
 ### Altersturnen Oberegg (società o organizzazione)
 - Attività: Ginnastica
@@ -421,6 +817,42 @@
 - Indirizzo: Freimettigen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28656
 - Su Ojou: https://ojou.ch/it/scheda/?id=v_URGKR2m84ALF_ZUBHZdQ
+
+### Altersturnen Oberuzwil (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Oberuzwil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberuzwil/4541/203724
+- Su Ojou: https://ojou.ch/it/scheda/?id=16Jxt2sVSE-EdxAA54uztw
+
+### Altersturnen Ottenbach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Affoltern am Albis
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/192376
+- Su Ojou: https://ojou.ch/it/scheda/?id=65gE3k1P3pMh6en87rdAzA
+
+### Altersturnen Pro Senectute Biberist (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Solothurn
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/56916
+- Su Ojou: https://ojou.ch/it/scheda/?id=ht3rFEJ1HQqKhcSp7hLNUQ
+
+### Altersturnen Pro Senectute Bürglen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Bürglen (TG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/burglen-tg/6141/168168 https://www.buerglen-tg.ch/leben/freizeit/vereine.html/148?domainID=1&language=de&treeID=14
+- Su Ojou: https://ojou.ch/it/scheda/?id=O20gnG7awcccEqKNiwepdw
+
+### Altersturnen Pro Senectute Ennetmoos (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Ennetmoos
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/ennetmoos/2621/111932
+- Su Ojou: https://ojou.ch/it/scheda/?id=j_yXw85TzvnV8onTCLQChQ
+
+### Altersturnen Pro Senectute Obwalden (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Engelberg
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/engelberg/2557/113288
+- Su Ojou: https://ojou.ch/it/scheda/?id=Ta9PZz34ZMBHhiG9v6KQsw
 
 ### Altersturnen Pro Senectute Wettingen (società o organizzazione)
 - Attività: Ginnastica
@@ -439,6 +871,30 @@
 - Indirizzo: Thürnen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/thurnen/3953/54300
 - Su Ojou: https://ojou.ch/it/scheda/?id=3_ms7Awncs5Y54ZcaNUHiA
+
+### Altersturnen Salgesch (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Salgesch
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/salgesch/8029/40932
+- Su Ojou: https://ojou.ch/it/scheda/?id=xjsBLX9X62oIWQAQ2wkFHA
+
+### Altersturnen Sarnen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Sarnen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sarnen/2625/96952
+- Su Ojou: https://ojou.ch/it/scheda/?id=vFeviMvzZXoUVcIp7lfZ8Q
+
+### Altersturnen Schattdorf (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Attinghausen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/attinghausen/2417/118388
+- Su Ojou: https://ojou.ch/it/scheda/?id=IB8xK01kQZ2isiQcjod1-g
+
+### Altersturnen Schlattingen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Basadingen-Schlattingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/basadingen-schlattingen/5905/148532
+- Su Ojou: https://ojou.ch/it/scheda/?id=THUYFIrE88qZdyHTFF-Nqw
 
 ### Altersturnen Schmitten (società o organizzazione)
 - Attività: Ginnastica
@@ -464,11 +920,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/heitenried/3153/5572
 - Su Ojou: https://ojou.ch/it/scheda/?id=R0-iQexPR3apIRhz5VyTVg
 
+### Altersturnen Stettfurt (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Stettfurt
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/stettfurt/5961/214064
+- Su Ojou: https://ojou.ch/it/scheda/?id=YYaYkuKra5xm0xGuYXSxJw
+
 ### Altersturnen Sutz-Lattrigen (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Mörigen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/morigen/1585/11128
 - Su Ojou: https://ojou.ch/it/scheda/?id=A3euQ5gePCcyJ1WRXOZ0kQ
+
+### Altersturnen Trasadingen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Trasadingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/trasadingen/4145/146780 https://trasadingen.ch/vereine-und-interessengruppen/
+- Su Ojou: https://ojou.ch/it/scheda/?id=_5ErvFmcFJQ2ShqSd4-4YA
 
 ### Altersturnen Trub (società o organizzazione)
 - Attività: Ginnastica
@@ -481,6 +949,18 @@
 - Indirizzo: Trubschachen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/trubschachen/1841/30080
 - Su Ojou: https://ojou.ch/it/scheda/?id=lKuyf4MhbTxsaI5sS1H-JA
+
+### Altersturnen Uesslingen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Herdern
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/herdern/6069/164748
+- Su Ojou: https://ojou.ch/it/scheda/?id=a1qkwc2XSPYMFSY9ZIzEDw
+
+### Altersturnen Unteriberg (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Unteriberg
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/unteriberg/2569/187688
+- Su Ojou: https://ojou.ch/it/scheda/?id=6TlyIQirMH7-4j845aKF3A
 
 ### Altersturnen Urnäsch (società o organizzazione)
 - Attività: Ginnastica
@@ -499,6 +979,24 @@
 - Indirizzo: Epsach
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/epsach/1593/22260
 - Su Ojou: https://ojou.ch/it/scheda/?id=MzmuEzfY9l7QBk0OWfTRgw
+
+### Altersturnen Wangen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Wangen (SZ)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wangen-sz/2501/188884
+- Su Ojou: https://ojou.ch/it/scheda/?id=OXgQ8ZhuajvxYbvRqSgUkw
+
+### Altersturnen Wangs (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Vilters-Wangs
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/vilters-wangs/4421/133912
+- Su Ojou: https://ojou.ch/it/scheda/?id=1CVJRWIypKzzRtXGP8_NyA
+
+### Altersturnen Warth-Weiningen (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Frauenfeld
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163456
+- Su Ojou: https://ojou.ch/it/scheda/?id=QQ20u-jlrireEayJFZXD5A
 
 ### Altersturnen Wil AG (società o organizzazione)
 - Attività: Ginnastica
@@ -530,6 +1028,24 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bannwil/701/67576
 - Su Ojou: https://ojou.ch/it/scheda/?id=JpitOppjhjRhEvMtcrfE7Q
 
+### Altersturnen, Pro Senectute SH (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Schaffhausen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/145892
+- Su Ojou: https://ojou.ch/it/scheda/?id=DYSl8h6YNn-ic5Gg2fAhew
+
+### Altersturner der Gemeinde Freienbach (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Freienbach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184624
+- Su Ojou: https://ojou.ch/it/scheda/?id=l0-mulEu5fGqq_w1HydfcQ
+
+### Altersturngruppe Berg SG (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Berg (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/berg-sg/4269/204964
+- Su Ojou: https://ojou.ch/it/scheda/?id=GUQzBdprPrlziKj4aScing
+
 ### Altersturngruppe Dierikon (società o organizzazione)
 - Attività: Ginnastica
 - Indirizzo: Root
@@ -560,542 +1076,8 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/schwellbrunn/4181/200184
 - Su Ojou: https://ojou.ch/it/scheda/?id=23GVkz6nd1GJ62AEiIlk3Q
 
-### Altersturnverein Menznau (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Menznau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/menznau/2325/99628
-- Su Ojou: https://ojou.ch/it/scheda/?id=IHbfaQt9PTqJUfMs2Lj6Iw
-
-### Altersturnverein Staufen (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Ammerswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/83240
-- Su Ojou: https://ojou.ch/it/scheda/?id=VQsez_imACtOj5PdfRieSA
-
-### Altersturnverein Uffikon (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Dagmersellen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dagmersellen/2313/105940
-- Su Ojou: https://ojou.ch/it/scheda/?id=5TUL2Jyv7yWqH3Do3f2Ohg
-
-### Altishofen Muki (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Altishofen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/altishofen/2293/260181
-- Su Ojou: https://ojou.ch/it/scheda/?id=ulJRHLCSgR3uK6tl24F17g
-
-### Amicale gym Ilford (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Marly
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/marly/3033/300179
-- Su Ojou: https://ojou.ch/it/scheda/?id=pPPX_NmCOxjGJy9B0I1E5g
-
-### Ammerzwil-Weingarten TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Grossaffoltern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/grossaffoltern/673/258669
-- Su Ojou: https://ojou.ch/it/scheda/?id=FiJ4dj5h2N97ve4slpxPkg
-
-### Amsoldingen TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Amsoldingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/amsoldingen/1857/258333
-- Su Ojou: https://ojou.ch/it/scheda/?id=kyTiEe6SbuoQt3w1BrSpeA
-
-### Arch DTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arch/833/258745
-- Su Ojou: https://ojou.ch/it/scheda/?id=1Vq0OqQs53VGnHQISSnUMQ
-
-### Arch STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arch/833/258725
-- Su Ojou: https://ojou.ch/it/scheda/?id=8Bmd_gNzaKcdFMTmMdQmmQ
-
-### Arisdorf Mukiturnen (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arisdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arisdorf/3801/257289
-- Su Ojou: https://ojou.ch/it/scheda/?id=OWN4s0CwO0G1mfD5enGFgg
-
-### Arisdorf TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arisdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arisdorf/3801/257269
-- Su Ojou: https://ojou.ch/it/scheda/?id=p5N4KpusMEfE4jB7fdz3Vw
-
-### Aristau TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Aristau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aristau/5557/255877
-- Su Ojou: https://ojou.ch/it/scheda/?id=9feTfZ3fIhbb6I8NbO_PCg
-
-### Arosa Gesamtverein STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arosa
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arosa/4921/259453
-- Su Ojou: https://ojou.ch/it/scheda/?id=acQLiTcigZUIHkDtgtfU_g
-
-### Association Genevoise de Gymnastique (AGG) (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Thônex
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/thonex/8653/251510
-- Su Ojou: https://ojou.ch/it/scheda/?id=5xnzbn3-HBAZVXePAhqVLw
-
-### Atmungs- und Entspannungsturnen für Frauen Iffwil (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Iffwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/iffwil/1145/23564
-- Su Ojou: https://ojou.ch/it/scheda/?id=A-htvhZ7sKt-spsXRkLSOQ
-
-### Atmungs- und Gesundheitsturnen Plaffeien (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Rechthalten
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rechthalten/3197/5820
-- Su Ojou: https://ojou.ch/it/scheda/?id=MHjDVOActEI4f8su1jhtuQ
-
-### Atmungsturngruppe (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Arlesheim
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46508
-- Su Ojou: https://ojou.ch/it/scheda/?id=6DI-Fkkhtz7aRu3cnuS3RA
-
-### Attalens Sté de gym FSG (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Attalens
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/attalens/3193/258869
-- Su Ojou: https://ojou.ch/it/scheda/?id=5b8qqj9ug1LK9LeWE00qmA
-
-### Attiswil DTV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Attiswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/attiswil/1953/258113
-- Su Ojou: https://ojou.ch/it/scheda/?id=qPgSPHhgXgDuf8nW4YobeQ
-
-### Attiswil SATUS (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Attiswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/attiswil/1953/265993
-- Su Ojou: https://ojou.ch/it/scheda/?id=STgeHVt2ePOmtsf7DyRg4g
-
-### Attiswil TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Attiswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/attiswil/1953/258117
-- Su Ojou: https://ojou.ch/it/scheda/?id=CjJn9NDNXzbUN1EESQVQwA
-
-### Audacia ELKI / KITU (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Hochdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106776
-- Su Ojou: https://ojou.ch/it/scheda/?id=er4PPV-uixSPTKBT49fgjA
-
-### Audacia Geräteriege (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Hochdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106808
-- Su Ojou: https://ojou.ch/it/scheda/?id=-1GRy6it92ZTMsg4HSWMAg
-
-### Auenstein FR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Auenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/auenstein/5229/255521
-- Su Ojou: https://ojou.ch/it/scheda/?id=BgAqdauZLdL208SIuOTsMg
-
-### Auenstein MR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Auenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/auenstein/5229/255529
-- Su Ojou: https://ojou.ch/it/scheda/?id=DA61mmccYKHdZL_JM3TkMQ
-
-### Auenstein STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Auenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/auenstein/5229/255509
-- Su Ojou: https://ojou.ch/it/scheda/?id=uX_kE8yUrEd9pPgCdvBF-A
-
-### Augst TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Augst
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/augst/3837/257217
-- Su Ojou: https://ojou.ch/it/scheda/?id=CiZh59y0ixMqYWNeiU8o6A
-
-### Auw TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Auw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/auw/5533/255929
-- Su Ojou: https://ojou.ch/it/scheda/?id=JiXg2-efml0CAMlefEe71Q
-
-### Baden STV GymFit (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Baden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/255313
-- Su Ojou: https://ojou.ch/it/scheda/?id=rfzrMCkCzruRPIYo0KlyEw
-
-### Ballwil DR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Ballwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ballwil/2085/260485
-- Su Ojou: https://ojou.ch/it/scheda/?id=bIujbPgmt7nnxf-BdTCLZQ
-
-### Ballwil TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Ballwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ballwil/2085/260449
-- Su Ojou: https://ojou.ch/it/scheda/?id=1TfD1OUpgjyLCMvztMB-tg
-
-### Bärau Turnverein (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Langnau im Emmental
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/258089
-- Su Ojou: https://ojou.ch/it/scheda/?id=8z4CJ-KT8UE42nWCoqz3YQ
-
-### Basel Allerheiligen Gymnastik (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/265681
-- Su Ojou: https://ojou.ch/it/scheda/?id=S96TLp27m7deKhTNObb96g
-
-### Basel Amicitia TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257545
-- Su Ojou: https://ojou.ch/it/scheda/?id=IsPWXwIAJL2qNCH_I447Fg
-
-### Basel Breite TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257529
-- Su Ojou: https://ojou.ch/it/scheda/?id=I-XfOgC7h-IxEsOfakEmpw
-
-### Basel Constantia DR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257557
-- Su Ojou: https://ojou.ch/it/scheda/?id=jW2wxlyXX7Kv0GHaIctIug
-
-### Basel Constantia TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257541
-- Su Ojou: https://ojou.ch/it/scheda/?id=Y7I4uAPaqgRsazGITKtl9w
-
-### Basel Gundeldingen TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257549
-- Su Ojou: https://ojou.ch/it/scheda/?id=2ssWeBvr0BsHaqzb46T2yA
-
-### Basel Kleinbasel TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257565
-- Su Ojou: https://ojou.ch/it/scheda/?id=rfjVzPzrolHMv55H438NoQ
-
-### Basel Kleinhüningen TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257585
-- Su Ojou: https://ojou.ch/it/scheda/?id=Mit5WJdjwblmqZJeDOS2ww
-
-### Basel Kutu STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257581
-- Su Ojou: https://ojou.ch/it/scheda/?id=RgdY7CZGFbaaznKZVd8RhQ
-
-### Basel Neubad Tn STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257601
-- Su Ojou: https://ojou.ch/it/scheda/?id=1aXJ_wVC2gk42AJrpLYomw
-
-### Basel St.Johann TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257561
-- Su Ojou: https://ojou.ch/it/scheda/?id=bEYhd3VKWmvrmoAG7RO3bw
-
-### Basel Turnverein St. Josef (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/283363
-- Su Ojou: https://ojou.ch/it/scheda/?id=UsYM8R34g2yo8PunidIH_A
-
-### Basel Wasgenring TnV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/257593
-- Su Ojou: https://ojou.ch/it/scheda/?id=WnOZ3J5v11BB1CT3kZ73bA
-
-### Baselbieter Turnverband Bettingen (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bettingen/3701/45072
-- Su Ojou: https://ojou.ch/it/scheda/?id=Z2Q8s5O6NOyiEklPvMR_7g
-
-### Baskettball Club TV Appenzell "BLESS HOUNDS" (società o organizzazione)
-- Attività: Ginnastica, Pallacanestro
-- Indirizzo: Schwende-Rüte
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198192
-- Su Ojou: https://ojou.ch/it/scheda/?id=Q7Mg7HoD9d-cI63jwz6GYw
-
-### Bassecourt Féminine FSG (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Haute-Sorne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/haute-sorne/8749/259813
-- Su Ojou: https://ojou.ch/it/scheda/?id=97CvTltv1qbqq51seb3x5w
-
-### Bassecourt Sté de gym FSG (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Haute-Sorne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/haute-sorne/8749/259829
-- Su Ojou: https://ojou.ch/it/scheda/?id=v51WUG3Q8E5GfUrBEf2C1Q
-
-### Bätterkinden TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bätterkinden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/257965
-- Su Ojou: https://ojou.ch/it/scheda/?id=Nz1hmPXM1syv6Z4_Z99D9Q
-
-### Beatenberg TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beatenberg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/258421 https://www.localcities.ch/fr/associations/bonigen/1181/258421 https://www.localcities.ch/fr/associations/brienz-be/1209/258421 https://www.localcities.ch/fr/associations/darligen/1225/258421 https://www.localcities.ch/fr/...
-- Su Ojou: https://ojou.ch/it/scheda/?id=b3JcKzYjrJFA7VBOviuFFw
-
-### Beatenberg TV STV (Spiez) (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Spiez
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/spiez/1669/258421
-- Su Ojou: https://ojou.ch/it/scheda/?id=sOu1aG7xw_SkUM8WZvHv6Q
-
-### Beinwil am See FTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beinwil am See
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/256517
-- Su Ojou: https://ojou.ch/it/scheda/?id=QhxiMeqxlBE98x_fimrBMA
-
-### Beinwil am See MR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beinwil am See
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/256525
-- Su Ojou: https://ojou.ch/it/scheda/?id=NZ_PnzAnbvAkShn18MbQ6Q
-
-### Beinwil am See STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beinwil am See
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/256509
-- Su Ojou: https://ojou.ch/it/scheda/?id=4yHa4gY22-qNKW62YqxYbg
-
-### Belp Männerriege (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Belp
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/belp/1729/257801
-- Su Ojou: https://ojou.ch/it/scheda/?id=W7QeTmpWc31GSsxY0gllIA
-
-### Belp SATUS (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Belp
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/belp/1729/265953
-- Su Ojou: https://ojou.ch/it/scheda/?id=-pkYhpBQKiIkCkicKl-fmg
-
-### Belp TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Belp
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/belp/1729/257797
-- Su Ojou: https://ojou.ch/it/scheda/?id=ok0vX0B6sM7BnscXiwi3Rw
-
-### Bennwil DTV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bennwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bennwil/3973/257493
-- Su Ojou: https://ojou.ch/it/scheda/?id=xKD58Y7XcoNgjK7o3eaP0g
-
-### Bennwil FTV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bennwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bennwil/3973/257481
-- Su Ojou: https://ojou.ch/it/scheda/?id=RMZzgX3iaZlrArB6Ufn6Mw
-
-### Bennwil TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bennwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bennwil/3973/257469
-- Su Ojou: https://ojou.ch/it/scheda/?id=lEzZ0cjW4MryTCFh3s3ebA
-
-### Berg- und Skiriege Zollikofen (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Rapperswil (BE)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14084
-- Su Ojou: https://ojou.ch/it/scheda/?id=7B1Zm8Antv0GHY4tVZs69w
-
-### Bergün TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bergün Filisur
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bergun-filisur/4609/259353
-- Su Ojou: https://ojou.ch/it/scheda/?id=dHkccLrUpujC2wSU0ZRWSA
-
-### Bern BTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/257621
-- Su Ojou: https://ojou.ch/it/scheda/?id=GP_5NcCWHnqBI_y-GzqTYw
-
-### Bern KUTU-Riege BTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/257645
-- Su Ojou: https://ojou.ch/it/scheda/?id=fkAsKku5EbE_Ijz9FbuE1w
-
-### Bern TV Länggasse Vereinssport STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/257641
-- Su Ojou: https://ojou.ch/it/scheda/?id=pAV2amw4OAyz7W4nSUiNAQ
-
-### Bern TV Lorraine-Breitenrain (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/257657
-- Su Ojou: https://ojou.ch/it/scheda/?id=S6tvd-de7xtZ2BMmZnNFBA
-
-### Beromünster Frauenriege (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beromünster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beromunster/2253/260113
-- Su Ojou: https://ojou.ch/it/scheda/?id=rz54Ml9sljU-ukz00r2sGA
-
-### Beromünster MR STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beromünster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beromunster/2253/260125
-- Su Ojou: https://ojou.ch/it/scheda/?id=U8rrye-tzpgbYKaF-zDvzQ
-
-### Beromünster TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Beromünster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beromunster/2253/260117
-- Su Ojou: https://ojou.ch/it/scheda/?id=HhJmOS60PmN31SluOv9uzg
-
-### Besenbüren TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Besenbüren
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/besenburen/5565/255889
-- Su Ojou: https://ojou.ch/it/scheda/?id=HqAr9w55bakSckNAJmZ0MQ
-
-### Bettingen TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bettingen/3701/257613
-- Su Ojou: https://ojou.ch/it/scheda/?id=_NfFBrtzbIzYtVkOeM-pYw
-
-### Bettwil TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Bettwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bettwil/5569/255829
-- Su Ojou: https://ojou.ch/it/scheda/?id=_HwEO3qe49re1h7dLpGm5A
-
-### Bewegung und Gymnastik vitaswiss Sektion Thun (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Leissigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/leissigen/1265/282979
-- Su Ojou: https://ojou.ch/it/scheda/?id=elDI2b5aRX0aSvEHcpiFUg
-
-### Biberstein STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Biberstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/biberstein/4997/255185
-- Su Ojou: https://ojou.ch/it/scheda/?id=CxW4NQWPpjrs-pTBzWHDmw
-
-### Biel Stadt-Turnverein STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Biel/Bienne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/258465
-- Su Ojou: https://ojou.ch/it/scheda/?id=GBGr0CYPaGGvHZLqd0dafA
-
-### Biel-Stadt TV SATUS (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Biel/Bienne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/265941
-- Su Ojou: https://ojou.ch/it/scheda/?id=SphvMwlipLPTk4dh7uUsDw
-
-### Biglen TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Biglen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/biglen/1269/257913 https://www.biglen.ch/de/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=X-R6a_iK_LKtfM8gz4ea6g
-
-### Bilten DTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/259313
-- Su Ojou: https://ojou.ch/it/scheda/?id=QqYWTiZ6EgS6ZRLsb3bEnw
-
-### Bilten FTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/259337
-- Su Ojou: https://ojou.ch/it/scheda/?id=4JAGhju0wT3hBuV_l8RqeA
-
-### Bilten MTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/259321
-- Su Ojou: https://ojou.ch/it/scheda/?id=9YxJfijfm9KH0sdzGjGc5A
-
-### Bilten TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/259293
-- Su Ojou: https://ojou.ch/it/scheda/?id=bE8E6MDV-w6UWVYcYKO37A
-
-### Binningen TV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Binningen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/binningen/3733/257033 https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
-- Su Ojou: https://ojou.ch/it/scheda/?id=Sgd93u2dlcatdIHYNw-9Uw
-
-### Birrwil DTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birrwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birrwil/5345/256521
-- Su Ojou: https://ojou.ch/it/scheda/?id=m5qsYzV0N28d3VfEElswTw
-
-### Birrwil FTV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birrwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birrwil/5345/256529
-- Su Ojou: https://ojou.ch/it/scheda/?id=7Msh3oW5iCi45rDQzTV2IQ
-
-### Birrwil MTV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birrwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birrwil/5345/256497
-- Su Ojou: https://ojou.ch/it/scheda/?id=o619-SV39miGQgrxJ5ZJrA
-
-### Birrwil TV STV (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birrwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birrwil/5345/256481
-- Su Ojou: https://ojou.ch/it/scheda/?id=bRpze37P_hAZijFlvz8bFQ
-
-### Birsfelden Damenturnverein (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birsfelden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/257105
-- Su Ojou: https://ojou.ch/it/scheda/?id=zmHtyiXpGAm1pLrUVZ3l7w
-
-### Birsfelden Muki (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birsfelden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/265729
-- Su Ojou: https://ojou.ch/it/scheda/?id=U78KMM06NuAlXoJUSe9tpQ
-
-### Birsfelden TV SATUS (società o organizzazione)
-- Attività: Ginnastica
-- Indirizzo: Birsfelden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/265997 https://www.birsfelden.ch/de/vereinsverzeichnis/index.php https://www.birsfelden.ch/de/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=8gRtlo-K75qguD7ohbXYEw
+### Altersturnverein Amden (società o organizzazione)
+- Attività: Ginnastica
+- Indirizzo: Amden
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/amden/4401/190148
+- Su Ojou: https://ojou.ch/it/scheda/?id=-693qOnqijBj78xf4sdKKg

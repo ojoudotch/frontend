@@ -1,39 +1,1013 @@
-# Natation sur Ojou : Sans adresse (partie 2 sur 2)
+# Natation sur Ojou : Sans adresse (partie 2 sur 3)
 
-> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 6 annonces, triées par code postal.
+> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 165 annonces, triées par code postal.
 
-### Swim Team Biel-Bienne (club ou organisation)
+### Schwimmklub Gelterkinden (club ou organisation)
 - Activités : Natation
-- Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8672
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2ff46yuSQNNge6OM0TbiIw
+- Adresse : Gelterkinden
+- Description : Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/56100 https://www.gelterkinden.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CTtBiZEcYIz02u5s73wN0A
 
-### Swim Team Lucerne (club ou organisation)
+### Schwimmklub Kilchberg (club ou organisation)
+- Activités : Natation
+- Adresse : Adliswil
+- Description : Sources: https://www.localcities.ch/fr/associations/adliswil/361/141604
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=POSmulK_HHZAyuBjQV3j_Q
+
+### Schwimmklub Konolfingen (club ou organisation)
+- Activités : Natation
+- Adresse : Konolfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28824 https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tq3srAP8-bmdOgKm4fhqBw
+
+### Schwimmklub Langnau i.E. (club ou organisation)
+- Activités : Natation
+- Adresse : Langnau im Emmental
+- Description : Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29880 https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EXsf863DZMTLz0T9bXivXw
+
+### Schwimmklub Laufen (club ou organisation)
+- Activités : Natation
+- Adresse : Laufen
+- Description : Sources: https://www.localcities.ch/fr/associations/laufen/3785/48948 https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hkVDqEMfpm2FqPhzNs6MYA
+
+### Schwimmklub Luzern (club ou organisation)
 - Activités : Natation
 - Adresse : Luzern
-- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/292094
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2uJphMBmVwr0sTRTAG7pRQ
+- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/270953
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=j0Y8VZ8pvLnpWt9-Sl_3qA
 
-### Swiss Alumni Swimming (club ou organisation)
+### Schwimmklub Luzern (Meggen) (club ou organisation)
 - Activités : Natation
-- Adresse : Killwangen
-- Description : Sources: https://www.localcities.ch/fr/associations/killwangen/5073/292098
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=k7jfr3jrqnmZqszsuSchBQ
+- Adresse : Meggen
+- Description : Sources: https://www.localcities.ch/fr/associations/meggen/2177/95776
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nTJrsjL9NAd2RYCp7C0lxw
 
-### Tauchgruppe SLRG Chur (club ou organisation)
+### Schwimmklub Münsingen (club ou organisation)
+- Activités : Natation
+- Adresse : Münsingen
+- Description : Sources: https://www.muensingen.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/wichtrach/1365/17292
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iZwqDg2QPcTv08EBn9Mn3w
+
+### Schwimmklub Pratteln (club ou organisation)
+- Activités : Natation
+- Adresse : Pratteln
+- Description : Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45944
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jXAQ8-pd4rQVKz4vYxD-Og
+
+### Schwimmklub SK 70, Bad Zurzach (club ou organisation)
+- Activités : Natation
+- Adresse : Zurzach
+- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78640
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pdbv3rYkYV2Q9xVEmKPT9g
+
+### Schwimmklub Thun (club ou organisation)
+- Activités : Natation
+- Adresse : Thun
+- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/283115
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LAjiThsaDUKjd07PrfUbXA
+
+### Schwimmklub Uri, Altdorf (club ou organisation)
+- Activités : Natation
+- Adresse : Altdorf (UR)
+- Description : Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117624 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZiVgK1y_i3aC2G8_26oFwA
+
+### Schwimmklub Widnau (club ou organisation)
+- Activités : Natation
+- Adresse : Balgach
+- Description : Sources: https://www.localcities.ch/fr/associations/balgach/4317/209156
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vXkN_LOfihoQ9n7KYXnO2Q
+
+### Schwimmklub Worb (club ou organisation)
+- Activités : Natation
+- Adresse : Worb
+- Description : Sources: https://www.localcities.ch/fr/associations/worb/1341/270957 https://www.worb.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EATbvHSffHU0nNPnNu7N-w
+
+### Schwimmschule acquababy (club ou organisation)
+- Activités : Natation
+- Adresse : Horw
+- Description : Sources: https://www.localcities.ch/fr/associations/horw/2197/90784
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ePOZrU-JSc8nL_Xq32kRdg
+
+### Schwimmschule Amriswil (club ou organisation)
+- Activités : Natation
+- Adresse : Amriswil
+- Description : Sources: https://www.localcities.ch/fr/associations/amriswil/5881/169752
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IBHXN-Aafi1IBIa3O9gNqQ
+
+### Schwimmschule Aquasport (club ou organisation)
+- Activités : Natation
+- Adresse : Zullwil
+- Site web : https://www.schwimmschuleaquasport.ch/
+- Description : Sources: https://www.zullwil.ch/leben/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ymv_9ZHegzQmKZO2OOdWqA
+
+### Schwimmschule Arbon (club ou organisation)
+- Activités : Natation
+- Adresse : Arbon
+- Description : Sources: https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=348iHStUKKKcaIitsBrsNg
+
+### Schwimmschule beider Basel (club ou organisation)
+- Activités : Natation
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42128
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z9qeCS6XjkkkZINk4CwYtg
+
+### Schwimmschule beider Basel (Binningen) (club ou organisation)
+- Activités : Natation
+- Adresse : Binningen
+- Description : Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ajqvApXAw6MtOHOUqbKg2g
+
+### Schwimmschule Blubberspass (club ou organisation)
+- Activités : Natation
+- Adresse : Embrach
+- Description : Sources: https://www.localcities.ch/fr/associations/embrach/201/219071
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MhzaGpW9Rgr2o59A_AsKOg
+
+### Schwimmschule Büli-Fisch, Bülach (club ou organisation)
+- Activités : Natation
+- Adresse : Bülach
+- Description : Sources: https://www.localcities.ch/fr/associations/bulach/149/144036
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tR1nKoR42wOirOy_lT7wWw
+
+### Schwimmschule Delfin (club ou organisation)
+- Activités : Natation
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42724
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OChLZsXllwRJifAw1f4gbQ
+
+### Schwimmschule Eagleye Fiesch (club ou organisation)
+- Activités : Natation
+- Adresse : Fiesch
+- Description : Sources: https://www.localcities.ch/fr/associations/fiesch/7949/292382
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Hl7GKCPzUeP-NIYGQU-MaQ
+
+### Schwimmschule Graf (club ou organisation)
+- Activités : Natation
+- Adresse : Aarau
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=goP-YksIQFeIGL9O75hpqw
+
+### Schwimmschule Laubfrosch (club ou organisation)
+- Activités : Natation
+- Adresse : Allschwil
+- Description : Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44648
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2QgXdm2gTQ4VNpi0fTCYWw
+
+### Schwimmschule Limmattal (club ou organisation)
+- Activités : Natation
+- Adresse : Würenlos
+- Site web : http://www.schwimmschule-limmattal.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81528 https://www.wuerenlos.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=c-M87KSksm31im1xVzLWMQ
+
+### Schwimmschule Marine (club ou organisation)
+- Activités : Natation
+- Adresse : Zizers
+- Site web : https://www.schwimmschule-raetia.ch/bad-zizers/
+- Description : Sources: https://zizers.ch/dorfvereine-von-a-z/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=M1wNVvpBiKdK-v-EDsKxiw
+
+### Schwimmschule Piranha Spiez (club ou organisation)
+- Activités : Natation
+- Adresse : Spiez
+- Site web : http://www.piranha-spiez.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/33664 https://www.spiez.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6U08qLCpF3CY3VgAEkdp4Q
+
+### Schwimmschule Schwimmklub Langenthal (club ou organisation)
+- Activités : Natation
+- Adresse : Langenthal
+- Description : Sources: https://www.localcities.ch/fr/associations/aarwangen/705/67236 https://www.localcities.ch/fr/associations/langenthal/733/67236 https://www.localcities.ch/fr/associations/lotzwil/749/67236 https://www.localcities.ch/fr/associations/madiswil/729/67236 https://www.localcities.ch/fr/associat...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bQIcge29ND2eTY_OJ3Yhjw
+
+### Schwimmschule Sitterefisch (Appenzell) (club ou organisation)
+- Activités : Natation
+- Adresse : Appenzell
+- Description : Sources: https://www.localcities.ch/fr/associations/appenzell/4237/270965
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bifyfgYLf8Th8zwbLEz0bQ
+
+### Schwimmschule Sitterefisch (Herisau) (club ou organisation)
+- Activités : Natation
+- Adresse : Herisau
+- Description : Sources: https://www.localcities.ch/fr/associations/herisau/4141/270965
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=b6AnHEJ1pKW34ndFwDfjGw
+
+### Schwimmschule Sitterefisch (St. Gallen) (club ou organisation)
+- Activités : Natation
+- Adresse : St. Gallen
+- Description : Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/270965
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=W2B_BCHTdENXriaRIQP_fw
+
+### Schwimmschule Wassermäuse (club ou organisation)
+- Activités : Natation
+- Adresse : Oberdorf (NW)
+- Description : Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111732
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9dTJg_d4fA-CEzQ4MS3m9Q
+
+### Schwimmschule Werdenberg (club ou organisation)
+- Activités : Natation
+- Adresse : Grabs
+- Description : Sources: https://www.localcities.ch/fr/associations/grabs/4361/211920
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=f-gWkTdvHxclVEletQ4vcg
+
+### Schwimmteam Domat/Ems (club ou organisation)
+- Activités : Natation
+- Adresse : Domat/Ems
+- Description : Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127616
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CslbObmwib5nlIlSn_RgOw
+
+### Schwimmteam Meggen (club ou organisation)
+- Activités : Natation
+- Adresse : Meggen
+- Description : Sources: https://www.localcities.ch/fr/associations/meggen/2177/95788
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aI2Rh8CV7iGQxJsFYf3x-A
+
+### Schwimmteam Zizers (club ou organisation)
+- Activités : Natation
+- Adresse : Maienfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/maienfeld/4937/133016
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XcuF73HTmmbuVT9A9Yjfwg
+
+### Schwimmverein Baar (club ou organisation)
+- Activités : Natation
+- Adresse : Baar
+- Description : Sources: https://www.localcities.ch/fr/associations/baar/2685/292066
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BEjJRY2JQtKk1Tp1q4_3eA
+
+### Schwimmverein beider Basel (club ou organisation)
+- Activités : Natation
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/41940
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_gFpfvTsosojBzh6LjMxgA
+
+### Schwimmverein beider Basel SVB (club ou organisation)
+- Activités : Natation
+- Adresse : Binningen
+- Description : Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ne2LfAbtifppQQir7fCFdA
+
+### Schwimmverein Blue Star Grenchen-Bettlach (club ou organisation)
+- Activités : Natation
+- Adresses : Bettlach; Grenchen
+- Description : Sources: https://www.localcities.ch/fr/associations/bettlach/3549/10000 https://bettlach.ch/site.html?sid=21 https://www.localcities.ch/fr/associations/grenchen/3533/10000
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=I5w8gWV9JDAN77NRNYE-LQ
+
+### Schwimmverein Cham (club ou organisation)
+- Activités : Natation
+- Adresse : Cham
+- Description : Sources: https://www.localcities.ch/fr/associations/cham/2681/109688
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2B0osEjIAnwaIlNEidg7HQ
+
+### Schwimmverein Davos (club ou organisation)
+- Activités : Natation
+- Adresse : Davos
+- Description : Sources: https://www.localcities.ch/fr/associations/davos/4861/132184
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6NxSY96vopYQKgpDvqC7AA
+
+### Schwimmverein Emmen (club ou organisation)
+- Activités : Natation
+- Adresse : Emmen
+- Description : Sources: https://www.localcities.ch/fr/associations/emmen/2101/94428
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=anE-rmf-GJcfVuqsOb1lfw
+
+### Schwimmverein Kriens (club ou organisation)
+- Activités : Natation
+- Adresse : Kriens
+- Description : Sources: https://www.localcities.ch/fr/associations/kriens/2189/91648
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7FbV2hdYcibYWA01GVc4hg
+
+### Schwimmverein Oberwallis OW88 (club ou organisation)
+- Activités : Natation
+- Adresse : Brig-Glis
+- Site web : https://www.ow88.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/280447 https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7NgPjTKalF5Tca0QwhbVXQ
+
+### Schwimmverein Sempachersee (club ou organisation)
+- Activités : Natation
+- Adresse : Sursee
+- Description : Sources: https://www.localcities.ch/fr/associations/sursee/2249/103784
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=D9LDErZHCMWYAxHx2Zr2nA
+
+### Schwimmverein St. Gallen – Wittenbach (club ou organisation)
+- Activités : Natation
+- Adresse : St. Gallen
+- Description : Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/271345
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=304hswCAqdhGoCKfOKQXyg
+
+### Schwimmverein Subingen (club ou organisation)
+- Activités : Natation
+- Adresse : Subingen
+- Description : Sources: https://www.localcities.ch/fr/associations/subingen/3545/59404
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=X7J33hEH8zgfD1ZBezgiyQ
+
+### SCRB Schwimm-Club Region Bremgarten (club ou organisation)
+- Activités : Natation
+- Adresse : Bremgarten (AG)
+- Description : Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85268
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mLdtvpeq4sbVoC1UpNuWwA
+
+### Section de Sauvetage de St-Maurice (club ou organisation)
+- Activités : Natation
+- Adresse : Saint-Maurice
+- Description : Sources: https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mN3eIkTOxyAWbQmZd6KeTg
+
+### Seniorenschwimmen Domat/Ems (club ou organisation)
+- Activités : Natation
+- Adresse : Bonaduz
+- Description : Sources: https://www.localcities.ch/fr/associations/bonaduz/4701/134352
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mu_DdcWeEynE4Okl1vYqXA
+
+### SLRG (Schweizerische Lebensrettungsgesellschaft) (club ou organisation)
+- Activités : Natation
+- Adresse : Boswil
+- Site web : https://slrg-freiamt-reusstal.ch/
+- Description : Sources: https://www.boswil.ch/freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ay9yx1SkXHg_QZnmZROamw
+
+### SLRG Appenzell (club ou organisation)
+- Activités : Natation
+- Adresse : Schwende-Rüte
+- Description : Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198540
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8_629pZ5jesje4txIcJyOw
+
+### SLRG Baldeggersee (club ou organisation)
+- Activités : Natation
+- Adresse : Hochdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106596 https://www.hochdorf.ch/freizeit/vereine.html/249
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7c_X2n3L7Sc5ht5B7g1iRQ
+
+### SLRG Birseck (club ou organisation)
+- Activités : Natation
+- Adresse : Arlesheim
+- Site web : http://www.slrg-birseck.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/226962 https://www.arlesheim.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OoNI74hgxT_B2kZphSkLQw
+
+### SLRG Büren a.A. (club ou organisation)
+- Activités : Natation
+- Adresse : Büren an der Aare
+- Description : Sources: https://www.localcities.ch/fr/associations/buren-an-der-aare/849/266137 https://www.bueren.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qnEpaqULBQVZRANLMgN5eQ
+
+### SLRG Deutschfreiburg (club ou organisation)
+- Activités : Natation
+- Adresse : Fribourg
+- Description : Sources: https://www.localcities.ch/fr/associations/fribourg/3025/292070
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qVooZS80U_-JHjYyiI7eSQ
+
+### SLRG Frauenfeld - Trainingsgruppe (club ou organisation)
+- Activités : Natation
+- Adresse : Frauenfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164212
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=X8Ioi39FHn3XaTfnmEICrg
+
+### SLRG Grenchen - Ihre Rettungsschwimmer (club ou organisation)
+- Activités : Natation
+- Adresse : Grenchen
+- Description : Sources: https://www.localcities.ch/fr/associations/grenchen/3533/9556
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uXGctiK4J7KzfSnmddRuAw
+
+### SLRG Lenk/Zweisimmen (club ou organisation)
+- Activités : Natation
+- Adresses : Lenk; Zweisimmen
+- Description : Sources: https://www.localcities.ch/fr/associations/lenk/1673/284975 https://www.localcities.ch/fr/associations/zweisimmen/1685/284975
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nNteq_1_94mGZdpFQlsXQg
+
+### SLRG Oberwil (club ou organisation)
+- Activités : Natation
+- Adresse : Oberwil (BL)
+- Description : Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43500
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=et7SAsW9CEhpHHrSiXaqjQ
+
+### SLRG Reiden (club ou organisation)
+- Activités : Natation
+- Adresse : Reiden
+- Description : Sources: https://www.localcities.ch/fr/associations/reiden/2345/106148 https://www.reiden.ch/dienstleistungen-und-angebote/sport-freizeit/vereinsverzeichnis.html/116/l/de https://www.localcities.ch/fr/associations/dagmersellen/2313/106148 https://www.localcities.ch/fr/associations/nebikon/2357/10...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r3j3qk0PRY-tn412YrkDgQ
+
+### SLRG Reiden (Brittnau) (club ou organisation)
+- Activités : Natation
+- Adresses : Brittnau; Oftringen; Strengelbach; Zofingen
+- Description : Sources: https://www.localcities.ch/fr/associations/brittnau/5705/106148 https://www.localcities.ch/fr/associations/oftringen/5729/106148 https://www.localcities.ch/fr/associations/strengelbach/5725/106148 https://www.localcities.ch/fr/associations/zofingen/5741/106148
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CFE7RYO1iDC9aXNVqG7ipQ
+
+### SLRG Reiden (Langenthal) (club ou organisation)
+- Activités : Natation
+- Adresse : Langenthal
+- Description : Sources: https://www.localcities.ch/fr/associations/langenthal/733/106148
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VtOKUkVtPahCH3Qgqs6gLw
+
+### SLRG Reiden (Sursee) (club ou organisation)
+- Activités : Natation
+- Adresse : Sursee
+- Description : Sources: https://www.localcities.ch/fr/associations/sursee/2249/106148
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_zn5A1UrNuvgOlqR3ucRdw
+
+### SLRG Rettungsschwimmer, Sektion Hallwilersee (club ou organisation)
+- Activités : Natation
+- Adresse : Menziken
+- Description : Sources: https://www.menziken.ch/freizeit-dorfleben/vereine-a-z.html/238
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kvWNHCdmzOMcL7LW7laFcA
+
+### SLRG Schweizerische Lebensrettungsgesellschaft (club ou organisation)
+- Activités : Natation
+- Adresse : Stein am Rhein
+- Description : Sources: https://www.localcities.ch/fr/associations/stein-am-rhein/4113/148760
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PJE8qzSuYBkWX8rE-YcZSg
+
+### SLRG Sektion Aarau (club ou organisation)
+- Activités : Natation
+- Adresse : Gränichen
+- Description : Sources: https://www.localcities.ch/fr/associations/granichen/5013/87692
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FrxuXrke5T8THk06cEjxvQ
+
+### SLRG Sektion Appenzell (club ou organisation)
+- Activités : Natation
+- Adresse : Appenzell
+- Description : Sources: https://www.localcities.ch/fr/associations/appenzell/4237/266129 https://www.localcities.ch/fr/associations/gonten/4229/266129 https://www.localcities.ch/fr/associations/schlatt-haslen/4285/266129 https://www.localcities.ch/fr/associations/schwende-rute/8961/266129
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AmZAO7RLuyZTIFvZYtdCZQ
+
+### SLRG Sektion Appenzell (Bühler) (club ou organisation)
+- Activités : Natation
+- Adresses : Bühler; Gais; Teufen (AR)
+- Description : Sources: https://www.localcities.ch/fr/associations/buhler/4189/266129 https://www.localcities.ch/fr/associations/gais/4165/266129 https://www.localcities.ch/fr/associations/teufen-ar/4217/266129
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bR6_f_zhNEtH9xX4ibWWdg
+
+### SLRG Sektion Appenzell (Urnäsch) (club ou organisation)
+- Activités : Natation
+- Adresses : Urnäsch; Waldstatt
+- Description : Sources: https://www.localcities.ch/fr/associations/urnasch/4169/266129 https://www.localcities.ch/fr/associations/waldstatt/4161/266129
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yjUEtmtZznskLmiib4Q1XA
+
+### SLRG Sektion Arbon (club ou organisation)
+- Activités : Natation
+- Adresse : Arbon
+- Description : Sources: https://www.localcities.ch/fr/associations/arbon/5853/266133 https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NK4UA9OBSUodMClZLlKLqw
+
+### SLRG Sektion Arbon (Steinach) (club ou organisation)
+- Activités : Natation
+- Adresse : Steinach
+- Description : Sources: https://www.localcities.ch/fr/associations/steinach/4301/206032
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gLQ4yyMJ2ok3VA2MAObbhA
+
+### SLRG Sektion Baden-Brugg (club ou organisation)
+- Activités : Natation
+- Adresse : Aarau
+- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/69792
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=w_bWVa4OxCGXZP_pFV-kIA
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (club ou organisation)
+- Activités : Natation
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/41764 https://www.localcities.ch/fr/associations/bettingen/3701/41764 https://www.localcities.ch/fr/associations/riehen/3705/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o8qv-WCglVbKgQ8uFtRa7w
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Allschwil) (club ou organisation)
+- Activités : Natation
+- Adresses : Allschwil; Schönenbuch
+- Description : Sources: https://www.localcities.ch/fr/associations/allschwil/3709/41764 https://www.localcities.ch/fr/associations/schonenbuch/3721/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_BZQMjf9e1AIHQ5YQDnR2w
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Gelterkinden) (club ou organisation)
+- Activités : Natation
+- Adresses : Gelterkinden; Sissach
+- Description : Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/41764 https://www.localcities.ch/fr/associations/sissach/3957/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aHmN1kQa41hnJEb0h36S3Q
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Laufen) (club ou organisation)
+- Activités : Natation
+- Adresse : Laufen
+- Description : Sources: https://www.localcities.ch/fr/associations/laufen/3785/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hnu73ez5p1RPwOSJKDME6Q
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Liestal) (club ou organisation)
+- Activités : Natation
+- Adresse : Liestal
+- Description : Sources: https://www.localcities.ch/fr/associations/liestal/3833/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FvILQiz2zidZvug1lfyg8A
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Rheinfelden) (club ou organisation)
+- Activités : Natation
+- Adresse : Rheinfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/41764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q8dUA6apyrQZXqw1_QXfWA
+
+### SLRG Sektion Bauma (club ou organisation)
+- Activités : Natation
+- Adresse : Bauma
+- Description : Sources: https://www.localcities.ch/fr/associations/bauma/657/163152
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=07Na6p13hTrb2idRFvr5AQ
+
+### SLRG Sektion Bern (club ou organisation)
+- Activités : Natation
+- Adresse : Bern
+- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12296
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SiAxEkNYrV9udIKZ0s0o_Q
+
+### SLRG Sektion Birseck (club ou organisation)
+- Activités : Natation
+- Adresse : Arlesheim
+- Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46740
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lypVZoxOLGwkc6Y6ABd0zA
+
+### SLRG Sektion Bülach (club ou organisation)
+- Activités : Natation
+- Adresse : Bülach
+- Description : Sources: https://www.localcities.ch/fr/associations/bulach/149/144060
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=amtjf3tjaWLbQstomaFbRQ
+
+### SLRG Sektion Büren a.A. (club ou organisation)
+- Activités : Natation
+- Adresse : Meinisberg
+- Description : Sources: https://www.localcities.ch/fr/associations/meinisberg/945/10332
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=A0vVCJ5wZE-UrCMG0d-3jQ
+
+### SLRG Sektion Eichholz-Gerlafingen (club ou organisation)
+- Activités : Natation
+- Adresse : Gerlafingen
+- Description : Sources: https://www.localcities.ch/fr/associations/gerlafingen/3497/60108
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_dxiorQX4aAMEB7A4RFnEQ
+
+### SLRG Sektion Emmen (club ou organisation)
+- Activités : Natation
+- Adresse : Emmen
+- Description : Sources: https://www.localcities.ch/fr/associations/emmen/2101/266141
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5_Ba9xMsXipaAdRJgYEG-A
+
+### SLRG Sektion Emmen (Luzern) (club ou organisation)
+- Activités : Natation
+- Adresse : Luzern
+- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/92196
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=57FgKo-a_OaXKiVLE49ueA
+
+### SLRG Sektion Ermatingen (club ou organisation)
+- Activités : Natation
+- Adresse : Ermatingen
+- Site web : https://www.slrg-ermatingen.ch/index.html
+- Description : Sources: https://www.localcities.ch/fr/associations/ermatingen/5997/149636 https://www.ermatingen.ch/de/Leben-am-Untersee/Freizeit,-Kultur,-Vereine/Vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pPqI_Y-TybGWzwE0oMOcxQ
+
+### SLRG Sektion Freiamt-Reusstal (club ou organisation)
+- Activités : Natation
+- Adresse : Beinwil (Freiamt)
+- Site web : https://slrg-freiamt-reusstal.ch/training/
+- Description : Sources: https://www.beinwil.ch/kultur-und-leben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=831KwyUuA7KO82sela2R2g
+
+### SLRG Sektion Hallwilersee (club ou organisation)
+- Activités : Natation
+- Adresse : Oberkulm
+- Description : Sources: https://www.localcities.ch/fr/associations/oberkulm/5385/88240
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uzZQTvnZK2Bk5sXkSbx3vg
+
+### SLRG Sektion Hallwilersee - Tauchgruppe (club ou organisation)
 - Activités : Natation, Diving
-- Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/228010
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=F6nZtreMEvV4CRny4_nvdQ
+- Adresse : Windisch
+- Description : Sources: https://www.localcities.ch/fr/associations/windisch/5317/75700
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=A5BoLfYTBYhD9kJgGYyXMg
 
-### Verein Insel-Ligerz-Schwimmen (club ou organisation)
+### SLRG Sektion Innerschwyz (club ou organisation)
 - Activités : Natation
-- Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8856
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HFXL9g1pO1Izz-0qfiS6Aw
+- Adresse : Schwyz
+- Description : Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116632 https://www.localcities.ch/fr/associations/schwyz/2573/266145
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IYfiyEOxOO6JYiU67XyNeA
 
-### Villars-sur-Glane Bébé Nageurs (club ou organisation)
+### SLRG Sektion Kanton Zug (club ou organisation)
 - Activités : Natation
-- Adresse : Villars-sur-Glâne
-- Description : Sources: https://www.localcities.ch/fr/associations/villars-sur-glane/3057/292234
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LgUp3SS6lM6PLrURH07NnA
+- Adresse : Zug
+- Description : Sources: https://www.localcities.ch/fr/associations/zug/2677/108328
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PLDzefTVPV7qbtaNYUV1dg
+
+### SLRG Sektion Kreuzlingen (club ou organisation)
+- Activités : Natation
+- Adresse : Kreuzlingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/150928
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9Oqk1X-_ZEJ_07cMLawFJA
+
+### SLRG Sektion Kreuzlingen (Hefenhofen) (club ou organisation)
+- Activités : Natation
+- Adresse : Hefenhofen
+- Description : Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168948
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4k4zM7IzAB4weHqHzl6F2g
+
+### SLRG Sektion Lachen (club ou organisation)
+- Activités : Natation
+- Adresse : Lachen
+- Description : Sources: https://www.localcities.ch/fr/associations/lachen/2537/188328 https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r6PUQmrRTiPOOb4F2ctEKA
+
+### SLRG Sektion Lenk-Zweisimmen (club ou organisation)
+- Activités : Natation
+- Adresse : Lenk
+- Description : Sources: https://www.localcities.ch/fr/associations/lenk/1673/35604
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GQRMUSeBlvg8_p0J3HcySA
+
+### SLRG Sektion Luzern (club ou organisation)
+- Activités : Natation
+- Adresse : Luzern
+- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/90440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Wr5IQUnk-8xxfmo3KteTEw
+
+### SLRG Sektion Lyss (club ou organisation)
+- Activités : Natation
+- Adresse : Lyss
+- Site web : https://lyss.slrg.be/
+- Description : Sources: https://www.localcities.ch/fr/associations/lyss/717/12876 https://www.lyss.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2_utmbPIw0qTF9cJfkMYWA
+
+### SLRG Sektion Mittelrheintal (club ou organisation)
+- Activités : Natation
+- Adresse : Au (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208836
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QBS1mi2rXzSyv2m1jKcc-A
+
+### SLRG Sektion Muri-Gümligen (Brügg) (club ou organisation)
+- Activités : Natation
+- Adresse : Brügg
+- Description : Sources: https://www.localcities.ch/fr/associations/brugg/1517/10448
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=j1yMjJ3V3KAercgFDZMO7g
+
+### SLRG Sektion Muri-Gümligen (Muri bei Bern) (club ou organisation)
+- Activités : Natation
+- Adresse : Muri bei Bern
+- Description : Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/266149
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=E3YWyVHlWrVijxXkr-LgaQ
+
+### SLRG Sektion Muttenz (club ou organisation)
+- Activités : Natation
+- Adresse : Muttenz
+- Description : Sources: https://www.localcities.ch/fr/associations/muttenz/3693/45520
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0zB9FIbLcqGkjUfzTSVY1g
+
+### SLRG Sektion Nidwalden (club ou organisation)
+- Activités : Natation
+- Adresse : Oberdorf (NW)
+- Description : Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111724
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ocYIZQBZDkeyPf393DGllQ
+
+### SLRG Sektion Oberaargau (club ou organisation)
+- Activités : Natation
+- Adresse : Thunstetten
+- Description : Sources: https://www.localcities.ch/fr/associations/thunstetten/777/266157
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6PQBv1gyWKV0L1ep-i8Yvw
+
+### SLRG Sektion Oberaargau, Langenthal (club ou organisation)
+- Activités : Natation
+- Adresse : Wangen an der Aare
+- Description : Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25316 https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vwqOykDdJCLHElNE_bYzlQ
+
+### SLRG Sektion Oberwallis (Brig-Glis) (club ou organisation)
+- Activités : Natation
+- Adresse : Brig-Glis
+- Site web : https://www.slrgo.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/227950 https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8-lvMcx1BzBd8ytm90u8Tw
+
+### SLRG Sektion Oberwallis (Visp) (club ou organisation)
+- Activités : Natation
+- Adresse : Visp
+- Site web : http://www.slrgo.ch/
+- Description : Sources: https://www.visp.ch/de/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=279OGI2STQiONQSaVTnCWA
+
+### SLRG Sektion Obwalden (club ou organisation)
+- Activités : Natation
+- Adresse : Sarnen
+- Description : Sources: https://www.localcities.ch/fr/associations/sarnen/2625/240358
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zTYXlAeAxTVRQkrDfvYTHQ
+
+### SLRG Sektion Olten (club ou organisation)
+- Activités : Natation
+- Adresse : Olten
+- Site web : http://www.slrgolten.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/olten/3617/240278 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4S3YlNzBtzXDSISAt2N7pw
+
+### SLRG Sektion Ostermundigen-Stettlen (club ou organisation)
+- Activités : Natation
+- Adresse : Ostermundigen
+- Description : Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15260
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-zybvuHxVK5y-jOD2yxwEA
+
+### SLRG Sektion Rafzerfeld (Buchberg) (club ou organisation)
+- Activités : Natation
+- Adresse : Buchberg
+- Description : Sources: https://www.localcities.ch/fr/associations/buchberg/4073/266165
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GS6NcoXTNKCqklM8Ya3jtw
+
+### SLRG Sektion Rapperswil-Jona (club ou organisation)
+- Activités : Natation
+- Adresse : Rapperswil-Jona
+- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/266169
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sm2318OuAlRMK4u1zDPvVA
+
+### SLRG Sektion Rapperswil-Jona (Freienbach) (club ou organisation)
+- Activités : Natation
+- Adresse : Freienbach
+- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/177080
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Bf5I74nqgOJAtZ4AsKmErQ
+
+### SLRG Sektion Romanshorn (club ou organisation)
+- Activités : Natation
+- Adresse : Romanshorn
+- Description : Sources: https://www.localcities.ch/fr/associations/romanshorn/5885/170316 https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MzQIVMCXd5HVmRGCBgf6Ug
+
+### SLRG Sektion Rorschach (club ou organisation)
+- Activités : Natation
+- Adresse : Rorschach
+- Description : Sources: https://www.localcities.ch/fr/associations/rorschach/4293/266173 https://www.localcities.ch/fr/associations/steinach/4301/206000
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=P81-FAcVf9U7lWKZjlvA3g
+
+### SLRG Sektion Sempachersee (club ou organisation)
+- Activités : Natation
+- Adresse : Sempach
+- Description : Sources: https://www.localcities.ch/fr/associations/sempach/2281/295150
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MYWRYQhgJHu89DKpPbRrtQ
+
+### SLRG Sektion Sihlsee (club ou organisation)
+- Activités : Natation
+- Adresse : Einsiedeln
+- Description : Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187276
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CGHQmZIzui2w6idNyLrjxA
+
+### SLRG Sektion Solothurn (club ou organisation)
+- Activités : Natation
+- Adresse : Solothurn
+- Description : Sources: https://www.localcities.ch/fr/associations/solothurn/3625/266905
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ls8sTbaC6efR3NDY_I_wfw
+
+### SLRG Sektion St. Gallen (club ou organisation)
+- Activités : Natation
+- Adresse : Glarus Nord
+- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189856
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dvH1L9OdMJIfV9CCEbiuQw
+
+### SLRG Sektion Täuffelen (club ou organisation)
+- Activités : Natation
+- Adresse : Täuffelen
+- Description : Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11264 https://www.localcities.ch/fr/associations/tauffelen/1589/266177
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uFKLrPaV4W-Ob8oXBdDS7g
+
+### SLRG Sektion Thun-Oberland (club ou organisation)
+- Activités : Natation
+- Adresse : Thun
+- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/283143
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6iQ5W0Ax7_xmcf16dnQlVA
+
+### SLRG Sektion Thun-Oberland, AS Jungfrauregion (club ou organisation)
+- Activités : Natation
+- Adresse : Beatenberg
+- Description : Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36252
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ka9Cq1C5aW9SSdDWr0VR7A
+
+### SLRG Sektion Toggenburg (club ou organisation)
+- Activités : Natation
+- Adresse : Wattwil
+- Description : Sources: https://www.localcities.ch/fr/associations/wattwil/4485/217752
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CevaEOolPKZ4NknsayL_nQ
+
+### SLRG Sektion Uri, Altdorf (club ou organisation)
+- Activités : Natation
+- Adresse : Altdorf (UR)
+- Site web : https://www.slrg-uri.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117632 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Yvj0q7Ft2hJIZ5Vx1Tjb7w
+
+### SLRG Sektion Wald (Bichelsee-Balterswil) (club ou organisation)
+- Activités : Natation
+- Adresse : Bichelsee-Balterswil
+- Description : Sources: https://www.localcities.ch/fr/associations/bichelsee-balterswil/6037/155692
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vIAjUXJP4gifFe8GF7AcaQ
+
+### SLRG Sektion Wangen an der Aare (club ou organisation)
+- Activités : Natation
+- Adresse : Wangen an der Aare
+- Description : Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25372
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9B20EOAbUSWhHxxB7gSwBg
+
+### SLRG Sektion Weggis (club ou organisation)
+- Activités : Natation
+- Adresse : Weggis
+- Description : Sources: https://www.localcities.ch/fr/associations/weggis/2217/110904
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FOWHEUwj9p1TsdXL0w_lvA
+
+### SLRG Sektion Wehntal (club ou organisation)
+- Activités : Natation
+- Adresse : Dielsdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/dielsdorf/281/142968
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=STd1b5vhvW4bn_8cwsqRaQ
+
+### SLRG Sektion Weinfelden (club ou organisation)
+- Activités : Natation
+- Adresse : Affeltrangen
+- Description : Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216148
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WdiKP1FaDx7fyc6GXejeTQ
+
+### SLRG Sektion Wil (club ou organisation)
+- Activités : Natation
+- Adresse : Wil (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/266185
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vXEgAYRsnZavab93ZTk6-g
+
+### SLRG Sektion Wil SG (club ou organisation)
+- Activités : Natation
+- Adresse : Oberuzwil
+- Description : Sources: https://www.localcities.ch/fr/associations/oberuzwil/4541/203880
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xTvKpWYcIuOPq4E2laEaBw
+
+### SLRG Sempachersee (club ou organisation)
+- Activités : Natation
+- Adresse : Schenkon
+- Description : Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104196
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fy4zBJXhs1jSnHT5lThN6Q
+
+### SLRG Solothurn (club ou organisation)
+- Activités : Natation
+- Adresse : Solothurn
+- Description : Sources: https://www.localcities.ch/fr/associations/solothurn/3625/228018
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=H9Uh0Dh3LV-CSD9FHTvvqA
+
+### SLRG Weinfelden (club ou organisation)
+- Activités : Natation
+- Adresse : Weinfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/240286
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zJZnM-0t8kMqkL_EtcN0-g
+
+### SLRG, Sektion Seuzach-Weinland (club ou organisation)
+- Activités : Natation
+- Adresse : Berg am Irchel
+- Site web : http://www.slrg-seuzi-wyland.ch/
+- Description : Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DTM_p70ykGukGczh6bCi3A
+
+### Società Nuoto Chiasso (club ou organisation)
+- Activités : Natation
+- Adresse : Chiasso
+- Site web : http://www.nuotochiasso.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/chiasso/6557/122176 https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lEp-R0MEb8vb3Rn4qyo1xA
+
+### Società Nuoto Valgersa (club ou organisation)
+- Activités : Natation
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/124348
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iXRzxRC4I7eRRcg03bqHMQ
+
+### Società Pallnuoto Bissone (club ou organisation)
+- Activités : Natation
+- Adresse : Bissone
+- Description : Sources: https://www.localcities.ch/fr/associations/bissone/6357/283416
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CeMnauvko_Yi-2RNHDvWWA
+
+### Società Svizzera di Salvataggio - Sezione di Bellinzona (club ou organisation)
+- Activités : Natation
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/240282
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bzjAR_lzkx3ZF4_h4pZKVA
+
+### Società svizzera di salvataggio - sezione Mendrisiotto (club ou organisation)
+- Activités : Natation
+- Adresse : Mendrisio
+- Description : Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/122496
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gZWZVkiL4RCNjpLlXN6RFw
+
+### Società Svizzera di Salvataggio (Ascona) (club ou organisation)
+- Activités : Natation
+- Adresses : Ascona; Locarno; Minusio; Gambarogno
+- Description : Sources: https://www.localcities.ch/fr/associations/ascona/6221/227902 https://www.localcities.ch/fr/associations/locarno/6265/227914 https://www.localcities.ch/fr/associations/minusio/6269/228130 https://www.localcities.ch/fr/associations/gambarogno/6613/227970
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GRYPWRPqYnu8oMh4sy8r5w
+
+### Società Svizzera di Salvataggio (Biasca) (club ou organisation)
+- Activités : Natation
+- Adresse : Biasca
+- Description : Sources: https://www.localcities.ch/fr/associations/biasca/6569/228246
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PYSjC5qoBJTMVKf41EQ-Mw
+
+### Società Svizzera di Salvataggio (Mendrisio) (club ou organisation)
+- Activités : Natation
+- Adresse : Mendrisio
+- Description : Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/227974
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Qn1MDKPfd4pncbH4YMBz5A
+
+### Società Svizzera di Salvataggio, Sezione Chiasso (club ou organisation)
+- Activités : Natation
+- Adresse : Chiasso
+- Description : Sources: https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=L9OBmzkOnx6-6zwsaIW87A
+
+### Società svizzera Salvataggio Ascona (club ou organisation)
+- Activités : Natation
+- Adresse : Ascona
+- Description : Sources: https://www.localcities.ch/fr/associations/ascona/6221/120744
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8lRYnxViURY2p6vbqg2MOg
+
+### Société de Sauvetage "La Vedette" (club ou organisation)
+- Activités : Natation
+- Adresse : Saint-Saphorin (Lavaux)
+- Description : Sources: https://www.localcities.ch/fr/associations/saint-saphorin-lavaux/7121/301659
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eMcp017ib6dOB85B5h9CVw
+
+### Société de sauvetage "Le Doyen" (club ou organisation)
+- Activités : Natation
+- Adresse : La Tour-de-Peilz
+- Description : Sources: https://www.localcities.ch/fr/associations/la-tour-de-peilz/7705/228342
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PCmyVE7lKuwhQQM4eIYePQ
+
+### Société de sauvetage "Le Glérolles" (club ou organisation)
+- Activités : Natation
+- Adresse : Rivaz
+- Description : Sources: https://www.localcities.ch/fr/associations/rivaz/7105/296662
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SBFsszhaYaJ_0Thm2iG9sg
+
+### Société de Sauvetage d'Ouchy (club ou organisation)
+- Activités : Natation
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/680
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OE-XuyCb-rC66q5LnTbw5Q
+
+### Société de sauvetage de Coppet (club ou organisation)
+- Activités : Natation
+- Adresse : Coppet
+- Description : Sources: https://www.localcities.ch/fr/associations/coppet/7361/299283 https://www.localcities.ch/fr/associations/mies/7413/299283
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=li81EsRWVmntjfIDcKze6A
+
+### Société de sauvetage de Saint-Imier (club ou organisation)
+- Activités : Natation
+- Adresse : Saint-Imier
+- Description : Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11700 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=w4CIED4sS8yudTnCVrxrYw
+
+### Société de sauvetage de Villeneuve (club ou organisation)
+- Activités : Natation
+- Adresse : Villeneuve (VD)
+- Description : Sources: https://www.localcities.ch/fr/associations/villeneuve-vd/6661/228390
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qXn0R3FsClWC7BgAnn6XoQ
+
+### Société de sauvetage Delley-Portalban-Gletterens (club ou organisation)
+- Activités : Natation
+- Adresses : Gletterens; Delley-Portalban
+- Site web : https://www.ssdpg.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/gletterens/2705/3408 https://gletterens.ch/societes-locales https://www.localcities.ch/fr/associations/delley-portalban/2765/3408 https://www.delley-portalban.ch/vie-locale/societes-locales
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UAjqmZmCQGcf6PLSuxReCg
+
+### Société de sauvetage Delley-Portalban-Gletterens (Chevroux) (club ou organisation)
+- Activités : Natation
+- Adresse : Chevroux
+- Description : Sources: https://www.localcities.ch/fr/associations/chevroux/7589/3408
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o-DnAlFIn_A2s6-8TdOEpw
+
+### Société de sauvetage du Vully (club ou organisation)
+- Activités : Natation
+- Adresse : Mont-Vully
+- Description : Sources: https://www.localcities.ch/fr/associations/mont-vully/3149/7280
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dgw7myHKYuS7wA-xB0Umew
+
+### Société de sauvetage La Dame du Lac (club ou organisation)
+- Activités : Natation
+- Adresse : Veytaux
+- Description : Sources: https://www.localcities.ch/fr/associations/veytaux/7757/305355 https://veytaux.ch/lieux/40/societes-locales-et-sports
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SyRSdVy-waqcfxvQo-_JOw
+
+### Société de Sauvetage Vallée de Joux (club ou organisation)
+- Activités : Natation
+- Adresse : Le Chenit
+- Site web : https://sssvjch.wordpress.com/
+- Description : Sources: https://www.communeduchenit.ch/sports-loisirs-et-tourisme/sports/sport-associatif/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XXVz66LtL3xle6J54Y0tgw
+
+### Société Int. de Sauvetage du Léman (club ou organisation)
+- Activités : Natation
+- Adresse : Nyon
+- Site web : https://www.sauvetage-nyon.ch/
+- Description : Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cz5BIbJYfTWgjC0YAGMPqA
+
+### Société Suisse de Sauvetage - Section Romont (club ou organisation)
+- Activités : Natation
+- Adresse : Romont (FR)
+- Description : Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/240318
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mXf16HD3yiS7x4-yRAsHIQ
+
+### Société Suisse de Sauvetage – Charmey (club ou organisation)
+- Activités : Natation
+- Adresse : Val-de-Charmey
+- Site web : http://www.sss-charmey.ch/SitePages/Accueil.aspx
+- Description : Sources: https://val-de-charmey.ch/loisirs-et-sports/societes-locales/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y29ze0_jekIo_CiPRKEzaA
+
+### Société Suisse de Sauvetage SSS (club ou organisation)
+- Activités : Natation
+- Adresse : Prilly
+- Description : Sources: https://www.prilly.ch/loisirs-vie-associative/associations-societes-locales/societes-associations-diverses
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OH82T-zkGRwm16vtlrmbpQ

@@ -1,6 +1,6 @@
 # Musik auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Musik (Music (en), Musique (fr), Musica (it)). 4217 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
+> Einträge auf Ojou mit der Aktivität Musik (Music (en), Musique (fr), Musica (it)). 7845 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
 
 Musikschulen, Unterricht, Chöre und Bands.
 
@@ -8,28 +8,49 @@ Siehe auch: [Tanz](https://ojou.ch/llms/de/activities/dance.txt), [Theater](http
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 25)](https://ojou.ch/llms/de/activities/music/no-address-1.txt): 175 Einträge
-- [Ohne Adresse (Teil 2 von 25)](https://ojou.ch/llms/de/activities/music/no-address-2.txt): 174 Einträge
-- [Ohne Adresse (Teil 3 von 25)](https://ojou.ch/llms/de/activities/music/no-address-3.txt): 170 Einträge
-- [Ohne Adresse (Teil 4 von 25)](https://ojou.ch/llms/de/activities/music/no-address-4.txt): 177 Einträge
-- [Ohne Adresse (Teil 5 von 25)](https://ojou.ch/llms/de/activities/music/no-address-5.txt): 168 Einträge
-- [Ohne Adresse (Teil 6 von 25)](https://ojou.ch/llms/de/activities/music/no-address-6.txt): 176 Einträge
-- [Ohne Adresse (Teil 7 von 25)](https://ojou.ch/llms/de/activities/music/no-address-7.txt): 174 Einträge
-- [Ohne Adresse (Teil 8 von 25)](https://ojou.ch/llms/de/activities/music/no-address-8.txt): 177 Einträge
-- [Ohne Adresse (Teil 9 von 25)](https://ojou.ch/llms/de/activities/music/no-address-9.txt): 175 Einträge
-- [Ohne Adresse (Teil 10 von 25)](https://ojou.ch/llms/de/activities/music/no-address-10.txt): 175 Einträge
-- [Ohne Adresse (Teil 11 von 25)](https://ojou.ch/llms/de/activities/music/no-address-11.txt): 172 Einträge
-- [Ohne Adresse (Teil 12 von 25)](https://ojou.ch/llms/de/activities/music/no-address-12.txt): 169 Einträge
-- [Ohne Adresse (Teil 13 von 25)](https://ojou.ch/llms/de/activities/music/no-address-13.txt): 173 Einträge
-- [Ohne Adresse (Teil 14 von 25)](https://ojou.ch/llms/de/activities/music/no-address-14.txt): 171 Einträge
-- [Ohne Adresse (Teil 15 von 25)](https://ojou.ch/llms/de/activities/music/no-address-15.txt): 172 Einträge
-- [Ohne Adresse (Teil 16 von 25)](https://ojou.ch/llms/de/activities/music/no-address-16.txt): 176 Einträge
-- [Ohne Adresse (Teil 17 von 25)](https://ojou.ch/llms/de/activities/music/no-address-17.txt): 175 Einträge
-- [Ohne Adresse (Teil 18 von 25)](https://ojou.ch/llms/de/activities/music/no-address-18.txt): 169 Einträge
-- [Ohne Adresse (Teil 19 von 25)](https://ojou.ch/llms/de/activities/music/no-address-19.txt): 169 Einträge
-- [Ohne Adresse (Teil 20 von 25)](https://ojou.ch/llms/de/activities/music/no-address-20.txt): 167 Einträge
-- [Ohne Adresse (Teil 21 von 25)](https://ojou.ch/llms/de/activities/music/no-address-21.txt): 150 Einträge
-- [Ohne Adresse (Teil 22 von 25)](https://ojou.ch/llms/de/activities/music/no-address-22.txt): 173 Einträge
-- [Ohne Adresse (Teil 23 von 25)](https://ojou.ch/llms/de/activities/music/no-address-23.txt): 173 Einträge
-- [Ohne Adresse (Teil 24 von 25)](https://ojou.ch/llms/de/activities/music/no-address-24.txt): 173 Einträge
-- [Ohne Adresse (Teil 25 von 25)](https://ojou.ch/llms/de/activities/music/no-address-25.txt): 94 Einträge
+- [Ohne Adresse (Teil 1 von 46)](https://ojou.ch/llms/de/activities/music/no-address-1.txt): 173 Einträge
+- [Ohne Adresse (Teil 2 von 46)](https://ojou.ch/llms/de/activities/music/no-address-2.txt): 176 Einträge
+- [Ohne Adresse (Teil 3 von 46)](https://ojou.ch/llms/de/activities/music/no-address-3.txt): 174 Einträge
+- [Ohne Adresse (Teil 4 von 46)](https://ojou.ch/llms/de/activities/music/no-address-4.txt): 172 Einträge
+- [Ohne Adresse (Teil 5 von 46)](https://ojou.ch/llms/de/activities/music/no-address-5.txt): 160 Einträge
+- [Ohne Adresse (Teil 6 von 46)](https://ojou.ch/llms/de/activities/music/no-address-6.txt): 175 Einträge
+- [Ohne Adresse (Teil 7 von 46)](https://ojou.ch/llms/de/activities/music/no-address-7.txt): 169 Einträge
+- [Ohne Adresse (Teil 8 von 46)](https://ojou.ch/llms/de/activities/music/no-address-8.txt): 177 Einträge
+- [Ohne Adresse (Teil 9 von 46)](https://ojou.ch/llms/de/activities/music/no-address-9.txt): 163 Einträge
+- [Ohne Adresse (Teil 10 von 46)](https://ojou.ch/llms/de/activities/music/no-address-10.txt): 161 Einträge
+- [Ohne Adresse (Teil 11 von 46)](https://ojou.ch/llms/de/activities/music/no-address-11.txt): 174 Einträge
+- [Ohne Adresse (Teil 12 von 46)](https://ojou.ch/llms/de/activities/music/no-address-12.txt): 178 Einträge
+- [Ohne Adresse (Teil 13 von 46)](https://ojou.ch/llms/de/activities/music/no-address-13.txt): 171 Einträge
+- [Ohne Adresse (Teil 14 von 46)](https://ojou.ch/llms/de/activities/music/no-address-14.txt): 177 Einträge
+- [Ohne Adresse (Teil 15 von 46)](https://ojou.ch/llms/de/activities/music/no-address-15.txt): 178 Einträge
+- [Ohne Adresse (Teil 16 von 46)](https://ojou.ch/llms/de/activities/music/no-address-16.txt): 174 Einträge
+- [Ohne Adresse (Teil 17 von 46)](https://ojou.ch/llms/de/activities/music/no-address-17.txt): 175 Einträge
+- [Ohne Adresse (Teil 18 von 46)](https://ojou.ch/llms/de/activities/music/no-address-18.txt): 171 Einträge
+- [Ohne Adresse (Teil 19 von 46)](https://ojou.ch/llms/de/activities/music/no-address-19.txt): 179 Einträge
+- [Ohne Adresse (Teil 20 von 46)](https://ojou.ch/llms/de/activities/music/no-address-20.txt): 174 Einträge
+- [Ohne Adresse (Teil 21 von 46)](https://ojou.ch/llms/de/activities/music/no-address-21.txt): 169 Einträge
+- [Ohne Adresse (Teil 22 von 46)](https://ojou.ch/llms/de/activities/music/no-address-22.txt): 169 Einträge
+- [Ohne Adresse (Teil 23 von 46)](https://ojou.ch/llms/de/activities/music/no-address-23.txt): 172 Einträge
+- [Ohne Adresse (Teil 24 von 46)](https://ojou.ch/llms/de/activities/music/no-address-24.txt): 175 Einträge
+- [Ohne Adresse (Teil 25 von 46)](https://ojou.ch/llms/de/activities/music/no-address-25.txt): 174 Einträge
+- [Ohne Adresse (Teil 26 von 46)](https://ojou.ch/llms/de/activities/music/no-address-26.txt): 170 Einträge
+- [Ohne Adresse (Teil 27 von 46)](https://ojou.ch/llms/de/activities/music/no-address-27.txt): 172 Einträge
+- [Ohne Adresse (Teil 28 von 46)](https://ojou.ch/llms/de/activities/music/no-address-28.txt): 173 Einträge
+- [Ohne Adresse (Teil 29 von 46)](https://ojou.ch/llms/de/activities/music/no-address-29.txt): 174 Einträge
+- [Ohne Adresse (Teil 30 von 46)](https://ojou.ch/llms/de/activities/music/no-address-30.txt): 176 Einträge
+- [Ohne Adresse (Teil 31 von 46)](https://ojou.ch/llms/de/activities/music/no-address-31.txt): 172 Einträge
+- [Ohne Adresse (Teil 32 von 46)](https://ojou.ch/llms/de/activities/music/no-address-32.txt): 179 Einträge
+- [Ohne Adresse (Teil 33 von 46)](https://ojou.ch/llms/de/activities/music/no-address-33.txt): 168 Einträge
+- [Ohne Adresse (Teil 34 von 46)](https://ojou.ch/llms/de/activities/music/no-address-34.txt): 166 Einträge
+- [Ohne Adresse (Teil 35 von 46)](https://ojou.ch/llms/de/activities/music/no-address-35.txt): 169 Einträge
+- [Ohne Adresse (Teil 36 von 46)](https://ojou.ch/llms/de/activities/music/no-address-36.txt): 167 Einträge
+- [Ohne Adresse (Teil 37 von 46)](https://ojou.ch/llms/de/activities/music/no-address-37.txt): 170 Einträge
+- [Ohne Adresse (Teil 38 von 46)](https://ojou.ch/llms/de/activities/music/no-address-38.txt): 155 Einträge
+- [Ohne Adresse (Teil 39 von 46)](https://ojou.ch/llms/de/activities/music/no-address-39.txt): 168 Einträge
+- [Ohne Adresse (Teil 40 von 46)](https://ojou.ch/llms/de/activities/music/no-address-40.txt): 169 Einträge
+- [Ohne Adresse (Teil 41 von 46)](https://ojou.ch/llms/de/activities/music/no-address-41.txt): 173 Einträge
+- [Ohne Adresse (Teil 42 von 46)](https://ojou.ch/llms/de/activities/music/no-address-42.txt): 171 Einträge
+- [Ohne Adresse (Teil 43 von 46)](https://ojou.ch/llms/de/activities/music/no-address-43.txt): 169 Einträge
+- [Ohne Adresse (Teil 44 von 46)](https://ojou.ch/llms/de/activities/music/no-address-44.txt): 176 Einträge
+- [Ohne Adresse (Teil 45 von 46)](https://ojou.ch/llms/de/activities/music/no-address-45.txt): 173 Einträge
+- [Ohne Adresse (Teil 46 von 46)](https://ojou.ch/llms/de/activities/music/no-address-46.txt): 125 Einträge

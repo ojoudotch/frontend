@@ -1,6 +1,6 @@
 # Theater auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Theater (Theatre (en), Théâtre (fr), Teatro (it)). 387 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
+> Einträge auf Ojou mit der Aktivität Theater (Theatre (en), Théâtre (fr), Teatro (it)). 759 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
 
 Theatergruppen und Schauspielkurse.
 
@@ -8,6 +8,8 @@ Siehe auch: [Musik](https://ojou.ch/llms/de/activities/music.txt), [Tanz](https:
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 3)](https://ojou.ch/llms/de/activities/theatre/no-address-1.txt): 173 Einträge
-- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/theatre/no-address-2.txt): 170 Einträge
-- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/theatre/no-address-3.txt): 44 Einträge
+- [Ohne Adresse (Teil 1 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-1.txt): 170 Einträge
+- [Ohne Adresse (Teil 2 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-2.txt): 176 Einträge
+- [Ohne Adresse (Teil 3 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-3.txt): 171 Einträge
+- [Ohne Adresse (Teil 4 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-4.txt): 170 Einträge
+- [Ohne Adresse (Teil 5 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-5.txt): 72 Einträge

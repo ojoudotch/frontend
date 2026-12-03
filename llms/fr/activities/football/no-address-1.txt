@@ -1,4 +1,4 @@
-# Football sur Ojou : Sans adresse (partie 1 sur 5)
+# Football sur Ojou : Sans adresse (partie 1 sur 8)
 
 > Fait partie de [Football sur Ojou](https://ojou.ch/llms/fr/activities/football.txt). 177 annonces, triées par code postal.
 
@@ -32,6 +32,12 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/rickenbach-bl/3937/56064
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=60hz0Ud0xvsvpqqjOzZGfg
 
+### 1. FC Selectline St. Gallen (club ou organisation)
+- Activités : Football
+- Adresse : Steinach
+- Description : Sources: https://www.localcities.ch/fr/associations/steinach/4301/205924
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cXMdNR_2nbiP_IgmXEkXtA
+
 ### 1. FC Vögel Riniken (club ou organisation)
 - Activités : Football
 - Adresse : Riniken
@@ -43,6 +49,24 @@
 - Adresse : Landquart
 - Description : Sources: https://www.localcities.ch/fr/associations/landquart/4945/132620
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=n-6vUl76-BEaBFvOE60EDw
+
+### 100er Club FC Leuk-Susten (club ou organisation)
+- Activités : Football
+- Adresse : Leuk
+- Description : Sources: https://www.localcities.ch/fr/associations/leuk/8053/40476
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1_Obfw8hPVaW-SStDaKE_A
+
+### 100er Club FC Varen (club ou organisation)
+- Activités : Football
+- Adresse : Varen
+- Description : Sources: https://www.localcities.ch/fr/associations/varen/8001/40588
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4BvOZVF7gMT8erlMvN-pZw
+
+### 100er CLUB FC Visp (club ou organisation)
+- Activités : Football
+- Adresse : Visp
+- Description : Sources: https://www.localcities.ch/fr/associations/visp/8365/39596 https://www.visp.ch/de/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tKC_vqqmpirbvVySakgHUw
 
 ### 100er Klub FC Alterswil (club ou organisation)
 - Activités : Football
@@ -62,11 +86,35 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/bern/801/11988
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jdztXs6LwSGPf31r6EvagQ
 
+### AC Arosio (club ou organisation)
+- Activités : Football
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/123896
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=q74dom5fL2DmX3SgHX7vdg
+
 ### AC Azzurra Burgdorf (club ou organisation)
 - Activités : Football
 - Adresse : Burgdorf
 - Description : Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25924
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1Zan6_4rXn0tMFk30Pjf5w
+
+### AC Bellinzona (club ou organisation)
+- Activités : Football
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/266205
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JWZkkr06dKjR8rgV7dCnMg
+
+### AC Brissago (club ou organisation)
+- Activités : Football
+- Adresse : Brissago
+- Description : Sources: https://www.localcities.ch/fr/associations/brissago/6257/120792
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BdNmsQMeoCdJy8ShTdg8Dg
+
+### AC Kreuzlingen Weasels (club ou organisation)
+- Activités : Football
+- Adresse : Kreuzlingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/149912
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nj4rZ_2q990C-_Q8gGnehA
 
 ### AC Milan-Club (club ou organisation)
 - Activités : Football
@@ -86,6 +134,12 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/lausen/3845/52792 https://www.lausen.ch/de/kultur-freizeit/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1Ei9qNqkg53pvi09Qt7QlA
 
+### AC Taverne (club ou organisation)
+- Activités : Football
+- Adresses : Capriasca; Torricella-Taverne
+- Description : Sources: https://www.localcities.ch/fr/associations/capriasca/6477/289758 https://www.localcities.ch/fr/associations/torricella-taverne/6497/289758
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8oqsHqbDEG6YjE2fVF04Pg
+
 ### AC Virtus (club ou organisation)
 - Activités : Football
 - Adresse : Liestal
@@ -97,6 +151,24 @@
 - Adresse : Langenthal
 - Description : Sources: https://www.localcities.ch/fr/associations/langenthal/733/66916
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=NO-K3J0SOxk7qIdjjzD8ZA
+
+### AF LUC Football (club ou organisation)
+- Activités : Football
+- Adresse : Etagnières
+- Description : Sources: https://www.localcities.ch/fr/associations/etagnieres/6897/996
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aV6WYodc1gSlMJiqHWjKzw
+
+### American Flag Football Club Rafz Bulldogs (Buchberg) (club ou organisation)
+- Activités : Football, American football
+- Adresses : Buchberg; Rüdlingen
+- Description : Sources: https://www.localcities.ch/fr/associations/buchberg/4073/145220 https://www.localcities.ch/fr/associations/rudlingen/4117/145220
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Pz8OsB1uHK6qTmNzAABv8A
+
+### American Flag Football Club Rafz Bulldogs (Flaach) (club ou organisation)
+- Activités : Football, American football
+- Adresse : Flaach
+- Description : Sources: https://www.localcities.ch/fr/associations/flaach/81/145220
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=p73muLddQy-7zPBNqdofGg
 
 ### American Football Club "Raurica Gladiators" Kaiseraugst (club ou organisation)
 - Activités : Football, American football
@@ -147,11 +219,71 @@
 - Description : Sources: https://www.buchs-aargau.ch/freizeit-kultur/vereine.html/273
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=o7Nz5PfnDYVitmykkeG-Rg
 
+### AS Calcio Kreuzlingen (club ou organisation)
+- Activités : Football
+- Adresse : Kreuzlingen
+- Description : Sources: https://www.localcities.ch/fr/associations/bottighofen/5985/170952 https://www.localcities.ch/fr/associations/kreuzlingen/6013/149996
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vN1tmBR8Fw7ZZbDIoReT9g
+
+### Ass. Sportiva FC Azzurri (club ou organisation)
+- Activités : Football
+- Adresse : Altdorf (UR)
+- Description : Sources: https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q8Qy5UG7sfHxlfx7w_RInw
+
+### Ass. Sportiva FC Azzurri Altdorf (club ou organisation)
+- Activités : Football
+- Adresse : Schattdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/schattdorf/2529/118192
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=msFu_Z6yfTEG2AFWQKiVPg
+
+### Association de Football Antares (club ou organisation)
+- Activités : Football
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/284
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jrpfn_cO0A7MO28d53tEHA
+
+### Association du Football-Club de Chailly-Bethusy (club ou organisation)
+- Activités : Football
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iz8P8Jlxb-WEDT3HgXZqzw
+
 ### Association Fribourgeoise de Football (AFF/FFV) (club ou organisation)
 - Activités : Football
 - Adresse : Fribourg
 - Description : Sources: https://www.localcities.ch/fr/associations/fribourg/3025/253326
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4jvCaicGOaxQO_tkbjzD6w
+
+### Association Montreux Jeunesse Foot (club ou organisation)
+- Activités : Jeunesse, Football
+- Adresse : Montreux
+- Description : Sources: https://www.localcities.ch/fr/associations/montreux/7725/222551
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2BJ7efcgi6Yebd3zT9Tadg
+
+### Association neuchâteloise de football (club ou organisation)
+- Activités : Football
+- Adresse : Neuchâtel
+- Description : Sources: https://www.localcities.ch/fr/associations/neuchatel/8441/251610
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=t4-7BlqeM9mzQzSSrjnicg
+
+### Associazione Calcio (club ou organisation)
+- Activités : Football
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/119776
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EDhN-AtRMV_vWZG0FJ_fIg
+
+### Associazione calcio Arosio (club ou organisation)
+- Activités : Football
+- Adresse : Alto Malcantone
+- Description : Sources: https://www.altomalcantone.ch/Tempo-libero-5089f900
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mvX-jEeL1BeR0eyfQPj5dg
+
+### Associazione Calcio Audax (club ou organisation)
+- Activités : Football
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/119764
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1F2ZX7UzaH8y6amfbHGDnA
 
 ### Associazione Calcio Bregaglia (club ou organisation)
 - Activités : Football
@@ -159,17 +291,68 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/bregaglia/4821/137556
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HNxSDn3kGjsf2FpBtBj3pw
 
+### Associazione Calcio Brissago (club ou organisation)
+- Activités : Football
+- Adresse : Brissago
+- Site web : http://www.acbrissago.ch/
+- Description : Sources: https://www.brissago.ch/comune/enti-associazioni/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=g0hrLrrNzWscyPs6QgVoFg
+
+### Associazione Calcio Canobbio (club ou organisation)
+- Activités : Football
+- Adresse : Canobbio
+- Site web : http://www.accanobbio.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/canobbio/6349/125252 https://canobbio.ch/il-comune/tematiche/cultura-sport/societa-sportive/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3ShQtYoXuL5tEdlyrf5G8w
+
+### Associazione Calcio Malcantone (club ou organisation)
+- Activités : Football
+- Adresses : Caslano; Vernate
+- Description : Sources: https://www.localcities.ch/fr/associations/caslano/6373/126068 https://www.vernate.ch/tempo-libero/associazioni/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gIL_384XTs-msIsOCQOUCg
+
+### Associazione Calcio Malcantone Seniori (club ou organisation)
+- Activités : Football
+- Adresse : Caslano
+- Description : Sources: https://www.localcities.ch/fr/associations/caslano/6373/126060
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NJEw-A9MGsruTOnBcHvgfQ
+
 ### Associazione calcio San Vittore, Presidente Nicola Zappa (club ou organisation)
 - Activités : Football
 - Adresse : San Vittore
 - Description : Sources: https://www.sanvittore.ch/diversi/centro-raccolta-rifiuti-2
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=r7eCDqQGFgN6p-OK-BOm0w
 
+### Associazione Calcio Taverne (club ou organisation)
+- Activités : Football
+- Adresse : Torricella-Taverne
+- Description : Sources: https://www.torricella-taverne.ch/associazioni-sportive/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vF_i87Yj9ysLlrnDH1NoEQ
+
+### Associazione Calcio Tenero-Contra (club ou organisation)
+- Activités : Football
+- Adresse : Tenero-Contra
+- Description : Sources: https://www.localcities.ch/fr/associations/tenero-contra/6277/120440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DskaD0TuDELModxFxl_wVw
+
+### Associazione Calcio Vallemaggia (club ou organisation)
+- Activités : Football
+- Adresse : Maggia
+- Site web : http://www.acvallemaggia.ch/
+- Description : Sources: https://www.maggia.ch/it/enti-e-associazioni https://www.avegnogordevio.ch/it/associazioni
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q-lwJ5f4eAISSgOiCmVyAA
+
 ### Avanchet-Sport FC (club ou organisation)
 - Activités : Football
 - Adresse : Vernier
 - Description : Sources: https://www.localcities.ch/fr/associations/vernier/8673/1436
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u4w5-YQY82pPsp5trc6woA
+
+### Bärenclub Elgg -Sponsorenvereinigung des FC Elgg (club ou organisation)
+- Activités : Football
+- Adresse : Elgg
+- Description : Sources: https://www.elgg.ch/freizeit-mobilitaet/freizeit/vereine.html/110
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wF9RRGn9sOhl6mxcBFdeRw
 
 ### Bern United FC (club ou organisation)
 - Activités : Football
@@ -226,11 +409,54 @@
 - Description : Sources: https://orvin.ch/societes-locales/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QMgQdt_tNmYjn4t7hZipVQ
 
+### Buvette du Football-Club (club ou organisation)
+- Activités : Football
+- Adresse : Montcherand
+- Description : Sources: https://montcherand.ch/canton-et-association https://montcherand.ch/buvette-du-tennis-club https://montcherand.ch/buvette-du-football-club
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HJHfjyxFACpX1OI3go53Vw
+
 ### Buvette FC (club ou organisation)
 - Activités : Football
 - Adresse : Fétigny-Ménières
 - Description : Sources: https://fetigny-menieres.ch/vie-associative/vie-associative-societes-locales/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MW133SAnL2EOLtRQqO85UA
+
+### Buvette FC BRP (club ou organisation)
+- Activités : Football
+- Adresse : Bursins
+- Site web : https://www.fcbursinsrolleperroy.ch/la-vie-du-club/reservation-de-buvettes/
+- Description : Sources: https://www.bursins.ch/Vivre-a-Bursins
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=u05qORGwW18bCLpmaXnBKw
+
+### Calcio Audax Gudo (club ou organisation)
+- Activités : Football
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/252266
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3q7HasiTggZISAJ5BB7ofA
+
+### Calcio Basso Malcantone (club ou organisation)
+- Activités : Football
+- Adresse : Caslano
+- Description : Sources: https://www.localcities.ch/fr/associations/caslano/6373/252278
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AXseazu3vFNa5iEo0IfzTw
+
+### Calcio giovanile di Cureglia (club ou organisation)
+- Activités : Football
+- Adresse : Cureglia
+- Description : Sources: https://www.localcities.ch/fr/associations/cureglia/6397/124996
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ti5dwGNpQONDqIDIcd9VuQ
+
+### Calcio Sementina (club ou organisation)
+- Activités : Football
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/252282
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z_B2jBWGl5UVXQ5563nsig
+
+### Calcio Taverne (club ou organisation)
+- Activités : Football
+- Adresse : Capriasca
+- Description : Sources: https://www.localcities.ch/fr/associations/capriasca/6477/254042
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MkTnyK1xl66ZHqbORr-BOg
 
 ### CalcioUK (club ou organisation)
 - Activités : Football
@@ -262,6 +488,24 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/montfaucon/8773/303323
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qpvFqYQ1rUZw2AjOw0kKAQ
 
+### Circolo Operaio Boglia (sezioni Calcio, Ricreativa, Sci&Snow, Skater) (club ou organisation)
+- Activités : Circus, Football, Ski
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/125688
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z3h0vMIFrh4BCE5jukgxUA
+
+### Club 25 - Förderung Fussballjugend Buchs ZH (club ou organisation)
+- Activités : Football
+- Adresse : Buchs (ZH)
+- Description : Sources: https://www.localcities.ch/fr/associations/buchs-zh/257/139812
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QQvNkskV1XkxkzubO5Hkmg
+
+### Club 25 Donatorenvereinigung FC Staad (club ou organisation)
+- Activités : Football
+- Adresse : Thal
+- Description : Sources: https://www.localcities.ch/fr/associations/thal/4329/207656
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jQcx4QOPj8yHml2hvPSdgg
+
 ### Club 92 FC Dagmersellen (club ou organisation)
 - Activités : Football
 - Adresse : Kirchleerau
@@ -285,6 +529,12 @@
 - Adresse : Delémont
 - Description : Sources: https://www.delemont.ch/Scripts/Index.aspx?idn=10943
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_pviANvGVKddahjFUMLWiw
+
+### Club de Football de table (club ou organisation)
+- Activités : Football
+- Adresse : Val-d'Illiez
+- Description : Sources: https://www.illiez.ch/fr/annuaire-communal-38.html?aAnnuaireSearch%5Bmotscles%5D=Mots+cl%C3%A9s&aAnnuaireSearch%5Bidcategorie%5D=26&aAnnuaireSearch%5Bidsubcategorie%5D=0&dosearch=Recherche
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7MQVna4RnkPedXZ_rJDU8Q
 
 ### Club de football du village (club ou organisation)
 - Activités : Football
@@ -317,17 +567,59 @@
 - Description : Sources: https://www.montfaucon.ch/societes-locales
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=l8kqiaQUYI_PJnjsTNR3CQ
 
+### CRI Lugano - Gruppo calcio (club ou organisation)
+- Activités : Football
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/124192
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=U6H4IB2yVF7pgADrBJnODg
+
+### CRI Lugano-Gruppo Calcio (club ou organisation)
+- Activités : Football
+- Adresse : Lugano
+- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/124224
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2lS089thNFHu5KgNwarmIA
+
+### Damenfussball-Club Uzwil (club ou organisation)
+- Activités : Football
+- Adresse : Uzwil
+- Description : Sources: https://www.localcities.ch/fr/associations/uzwil/4545/204404
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xA0Cv3oUtSSfNEgVAOWREg
+
+### Daniel Gemmet FC Brig-Glis (club ou organisation)
+- Activités : Football
+- Adresse : Brig-Glis
+- Description : Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VGllVnA7R4entlkab1ktMA
+
+### Dieci calcio (club ou organisation)
+- Activités : Football
+- Adresse : Altendorf
+- Description : Sources: https://www.localcities.ch/fr/associations/altendorf/2453/187896
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IDtUk1ZOLKyZplS74_7edA
+
 ### Dienstagfussballer (club ou organisation)
 - Activités : Football
 - Adresse : Glarus Nord
 - Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182744
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fAbxL6FyiAOflWvs7mB79Q
 
+### Dominic Schwery Walliser Tischfussballverein (club ou organisation)
+- Activités : Football
+- Adresse : Brig-Glis
+- Description : Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jj9k1H5L96vkYDjvzVVIAw
+
 ### Donatoren FC Escholzmatt-Marbach (club ou organisation)
 - Activités : Football
 - Adresse : Escholzmatt-Marbach
 - Description : Sources: https://www.localcities.ch/fr/associations/escholzmatt-marbach/2057/101924 https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7nsVjpqkG4CxImfugF989A
+
+### Donatoren FC Sursee (club ou organisation)
+- Activités : Football
+- Adresse : Sursee
+- Description : Sources: https://www.localcities.ch/fr/associations/sursee/2249/103408
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BVAwugU9fyA_c1UlucGU6g
 
 ### Donatoren-Club FC Entlebuch (club ou organisation)
 - Activités : Football
@@ -365,11 +657,29 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/266265
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pJwNtsNroM53w8Z1lcMQWw
 
+### Etoile Sportive FC Malley (club ou organisation)
+- Activités : Football
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/784
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AidU_HDrZTF151cnmTJJmA
+
+### EVRO FOOTBALL PRO Arbon (club ou organisation)
+- Activités : Football
+- Adresse : Arbon
+- Description : Sources: https://www.localcities.ch/fr/associations/arbon/5853/205460
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8kJXPED_r3Vt-8Gts1tagg
+
 ### FC - Movelier (club ou organisation)
 - Activités : Football
 - Adresse : Movelier
 - Description : Sources: https://www.localcities.ch/fr/associations/movelier/8709/302151
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UjJ0-dRkXnwVbDLbm3moWw
+
+### FC "NK Dragovoljac" Dietikon (club ou organisation)
+- Activités : Football
+- Adresse : Dietikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dietikon/629/194436
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZWsCghL4N6Xz_6j0bQDf1g
 
 ### Fc Aarau (club ou organisation)
 - Activités : Football
@@ -401,6 +711,12 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/abtwil/5529/271061
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AGSCsQnE3MvTQDUv13LpCQ
 
+### FC ACSA (club ou organisation)
+- Activités : Football
+- Adresse : Renens (VD)
+- Description : Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/840
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hdjWhyXqn5Y8AY4VlnEg8g
+
 ### FC Adligenswil (club ou organisation)
 - Activités : Football
 - Adresse : Adligenswil
@@ -418,6 +734,24 @@
 - Adresses : Arlesheim; Muttenz
 - Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/293270 https://www.localcities.ch/fr/associations/muttenz/3693/293270
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=--laBoy2_h3jGrxWOIgtPg
+
+### FC Aeugst (club ou organisation)
+- Activités : Football
+- Adresse : Aeugst am Albis
+- Description : Sources: https://www.aeugst-albis.ch/leben/vereine.html/25
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MlDEUcrwirTR_8CjGMqXIw
+
+### FC Agarn (club ou organisation)
+- Activités : Football
+- Adresse : Agarn
+- Description : Sources: https://www.localcities.ch/fr/associations/agarn/7993/40468 https://www.agarn.ch/vereine-kultur-events
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5MI1JDIf5I0i7Y6t-PAuwg
+
+### FC Agno (club ou organisation)
+- Activités : Football
+- Adresse : Agno
+- Description : Sources: https://www.localcities.ch/fr/associations/agno/6329/125932
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KNNtxfmIBpQWmp5Jvpokyg
 
 ### FC Aïre-Le Lignon (club ou organisation)
 - Activités : Football
@@ -455,6 +789,12 @@
 - Description : Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4hFcCjg12kM7G8s6LXa0Vw
 
+### FC Alpha (club ou organisation)
+- Activités : Football
+- Adresse : Trimbach
+- Description : Sources: https://www.localcities.ch/fr/associations/trimbach/3401/291038
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=e5iGLf1xnrmn8bHQSwwPiQ
+
 ### FC Alstom (club ou organisation)
 - Activités : Football
 - Adresse : Untersiggenthal
@@ -479,11 +819,23 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/tafers/3213/5708
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mcFAyZqOfayNHZvb4sMLbg
 
+### FC Amical Saint-Prex (club ou organisation)
+- Activités : Football
+- Adresse : Saint-Prex
+- Description : Sources: https://www.localcities.ch/fr/associations/saint-prex/7185/290294
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8BBbwpuGZk-ezOocToaBtw
+
 ### FC Amicitia Riehen (club ou organisation)
 - Activités : Football
 - Adresse : Riehen
 - Description : Sources: https://www.localcities.ch/fr/associations/riehen/3705/44836 https://www.riehen.ch/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GoGqx6tmmODGpkAgvVvprQ
+
+### FC Amriswil (club ou organisation)
+- Activités : Football
+- Adresse : Amriswil
+- Description : Sources: https://www.localcities.ch/fr/associations/amriswil/5881/290306
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ib9dki4v9iEPY8QpYZFqBA
 
 ### FC Anatolien, Burgdorf (club ou organisation)
 - Activités : Football
@@ -497,6 +849,12 @@
 - Description : Sources: https://www.birr.ch/freizeit/vereine.html/246
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KwPRAmBnO6dKThRu7fyKzg
 
+### FC AP (Association Portugaise du Val-de-Travers) (club ou organisation)
+- Activités : Football
+- Adresse : Val-de-Travers
+- Description : Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IOikpUxS1HlXgqlGAehdsw
+
 ### FC Apenzell 58 (club ou organisation)
 - Activités : Football
 - Adresse : Schwende-Rüte
@@ -509,11 +867,41 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/199216
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lREVdmOnQfG6RJz_aqfRdw
 
+### FC Aproz (club ou organisation)
+- Activités : Football
+- Adresse : Nendaz
+- Description : Sources: https://www.localcities.ch/fr/associations/nendaz/7897/8260 https://www.nendaz.org/fr/vie-locale/clubs-sportifs-78/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ksna3W5bwxOnzzzgC6UP8w
+
+### FC Aquila (club ou organisation)
+- Activités : Football
+- Adresse : Blenio
+- Description : Sources: https://www.localcities.ch/fr/associations/blenio/6189/121388
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hH3cXx8SdwdeV8jqt3qnZw
+
+### FC Ardon (club ou organisation)
+- Activités : Football
+- Adresse : Ardon
+- Description : Sources: https://www.localcities.ch/fr/associations/ardon/7893/7896
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=442nCegsNwDT50PLV_Pnjg
+
+### FC Arnex (club ou organisation)
+- Activités : Football
+- Adresse : Arnex-sur-Orbe
+- Description : Sources: https://www.localcities.ch/fr/associations/arnex-sur-orbe/7437/302947
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qrq8XwTfhyGSjopQungwaA
+
 ### FC Ataspor (club ou organisation)
 - Activités : Football
 - Adresse : Seon
 - Description : Sources: https://www.localcities.ch/fr/associations/seon/5513/291022
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IsVazD8Lob2cLnmvkm_9ww
+
+### FC Au-Berneck 05 (club ou organisation)
+- Activités : Football
+- Adresse : Au (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208884
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TfK5zuDPg1JkWWdEQSBOZQ
 
 ### FC Auenstein (club ou organisation)
 - Activités : Football
@@ -533,11 +921,23 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8524
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=v6Jvd0bL9Ktn_tJRDT66aA
 
+### FC Azzurri 90 LS (club ou organisation)
+- Activités : Football
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/180
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jpXl8zoyn8WNQj5sXqxuXw
+
 ### FC Azzurri Bienne (club ou organisation)
 - Activités : Football
 - Adresse : Biel/Bienne
 - Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8864
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5mSl5TJY3u5a-wC7U8vpDA
+
+### FC Azzurri Niedergösgen (club ou organisation)
+- Activités : Football
+- Adresse : Niedergösgen
+- Description : Sources: https://www.localcities.ch/fr/associations/niedergosgen/3433/70356
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CRTguHxs_Zf5CElZNYw_tA
 
 ### FC Baden Supportervereinigung (club ou organisation)
 - Activités : Football
@@ -576,6 +976,42 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/haute-sorne/8749/266201
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=cHjY9kbSnYgmeE5-m3IjGA
 
+### FC Baulmes (club ou organisation)
+- Activités : Football
+- Adresse : Baulmes
+- Description : Sources: https://www.localcities.ch/fr/associations/baulmes/7469/282027
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=J6lAsvZ08Zovj7-f42ImdQ
+
+### FC Baulmes Vétérans (club ou organisation)
+- Activités : Football
+- Adresse : Baulmes
+- Description : Sources: https://www.localcities.ch/fr/associations/baulmes/7469/282031
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4FDhmew3Hm4XsOTkSV-hzA
+
+### FC Bauma (club ou organisation)
+- Activités : Football
+- Adresse : Fischenthal
+- Description : Sources: https://www.localcities.ch/fr/associations/fischenthal/341/163292
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YLex9g54pjx_JT6MG_tR0A
+
+### FC Bavaria Wil SG (club ou organisation)
+- Activités : Football
+- Adresse : Wil (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/214440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DsfzSQ7R7olR1yA97MS9ZA
+
+### FC Bavois (club ou organisation)
+- Activités : Football
+- Adresse : Bavois
+- Description : Sources: https://www.localcities.ch/fr/associations/bavois/7501/266197
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zPnfRdb88NWShGObo3jPjw
+
+### FC Bazenheid (club ou organisation)
+- Activités : Football
+- Adresse : Kirchberg (SG)
+- Description : Sources: https://www.kirchberg.ch/freizeit/vereine.html/40
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kJw4cgbdz1IcT4QkbtmI3g
+
 ### FC Bäzi Mattstetten (club ou organisation)
 - Activités : Football
 - Adresse : Mattstetten
@@ -600,11 +1036,23 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/291034
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0TYNXaVQeMtANJG7TrFAWQ
 
+### FC Bellach (club ou organisation)
+- Activités : Football
+- Adresse : Bellach
+- Description : Sources: https://www.localcities.ch/fr/associations/bellach/3513/57384 https://www.bellach.ch/freizeit-kultur/vereine.html/58
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fu78JZc2U0vXLqQJdlFJVg
+
 ### FC Bellevue Ittigen (club ou organisation)
 - Activités : Football
 - Adresse : Kaufdorf
 - Description : Sources: https://www.localcities.ch/fr/associations/kaufdorf/1741/17936
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iW-bQTLeDpsQduDytalhcw
+
+### FC Béthusy-Sport (club ou organisation)
+- Activités : Football
+- Adresse : Lausanne
+- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/496
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uVoJ_PeUPX5SnJ6fQmB4jw
 
 ### FC Betlehem (club ou organisation)
 - Activités : Football
@@ -623,455 +1071,3 @@
 - Adresse : Billens-Hennens
 - Description : Sources: https://www.localcities.ch/fr/associations/billens-hennens/2785/4756
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=h5G00NtUZyWcRbycnCo0Ow
-
-### FC Birr (club ou organisation)
-- Activités : Football
-- Adresse : Birr
-- Description : Sources: https://www.localcities.ch/fr/associations/lupfig/5261/76472 https://www.lupfig.ch/kultur/vereine.html/36 https://www.birr.ch/freizeit/vereine.html/246
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=AZoQxKnDJImdm_AAb7FJng
-
-### FC Birsfelden (club ou organisation)
-- Activités : Football
-- Adresse : Birsfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/45204
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZHraGTWFTXZsIToejupZqw
-
-### FC Black Stars (club ou organisation)
-- Activités : Football
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/266213
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=76dpkbDDl1nFeo62qWAsOg
-
-### FC Blau-Weiss Oberburg (club ou organisation)
-- Activités : Football
-- Adresse : Oberburg
-- Description : Sources: https://www.localcities.ch/fr/associations/oberburg/1005/26096 https://www.oberburg.ch/de/vereinsverzeichnis/ https://www.burgdorf.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=F-S6ECmNJ9peuG_X4dpilQ
-
-### FC Bonaduz (club ou organisation)
-- Activités : Football
-- Adresse : Bonaduz
-- Description : Sources: https://www.localcities.ch/fr/associations/bonaduz/4701/134192 https://bonaduz.ch/freizeit-kultur/vereine/ https://bonaduz.ch/freizeit-kultur/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mBUd0HBLJuYi_yvLbiJr9w
-
-### FC Boncourt 05 (club ou organisation)
-- Activités : Football
-- Adresse : Boncourt
-- Description : Sources: https://www.localcities.ch/fr/associations/boncourt/8797/225314
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zW3qvAZH99pBIRkwMIDUdw
-
-### FC Bösingen (club ou organisation)
-- Activités : Football
-- Adresse : Bösingen
-- Description : Sources: https://www.localcities.ch/fr/associations/bosingen/3169/19588
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_aNGlV4oz2xO8TZVWvoVPw
-
-### FC Bosna Aarau (club ou organisation)
-- Activités : Football
-- Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/69448
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_uZ7FcGV_1hp2c7mTDjxzQ
-
-### FC Bosna Basel (club ou organisation)
-- Activités : Football
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/294330
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4osJCXLrhTS-HhzK6qzJDA
-
-### FC Bossonnens (club ou organisation)
-- Activités : Football
-- Adresse : Bossonnens
-- Description : Sources: https://www.localcities.ch/fr/associations/bossonnens/3245/307206
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wL_oofLP5pewz2wVZAGncw
-
-### FC Bözingen 34 (club ou organisation)
-- Activités : Football
-- Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8928
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1UR03EGfN0uT2F2BO61-uQ
-
-### FC Breitenrain (club ou organisation)
-- Activités : Football
-- Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/266217
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=058N0tJQF_6b0Gl-AerFuA
-
-### FC Bremgarten (Eggenwil) (club ou organisation)
-- Activités : Football
-- Adresse : Eggenwil
-- Description : Sources: https://www.eggenwil.ch/gesellschaft/vereine-freizeit-kultur/vereine-org-gruppen.html/191
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MNhhmFQr4Mot7l6GW3w0_g
-
-### FC Bremgarten (Waltenschwil) (club ou organisation)
-- Activités : Football
-- Adresse : Waltenschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/waltenschwil/5629/85404
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=iOJsyassauMJ7SgoQp01iQ
-
-### FC Bremgarten/Senioren (club ou organisation)
-- Activités : Football
-- Adresse : Bremgarten (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85416
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=XmlyxwMUqhcgwnE6VAeKng
-
-### FC BROC (club ou organisation)
-- Activités : Football
-- Adresse : Broc
-- Description : Sources: https://www.localcities.ch/fr/associations/broc/2885/3872
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JuNiCdJcWhiGbqBxxxBQxA
-
-### Fc Broc (Location Buvette) (club ou organisation)
-- Activités : Football
-- Adresse : Broc
-- Description : Sources: https://www.localcities.ch/fr/associations/broc/2885/3852
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Vpue08XKrOUD--KNDOCs7Q
-
-### FC BROC Section Juniors (club ou organisation)
-- Activités : Football
-- Adresse : Broc
-- Description : Sources: https://www.localcities.ch/fr/associations/broc/2885/3888
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4_Uqod4GGXsdmnUFn_V7JA
-
-### FC Bubendorf (club ou organisation)
-- Activités : Football
-- Adresse : Bubendorf
-- Description : Sources: https://www.bubendorf.swiss/de/vereinsverzeichnis/index.php
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EMtdT17eWuJAj_gurWalVQ
-
-### FC Buchs (club ou organisation)
-- Activités : Football
-- Adresse : Buchs (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/buchs-ag/4981/291042 https://www.buchs-aargau.ch/freizeit-kultur/vereine.html/273
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ugjGkilwESd5IsKDndF_BA
-
-### FC Bühler (club ou organisation)
-- Activités : Football
-- Adresse : Bühler
-- Description : Sources: https://www.localcities.ch/fr/associations/buhler/4189/198884 https://www.gais.ch/kultur-freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=BdWfITPisaR_oLs5I_1LSA
-
-### FC Bulle (club ou organisation)
-- Activités : Football
-- Adresse : Bulle
-- Description : Sources: https://www.localcities.ch/fr/associations/bulle/2897/266225
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ViGsfr_hbUq1rMqXI6zGcg
-
-### FC Bünz-Maiengrün (Bünzen) (club ou organisation)
-- Activités : Football
-- Adresse : Bünzen
-- Description : Sources: https://www.localcities.ch/fr/associations/bunzen/5581/291074
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5KxBZ0VOVEkpATK-dR79lA
-
-### FC Bünz-Maiengrün (Dottikon) (club ou organisation)
-- Activités : Football
-- Adresse : Dottikon
-- Description : Sources: https://www.dottikon.ch/kultur-freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=eUDQe0D1EbN4zGmRQ_vSsw
-
-### FC Büren a.A. (club ou organisation)
-- Activités : Football
-- Adresse : Büren an der Aare
-- Description : Sources: https://www.localcities.ch/fr/associations/buren-an-der-aare/849/22972 https://www.bueren.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qw2495mAJZvzOXMxRisbFg
-
-### FC Caipiranha Reinach (club ou organisation)
-- Activités : Football
-- Adresse : Reinach (BL)
-- Description : Sources: https://www.reinach-bl.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=C7ZVJhIwPELK1pCIjg5b1Q
-
-### FC Celerina (club ou organisation)
-- Activités : Football
-- Adresse : Celerina/Schlarigna
-- Description : Sources: https://www.gemeinde-celerina.ch/leben-in-celerina/vereinsliste-celerina
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=USv4MEzxf5rf81-4sYiHvw
-
-### FC Charmey (club ou organisation)
-- Activités : Football
-- Adresse : Val-de-Charmey
-- Description : Sources: https://val-de-charmey.ch/loisirs-et-sports/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qaab1STAvDvDmVlBBYA4SQ
-
-### FC Châtel (club ou organisation)
-- Activités : Football
-- Adresse : Châtel-Saint-Denis
-- Description : Sources: https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/societes-locales
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=muZzjC1GCMfmlkx2KpAFZA
-
-### FC Châtonnaye-Middes (club ou organisation)
-- Activités : Football
-- Adresse : Châtonnaye
-- Site web : https://www.fcchatonnayemiddes.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/chatonnaye/2793/3200 https://torny.ch/index.php/vie-locale/les-societes
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UV0p842hr2xkOeHA5T05PA
-
-### FC Chénens-Autigny (club ou organisation)
-- Activités : Football
-- Adresse : Chénens
-- Description : Sources: https://www.localcities.ch/fr/associations/chenens/2953/6556
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RSm-NeJyGpC2AGNhsyQfpA
-
-### FC Choulex (club ou organisation)
-- Activités : Football
-- Adresse : Choulex
-- Description : Sources: https://choulex.ch/loisirs/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=80riDYdsBCCECNxXQ-TAYA
-
-### FC CHUR UNITED (club ou organisation)
-- Activités : Football
-- Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/127212
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vVtE1m43a4J45Pjxu9uLHw
-
-### FC City (club ou organisation)
-- Activités : Football
-- Adresse : Vernier
-- Description : Sources: https://www.localcities.ch/fr/associations/vernier/8673/1604
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RATOiB72AD0G_D4f5iq-nw
-
-### FC Coeuve (club ou organisation)
-- Activités : Football
-- Adresse : Coeuve
-- Description : Sources: https://www.localcities.ch/fr/associations/coeuve/8849/304267 https://coeuve.ch/economie/societes/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vPKH-rFK6iCHBMrzX67Org
-
-### FC Coheran Football Club (club ou organisation)
-- Activités : Football
-- Adresse : Anières
-- Site web : http://www.fccoheran.ch/
-- Description : Sources: https://anieres.ch/societes-communales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4HRl_MsLttjqir3RbO7pmA
-
-### FC Collex-Bossy (club ou organisation)
-- Activités : Football
-- Adresse : Collex-Bossy
-- Description : Sources: https://www.localcities.ch/fr/associations/collex-bossy/8537/1840
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vw_2pI7eq5C8NAWFnSd9pg
-
-### FC Concordia Basel (club ou organisation)
-- Activités : Football
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/41972
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=t9mnexuidqTGMxXJiH41VA
-
-### FC Corminboeuf (club ou organisation)
-- Activités : Football
-- Adresse : Corminboeuf
-- Description : Sources: https://corminboeuf.ch/loisirs-securite/societes-locales
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=F-wyR_d_PP_7jbrP7NFCXA
-
-### FC Courchapoix (club ou organisation)
-- Activités : Football
-- Adresse : Courchapoix
-- Description : Sources: https://www.localcities.ch/fr/associations/courchapoix/8629/302163
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=H8iDk4Nznvn0i4xZhkeoZA
-
-### FC Courgevaux (club ou organisation)
-- Activités : Football
-- Adresse : Courgevaux
-- Description : Sources: https://www.localcities.ch/fr/associations/courgevaux/3073/7292
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WuObAUIVNfFZQ6KiEme1oA
-
-### FC Courrendlin-Courroux (club ou organisation)
-- Activités : Football
-- Adresses : Courrendlin; Courroux
-- Site web : http://www.fccourrendlin.ch/
-- Description : Sources: https://www.courrendlin.ch/fr/Tourisme-culture-et-loisirs/Societes-locales/Liste-des-societes/Liste-des-societes-locales.html https://www.courroux.ch/fr/Vivre/Societes-locales.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IEAvXsZEiwMJ8Kl5us_32A
-
-### FC Courtedoux (club ou organisation)
-- Activités : Football
-- Adresse : Courtedoux
-- Description : Sources: https://www.localcities.ch/fr/associations/courtedoux/8845/304511
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lMsekvFaQK6jygZb_wAtcw
-
-### FC Courtepin (club ou organisation)
-- Activités : Football
-- Adresse : Courtepin
-- Description : Sources: https://www.localcities.ch/fr/associations/courtepin/3077/7100 https://courtepin.ch/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lKzmLUSgPi-vTv_UMhF1gQ
-
-### FC Cressier (club ou organisation)
-- Activités : Football
-- Adresse : Cressier (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/cressier-fr/3109/7096 https://www.cressier.ch/culture-sport-et-loisir/societes-locales
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OzBFHtnjlWp6v85_4WWPPg
-
-### FC Cugy-Montet-Aumont-Murist (club ou organisation)
-- Activités : Football
-- Adresse : Les Montets
-- Description : Sources: https://les-montets.ch/sports-loisirs-culture/societes-locales
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=j2h1MpRpKSGTIdWmLzztSQ
-
-### FC Dagmersellen (club ou organisation)
-- Activités : Football
-- Adresse : Dagmersellen
-- Description : Sources: https://www.localcities.ch/fr/associations/dagmersellen/2313/105764 https://dagmersellen.ch/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kTiF7SpPuLwLzNYLUgb2zw
-
-### FC Dardania (club ou organisation)
-- Activités : Football
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/294338
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=eLiFL_FdSm0vofkchHb_Xw
-
-### FC Davoser Grasdribblers (club ou organisation)
-- Activités : Football
-- Adresse : Davos
-- Description : Sources: https://www.localcities.ch/fr/associations/davos/4861/132136
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=F076PoW4Z6GeHkoBO0Q3Zw
-
-### FC Deisswil (club ou organisation)
-- Activités : Football
-- Adresse : Stettlen
-- Description : Sources: https://www.localcities.ch/fr/associations/stettlen/813/14864
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Je2lgxZFE0OR0AndYiEp8g
-
-### FC Diegten-Eptingen (club ou organisation)
-- Activités : Football
-- Adresse : Diegten
-- Description : Sources: https://www.localcities.ch/fr/associations/diegten/4009/55608 https://www.diegten.ch/leben-wohnen/organisation/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=iiwbweeys93TGARKrxNWow
-
-### FC Diessbach-Dotzigen (club ou organisation)
-- Activités : Football
-- Adresse : Dotzigen
-- Description : Sources: https://www.localcities.ch/fr/associations/dotzigen/873/283864 https://www.dotzigen.ch/de/dorf/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nJbmdTR0Hm0mQLaGplDUNw
-
-### FC Domdidier (club ou organisation)
-- Activités : Football
-- Adresse : Belmont-Broye
-- Site web : https://fcdomdidier.ch/
-- Description : Sources: https://belmont-broye.ch/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Nkf003LPst4i1HFKA9T5Sw
-
-### FC Donzelle (club ou organisation)
-- Activités : Football
-- Adresses : Russin; Satigny
-- Site web : http://www.fcdonzelle.ch/
-- Description : Sources: https://russin.ch/sport/ https://www.localcities.ch/fr/associations/satigny/8641/1844
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=jvS_SWMdB0hL1oz9V9Uzag
-
-### FC Döttingen (club ou organisation)
-- Activités : Football
-- Adresse : Döttingen
-- Description : Sources: https://www.localcities.ch/fr/associations/dottingen/5761/77552
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Jnm5XTTK3srL75qPxI0wYQ
-
-### FC Döttingen, Trainingsplatz Kleindöttingen (club ou organisation)
-- Activités : Football
-- Adresse : Böttstein
-- Description : Sources: https://www.boettstein.ch/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_EQGIG6SGH-eu85r2TtiLg
-
-### FC Dürrenast (club ou organisation)
-- Activités : Football
-- Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/30552
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hCodnF11ydfl0qx-3OmhGw
-
-### FC Eagles Aarau (club ou organisation)
-- Activités : Football
-- Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/291078 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Du9Cfbw-PHWv2UKOoSzH6Q
-
-### FC EDO SIMME (club ou organisation)
-- Activités : Football
-- Adresses : Erlenbach im Simmental; Diemtigen; Oberwil im Simmental
-- Description : Sources: https://www.localcities.ch/fr/associations/erlenbach-im-simmental/1617/291318 https://www.erlenbach-be.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/diemtigen/1625/291318 https://www.localcities.ch/fr/associations/oberwil-im-simmental/1653/291318
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HXXxfPIhFEfrt6tBxgVKYQ
-
-### FC Egliswil (club ou organisation)
-- Activités : Football
-- Adresse : Egliswil
-- Description : Sources: https://www.egliswil.ch/leben/vereine.html/18
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hzQNie3ZFHd78VDXNP8RGQ
-
-### FC Eibuselection Club de Fútbol (club ou organisation)
-- Activités : Football
-- Adresse : Inwil
-- Description : Sources: https://www.inwil.ch/Adressverzeichnis/Alphabetisch?cid=3
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RDIK_3CKHyfHDFvdhDrnpw
-
-### FC Eiken (club ou organisation)
-- Activités : Football
-- Adresse : Eiken
-- Description : Sources: https://www.localcities.ch/fr/associations/eiken/5389/73832
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=M0r_sgxe0j9d7D6LRegHIQ
-
-### FC Emmenbrücke (club ou organisation)
-- Activités : Football
-- Adresse : Emmen
-- Description : Sources: https://www.localcities.ch/fr/associations/emmen/2101/92728
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OqMTb5xJAV3nLAsO7bYHVQ
-
-### FC Energie Beznau (club ou organisation)
-- Activités : Football
-- Adresse : Döttingen
-- Description : Sources: https://www.localcities.ch/fr/associations/dottingen/5761/77596
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tyQVaKVOBXv6WZlMn6Hlgw
-
-### FC Entfelden (club ou organisation)
-- Activités : Football
-- Adresse : Oberentfelden
-- Site web : http://www.fcentfelden.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/oberentfelden/5045/291086 https://www.oberentfelden.ch/leben-und-gesellschaft/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VmgVYE8MIJlof-bKe5r5ng
-
-### FC Entlebuch (club ou organisation)
-- Activités : Football
-- Adresse : Romoos
-- Description : Sources: https://www.localcities.ch/fr/associations/romoos/2065/99596
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KbHHQwN724LTDvaMTDv2DA
-
-### FC Ependes-Arconciel (club ou organisation)
-- Activités : Football
-- Adresse : Bois-d'Amont
-- Description : Sources: https://www.localcities.ch/fr/associations/bois-d-amont/8910/6132
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_pHIws4MtFfiobaPtd2pWA
-
-### FC Erguël (club ou organisation)
-- Activités : Football
-- Adresses : Saint-Imier; Sonvilier
-- Site web : https://fcerguel.ch/
-- Description : Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/ https://sonvilier.ch/vie-locale/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7BXsmSSNkT_5GmE6DP2WOA
-
-### FC Eschenbach (club ou organisation)
-- Activités : Football
-- Adresse : Eschenbach (LU)
-- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-lu/2141/290682
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zb9sg8DiGp8Bulel5iUrUw
-
-### FC Eschenbach III (Sektion Baubu) (club ou organisation)
-- Activités : Football
-- Adresse : Eschenbach (LU)
-- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-lu/2141/106392
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0I-b2L1PFkqCYN6x9vfXig
-
-### FC Escholzmatt-Marbach (club ou organisation)
-- Activités : Football
-- Adresse : Escholzmatt-Marbach
-- Description : Sources: https://www.localcities.ch/fr/associations/escholzmatt-marbach/2057/101900
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RNMIIbNY_xVY01WZ32dG2w
-
-### FC Etehad Basel (club ou organisation)
-- Activités : Football
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42568
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pfUMqKoK3nHHzihN9hZcKQ
-
-### FC Etoile Biel-Bienne (club ou organisation)
-- Activités : Football
-- Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8520
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wfGk8jyEaNEetGyzlCLQpA
-
-### FC Etoile Laconnex (club ou organisation)
-- Activités : Football
-- Adresse : Laconnex
-- Site web : http://www.fcetoilelaconnex.ch/
-- Description : Sources: https://www.laconnex.ch/vie-locale/societes-sportives/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2F2KcGjI_lYxInzbHJeVSw

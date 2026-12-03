@@ -1,6 +1,6 @@
 # Schwimmen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Schwimmen (Swimming (en), Natation (fr), Nuoto (it)). 173 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
+> Einträge auf Ojou mit der Aktivität Schwimmen (Swimming (en), Natation (fr), Nuoto (it)). 356 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
 
 Schwimmbäder, Schwimmclubs und Kurse.
 
@@ -8,5 +8,6 @@ Siehe auch: [Wasserball](https://ojou.ch/llms/de/activities/water-polo.txt), [Tr
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/no-address-1.txt): 163 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/no-address-2.txt): 10 Einträge
+- [Ohne Adresse (Teil 1 von 3)](https://ojou.ch/llms/de/activities/swimming/no-address-1.txt): 167 Einträge
+- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/swimming/no-address-2.txt): 162 Einträge
+- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/swimming/no-address-3.txt): 27 Einträge

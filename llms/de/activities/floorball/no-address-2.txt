@@ -1,623 +1,1058 @@
-# Unihockey auf Ojou: Ohne Adresse (Teil 2 von 2)
+# Unihockey auf Ojou: Ohne Adresse (Teil 2 von 4)
 
-> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 102 Einträge, nach Postleitzahl sortiert.
+> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 175 Einträge, nach Postleitzahl sortiert.
 
-### Unihockey Club Thun (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Thun
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/283163
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pvbu1n5UdXB1CMViJPcwpw
-
-### Unihockey Club UHC Ajoie (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adressen: Courgenay; Courtedoux; Porrentruy
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/courgenay/8861/287134 https://www.localcities.ch/fr/associations/courtedoux/8845/287134 https://www.localcities.ch/fr/associations/porrentruy/8869/287134
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TNKJjSoiQsdXtGgXGo8WWg
-
-### Unihockey Damen Fideris (Verein oder Organisation)
+### UHC Flyers Widnau (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Fideris
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fideris/4857/131696
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=DLejQFsD_glhrB87t497yA
+- Adresse: Widnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208860 https://www.localcities.ch/fr/associations/widnau/4333/296050
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=srAM_2x_5-Bq6xnQtAhzQA
 
-### Unihockey Emme (Verein oder Organisation)
+### UHC Flying Devils Hindelbank (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adressen: Eggiwil; Rüderswil; Lützelflüh
-- Website: http://www.unihockey-emme.ch/
-- Beschreibung: Sources: https://www.eggiwil.ch/leben-freizeit/vereine https://www.ruederswil.ch/vereine https://www.localcities.ch/fr/associations/lutzelfluh/1929/307857
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0J4JySNMuEYu3gTP_fCOrg
+- Adresse: Burgdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25880
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lvpPgppOFdt8ap3pRDL0ow
 
-### Unihockey Felsberg (Verein oder Organisation)
+### UHC Flying Penguins Niederwil (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Felsberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/felsberg/4733/127380
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=m9EAO_fMXJU-FSC28L80Cg
+- Adresse: Niederwil (AG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/niederwil-ag/5173/202156
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=M5JVU_QPWltg6_vtrx6Zdg
 
-### Unihockey Fricktal (Verein oder Organisation)
+### UHC Flying Penguins Niederwil (Andwil (SG)) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Kaiseraugst
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/255961
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pQ6RrUbTJem4bLtj4rU0Cw
+- Adresse: Andwil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/andwil-sg/4549/286454
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tIukZJ0eiEI9Q9nh-yGpNw
 
-### Unihockey Gais (Verein oder Organisation)
+### UHC Flying Penguins Niederwil (Oberbüren) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Gais
-- Website: https://www.unihockey-gais.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gais/4165/307379 https://www.gais.ch/kultur-freizeit/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CvxhDwzjBK5_BlFpQatzEg
+- Adresse: Oberbüren
+- Beschreibung: Sources: https://www.oberbueren.ch/gesellschaft/vereine.html/65
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wDb3xsYtbSVSQLeyGlJ_zQ
 
-### Unihockey Grauholz (Verein oder Organisation)
+### UHC Frenkendorf-Füllinsdorf (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Rapperswil (BE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14320
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=qZmhlUdcw3Lt4q522NN8Gw
+- Adresse: Hersberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hersberg/3829/286094
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_HXV_97DFRX-u1wh_KYEtg
 
-### Unihockey Gurmels (Verein oder Organisation)
+### UHC Fricktal Stein (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Gurmels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gurmels/3121/286786
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iBWVBcc4Kw9xb7BngsG8ZA
+- Adresse: Frick
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frick/5397/73544
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k18BLteJjxO38Vh8LALc8g
 
-### Unihockey Hasle (Verein oder Organisation)
+### UHC Fully (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Hasle (LU)
-- Website: https://www.unihockey-hasle.ch/
-- Beschreibung: Sources: https://www.hasle-lu.ch/kultur-/-freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dX6Gsq-K0KKYd32KKjxPoQ
+- Adresse: Fully
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fully/8069/286826
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5dvCrtUDAHTJqekxKTabVQ
 
-### Unihockey Kaiseraugst (Verein oder Organisation)
+### UHC Gambarognese (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Kaiseraugst
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49728
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zizASK2Z_ZiSCy4pPqmoPw
+- Adresse: Gambarogno
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gambarogno/6613/286914
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5VPI65-dYa_x5w6TlJ2BVA
 
-### Unihockey La Ferrière (Verein oder Organisation)
+### UHC Genève (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: La Ferrière
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-ferriere/985/303203
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5c7wKtvL5ljV7NYX1RCDKw
+- Adresse: Genève
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/307427
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0VBJVknwRQ2jDn8LTMawCg
 
-### Unihockey Langenthal Aarwangen (Verein oder Organisation)
+### UHC Gladiators Münsingen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Langenthal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/307859
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=suv9b89BcL0OOaGY6n9prQ
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/286674 https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3V3jLc_W1GrJ-VOsrVzSug
 
-### Unihockey Leimental (Verein oder Organisation)
+### UHC Gland (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Oberwil (BL)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43560
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RiE2wrBSlZ4cgKdE3wCu5A
+- Adresse: Gland
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gland/7393/286906
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_oO6RstDklCM3gcPk2OOYA
 
-### Unihockey Luzern (Verein oder Organisation)
+### UHC Glattal Falcons (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Dübendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/286062
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4qYf8y2XnYaJGta5golZ-g
+
+### UHC Grolley (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Grolley-Ponthaux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grolley-ponthaux/8973/6980
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MUsGYtB5WzzLbZ976REUDg
+
+### UHC Grünenmatt-Sumiswald (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sumiswald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumiswald/2009/286186
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E5GsZIwnA7V7Q-oH2iGhJw
+
+### UHC Gruyères (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Bulle
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulle/2897/286390
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PrmGrQn7WEUFfwObHBRcAQ
+
+### UHC Guggisberg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Schmitten (FR)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schmitten-fr/3189/286422
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I2LmBxSI2dF0fhMosZomxA
+
+### UHC Gürbetal RK Belp (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Belp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/286894
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jjSSzO7RwEqfr8djeUD5FA
+
+### UHC Herisau (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/286042
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-waSvmwL7c_8XJgq8c1pHg
+
+### UHC Höfen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Stocken-Höfen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stocken-hofen/1661/31656
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xwqOzriUU5_HqBMyQfVvBA
+
+### UHC Hot Flames Bülach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Freienbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184476
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OR9mOvXQ3oPDyPqzgOwJVg
+
+### UHC Hurricane Unihockey-Club (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/213864
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4c6h3X5eFvdHYEvfYHDNvQ
+
+### UHC Ibex Grächen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Grächen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grachen/8309/39424 https://gemeinde.graechen.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-4CFJCtT035QfGsF-Tzqug
+
+### UHC Jongny (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Vevey
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vevey/7741/286122
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GauhvXMPB_7-JzFTHvyLIQ
+
+### UHC Jonschwil Vipers (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Jonschwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/203980
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=abXmiEgrV_xW1HfLfrx5Mw
+
+### UHC Judgement Benglen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Fällanden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fallanden/485/140612
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_5IIixdiquYJbhYScEjDyg
+
+### UHC Jump Dübendorf (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Dübendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/171528
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FZ3RQtQfuY770mYEN0XqaA
+
+### UHC Jungwacht Sursee '86 (Verein oder Organisation)
+- Aktivitäten: Unihockey, Pfadi
+- Adresse: Sursee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sursee/2249/286630
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Rr_PRvrw6GeJPnKCPf_uPQ
+
+### UHC Juravipers (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Solothurn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/307821
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mtJIo5hQxCLFYeisD_2w2Q
+
+### UHC Juravipers Bellach-Günsberg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adressen: Bellach; Günsberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellach/3513/284919 https://www.bellach.ch/freizeit-kultur/vereine.html/58 https://www.localcities.ch/fr/associations/gunsberg/3537/284919
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qCzT0X_GtbbnIVLYF01zMQ
+
+### UHC Kappelen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Aarberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarberg/649/286106
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Eh5jUmIHLzt9cWUSJD5vRA
+
+### UHC Kerzers-Müntschemier (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Kerzers
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kerzers/3081/20324
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HlSz6zI4CdEr6hF1r6kQ-w
+
+### UHC Kleindöttingen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Döttingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bottstein/5781/77916 https://www.boettstein.ch/vereine https://www.localcities.ch/fr/associations/dottingen/5761/77916 https://www.localcities.ch/fr/associations/klingnau/5805/77916 https://www.localcities.ch/fr/associations/leibstadt/5777/77916...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=36CCqJy6rlsKyXQPf9m9_w
+
+### UHC Kreuzlingen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Kreuzlingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/151116
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lwqt375zfFojnOgFG3yTVQ
+
+### UHC KTV Muotathal (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Muotathal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muotathal/2581/286506
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=19NVTm-dVppiLP944PdHgw
+
+### UHC La Brévine (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: La Brévine
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-brevine/8417/287038
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Asu4l_J_wZW8vNQ6G-BZQA
+
+### UHC La Brillaz Blackfire (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: La Brillaz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-brillaz/3097/307361
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nPGIJ2VuV-mox_YA2tBMDg
+
+### UHC La Chaux-de-Fonds (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: La Chaux-de-Fonds
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-chaux-de-fonds/8401/286118
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K_pu2P1_B27kkkKIn2CsGw
+
+### UHC la Ferrière (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: La Chaux-de-Fonds
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-chaux-de-fonds/8401/307839
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hjt7azZJr-rz6VjZLvnvxA
+
+### UHC La Tour-de-Trême (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Bulle
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulle/2897/286766
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O7QVYhUc_DxuoaPfrF_ZrA
+
+### UHC Le Rouge et Or du Locle (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: La Chaux-de-Fonds
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-chaux-de-fonds/8401/286578
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jh6PhtEzoyByTDmpA9OVXw
+
+### UHC Lenzburg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Lenzburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lenzburg/5481/286650
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zHJ-r3eNvt-bWnia8WuWVA
+
+### UHC Linden (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Linden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/linden/1357/286110
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IXKjgQNdmcLwYho73q6lDQ
+
+### UHC Lions Konolfingen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Konolfingen
+- Website: https://uhclions.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/konolfingen/1321/286142 https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PUdjWLsSOgUbVb_UJNqOMA
+
+### UHC Lions Münsingen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/17000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kKkjmfJtfbebQSLL_aflrQ
+
+### UHC Lok Reinach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Reinach (AG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/307823
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tz014hFN2JwwuJZsT076lw
+
+### UHC Lok Reinach AG (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Reinach (AG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/286126
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K2ubF-l7vTQYP99DZcITVA
+
+### UHC Lommiswil (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Lommiswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lommiswil/3569/296078 https://www.lommiswil.ch/vereine.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NLc6NDqsWM4nUw8FgK9uKg
+
+### UHC Löwen Bürglen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Wuppenau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wuppenau/6101/307827
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FEUbLNkzG41PH3EIylyQOw
+
+### UHC Löwen Bürglen TG (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Wuppenau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wuppenau/6101/286362
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dGJNbvsKeqXTaceMarXVaw
+
+### UHC Lowland Zurich (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Dübendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/286874
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Arz3Vo_Oguv98lRaMSmwxw
+
+### UHC Lugano (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/286746
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lNaDKxg3MLT5wXhM-WFcAA
+
+### UHC Lütisburg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Lütisburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lutisburg/4481/216584 https://www.luetisburg.ch/freizeit-tourismus/vereine/vereine.html/190
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bM-yASqr270doJJiHOqKNA
+
+### UHC Martigny (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Martigny
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/martigny/8061/307363
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zNQ9dTI1okXllNLMJSfd8Q
+
+### UHC Meggen 84 (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Meggen
+- Beschreibung: Sources: https://www.meggen.ch/directories/vereinsliste https://www.meggen.ch/directories/vereinsliste?keywords=kategorie%3ASportvereine&page=0
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9ithA97favz4qrXJJ7Bstw
+
+### UHC Meggen 84 (Luzern) (Verein oder Organisation)
 - Aktivitäten: Unihockey
 - Adresse: Luzern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/89884
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=svYUDfScNSr3HpR2BRyShA
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/90424
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XyTpj3xtDMPoJ0tFy5MLFA
 
-### Unihockey Mix jun. Fideris (Verein oder Organisation)
+### UHC Meiersmaad (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Fideris
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fideris/4857/131728
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=G78A0TY8SDKTYF7C5Sovmg
+- Adressen: Horrenbach-Buchen; Teuffenthal (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/horrenbach-buchen/1865/307829 https://www.localcities.ch/fr/associations/teuffenthal-be/1901/307829
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A8l5TIvFOG5dhZz7kG5VAA
 
-### Unihockey Neyruz Rhinos (Verein oder Organisation)
+### UHC Meiersmaad-Schwanden (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Neyruz (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/neyruz-fr/3037/6520 https://www.neyruz.ch/vivre-a-neyruz/societes-sportives
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=F1sDMfvhfHEwZcpmE24aqg
+- Adresse: Spiez
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/spiez/1669/286234
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iU35LYlBtfcN_Tp4-NVB7Q
 
-### Unihockey Oberwil (Verein oder Organisation)
+### UHC Mo-Mo Black Panthers (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Oberwil (BL)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43592
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ie645XkQkvyzEsO5wyh5nQ
+- Adresse: Mendrisio
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/122544
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=H7NxJUPHilU0Jms4WQjwMA
 
-### Unihockey Ruswil (Verein oder Organisation)
+### UHC Mont-sur-Rolle (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Ruswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruswil/2277/287086
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=i2QuRZFdaO2tICiVcBnlIw
+- Adresse: Mont-sur-Rolle
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mont-sur-rolle/7685/286882
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rzRTE8tscGCryMdpk_pxgg
 
-### Unihockey Satus Kriens (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91600
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hrvreFrnzF8AprmoJUJqUw
-
-### Unihockey Schüpbach (Verein oder Organisation)
+### UHC Moslig (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Signau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/signau/1773/286174
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=YUX-UbolCKjJ0UFynenN3g
+- Adresse: Mosnang
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mosnang/4493/269141
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bhh3IkuXKCaI2VZBoyNyJw
 
-### Unihockey Schüpfheim (Verein oder Organisation)
+### UHC Moudon (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Schüpfheim
-- Website: https://www.unihockeyschuepfheim.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/286982 https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uISjoKYR5OtufKM_JXJoGA
+- Adresse: Moudon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/moudon/7257/286758
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dRGDSvdnGRjO-WgGh6YaIw
 
-### Unihockey Tigers (Verein oder Organisation)
+### UHC Mutschellen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Röthenbach im Emmental
-- Website: http://www.unihockeytigers.ch/home/
-- Beschreibung: Sources: https://www.roethenbach.ch/freizeitkulturtourismus/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gVcPt8wVz1EkX6jud9XrkA
+- Adressen: Berikon; Oberwil-Lieli; Rudolfstetten-Friedlisberg; Widen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/berikon/5161/286974 https://www.localcities.ch/fr/associations/oberwil-lieli/5185/286974 https://www.localcities.ch/fr/associations/rudolfstetten-friedlisberg/5237/286974 https://www.localcities.ch/fr/associations/widen/5209/286974
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bQftBGtL0jmw3Dg8tJ4YNA
 
-### Unihockey Tigers Langnau (Verein oder Organisation)
+### UHC Naters-Brig (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Langnau im Emmental
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29980 https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wo5PiyRlA1Gl2v6yH_6hlw
+- Adresse: Naters
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/naters/7869/38284
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GH8SohuJvppvQMTTizEi0Q
 
-### Unihockey Tigers Linden-Röthenbach (Verein oder Organisation)
+### UHC Nendaz (Uni hockey) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Mirchel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mirchel/1325/29152
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nbUSg9rUyJ8CHb9Scm0kfA
+- Adresse: Nendaz
+- Beschreibung: Sources: https://www.nendaz.org/fr/vie-locale/clubs-sportifs-78/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=w3URL5Xvdhw2UeniasMtnA
 
-### Unihockey Tigers Zäziwil (Verein oder Organisation)
+### UHC Nesslau Sharks (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Zäziwil
-- Website: http://www.unihockeytigers.ch/
-- Beschreibung: Sources: https://www.zaeziwil.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1r1hPGc1eu96aCfBsRf9-w
+- Adresse: Wattwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wattwil/4485/286266
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tEOMLaSdocABVSHXLrQXqQ
 
-### Unihockey Torpedo Rümlingen (Verein oder Organisation)
+### UHC Neyruz Rhinos (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Rümlingen
-- Website: http://unihockey-torpedo-ruemlingen.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rumlingen/3941/54540 https://www.ruemlingen.ch/bildung-und-kultur/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=foZTGRwI0jSWYaq7BdyQzA
+- Adresse: Essertines-sur-Yverdon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/essertines-sur-yverdon/6925/286366
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NX65lQTfC7hkpQ6tbvJg9g
 
-### Unihockey Tösstal-Wila/Saland (Verein oder Organisation)
+### UHC Noréaz Lions (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Widen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/widen/5209/195616
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dsZ1xXT0MQNyO4XMzGK05g
+- Adresse: Prez
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/prez/8895/6844
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hprw9CIvcOG6bd0pmRP16Q
 
-### Unihockey Turnverein Othmarsingen (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Hunzenschwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hunzenschwil/5537/82412
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SHaWA-vbktO3dOfg9l19Kg
-
-### Unihockey TV Grosswangen (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Grosswangen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grosswangen/2213/307869
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zN4ddl2ru32ZTfgQbJdZbA
-
-### Unihockey TV Seon (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Seon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seon/5513/295946
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_WfRYTuD50enz1d06jaN4Q
-
-### Unihockey UHC Tigers Chapelle (Verein oder Organisation)
+### UHC Nuglar United (Hölstein) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Rue
-- Beschreibung: Sources: https://rue.ch/notre-commune/societes-de-lintersociete/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rDuPlw8I0oLNAXYWebdJRg
+- Adresse: Hölstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/holstein/4005/53892
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AA1yoXAaXH-vfddeZoIwIQ
 
-### Unihockey Wildgoose Wil AG (Verein oder Organisation)
+### UHC Nuglar United (Nuglar-St. Pantaleon) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Mettauertal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mettauertal/5437/77016
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CQg2_DdXW9U0QeqwxpB2YA
+- Adresse: Nuglar-St. Pantaleon
+- Website: http://www.nuglar-united.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nuglar-st-pantaleon/3369/53892 https://www.nuglar.ch/freizeit-kultur-gewerbe/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BfcrX5IHedB2JLwPB9Fh-A
 
-### Unihockey Young Tigers Verein Landiswil (Verein oder Organisation)
+### UHC Oberland 84 Interlaken (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Landiswil
-- Beschreibung: Sources: https://www.landiswil.ch/dorfleben/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hItsa4o4Mf8aTfuPGXfPWA
+- Adresse: Beatenberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36368
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q6mGzriKFEqFnprc5oMyXw
 
-### Unihockey Youngsharks Port (Verein oder Organisation)
+### UHC Obersiggenthal (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Port
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/port/1557/286978
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-CyHY2US6YVKebA8eMCWhQ
+- Adresse: Obersiggenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/286374
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s0F9ehUxM7iQFSMhdt6sIA
 
-### Unihockey-Club (EdB) Fideris (Verein oder Organisation)
+### UHC Obersimmental (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Klosters
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/klosters-serneus/4893/132128
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=muVO3fGqEJ1HYu6YYNl3_A
+- Adresse: Boltigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/boltigen/1697/35132 https://www.boltigen.ch/leben/vereinsverzeichnis.html/27/l/de https://www.boltigen.ch/leben/vereinsverzeichnis.html/27
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1Il-J39worvQaJ9JFl0zUQ
 
-### Unihockey-Club (Red Lions) (Verein oder Organisation)
+### UHC Obersimmental Boltigen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Ueberstorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ueberstorf/3221/19768
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=L4Hh3DD7Im_rDn3HZLmhNA
+- Adresse: Zweisimmen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zweisimmen/1685/287066
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9ZQ5hBGtKzcU-9KO5Gkx7A
 
-### Unihockey-Club Blumenstein (Verein oder Organisation)
+### UHC Oekingen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Blumenstein
-- Beschreibung: Sources: https://www.blumenstein.ch/dorfleben/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=K45dKGWBEMhmP0X78PX6xg
+- Adresse: Kriegstetten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/286386
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gWWALPOW-2ScNAqAafBwnw
 
-### Unihockey-Club Blumenstein (Wichtrach) (Verein oder Organisation)
+### UHC Oldstars Boningen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Wichtrach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/17320
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7i8_Wx22-TUumY-9T_D0iA
+- Adresse: Boningen
+- Beschreibung: Sources: https://www.boningen.ch/freizeit/vereine.html/50
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VyTlqvwdMsjcXrPI19sZhg
 
-### Unihockey-Club Churwalden-Malix (Verein oder Organisation)
+### UHC Olten Falcons (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Churwalden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/churwalden/4881/128608
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ojDk29aMUuguoTDhabJANw
+- Adresse: Olten
+- Website: http://www.oltenfalcons.ch/
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s12GyAEIK4UnzyD6Pm56bg
 
-### Unihockey-Club de Sâles (Verein oder Organisation)
+### UHC Partizan Rubiswil (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Ingenbohl
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116760
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VW1HSeFW-yxRJ-A3WnieUw
+
+### UHC Pfannenstiel Egg-M.-O. (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Egg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/egg/501/286490
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VanymSIRde3hWHVglAEJlA
+
+### UHC Pfannenstiel, Egg-Maur-Oetwil a. S. (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Egg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/egg/501/141292
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Om12OIX9z-wKetFu0uAE1g
+
+### UHC Phoenix Loc (Crans-Montana) (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Crans-Montana
+- Beschreibung: Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hPwJhW_vqytBQaIfEAAKng
+
+### UHC Phoenix Loc (Le Locle) (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Le Locle
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/le-locle/8425/307365
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ftg54ktMAgTHTPYNcjhYxg
+
+### UHC Pieterlen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Pieterlen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pieterlen/885/286406
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sCFHeqg6WjzdmbEdQfUs6g
+
+### UHC Pinguin Schötz (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Schötz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schotz/2361/307367 https://www.schoetz.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1Jj3yba7e_w9uLmvXdykQg
+
+### UHC Poliez Gladiators (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Poliez-Pittet
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/poliez-pittet/6949/303995
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BOCoVw037Sx2OPaAGw13-Q
+
+### UHC Powermäuse Brugg AG (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Brugg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brugg/5265/286394
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6jGJrFnNLH_QO1gC8oa6pQ
+
+### UHC R. Grabs-Werdenberg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sennwald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sennwald/4381/307831
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8g-GQwwDjGikb-ChedGShQ
+
+### UHC Racoons Herzogenbuchsee/Heim. (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Herzogenbuchsee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herzogenbuchsee/1973/286334 https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bE2tVtv18c7H8HqVXVm4eg
+
+### UHC Ramba Zamba Merenschwand (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Merenschwand
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/merenschwand/5573/286170
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6v-fCeC4yUIXzBgTMr7IBw
+
+### UHC Rangers Grabs-Werdenberg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Grabs
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grabs/4361/244326
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=keHoM48XErenquJjBt0qSQ
+
+### UHC Reconvilier (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Orvin
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/orvin/1021/286442
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mK_KPi5tiWzVashDXmeegw
+
+### UHC Red Devils Root (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Root
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/root/2157/95004
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=r_g-UR7S0yg19_qBXTAHuQ
+
+### UHC Richenthal Cannibals (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Reiden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reiden/2345/286158 https://www.reiden.ch/dienstleistungen-und-angebote/sport-freizeit/vereinsverzeichnis.html/116/l/de
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cVc3a3Qfbke7nwxs-TaivQ
+
+### UHC Riehen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Riehen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/riehen/3705/45100 https://www.riehen.ch/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Se4iZYFdMaaYWoAi_pel6A
+
+### UHC Rotweiss Erlenbach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Zweisimmen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zweisimmen/1685/35336
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hMxerjDrIEKeHrVxeJ4HzA
+
+### UHC Saane-Fribourg (Verein oder Organisation)
 - Aktivitäten: Unihockey
 - Adresse: Fribourg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/5212
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=afLzCrSD_QxujHnybR0wiQ
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/5352
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FuLMs1Rtitwba6xkKnYiIA
 
-### Unihockey-Club Flamatt-Sense (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Neuenegg
-- Beschreibung: Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=b3eIzlYHqC68857YQsMPBg
-
-### Unihockey-Club Frenkendorf-Füllinsdorf (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Frenkendorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frenkendorf/3821/51820
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ksrLpSnxnDMsw7Oi5nvJvA
-
-### Unihockey-Club Grünenmatt-Sumiswald (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Lützelflüh
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lutzelfluh/1929/27704 https://www.luetzelflueh.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QUc0jZeRTakrteW-FRz-zg
-
-### Unihockey-Club Guggisberg (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Guggisberg
-- Beschreibung: Sources: https://www.guggisberg-be.ch/vereine/ https://www.localcities.ch/fr/associations/schwarzenburg/1765/18936
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cJumbOE1RdA6Ot777GGN9A
-
-### Unihockey-Club Lenzerheide-Valbella (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Vaz/Obervaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128848
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9wQdCOvF-Q09s8ChcjP6KA
-
-### Unihockey-Club Obersiggenthal (UHCO) (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Obersiggenthal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79776
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=C8KaHZ_siVYas80zzNYWtg
-
-### Unihockey-Club Ramba-Zamba (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adressen: Beinwil (Freiamt); Merenschwand
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beinwil-freiamt/5561/86312 https://www.merenschwand.ch/leben/vereine.html/71
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=72u7rNvyFlVezreL0wVTpg
-
-### Unihockey-Club Rüti b. Büren (Verein oder Organisation)
-- Aktivitäten: Unihockey
-- Adresse: Biel/Bienne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/9044
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KzYIOk5z5O6xlRdh3V6n8g
-
-### Unihockey-club site internet (Verein oder Organisation)
+### UHC Sâles (Verein oder Organisation)
 - Aktivitäten: Unihockey
 - Adresse: Sâles
-- Beschreibung: Sources: https://commune-sales.ch/vie-locale-et-economie/societes-villageoises-et-inter-societes-de-sales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GUbPxF8P5uchJN2sQOxHPg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sales/2917/286566
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Pm7qa1_vy5-2X0XyPavOcg
 
-### Unihockey-Club Teufen (Verein oder Organisation)
+### UHC Sarganserland (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sargans
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sargans/4385/286262
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fguADXpVfGPdztMSrx_ZrA
+
+### UHC SATUS Bern-Länggasse (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12376
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hpCykRYnE58JtnSgS2hQqQ
+
+### UHC Satus Dragons Heimberg (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Heimberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/heimberg/1873/307371
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HTR6k89s5B5JpeHyL80gsw
+
+### UHC Schaan (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sennwald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sennwald/4381/307369
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TsrnIEOInh13dUWThGYvcA
+
+### UHC Scorpions Oftringen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Oftringen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oftringen/5729/63908
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0r41nWJHpL38hIN0ln4Gcw
+
+### UHC Seedorf BE (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Seedorf (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seedorf-be/681/286326 https://www.seedorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rGmVva69GHiHJjKhmUNK5A
+
+### UHC Selzach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Selzach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/selzach/3593/307373
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RlwUhsMCxaMxSiUspSDhaw
+
+### UHC Sharks Kägiswil-Alpnach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sarnen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sarnen/2625/286446
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DNF8aHqp8jYF49RJY5bkfA
+
+### UHC Sierre (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sierre
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sierre/8249/277917 https://www.localcities.ch/fr/associations/anniviers/8269/277917 https://www.localcities.ch/fr/associations/noble-contree/8926/277917
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gFiZqHnFnveE7OxFsqBapA
+
+### UHC Sierre-Challenge (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sierre
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sierre/8249/286590
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XzGI8dUsbBll7oBA3FQEGw
+
+### UHC Silver Hawks Villmergen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Villmergen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villmergen/5217/84652
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZgC9hAGMk-wUbnF86k5FeA
+
+### UHC Snails Dietikon (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Dietikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dietikon/629/296086
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gl73lY_aLT25ejz52epskQ
+
+### UHC Speicher Bears (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Speicher
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/speicher/4185/287042
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cTOFkzTjMXlZGrdgoCJZ7Q
+
+### UHC Spiders St. Margrethen SG (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: St. Margrethen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/286514
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ftgzZMBp7oI_UVwLz6GgFw
+
+### UHC St-Maurice Pécaporés (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Saint-Maurice
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-maurice/8197/286670
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O7mYWG5ytRahQGBQCVvvXQ
+
+### UHC Stans (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Oberdorf (NW)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111812
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NJ7Feun6By9LG9XGSWO_yg
+
+### UHC Tafers-Schmitten (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Tafers
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tafers/3213/295982
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lCEAn7H-L71qUnRDgTZGpw
+
+### UHC Tägerwilen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Tägerwilen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tagerwilen/6025/286378
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ca1fU2_xt7ZwKiEkF0oYOg
+
+### UHC Teufen / Bühler (Unihockeyclub) (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Bühler
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buhler/4189/198972
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tmQaMIUbXfdOpK4BaZlReA
+
+### UHC Teufen Legend (Verein oder Organisation)
 - Aktivitäten: Unihockey
 - Adresse: Teufen (AR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/teufen-ar/4217/213880
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7WeMCOrXD3jpWAJCOM6ZOA
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/teufen-ar/4217/295974
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G4GHiLCMqb-q7m3wKerMjQ
 
-### Unihockey-Club Tigersharks Kulm (Verein oder Organisation)
+### UHC Thayngen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Oberkulm
-- Beschreibung: Sources: https://www.oberkulm.ch/vereine.html/56
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=odqD7yn56hF9588lJoCcBA
+- Adresse: Dachsen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dachsen/89/307833
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5VjYYEiHPzFLJy3QBok3dg
 
-### Unihockey-Club UHC Kappelen (Verein oder Organisation)
+### UHC Thun (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Thun
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/286206
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RyeZ9tnBinNkDH_quHAtAw
+
+### UHC Tigers H.-T. (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Hägendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagendorf/3605/307835
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sQVsX_WNtLIdSmzHItdUrA
+
+### UHC Tigers Härkingen-Trimbach (Härkingen SO) (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Härkingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/harkingen/3249/62320 https://www.haerkingen.ch/freizeit/vereine-in-haerkingen.html/71
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y_3MReJGUSH9N5bSCfPAiA
+
+### UHC Tigers Härkingen-Trimbach (Rickenbach (SO)) (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Rickenbach (SO)
+- Beschreibung: Sources: https://www.rickenbachso.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3F3EpKb-qUEJRzKJqnEUgQ
+
+### UHC Tigers Härkingen-Trimbach (Trimbach SO) (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Trimbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62320
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2X3UrWL0gHa-8_NpmYu29Q
+
+### UHC Treyvaux Gladiators (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Treyvaux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/treyvaux/3049/286510
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nw-KX7YglTrzVN_w2aBikg
+
+### UHC Trimbach (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Oberbuchsiten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberbuchsiten/3281/286602
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kBd2UiUmHS6lLiTcFfzxyQ
+
+### UHC Tuggen-Reichenburg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Lachen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lachen/2537/188356
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=osVUikxcS3UySJmSCKkcqg
+
+### UHC TV Grosswangen (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Grosswangen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grosswangen/2213/295998
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3JED3UzFB99z0Hlk18JTYA
+
+### UHC TV Schüpfheim (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Schüpfheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/101696
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z_YBEO1BuHMfHI2JmY6sNA
+
+### UHC Unihockeyclub Ennetbürgen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Oberdorf (NW)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111820
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4ImmtMSNPXCDsNqEuDj8Qg
+
+### UHC United Toggenburg (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Nesslau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/286166
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=n7Qrb-IsoFo8EGEh49LNpg
+
+### UHC Vikings Bern (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/307375
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f0nh_JFNSjq0dkJ72H73pA
+
+### UHC Villaraboud (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Siviriez
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/siviriez/2813/286910
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tJymLmrykwKwre2n8GguhQ
+
+### UHC Visper Lions (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Visp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/visp/8365/286194 https://www.visp.ch/de/freizeit-kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bE4_XRN26TXSqpN7zuykwg
+
+### UHC Visper-Lions (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Visp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/visp/8365/39736
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p6h_rVzECMTY6IzJqzgvbw
+
+### UHC W.W. Schüpfen-Busswil (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfen/685/286866
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HUsbEWA8no9SWKFoOMcXkQ
+
+### UHC Waldkirch-St. Gallen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Waldkirch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/waldkirch/4613/286182
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I05gX_Hv_wNYR0BS9DkEHA
+
+### UHC Walkringen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Worb
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/15652
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LvPMEVbld1rREivtijolLQ
+
+### UHC Wängi (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Wängi
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangi/6077/286598
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nwFOFN6FgcC1s4Ycyiw6bQ
+
+### UHC White Sharks (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Sulgen
+- Beschreibung: Sources: https://www.sulgen.ch/dorfleben/vereine.html/30
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lTZx4layDqo4_qs2QMQ_-Q
+
+### UHC White Sharks Sulgen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adressen: Wuppenau; Weinfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wuppenau/6101/286470 https://www.localcities.ch/fr/associations/weinfelden/6149/167860
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GXlZLQuHs1x35RKWqWtIRw
+
+### UHC White Storm Oron-la-Ville (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Oron
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oron/7529/286994
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vFfW16WQeiV1VdHeep1WTw
+
+### UHC White Wings Schüpfen-Busswil (Verein oder Organisation)
 - Aktivitäten: Unihockey
 - Adresse: Lyss
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/21364
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7Knm7kCq-Jlxo3Hsv2dAIA
+- Website: http://www.whitewings.ch/
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=l4cInpvUOLDkTxGh49Zwlg
 
-### Unihockey-Club UHC Sissach (Verein oder Organisation)
+### UHC Wil SG (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Böckten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bockten/3885/56056
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fB_2kx_sgqC_QlByQRdI7Q
+- Adresse: Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/213840
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZDZ2u80t5EDBHmC2wfMBUg
 
-### Unihockey-Gruppe „Ex das Bier“ (Verein oder Organisation)
+### UHC Wilddogs Sissach (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Fideris
-- Beschreibung: Sources: https://atfidris.ch/dorflaebae/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=go7n_KjHvMIIADNSBLYrQQ
+- Adresse: Sissach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sissach/3957/286310
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y7Nk9C4mkKpkYniKX0YY-Q
 
-### Unihockey-Gruppe Saas (Verein oder Organisation)
+### UHC Wolhusen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Klosters
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/klosters-serneus/4893/131876
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MLRFE1jiucgSnCAXYstkHw
+- Adresse: Menznau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/menznau/2325/286434
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iVkOzZf0N--CKpHYGWu_ig
 
-### Unihockey-Team Aarau (Verein oder Organisation)
+### UHC Wygorazzi Wyssachen (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69824 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rhkHyo2xGmM1YTLd2uVl7Q
+- Adresse: Wyssachen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wyssachen/1949/307377 https://www.wyssachen.ch/freizeit-tourismus/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mHJ-lHrm5KmNhSZancx3-w
 
-### Unihockey-Team Düdingen (Verein oder Organisation)
+### UHC Yardstix (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Düdingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dudingen/3177/19988
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GyPHD68WeCZpBW1dGIZkYQ
+- Adresse: Walterswil (SO)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/walterswil-so/3609/283748
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rLui7MNMOLsoBDDIUfFXuA
 
-### Unihockey-Team Krattigen (Verein oder Organisation)
+### UHC Yardstix Walterswil (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Aeschi bei Spiez
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/33952
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fMU6oReeBe9U70A_rKENug
+- Adresse: Walterswil (SO)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/walterswil-so/3609/287058
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=05QcP4tdkqOj-7eKHPuIyA
 
-### Unihockey-Team Schangnau (Verein oder Organisation)
+### UHC Zuger Highlands (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Schangnau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102428
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=K7TJJxckZBRtWU-8XpYawg
+- Adresse: Unterägeri
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterageri/2693/286098
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OPWxlDD4vFPnaFrddSZY1A
 
-### Unihockey-Team Schüpbach (Verein oder Organisation)
+### UHC Zuger Highlands Sportvereinigung Menzingen-Aegeri (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Signau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/signau/1773/29356
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=AO-ZA7MPbGeF0NcnP2vGfg
+- Adresse: Unterägeri
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterageri/2693/109084
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uJ1sN0ek9QRkTWB6zCSlvg
 
-### Unihockey-Team TV Wohlen (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Wohlen bei Bern
-- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=x9hRuYePo1RziniH-EN6Fg
-
-### Unihockey-Verein Bärner Chnebeler (Verein oder Organisation)
+### UHC Zugerland (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Burgdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/244574
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hTxabv2wvQJtI3dfpXjTmg
+- Adresse: Cham
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cham/2681/109756
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8s8YrhFvqpk4hSz8quzxVA
 
-### Unihockeyclub 90 (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Cazis
-- Beschreibung: Sources: https://cazis.ch/kultursport-und-freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SpNtNssrTeGlLocEsZXgkg
+### UHC Zuzwil-Wuppenau (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adressen: Niederhelfenschwil; Zuzwil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/niederhelfenschwil/4521/286926 https://www.zuzwil.ch/freizeit/vereine.html/84
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lKx9qdIwopRads8zEWhxSA
 
-### Unihockeyclub 90 Cazis (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Thusis
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thusis/4641/135064
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mGMUqIU2AKgWq9ypJjJYgg
+### ULA Unihockey Langenthal-Aarwangen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Langenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67320
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K-wGGXquOvzPvi3yY-wlsw
 
-### Unihockeyclub Alterswil-St. Antoni (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Tafers
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tafers/3213/5532
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=A6Ifbpe5pLT5opmBfJXc4Q
-
-### Unihockeyclub Arosa (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Malans
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/malans/4949/131224
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QXGtaqYW_XvhDJokVqF62g
-
-### Unihockeyclub Bern-West (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Bätterkinden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/23912
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bxt5znR5eyfgFTtNekCEow
-
-### Unihockeyclub Bever (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Bever
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bever/4757/135952
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Oscfmbx0VNU_2A7WIoaE7w
-
-### Unihockeyclub Blau-Gelb Cazis (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adressen: Sils im Domleschg; Thusis
-- Website: http://www.uhc-blaugelbcazis.ch/
-- Beschreibung: Sources: https://www.sils-id.ch/vereinsliste/ https://www.localcities.ch/fr/associations/thusis/4641/135060
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pRHyWnUF0DAFbxjWmaok_w
-
-### Unihockeyclub Domat/Ems (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Domat/Ems
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127668
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=grhm1_POu-jtvpUVgtcdaQ
-
-### Unihockeyclub Flamatt-Sense (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Wünnewil-Flamatt
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wunnewil-flamatt/3229/19780
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VInjP5H3JWIymb74BWT55A
-
-### Unihockeyclub Flims (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Flims
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/flims/4725/128064
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gabo_dTVdGFb-by4VIotkQ
-
-### Unihockeyclub Grünenmatt-Sumiswald (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Sumiswald
-- Beschreibung: Sources: https://www.sumiswald.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=aXZ5A50AMgHR23Eblg0xLQ
-
-### Unihockeyclub Gürbetal RK (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Riggisberg
-- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GxhpLdbx_VakMy8lQrCfzA
-
-### Unihockeyclub Gurmels (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Gurmels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gurmels/3121/20408
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kmCHFmYqTJrSJc9J1kVwXQ
-
-### Unihockeyclub Herisau (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
+### Unihockey - CVJM (Verein oder Organisation)
+- Aktivitäten: Unihockey
 - Adresse: Herisau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200188
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cXDViAkivJ9wgVESxUQuGA
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200040
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HV5wu4ClyRQ-9Gl99hzmKw
 
-### Unihockeyclub Hornets Regio Moosseedorf-Worblental (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Jegenstorf
-- Beschreibung: Sources: https://www.jegenstorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rgxDUtq4WctMpodlkB7moA
+### Unihockey (Turnverein) (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Lüterkofen-Ichertswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luterkofen-ichertswil/3341/60504
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wfs1L9g8PQH4JmodtEoHmQ
 
-### Unihockeyclub Killwangen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Killwangen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/killwangen/5073/194924
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vtGLvXecLG2VhTHlq1s50g
-
-### Unihockeyclub Lake Hill Seeberg-Oschwand (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Herzogenbuchsee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herzogenbuchsee/1973/24632
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5FbvUKqBoOIRNY8F3Az0RQ
-
-### Unihockeyclub Lenzburg (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
+### Unihockey Aargau United (Verein oder Organisation)
+- Aktivitäten: Unihockey
 - Adresse: Lenzburg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/83440 https://www.localcities.ch/fr/associations/hendschiken/5517/83440 https://www.localcities.ch/fr/associations/hunzenschwil/5537/83440 https://www.localcities.ch/fr/associations/lenzburg/5481/83440 https://www.localcities.ch/f...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=g53-zP_tr-AsNlstbD8lCg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lenzburg/5481/287030
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ALNSmNgP6B01getZkhKvqw
 
-### Unihockeyclub Lenzerheide-Valbella (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Vaz/Obervaz
-- Beschreibung: Sources: https://www.vazobervaz.ch/sport-and-freizeit/vereine/sportvereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ji5lhi1IA8ac7xgmKlrzCA
-
-### Unihockeyclub Meiersmaad (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adressen: Sigriswil; Uetendorf
-- Beschreibung: Sources: https://www.sigriswil.ch/de/vereinsverzeichnis/?navid=782857782857 https://www.localcities.ch/fr/associations/uetendorf/1905/32828
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=u986PcFtjPJACXImefO0Vw
-
-### Unihockeyclub Mutschellen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Widen
-- Beschreibung: Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nC_XVWSxBn46YWLrn1eLAg
-
-### Unihockeyclub Pieterlen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Pieterlen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pieterlen/885/9740
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Lt8nv_9CncXnHzaOr4jnnQ
-
-### Unihockeyclub Red Taurus Wislikofen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Zurzach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/82244
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IEFzvvSYulod7ffofj-ZSA
-
-### Unihockeyclub Red-Scorpions (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Oberwil-Lieli
-- Beschreibung: Sources: https://www.oberwil-lieli.ch/wohnen-leben/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=I1FR8InNx0hekQMEEsHPzw
-
-### Unihockeyclub Red-Scorpions, Oberwil-Lieli (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Unterlunkhofen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterlunkhofen/5205/193320
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=26E2v5XFacZG7bdq3yU2qw
-
-### Unihockeyclub Rüschegg (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Rüschegg
-- Beschreibung: Sources: https://www.rueschegg.ch/vereine/ https://www.localcities.ch/fr/associations/schwarzenburg/1765/18716
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y53pKkPaclwbBPWPqxL_Hg
-
-### Unihockeyclub Tigersharks Kulm (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Unterkulm
-- Beschreibung: Sources: https://www.unterkulm.ch/freizeit-und-kultur/vereine.html/563
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=V4we2ZhxNBh8LvZaMFDO0Q
-
-### Unihockeyclub Tigersharks Unterkulm (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Unterkulm
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterkulm/5377/88036
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1xpo7w6PvzPL73ug0gzwLQ
-
-### Unihockeyclub Tornados Frutigen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Reichenbach im Kandertal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reichenbach-im-kandertal/1193/34672
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ypDHjsAFSHI3uad1zIF7vg
-
-### Unihockeyclub White Wings Schüpfen-Busswil (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Schüpfen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfen/685/21944 https://www.schuepfen.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lnH-NYHmd8E0OznrcEhuog
-
-### Unihockeyclub Zurzach (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Obersiggenthal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79816
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=434lGpjtBioqNmhuProYjA
-
-### Unihockeygruppe „Schwarzi Sohlä“ (Verein oder Organisation)
+### Unihockey Altnau (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Fideris
-- Beschreibung: Sources: https://atfidris.ch/dorflaebae/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5Z-GbCJAzts8yCjp1kIS8g
+- Adresse: Altnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altnau/5981/243698
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=biI1PTDhP2Mm1VLQJubb8g
 
-### Unihockeygruppe Bünzen (Verein oder Organisation)
+### Unihockey Appenzell (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Muri (AG)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muri-ag/5585/86116
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PiE6aac3dx5YxKMLaDmE6w
+- Adresse: Schwende-Rüte
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198604
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rlqK8fNTeKWYxnDhcwCPwA
 
-### Unihockeyteam Alpenpower Oberhasli (Verein oder Organisation)
+### Unihockey Ascona (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Luzein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzein/4909/131808
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0v45ABFKFFiaB11YEo40VA
+- Adresse: Ascona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ascona/6221/120764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b3U7HNMplO6xQTK4zIvYCQ
 
-### Unihockeyteam Krattigen (Verein oder Organisation)
+### Unihockey Baden-Birmenstorf (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Krattigen
-- Beschreibung: Sources: https://www.krattigen.ch/dorfleben/vereine-krattigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gHuvonGzUfWPFHXQfGHRgA
+- Adresse: Remetschwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/remetschwil/5093/286858
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5Oad99kNzIod7rS86XCTEw
 
-### Unihockeyteam Saas (Verein oder Organisation)
+### Unihockey Basel Regio (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Klosters
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/klosters-serneus/4893/131952
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xgVp4MsmB-o3KwIRpoCD3Q
+- Adresse: Oberwil (BL)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43536
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=upY02Z5YlFiu6Hcpe4RhTA
 
-### Unihockeyverein Brunegg (Verein oder Organisation)
+### Unihockey Bassersdorf - Nürensdorf (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Brunegg
-- Beschreibung: Sources: https://www.brunegg.ch/leben/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lVc4t9ohb34_ZJAPJNlKFw
+- Adresse: Bassersdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bassersdorf/153/286750
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pdzvYL16Ek3ucoj7B1QD2A
 
-### Wizards Bern Burgdorf, Unihockey Damen (Verein oder Organisation)
+### Unihockey Bassersdorf Nürensdorf (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Burgdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/287006
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mTNUEXNXYY1VaArKiQFMgA
+- Adresse: Bassersdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bassersdorf/153/286038
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pwj24pux0LD1krcmj76ChQ
 
-### Zizers United (Unihockey) (Verein oder Organisation)
+### Unihockey Beringen (BESJ) (Verein oder Organisation)
 - Aktivitäten: Unihockey
-- Adresse: Zizers
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zizers/4917/131048
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=NbmBlVsSU7EenVsknHQAnQ
+- Adresse: Beringen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beringen/4093/147048 https://www.beringen.ch/de/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-uIiG5MA6j7oYKjmydiUHQ
+
+### Unihockey Berner Oberland (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Seftigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seftigen/1761/307847
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ezsvGElqGLQqcgnluGbidA
+
+### Unihockey Berner Oberland Höfen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Seftigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seftigen/1761/287078
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-nhDAUEeH7v1MJhZWqWZlg
+
+### Unihockey Burning Fighters Ziefen (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Titterten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/titterten/4041/53688
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PXdtqoxAhH_BgkZ0R6oKxg
+
+### Unihockey Castle Stars Trin (Verein oder Organisation)
+- Aktivitäten: Unihockey
+- Adresse: Trin
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trin/4749/127856
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bULCeexaK5TW1nDaI45M3w
+
+### Unihockey Club Ajoie (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Courgenay
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/courgenay/8861/307849
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nEK6ayPU8B3zu5vLfSGWag
+
+### Unihockey Club Barracudas Romanshorn (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Romanshorn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/romanshorn/5885/170348
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_9WcYy10IMfMgdH4dxcJxw
+
+### Unihockey Club Elgg (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Elgg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/elgg/653/154984
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QIHw6vGpuyeuJTVS-WMArQ
+
+### Unihockey Club Endingen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Endingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/endingen/5765/77476
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G-xgwlZrRpCabeFD4MfVBw
+
+### Unihockey Club Glâne (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adressen: Rue; Siviriez
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rue/2825/301099 https://www.localcities.ch/fr/associations/siviriez/2813/307387
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9S9DlTlpNSS2dJwK7KqSaA
+
+### Unihockey Club Glâne (UHC Glâne) (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Ursy
+- Website: https://www.uhcglane.ch/
+- Beschreibung: Sources: https://www.ursy.ch/vie-locale/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XW6mrWBD7OPzRXBd7oC4WQ
+
+### Unihockey Club Glâne Rue (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Lucens
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lucens/7313/307851
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oWXrzNhI7Dubnn6mpA01CA

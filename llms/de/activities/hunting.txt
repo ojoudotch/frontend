@@ -1,6 +1,6 @@
 # Hunting auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Hunting. 248 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
+> Einträge auf Ojou mit der Aktivität Hunting. 440 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-03.
 
 
 
@@ -8,5 +8,6 @@
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/hunting/no-address-1.txt): 172 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/hunting/no-address-2.txt): 76 Einträge
+- [Ohne Adresse (Teil 1 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-1.txt): 172 Einträge
+- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-2.txt): 171 Einträge
+- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-3.txt): 97 Einträge

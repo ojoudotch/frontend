@@ -1,63 +1,993 @@
-# Schwimmen auf Ojou: Ohne Adresse (Teil 2 von 2)
+# Schwimmen auf Ojou: Ohne Adresse (Teil 2 von 3)
 
-> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 10 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 162 Einträge, nach Postleitzahl sortiert.
 
-### SRM - Schwimmklub Region Murten (Verein oder Organisation)
+### Schwimmen für Alle Reinach (Reinach (BL) BL) (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Murten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/courgevaux/3073/284096 https://www.localcities.ch/fr/associations/kerzers/3081/284096 https://www.localcities.ch/fr/associations/meyriez/3137/284096 https://www.localcities.ch/fr/associations/muntelier/3141/284096 https://www.localcities.ch/fr/a...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IxgXzs5p-Itg5tXQ3JUOnQ
+- Adresse: Reinach (BL)
+- Website: http://www.sfar.ch/
+- Beschreibung: Sources: https://www.reinach-bl.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YwsI4QFQ3I8Wek8eyDuD3w
 
-### SRM - Schwimmklub Region Murten (Ins) (Verein oder Organisation)
+### Schwimmgruppe Degersheim (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Ins
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ins/1077/284096
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kR2Hg9xSa97To2XUm2m7RQ
+- Adresse: Degersheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/degersheim/4501/200968
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IGZeK3_qNT94o1jq0-PCXg
 
-### SRM - Schwimmklub Region Murten (Kriechenwil) (Verein oder Organisation)
+### Schwimmklub Bern (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adressen: Kriechenwil; Münchenwiler
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriechenwil/1397/284096 https://www.localcities.ch/fr/associations/munchenwiler/1405/284096
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Go1YtvOszFNh9My8EoMAmw
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12260
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=futOSH-1YGwkq0gPHIVWzQ
 
-### SSS Charmey (Verein oder Organisation)
+### Schwimmklub Bödeli (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Val-de-Charmey
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/val-de-charmey/2937/4056
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vv_6THxpfi5S1lbwy03D7Q
+- Adresse: Bönigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bonigen/1181/36740
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CjLMfXfXiPrzcRZy8XaRcg
 
-### Swim Team Biel-Bienne (Verein oder Organisation)
+### Schwimmklub Gelterkinden (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Biel/Bienne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8672
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2ff46yuSQNNge6OM0TbiIw
+- Adresse: Gelterkinden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/56100 https://www.gelterkinden.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CTtBiZEcYIz02u5s73wN0A
 
-### Swim Team Lucerne (Verein oder Organisation)
+### Schwimmklub Kilchberg (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Adliswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/adliswil/361/141604
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=POSmulK_HHZAyuBjQV3j_Q
+
+### Schwimmklub Konolfingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Konolfingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28824 https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tq3srAP8-bmdOgKm4fhqBw
+
+### Schwimmklub Langnau i.E. (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29880 https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EXsf863DZMTLz0T9bXivXw
+
+### Schwimmklub Laufen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Laufen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laufen/3785/48948 https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hkVDqEMfpm2FqPhzNs6MYA
+
+### Schwimmklub Luzern (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Luzern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/292094
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2uJphMBmVwr0sTRTAG7pRQ
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/270953
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=j0Y8VZ8pvLnpWt9-Sl_3qA
 
-### Swiss Alumni Swimming (Verein oder Organisation)
+### Schwimmklub Luzern (Meggen) (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Killwangen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/killwangen/5073/292098
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=k7jfr3jrqnmZqszsuSchBQ
+- Adresse: Meggen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/meggen/2177/95776
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nTJrsjL9NAd2RYCp7C0lxw
 
-### Tauchgruppe SLRG Chur (Verein oder Organisation)
+### Schwimmklub Münsingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/wichtrach/1365/17292
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iZwqDg2QPcTv08EBn9Mn3w
+
+### Schwimmklub Pratteln (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Pratteln
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45944
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jXAQ8-pd4rQVKz4vYxD-Og
+
+### Schwimmklub SK 70, Bad Zurzach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Zurzach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78640
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pdbv3rYkYV2Q9xVEmKPT9g
+
+### Schwimmklub Thun (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Thun
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/283115
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LAjiThsaDUKjd07PrfUbXA
+
+### Schwimmklub Uri, Altdorf (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Altdorf (UR)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117624 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZiVgK1y_i3aC2G8_26oFwA
+
+### Schwimmklub Widnau (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Balgach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/balgach/4317/209156
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vXkN_LOfihoQ9n7KYXnO2Q
+
+### Schwimmklub Worb (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Worb
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/270957 https://www.worb.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EATbvHSffHU0nNPnNu7N-w
+
+### Schwimmschule acquababy (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Horw
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/horw/2197/90784
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ePOZrU-JSc8nL_Xq32kRdg
+
+### Schwimmschule Amriswil (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Amriswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/amriswil/5881/169752
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IBHXN-Aafi1IBIa3O9gNqQ
+
+### Schwimmschule Aquasport (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Zullwil
+- Website: https://www.schwimmschuleaquasport.ch/
+- Beschreibung: Sources: https://www.zullwil.ch/leben/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ymv_9ZHegzQmKZO2OOdWqA
+
+### Schwimmschule Arbon (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Arbon
+- Beschreibung: Sources: https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=348iHStUKKKcaIitsBrsNg
+
+### Schwimmschule beider Basel (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42128
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z9qeCS6XjkkkZINk4CwYtg
+
+### Schwimmschule beider Basel (Binningen) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Binningen
+- Beschreibung: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ajqvApXAw6MtOHOUqbKg2g
+
+### Schwimmschule Blubberspass (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Embrach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/embrach/201/219071
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MhzaGpW9Rgr2o59A_AsKOg
+
+### Schwimmschule Büli-Fisch, Bülach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bülach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulach/149/144036
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tR1nKoR42wOirOy_lT7wWw
+
+### Schwimmschule Delfin (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42724
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OChLZsXllwRJifAw1f4gbQ
+
+### Schwimmschule Eagleye Fiesch (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Fiesch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fiesch/7949/292382
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hl7GKCPzUeP-NIYGQU-MaQ
+
+### Schwimmschule Graf (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Aarau
+- Beschreibung: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=goP-YksIQFeIGL9O75hpqw
+
+### Schwimmschule Laubfrosch (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Allschwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44648
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2QgXdm2gTQ4VNpi0fTCYWw
+
+### Schwimmschule Limmattal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Würenlos
+- Website: http://www.schwimmschule-limmattal.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81528 https://www.wuerenlos.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=c-M87KSksm31im1xVzLWMQ
+
+### Schwimmschule Marine (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Zizers
+- Website: https://www.schwimmschule-raetia.ch/bad-zizers/
+- Beschreibung: Sources: https://zizers.ch/dorfvereine-von-a-z/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=M1wNVvpBiKdK-v-EDsKxiw
+
+### Schwimmschule Piranha Spiez (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Spiez
+- Website: http://www.piranha-spiez.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/spiez/1669/33664 https://www.spiez.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6U08qLCpF3CY3VgAEkdp4Q
+
+### Schwimmschule Schwimmklub Langenthal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Langenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarwangen/705/67236 https://www.localcities.ch/fr/associations/langenthal/733/67236 https://www.localcities.ch/fr/associations/lotzwil/749/67236 https://www.localcities.ch/fr/associations/madiswil/729/67236 https://www.localcities.ch/fr/associat...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bQIcge29ND2eTY_OJ3Yhjw
+
+### Schwimmschule Sitterefisch (Appenzell) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Appenzell
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/appenzell/4237/270965
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bifyfgYLf8Th8zwbLEz0bQ
+
+### Schwimmschule Sitterefisch (Herisau) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/270965
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b6AnHEJ1pKW34ndFwDfjGw
+
+### Schwimmschule Sitterefisch (St. Gallen) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/270965
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=W2B_BCHTdENXriaRIQP_fw
+
+### Schwimmschule Wassermäuse (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Oberdorf (NW)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111732
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9dTJg_d4fA-CEzQ4MS3m9Q
+
+### Schwimmschule Werdenberg (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Grabs
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grabs/4361/211920
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f-gWkTdvHxclVEletQ4vcg
+
+### Schwimmteam Domat/Ems (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Domat/Ems
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127616
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CslbObmwib5nlIlSn_RgOw
+
+### Schwimmteam Meggen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Meggen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/meggen/2177/95788
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aI2Rh8CV7iGQxJsFYf3x-A
+
+### Schwimmteam Zizers (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Maienfeld
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/maienfeld/4937/133016
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XcuF73HTmmbuVT9A9Yjfwg
+
+### Schwimmverein Baar (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Baar
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baar/2685/292066
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BEjJRY2JQtKk1Tp1q4_3eA
+
+### Schwimmverein beider Basel (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/41940
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_gFpfvTsosojBzh6LjMxgA
+
+### Schwimmverein beider Basel SVB (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Binningen
+- Beschreibung: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ne2LfAbtifppQQir7fCFdA
+
+### Schwimmverein Blue Star Grenchen-Bettlach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Bettlach; Grenchen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bettlach/3549/10000 https://bettlach.ch/site.html?sid=21 https://www.localcities.ch/fr/associations/grenchen/3533/10000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I5w8gWV9JDAN77NRNYE-LQ
+
+### Schwimmverein Cham (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Cham
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cham/2681/109688
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2B0osEjIAnwaIlNEidg7HQ
+
+### Schwimmverein Davos (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Davos
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/davos/4861/132184
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6NxSY96vopYQKgpDvqC7AA
+
+### Schwimmverein Emmen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Emmen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/emmen/2101/94428
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=anE-rmf-GJcfVuqsOb1lfw
+
+### Schwimmverein Kriens (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Kriens
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91648
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7FbV2hdYcibYWA01GVc4hg
+
+### Schwimmverein Oberwallis OW88 (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Brig-Glis
+- Website: https://www.ow88.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/280447 https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7NgPjTKalF5Tca0QwhbVXQ
+
+### Schwimmverein Sempachersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Sursee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103784
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D9LDErZHCMWYAxHx2Zr2nA
+
+### Schwimmverein St. Gallen – Wittenbach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/271345
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=304hswCAqdhGoCKfOKQXyg
+
+### Schwimmverein Subingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Subingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/subingen/3545/59404
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X7J33hEH8zgfD1ZBezgiyQ
+
+### SCRB Schwimm-Club Region Bremgarten (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bremgarten (AG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85268
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mLdtvpeq4sbVoC1UpNuWwA
+
+### Section de Sauvetage de St-Maurice (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Saint-Maurice
+- Beschreibung: Sources: https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mN3eIkTOxyAWbQmZd6KeTg
+
+### Seniorenschwimmen Domat/Ems (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bonaduz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bonaduz/4701/134352
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mu_DdcWeEynE4Okl1vYqXA
+
+### SLRG (Schweizerische Lebensrettungsgesellschaft) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Boswil
+- Website: https://slrg-freiamt-reusstal.ch/
+- Beschreibung: Sources: https://www.boswil.ch/freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ay9yx1SkXHg_QZnmZROamw
+
+### SLRG Appenzell (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Schwende-Rüte
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198540
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8_629pZ5jesje4txIcJyOw
+
+### SLRG Baldeggersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Hochdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106596 https://www.hochdorf.ch/freizeit/vereine.html/249
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7c_X2n3L7Sc5ht5B7g1iRQ
+
+### SLRG Birseck (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Arlesheim
+- Website: http://www.slrg-birseck.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/226962 https://www.arlesheim.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OoNI74hgxT_B2kZphSkLQw
+
+### SLRG Büren a.A. (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Büren an der Aare
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buren-an-der-aare/849/266137 https://www.bueren.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qnEpaqULBQVZRANLMgN5eQ
+
+### SLRG Deutschfreiburg (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Fribourg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/292070
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qVooZS80U_-JHjYyiI7eSQ
+
+### SLRG Frauenfeld - Trainingsgruppe (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Frauenfeld
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164212
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X8Ioi39FHn3XaTfnmEICrg
+
+### SLRG Grenchen - Ihre Rettungsschwimmer (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Grenchen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grenchen/3533/9556
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uXGctiK4J7KzfSnmddRuAw
+
+### SLRG Lenk/Zweisimmen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Lenk; Zweisimmen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lenk/1673/284975 https://www.localcities.ch/fr/associations/zweisimmen/1685/284975
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nNteq_1_94mGZdpFQlsXQg
+
+### SLRG Oberwil (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Oberwil (BL)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43500
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=et7SAsW9CEhpHHrSiXaqjQ
+
+### SLRG Reiden (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Reiden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reiden/2345/106148 https://www.reiden.ch/dienstleistungen-und-angebote/sport-freizeit/vereinsverzeichnis.html/116/l/de https://www.localcities.ch/fr/associations/dagmersellen/2313/106148 https://www.localcities.ch/fr/associations/nebikon/2357/10...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=r3j3qk0PRY-tn412YrkDgQ
+
+### SLRG Reiden (Brittnau) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Brittnau; Oftringen; Strengelbach; Zofingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brittnau/5705/106148 https://www.localcities.ch/fr/associations/oftringen/5729/106148 https://www.localcities.ch/fr/associations/strengelbach/5725/106148 https://www.localcities.ch/fr/associations/zofingen/5741/106148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CFE7RYO1iDC9aXNVqG7ipQ
+
+### SLRG Reiden (Langenthal) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Langenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/106148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VtOKUkVtPahCH3Qgqs6gLw
+
+### SLRG Reiden (Sursee) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Sursee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sursee/2249/106148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_zn5A1UrNuvgOlqR3ucRdw
+
+### SLRG Rettungsschwimmer, Sektion Hallwilersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Menziken
+- Beschreibung: Sources: https://www.menziken.ch/freizeit-dorfleben/vereine-a-z.html/238
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kvWNHCdmzOMcL7LW7laFcA
+
+### SLRG Schweizerische Lebensrettungsgesellschaft (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Stein am Rhein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stein-am-rhein/4113/148760
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PJE8qzSuYBkWX8rE-YcZSg
+
+### SLRG Sektion Aarau (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Gränichen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/granichen/5013/87692
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FrxuXrke5T8THk06cEjxvQ
+
+### SLRG Sektion Appenzell (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Appenzell
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/appenzell/4237/266129 https://www.localcities.ch/fr/associations/gonten/4229/266129 https://www.localcities.ch/fr/associations/schlatt-haslen/4285/266129 https://www.localcities.ch/fr/associations/schwende-rute/8961/266129
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AmZAO7RLuyZTIFvZYtdCZQ
+
+### SLRG Sektion Appenzell (Bühler) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Bühler; Gais; Teufen (AR)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buhler/4189/266129 https://www.localcities.ch/fr/associations/gais/4165/266129 https://www.localcities.ch/fr/associations/teufen-ar/4217/266129
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bR6_f_zhNEtH9xX4ibWWdg
+
+### SLRG Sektion Appenzell (Urnäsch) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Urnäsch; Waldstatt
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/urnasch/4169/266129 https://www.localcities.ch/fr/associations/waldstatt/4161/266129
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yjUEtmtZznskLmiib4Q1XA
+
+### SLRG Sektion Arbon (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Arbon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arbon/5853/266133 https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NK4UA9OBSUodMClZLlKLqw
+
+### SLRG Sektion Arbon (Steinach) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Steinach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steinach/4301/206032
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gLQ4yyMJ2ok3VA2MAObbhA
+
+### SLRG Sektion Baden-Brugg (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Aarau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69792
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=w_bWVa4OxCGXZP_pFV-kIA
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/41764 https://www.localcities.ch/fr/associations/bettingen/3701/41764 https://www.localcities.ch/fr/associations/riehen/3705/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o8qv-WCglVbKgQ8uFtRa7w
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Allschwil) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Allschwil; Schönenbuch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/41764 https://www.localcities.ch/fr/associations/schonenbuch/3721/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_BZQMjf9e1AIHQ5YQDnR2w
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Gelterkinden) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Gelterkinden; Sissach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/41764 https://www.localcities.ch/fr/associations/sissach/3957/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aHmN1kQa41hnJEb0h36S3Q
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Laufen) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Laufen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laufen/3785/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hnu73ez5p1RPwOSJKDME6Q
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Liestal) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Liestal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/liestal/3833/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FvILQiz2zidZvug1lfyg8A
+
+### SLRG Sektion Basel - Ihre Rettungsschwimmer (Rheinfelden) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Rheinfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/41764
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q8dUA6apyrQZXqw1_QXfWA
+
+### SLRG Sektion Bauma (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bauma
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bauma/657/163152
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=07Na6p13hTrb2idRFvr5AQ
+
+### SLRG Sektion Bern (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12296
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SiAxEkNYrV9udIKZ0s0o_Q
+
+### SLRG Sektion Birseck (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Arlesheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46740
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lypVZoxOLGwkc6Y6ABd0zA
+
+### SLRG Sektion Bülach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bülach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulach/149/144060
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=amtjf3tjaWLbQstomaFbRQ
+
+### SLRG Sektion Büren a.A. (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Meinisberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/meinisberg/945/10332
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A0vVCJ5wZE-UrCMG0d-3jQ
+
+### SLRG Sektion Eichholz-Gerlafingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Gerlafingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gerlafingen/3497/60108
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_dxiorQX4aAMEB7A4RFnEQ
+
+### SLRG Sektion Emmen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Emmen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/emmen/2101/266141
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5_Ba9xMsXipaAdRJgYEG-A
+
+### SLRG Sektion Emmen (Luzern) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Luzern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/92196
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=57FgKo-a_OaXKiVLE49ueA
+
+### SLRG Sektion Ermatingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Ermatingen
+- Website: https://www.slrg-ermatingen.ch/index.html
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ermatingen/5997/149636 https://www.ermatingen.ch/de/Leben-am-Untersee/Freizeit,-Kultur,-Vereine/Vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pPqI_Y-TybGWzwE0oMOcxQ
+
+### SLRG Sektion Freiamt-Reusstal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Beinwil (Freiamt)
+- Website: https://slrg-freiamt-reusstal.ch/training/
+- Beschreibung: Sources: https://www.beinwil.ch/kultur-und-leben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=831KwyUuA7KO82sela2R2g
+
+### SLRG Sektion Hallwilersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Oberkulm
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberkulm/5385/88240
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uzZQTvnZK2Bk5sXkSbx3vg
+
+### SLRG Sektion Hallwilersee - Tauchgruppe (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Diving
-- Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/228010
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=F6nZtreMEvV4CRny4_nvdQ
+- Adresse: Windisch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/windisch/5317/75700
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A5BoLfYTBYhD9kJgGYyXMg
 
-### Verein Insel-Ligerz-Schwimmen (Verein oder Organisation)
+### SLRG Sektion Innerschwyz (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Biel/Bienne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8856
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HFXL9g1pO1Izz-0qfiS6Aw
+- Adresse: Schwyz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116632 https://www.localcities.ch/fr/associations/schwyz/2573/266145
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IYfiyEOxOO6JYiU67XyNeA
 
-### Villars-sur-Glane Bébé Nageurs (Verein oder Organisation)
+### SLRG Sektion Kanton Zug (Verein oder Organisation)
 - Aktivitäten: Schwimmen
-- Adresse: Villars-sur-Glâne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villars-sur-glane/3057/292234
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LgUp3SS6lM6PLrURH07NnA
+- Adresse: Zug
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zug/2677/108328
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PLDzefTVPV7qbtaNYUV1dg
+
+### SLRG Sektion Kreuzlingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Kreuzlingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/150928
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9Oqk1X-_ZEJ_07cMLawFJA
+
+### SLRG Sektion Kreuzlingen (Hefenhofen) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Hefenhofen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168948
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4k4zM7IzAB4weHqHzl6F2g
+
+### SLRG Sektion Lachen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Lachen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lachen/2537/188328 https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=r6PUQmrRTiPOOb4F2ctEKA
+
+### SLRG Sektion Lenk-Zweisimmen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Lenk
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lenk/1673/35604
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GQRMUSeBlvg8_p0J3HcySA
+
+### SLRG Sektion Luzern (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Luzern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/90440
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wr5IQUnk-8xxfmo3KteTEw
+
+### SLRG Sektion Lyss (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Lyss
+- Website: https://lyss.slrg.be/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/12876 https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2_utmbPIw0qTF9cJfkMYWA
+
+### SLRG Sektion Mittelrheintal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Au (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208836
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QBS1mi2rXzSyv2m1jKcc-A
+
+### SLRG Sektion Muri-Gümligen (Brügg) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Brügg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brugg/1517/10448
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=j1yMjJ3V3KAercgFDZMO7g
+
+### SLRG Sektion Muri-Gümligen (Muri bei Bern) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Muri bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/266149
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E3YWyVHlWrVijxXkr-LgaQ
+
+### SLRG Sektion Muttenz (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Muttenz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muttenz/3693/45520
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0zB9FIbLcqGkjUfzTSVY1g
+
+### SLRG Sektion Nidwalden (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Oberdorf (NW)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111724
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ocYIZQBZDkeyPf393DGllQ
+
+### SLRG Sektion Oberaargau (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Thunstetten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thunstetten/777/266157
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6PQBv1gyWKV0L1ep-i8Yvw
+
+### SLRG Sektion Oberaargau, Langenthal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Wangen an der Aare
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25316 https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vwqOykDdJCLHElNE_bYzlQ
+
+### SLRG Sektion Oberwallis (Brig-Glis) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Brig-Glis
+- Website: https://www.slrgo.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/227950 https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8-lvMcx1BzBd8ytm90u8Tw
+
+### SLRG Sektion Oberwallis (Visp) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Visp
+- Website: http://www.slrgo.ch/
+- Beschreibung: Sources: https://www.visp.ch/de/freizeit-kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=279OGI2STQiONQSaVTnCWA
+
+### SLRG Sektion Obwalden (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Sarnen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sarnen/2625/240358
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zTYXlAeAxTVRQkrDfvYTHQ
+
+### SLRG Sektion Olten (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Olten
+- Website: http://www.slrgolten.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/olten/3617/240278 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4S3YlNzBtzXDSISAt2N7pw
+
+### SLRG Sektion Ostermundigen-Stettlen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Ostermundigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15260
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-zybvuHxVK5y-jOD2yxwEA
+
+### SLRG Sektion Rafzerfeld (Buchberg) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Buchberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchberg/4073/266165
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GS6NcoXTNKCqklM8Ya3jtw
+
+### SLRG Sektion Rapperswil-Jona (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Rapperswil-Jona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/266169
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sm2318OuAlRMK4u1zDPvVA
+
+### SLRG Sektion Rapperswil-Jona (Freienbach) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Freienbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/177080
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bf5I74nqgOJAtZ4AsKmErQ
+
+### SLRG Sektion Romanshorn (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Romanshorn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/romanshorn/5885/170316 https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MzQIVMCXd5HVmRGCBgf6Ug
+
+### SLRG Sektion Rorschach (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Rorschach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rorschach/4293/266173 https://www.localcities.ch/fr/associations/steinach/4301/206000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P81-FAcVf9U7lWKZjlvA3g
+
+### SLRG Sektion Sempachersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Sempach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sempach/2281/295150
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MYWRYQhgJHu89DKpPbRrtQ
+
+### SLRG Sektion Sihlsee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Einsiedeln
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187276
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CGHQmZIzui2w6idNyLrjxA
+
+### SLRG Sektion Solothurn (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Solothurn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/266905
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ls8sTbaC6efR3NDY_I_wfw
+
+### SLRG Sektion St. Gallen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Glarus Nord
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189856
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dvH1L9OdMJIfV9CCEbiuQw
+
+### SLRG Sektion Täuffelen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Täuffelen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11264 https://www.localcities.ch/fr/associations/tauffelen/1589/266177
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uFKLrPaV4W-Ob8oXBdDS7g
+
+### SLRG Sektion Thun-Oberland (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Thun
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/283143
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6iQ5W0Ax7_xmcf16dnQlVA
+
+### SLRG Sektion Thun-Oberland, AS Jungfrauregion (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Beatenberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36252
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ka9Cq1C5aW9SSdDWr0VR7A
+
+### SLRG Sektion Toggenburg (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Wattwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wattwil/4485/217752
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CevaEOolPKZ4NknsayL_nQ
+
+### SLRG Sektion Uri, Altdorf (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Altdorf (UR)
+- Website: https://www.slrg-uri.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117632 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yvj0q7Ft2hJIZ5Vx1Tjb7w
+
+### SLRG Sektion Wald (Bichelsee-Balterswil) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bichelsee-Balterswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bichelsee-balterswil/6037/155692
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vIAjUXJP4gifFe8GF7AcaQ
+
+### SLRG Sektion Wangen an der Aare (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Wangen an der Aare
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25372
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9B20EOAbUSWhHxxB7gSwBg
+
+### SLRG Sektion Weggis (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Weggis
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/weggis/2217/110904
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FOWHEUwj9p1TsdXL0w_lvA
+
+### SLRG Sektion Wehntal (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Dielsdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dielsdorf/281/142968
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=STd1b5vhvW4bn_8cwsqRaQ
+
+### SLRG Sektion Weinfelden (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Affeltrangen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WdiKP1FaDx7fyc6GXejeTQ
+
+### SLRG Sektion Wil (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/266185
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vXEgAYRsnZavab93ZTk6-g
+
+### SLRG Sektion Wil SG (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Oberuzwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberuzwil/4541/203880
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xTvKpWYcIuOPq4E2laEaBw
+
+### SLRG Sempachersee (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Schenkon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104196
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fy4zBJXhs1jSnHT5lThN6Q
+
+### SLRG Solothurn (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Solothurn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/228018
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=H9Uh0Dh3LV-CSD9FHTvvqA
+
+### SLRG Weinfelden (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Weinfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/240286
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zJZnM-0t8kMqkL_EtcN0-g
+
+### SLRG, Sektion Seuzach-Weinland (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Berg am Irchel
+- Website: http://www.slrg-seuzi-wyland.ch/
+- Beschreibung: Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DTM_p70ykGukGczh6bCi3A
+
+### Società Nuoto Chiasso (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Chiasso
+- Website: http://www.nuotochiasso.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chiasso/6557/122176 https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lEp-R0MEb8vb3Rn4qyo1xA
+
+### Società Nuoto Valgersa (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124348
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iXRzxRC4I7eRRcg03bqHMQ
+
+### Società Pallnuoto Bissone (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bissone
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bissone/6357/283416
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CeMnauvko_Yi-2RNHDvWWA
+
+### Società Svizzera di Salvataggio - Sezione di Bellinzona (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Bellinzona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/240282
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bzjAR_lzkx3ZF4_h4pZKVA
+
+### Società svizzera di salvataggio - sezione Mendrisiotto (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Mendrisio
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/122496
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gZWZVkiL4RCNjpLlXN6RFw
+
+### Società Svizzera di Salvataggio (Ascona) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Ascona; Locarno; Minusio; Gambarogno
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ascona/6221/227902 https://www.localcities.ch/fr/associations/locarno/6265/227914 https://www.localcities.ch/fr/associations/minusio/6269/228130 https://www.localcities.ch/fr/associations/gambarogno/6613/227970
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GRYPWRPqYnu8oMh4sy8r5w
+
+### Società Svizzera di Salvataggio (Biasca) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Biasca
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biasca/6569/228246
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PYSjC5qoBJTMVKf41EQ-Mw
+
+### Società Svizzera di Salvataggio (Mendrisio) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Mendrisio
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/227974
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Qn1MDKPfd4pncbH4YMBz5A
+
+### Società Svizzera di Salvataggio, Sezione Chiasso (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Chiasso
+- Beschreibung: Sources: https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=L9OBmzkOnx6-6zwsaIW87A
+
+### Società svizzera Salvataggio Ascona (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Ascona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ascona/6221/120744
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8lRYnxViURY2p6vbqg2MOg
+
+### Société de Sauvetage "La Vedette" (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Saint-Saphorin (Lavaux)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-saphorin-lavaux/7121/301659
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eMcp017ib6dOB85B5h9CVw
+
+### Société de sauvetage "Le Doyen" (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: La Tour-de-Peilz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-tour-de-peilz/7705/228342
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PCmyVE7lKuwhQQM4eIYePQ
+
+### Société de sauvetage "Le Glérolles" (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Rivaz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rivaz/7105/296662
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SBFsszhaYaJ_0Thm2iG9sg
+
+### Société de Sauvetage d'Ouchy (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Lausanne
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/680
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OE-XuyCb-rC66q5LnTbw5Q
+
+### Société de sauvetage de Coppet (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Coppet
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/coppet/7361/299283 https://www.localcities.ch/fr/associations/mies/7413/299283
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=li81EsRWVmntjfIDcKze6A
+
+### Société de sauvetage de Saint-Imier (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Saint-Imier
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11700 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=w4CIED4sS8yudTnCVrxrYw
+
+### Société de sauvetage de Villeneuve (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Villeneuve (VD)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villeneuve-vd/6661/228390
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qXn0R3FsClWC7BgAnn6XoQ
+
+### Société de sauvetage Delley-Portalban-Gletterens (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Gletterens; Delley-Portalban
+- Website: https://www.ssdpg.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gletterens/2705/3408 https://gletterens.ch/societes-locales https://www.localcities.ch/fr/associations/delley-portalban/2765/3408 https://www.delley-portalban.ch/vie-locale/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UAjqmZmCQGcf6PLSuxReCg
+
+### Société de sauvetage Delley-Portalban-Gletterens (Chevroux) (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Chevroux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chevroux/7589/3408
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o-DnAlFIn_A2s6-8TdOEpw
