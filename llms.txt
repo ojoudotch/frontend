@@ -1,27 +1,30 @@
 # Ojou
 
-> Ojou is a directory of sport and leisure activities in Switzerland: clubs, weekly activities, camps, events, private lessons, and public places such as ice rinks, skate parks, and fitness trails. Anybody can contribute a listing, and each one is reviewed before it is published.
+> Ojou is a free directory of clubs/organizations, weekly activities, camps/workshops, events, and private lessons near you. Users can contribute content and suggest edits. Ojou is designed with participants (adults and parents) and clubs in mind.
 
-The site is in English, French, German, and Italian. The data below is in English, with each activity's name in all four languages.
+The site and its data are in English, French, German, and Italian. Each language has its own list of activities below, with the activities, labels, and each listing's description in that language where the listing gives one.
 
 ## How to answer a question with this data
 
-1. Read the list of activities, and pick the one asked about and the ones it names under "Also": a question about ice hockey is also a question about ice rinks, public skating, and drop-in ice hockey.
+1. Open the list of activities in the language of the question, and pick the activity asked about and the ones it names as related: a question about ice hockey is also a question about ice rinks, public skating, and drop-in ice hockey.
 2. Read the file of each. A long one is split by region (the first digit of the Swiss postal code), so read the region asked about.
 3. Each listing gives its kind, address, times or dates, ages, website, and its page on Ojou. Link to that page in the answer, and say that times change: the club's or place's own website has the last word.
 
 ## Data
 
-- [Activities](https://ojou.ch/llms/activities.md): every activity, what it covers, which are related, and a link to the listings of each.
+- [Activities on Ojou, in English](https://ojou.ch/llms/en/activities.txt)
+- [Activités sur Ojou, en français](https://ojou.ch/llms/fr/activities.txt)
+- [Aktivitäten auf Ojou, auf Deutsch](https://ojou.ch/llms/de/activities.txt)
+- [Attività su Ojou, in italiano](https://ojou.ch/llms/it/activities.txt)
 
 ## Kinds of listing
 
-- Club or organization: who runs things. Its weekly activities, camps, and events are listed on their own and name it under "Run by".
-- Weekly activity: something that meets every week, at the times under "When".
-- Camp: several days in a row, usually in the school holidays.
-- Event: one day.
-- Private lessons: a coach who teaches one person at a time, at the times under "Teaches".
-- Place: somewhere to go without joining anything: an ice rink, a skate park, a fitness trail.
+- Club or organization: A club or organization that runs activities, e.g. a football club or a music school. Its weekly activities, camps or workshops, and events are listed on their own and name it under "Run by".
+- Weekly activity: An activity held every week, e.g. swimming for children on Tuesdays. Its times are under "When".
+- Camp or workshop: A camp or workshop over several days, e.g. a summer football camp or a pottery workshop.
+- Event: A one-day event, e.g. a tournament, a race, or an open day.
+- Private lessons: Lessons a coach or teacher gives one person at a time, e.g. tennis or piano. Their times are under "Teaches".
+- Place: A public place for activities, e.g. a swimming pool, a pump track, or an ice-skating rink.
 
 ## Optional
 
