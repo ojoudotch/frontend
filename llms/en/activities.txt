@@ -54,7 +54,7 @@ A listing can have several activities, and appears in the file of each. The acti
 - [Skate park](https://ojou.ch/llms/en/activities/skate-park.txt) (230 listings): Skate parks with ramps and bowls for skateboards, scooters, and BMX. In other languages: Skatepark (fr), Skatepark (de), Skatepark (it). Also: Pump track.
 - [Skiing](https://ojou.ch/llms/en/activities/skiing.txt) (896 listings): Alpine skiing, ski clubs, schools, and camps. In other languages: Ski (fr), Ski (de), Sci (it). Also: Snowboarding, Cross-country skiing.
 - [Snowboarding](https://ojou.ch/llms/en/activities/snowboarding.txt) (76 listings): Snowboarding clubs, schools, and camps. In other languages: Snowboard (fr), Snowboard (de), Snowboard (it). Also: Skiing.
-- [Swimming](https://ojou.ch/llms/en/activities/swimming.txt) (1066 listings): Swimming pools, swimming clubs, and lessons. In other languages: Natation (fr), Schwimmen (de), Nuoto (it). Also: Water polo, Triathlon.
+- [Swimming](https://ojou.ch/llms/en/activities/swimming.txt) (1067 listings): Swimming pools, swimming clubs, and lessons. In other languages: Natation (fr), Schwimmen (de), Nuoto (it). Also: Water polo, Triathlon.
 - [Table tennis](https://ojou.ch/llms/en/activities/table-tennis.txt) (299 listings): Table tennis (ping-pong) clubs and public tables. In other languages: Tennis de table (fr), Tischtennis (de), Tennis da tavolo (it). Also: Badminton, Tennis.
 - [Taekwondo](https://ojou.ch/llms/en/activities/taekwondo.txt) (44 listings): Korean martial art of kicks and strikes. In other languages: Taekwondo (fr), Taekwondo (de), Taekwondo (it). Also: Karate.
 - [Tennis](https://ojou.ch/llms/en/activities/tennis.txt) (1067 listings): Tennis clubs, courts, and lessons. In other languages: Tennis (fr), Tennis (de), Tennis (it). Also: Badminton, Table tennis.
@@ -72,7 +72,7 @@ Activities a contributor wrote in their own words, which the list above does not
 - [Adaptive sports](https://ojou.ch/llms/en/activities/adaptive-sports.txt) (90 listings)
 - [Air sports](https://ojou.ch/llms/en/activities/air-sports.txt) (109 listings)
 - [American football](https://ojou.ch/llms/en/activities/american-football.txt) (17 listings)
-- [Aqua fitness](https://ojou.ch/llms/en/activities/aqua-fitness.txt) (157 listings)
+- [Aqua fitness](https://ojou.ch/llms/en/activities/aqua-fitness.txt) (158 listings)
 - [Archery](https://ojou.ch/llms/en/activities/archery.txt) (110 listings)
 - [Art](https://ojou.ch/llms/en/activities/art.txt) (30 listings)
 - [Baseball](https://ojou.ch/llms/en/activities/baseball.txt) (27 listings)
@@ -97,7 +97,7 @@ Activities a contributor wrote in their own words, which the list above does not
 - [Nordic walking](https://ojou.ch/llms/en/activities/nordic-walking.txt) (50 listings)
 - [Pontoniers](https://ojou.ch/llms/en/activities/pontoniers.txt) (78 listings)
 - [Roller sports](https://ojou.ch/llms/en/activities/roller-sports.txt) (37 listings)
-- [Scuba diving](https://ojou.ch/llms/en/activities/scuba-diving.txt) (24 listings)
+- [Scuba diving](https://ojou.ch/llms/en/activities/scuba-diving.txt) (25 listings)
 - [Squash and padel](https://ojou.ch/llms/en/activities/squash-and-padel.txt) (103 listings)
 - [Tai chi](https://ojou.ch/llms/en/activities/tai-chi.txt) (21 listings)
 - [Water sports](https://ojou.ch/llms/en/activities/water-sports.txt) (75 listings)

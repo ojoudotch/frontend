@@ -1,6 +1,6 @@
 # Natation sur Ojou : Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 1 sur 2)
 
-> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 109 annonces, triées par code postal.
+> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 108 annonces, triées par code postal.
 
 ### Piscine de Mon-Repos, Lausanne (lieu)
 - Activités : Natation, Scuba diving
@@ -350,6 +350,13 @@
 - Site web : https://www.versoix.ch/administration/sports-et-manifestations/piscine-communale-1478
 - Description : Outdoor pool. 1 pool: Outdoor: 25 m swimming pool Sources: https://www.badi-info.ch/a/versoix.html https://www.openstreetmap.org/way/172991138
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=zwE-bACEEI1E0Zffoa-5sg
+
+### Piscine de Terre Sainte (lieu)
+- Activités : Natation, Aqua fitness, Scuba diving
+- Adresse : Route du Jura 2, 1296 Coppet
+- Site web : https://arsco.ch/piscine.html
+- Description : Indoor pool. 2 pools: Indoor: 25 m swimming pool, 6 lanes Indoor: 16 m pool with a movable floor Classes mentioned: swimming lessons, baby swimming, aqua fitness, aquabike, scuba diving, and lifesaving. Swimming club: Terre Sainte Natation. Sources: https://www.coppet.ch/installationssportives/26...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DWMdZhp15vrR_1Gdi1bRQA
 
 ### Piscine des Chavannes (lieu)
 - Activités : Natation
@@ -736,17 +743,3 @@
 - Site web : https://www.sion.ch/infrastructuressportives/17957
 - Description : Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/sion_blancherie.html https://www.openstreetmap.org/way/524227686
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5KcED_2exfZcLUdIcFiDhw
-
-### Piscine de plein air de la Sitterie Sion (lieu)
-- Activités : Natation
-- Adresse : Passage des Marianistes, 1950 Sion
-- Site web : https://www.sion.ch/infrastructuressportives/17951
-- Description : Outdoor pool. Has water slides. 1 pool: Outdoor: 25 m swimming pool Sources: https://www.badi-info.ch/a/sion.html https://www.openstreetmap.org/way/819544405
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=-T9VvaoXrcI7Sa1jodPz5w
-
-### Piscine de St-Raphaël, Grimisuat (lieu)
-- Activités : Natation
-- Adresse : Rte de St-Raphaël 30, 1971 Champlan/Grimisuat
-- Site web : https://www.grimisuat.ch/
-- Description : Outdoor pool. 1 pool: Outdoor: 25 m swimming pool Source: https://www.badi-info.ch/a/grimisuat.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q4j0oskLGCIYCd5zeVvJgA
