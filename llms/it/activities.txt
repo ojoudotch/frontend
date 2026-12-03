@@ -10,7 +10,7 @@ Un annuncio può avere più attività e compare nel file di ognuna. Le attività
 - [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt) (276 annunci): Escursioni alpine e club, come il Club Alpino Svizzero. In altre lingue: Mountaineering (en), Alpinisme (fr), Bergsteigen (de). Vedi anche: Arrampicata, Escursionismo.
 - [Arrampicata](https://ojou.ch/llms/it/activities/climbing.txt) (26 annunci): Pareti d'arrampicata, palestre di boulder e arrampicata all'aperto. In altre lingue: Climbing (en), Escalade (fr), Klettern (de). Vedi anche: Alpinismo.
 - [Atletica leggera](https://ojou.ch/llms/it/activities/athletics.txt) (149 annunci): Corsa, salti e lanci, di solito in una società. In altre lingue: Athletics (en), Athlétisme (fr), Leichtathletik (de). Vedi anche: Corsa, Triathlon.
-- [Badminton](https://ojou.ch/llms/it/activities/badminton.txt) (367 annunci): Sport di racchetta con il volano, praticato al coperto. In altre lingue: Badminton (en), Badminton (fr), Badminton (de). Vedi anche: Tennis, Tennis da tavolo.
+- [Badminton](https://ojou.ch/llms/it/activities/badminton.txt) (368 annunci): Sport di racchetta con il volano, praticato al coperto. In altre lingue: Badminton (en), Badminton (fr), Badminton (de). Vedi anche: Tennis, Tennis da tavolo.
 - [Calcio](https://ojou.ch/llms/it/activities/football.txt) (1506 annunci): Società, squadre e campi di calcio. In altre lingue: Football (en), Football (fr), Fussball (de).
 - [Canoa](https://ojou.ch/llms/it/activities/canoeing.txt) (54 annunci): Canoa e kayak su laghi e fiumi. In altre lingue: Canoeing (en), Canoë (fr), Kanu (de). Vedi anche: Canottaggio, Vela.
 - [Canottaggio](https://ojou.ch/llms/it/activities/rowing.txt) (149 annunci): Società di canottaggio su laghi e fiumi. In altre lingue: Rowing (en), Aviron (fr), Rudern (de). Vedi anche: Canoa, Vela.
@@ -90,6 +90,7 @@ Attività che qualcuno ha scritto con parole proprie e che l'elenco sopra non ha
 - [Inline hockey](https://ojou.ch/llms/it/activities/inline-hockey.txt) (122 annunci)
 - [Jeunesse](https://ojou.ch/llms/it/activities/jeunesse.txt) (368 annunci)
 - [Kickboxing](https://ojou.ch/llms/it/activities/kickboxing.txt) (30 annunci)
+- [Knitting](https://ojou.ch/llms/it/activities/knitting.txt) (1 annuncio)
 - [Lacrosse](https://ojou.ch/llms/it/activities/lacrosse.txt) (9 annunci)
 - [Martial arts](https://ojou.ch/llms/it/activities/martial-arts.txt) (366 annunci)
 - [Minigolf](https://ojou.ch/llms/it/activities/minigolf.txt) (71 annunci)
