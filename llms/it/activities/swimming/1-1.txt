@@ -3,7 +3,7 @@
 > Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 110 annunci, ordinati per codice postale.
 
 ### Piscine de Mon-Repos, Lausanne (luogo)
-- Attività: Nuoto, Scuba diving
+- Attività: Nuoto, Immersione subacquea
 - Indirizzo: Avenue du Tribunal fédéral 1, 1003 Lausanne
 - Sito web: https://goo.gl/maps/edhs
 - Descrizione: Indoor pool. 5 pools: Indoor: 25 m swimming pool, 26°C Indoor: 10 m pool Indoor: non-swimmer pool Indoor: diving pool Indoor: paddling pool Classes mentioned: swimming lessons and scuba diving. Sources: https://www.badi-info.ch/a/lausanne.html https://www.openstreetmap.org/way/44423526
@@ -24,14 +24,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=tWB4Z7FUkPPThv0fkr318w
 
 ### Piscine de Montchoisi Lausanne ❘ piscine à vagues (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Avenue A.-M. Servan 30, 1006 Lausanne
 - Sito web: https://www.lausanne.ch/vie-pratique/sport-pour-tous/installations-sportives/liste-installations-sportives/piscine-montchoisi.html
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 50 m pool Outdoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/lausanne-montchoisi.html https://www.openstreetmap.org/way/53290694
 - Su Ojou: https://ojou.ch/it/scheda/?id=ttde9HruiJMWY9CQ3J03ig
 
 ### Piscine Bellerive-Plage, Lausanne (luogo)
-- Attività: Nuoto, Aqua fitness, Scuba diving
+- Attività: Nuoto, Acquagym, Immersione subacquea
 - Indirizzo: Avenue de Rhodanie 23, 1007 Lausanne
 - Sito web: https://www.lausanne.ch/vie-pratique/sport-pour-tous/installations-sportives/liste-installations-sportives/piscine-bellerive.html
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Classes mentioned: aqua fitness and scuba diving. Sources: https://www.badi-info.ch/a/lausanne-bellerive.html https://www.openstreetmap.org/relation/1247356
@@ -126,7 +126,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=embeWnhM7IbKjCoCfIVjPA
 
 ### Piscine du Mottier, Mont-sur-Lausanne (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Route de Lausanne 14, 1052 Le Mont sur Lausanne
 - Sito web: https://www.lemontsurlausanne.ch/administration-et-autorites/services-communaux/batiments/piscine
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/mont-sur-lausanne.html https://www.openstreetmap.org/way/200172449
@@ -147,7 +147,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=vNHMZOFvZeUnatt717vjqQ
 
 ### Piscine communale de Saint-Prex (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Chemin de Vegney 1, 1162 Saint-Prex
 - Sito web: https://piscine-st-prex.ch/
 - Descrizione: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 28°C Indoor: 12 m pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/a/st-prex-piscine.html
@@ -187,7 +187,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ok25JZyOq2x5X70hOqBM1g
 
 ### Piscine couverte de Paquîs-Centre, Genève (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Rue de Berne 50, 1201 Genève
 - Sito web: https://www.geneve.ch/piscine-paquis-centre
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/a/geneve-paquis-couverte.html
@@ -215,14 +215,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=R2FyckUs-ukdE8CK4UQTJA
 
 ### Piscine d'Onex-Parc (luogo)
-- Attività: Nuoto, Scuba diving
+- Attività: Nuoto, Immersione subacquea
 - Indirizzo: Rue des Bossons 5, 1213 Onex
 - Sito web: https://www.onex.ch/mes-loisirs/sport/installations-sportives/piscine-618
 - Descrizione: Indoor and outdoor pools. 3 pools: Indoor: 25 m pool, 26°C Indoor: 25 m swimming pool, 26°C Outdoor: paddling pool Classes mentioned: swimming lessons and scuba diving. Sources: https://www.badi-info.ch/a/onex.html https://www.openstreetmap.org/node/12118494274
 - Su Ojou: https://ojou.ch/it/scheda/?id=8961-M00pVl0IYoTUF_SSQ
 
 ### Piscine des Ailes Cointrin | centre sportif (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Chemin des Ailes 39, 1216 Cointrin
 - Sito web: https://www.harmony.ch/club/les-ailes
 - Descrizione: Outdoor pool. 1 pool: Outdoor: 25 m swimming pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/cointrin.html https://www.openstreetmap.org/node/2316484682
@@ -249,21 +249,21 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=PJHULnsK9BhV6O6BBo9qsQ
 
 ### Schwimmbad Le Lignon, Vernier, Kt. Genf (luogo)
-- Attività: Nuoto, Aqua fitness, Scuba diving
+- Attività: Nuoto, Acquagym, Immersione subacquea
 - Indirizzo: Route du Bois-des-Frères 30, 1219 Le Lignon/Genève
 - Sito web: https://www.vernier.ch/lieux/piscine-du-lignon
 - Descrizione: Indoor and outdoor pools. Has water slides. 7 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: paddling pool Indoor: 16 m swimming pool Classes mentioned: swimming lessons, aqua fitness, and scuba diving. S...
 - Su Ojou: https://ojou.ch/it/scheda/?id=T_gYfh3eWbuY3XdUbqVMpw
 
 ### Genève-Plage – Piscine de Cologny (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Quai de Cologny 5, Port Noir, 1223 Cologny / Genève
 - Sito web: https://www.geneve-plage.ch/
 - Descrizione: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/a/cologny.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=T1sJWg_7l7q7ccKlbc7i6Q
 
 ### Piscine de Thônex Genève (luogo)
-- Attività: Nuoto, Scuba diving
+- Attività: Nuoto, Immersione subacquea
 - Indirizzo: Chemin de Marcelly 8, 1226 Thônex Genève
 - Sito web: https://www.thonex.ch/votre-mairie/services-communaux/technique/piscine-de-thonex/
 - Descrizione: Indoor and outdoor pools. 2 pools: Outdoor: 25 m pool Indoor: 10 m pool Classes mentioned: swimming lessons and scuba diving. Sources: https://www.badi-info.ch/a/thonex.html https://www.openstreetmap.org/way/113442279
@@ -277,14 +277,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=EZsmdmGubuu7unFHEXKRTQ
 
 ### Piscine de la Fontenette, Carouge (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Route de Veyrier 53, 1227 Carouge Genève
 - Sito web: https://www.carouge.ch/lieux/piscine-de-la-fontenette
 - Descrizione: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/carouge.html https://www.openstreetmap.org/relation/2205751
 - Su Ojou: https://ojou.ch/it/scheda/?id=_H6z106rBZcmIAWL3pqXeA
 
 ### Piscine intérieure des Pervenches Carouge (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Avenue de la Praille 20, 1227 Carouge
 - Sito web: https://www.carouge.ch/lieux/piscine-et-centre-sportif-des-pervenches
 - Descrizione: Indoor pool. 1 pool: Indoor: 10 m pool, 27°C Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/carouge-pervenches.html https://www.openstreetmap.org/node/1993429966
@@ -331,14 +331,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=wekNhTAZWsgt4zAvfuBsCw
 
 ### Piscine de Bassins (luogo)
-- Attività: Nuoto, Aqua fitness, Pallanuoto
+- Attività: Nuoto, Acquagym, Pallanuoto
 - Indirizzo: Rue de l'Ancienne Scierie 2, 1269 Bassins
 - Sito web: https://www.bassins.ch/vie-locale/piscine-de-bassins/
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool, 28°C Classes mentioned: swimming lessons, aqua fitness, water polo, and artistic swimming. Sources: https://www.badi-info.ch/a/bassins.html https://www.openstreetmap.org/way/272036307
 - Su Ojou: https://ojou.ch/it/scheda/?id=2oaLptUM1W19Kf8oV6oMOw
 
 ### Piscine Intercommunale Asse et Boiron, Chéserex (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Chemin des Grands Vignes 9, 1275 Chéserex
 - Sito web: https://cheserex.ch/piscine-intercommunale
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/cheserex-piscine.html https://www.openstreetmap.org/way/686691037
@@ -352,7 +352,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=zwE-bACEEI1E0Zffoa-5sg
 
 ### Piscine de Terre Sainte (luogo)
-- Attività: Nuoto, Aqua fitness, Scuba diving
+- Attività: Nuoto, Acquagym, Immersione subacquea
 - Indirizzo: Route du Jura 2, 1296 Coppet
 - Sito web: https://arsco.ch/piscine.html
 - Descrizione: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 6 lanes Indoor: 16 m pool with a movable floor Classes mentioned: swimming lessons, baby swimming, aqua fitness, aquabike, scuba diving, and lifesaving. Swimming club: Terre Sainte Natation. Sources: https://www.coppet.ch/installationssportives/26...
@@ -366,14 +366,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=SA1DrbcjsmFwadGqKyWKYg
 
 ### Piscine de Penthalaz (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Chemin de la piscine, 1305 Penthalaz
 - Sito web: https://piscine.penthalaz.ch/la-piscine/
 - Descrizione: Outdoor pool. 1 pool: Outdoor: pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/penthalaz.html https://www.openstreetmap.org/way/514698653
 - Su Ojou: https://ojou.ch/it/scheda/?id=M2QmF9OChkZ7RLkKuPiP1w
 
 ### Piscine de la Venoge, La Sarraz (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Route de la Piscine 20a / case postale 92, 1315 La Sarraz
 - Sito web: https://www.piscinedelavenoge.ch/
 - Descrizione: Outdoor pool. Has water slides. 2 pools: Outdoor: 50 m swimming pool Outdoor: pool, 24°C Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/la-sarraz.html https://www.openstreetmap.org/way/440661351
@@ -387,14 +387,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=6FoOFTvUAEkZFIqk_SW0_A
 
 ### Piscine de Vallorbe (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Rue des Fontaines 10, 1337 Vallorbe
 - Sito web: https://sports-loisirs-vallorbe.ch/piscine/?fbclid=IwAR1-1k_ksBDvnm6Aq5z0bJLH78b3J0PNgOZzT2bc6wGxdWWNS3LBk1WXvqM
 - Descrizione: Outdoor pool. Has water slides. 1 pool: Outdoor: pool, 24°C Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/vallorbe.html https://www.openstreetmap.org/relation/3960656
 - Su Ojou: https://ojou.ch/it/scheda/?id=3V7ZAJZ-DX2MVeZUIs8xZw
 
 ### Piscine du Centre Sportif de la Vallée de Joux (luogo)
-- Attività: Nuoto, Scuba diving
+- Attività: Nuoto, Immersione subacquea
 - Indirizzo: Rue de l´Orbe 8, 1347 Le Sentier
 - Sito web: https://www.centresportif.ch/piscine/
 - Descrizione: Indoor pool. Has water slides. 2 pools: Indoor: 25 m swimming pool, 28°C Indoor: non-swimmer pool Classes mentioned: swimming lessons and scuba diving. Sources: https://www.badi-info.ch/a/le-sentier.html https://www.openstreetmap.org/way/257127232 https://www.openstreetmap.org/way/1353720118
@@ -560,7 +560,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=tsM6JtmngeLKCamB1nnu9w
 
 ### Piscine de la Maladaire Clarens Montreux (luogo)
-- Attività: Nuoto, Aqua fitness, Pallanuoto
+- Attività: Nuoto, Acquagym, Pallanuoto
 - Indirizzo: Chemin de la Maladaire, 1815 Clarens-Montreux
 - Sito web: https://www.montreux.ch/maladaire
 - Descrizione: Indoor and outdoor pools. Has water slides. 5 pools: Indoor: 50 m pool Indoor: swimming pool Indoor: 21 m pool Indoor: 50 m swimming pool Indoor: paddling pool Classes mentioned: aqua fitness and water polo. Sources: https://www.badi-info.ch/a/clarens.html https://www.openstreetmap.org/way/32817763
@@ -622,14 +622,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=-LZng6rHi-YJU_AYvlLNMw
 
 ### Piscines du Palladium de Champéry (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Route du Centre Sportif 1, 1874 Champéry
 - Sito web: https://palladiumdechampery.ch/activites/piscine/
 - Descrizione: Indoor and outdoor pools. Has water slides. 5 pools: Outdoor: swimming pool Outdoor: paddling pool Indoor: 25 m pool Indoor: 25 m swimming pool Indoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/a/champery.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=FHDwe3TkFOGFKxFdiVFxUA
 
 ### Piscine de Morgins (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Centre Sportif, 1875 Morgins
 - Sito web: https://www.morgins-loisirs.ch/fr/ete/piscine-exterieure-25/
 - Descrizione: Outdoor pool. 1 pool: Outdoor: 25 m swimming pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/morgins.html https://www.openstreetmap.org/way/247583854
@@ -676,14 +676,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=KbKZJtNQLhiuOu4PWiUcjQ
 
 ### Freibad Martigny (luogo)
-- Attività: Nuoto, Aqua fitness, Scuba diving, Pallanuoto
+- Attività: Nuoto, Acquagym, Immersione subacquea, Pallanuoto
 - Indirizzo: Rue du Forum 19, 1920 Martigny
 - Sito web: https://www.martigny.ch/fr/votre-quotidien/sport/infrastructures-sportives/piscine-municipale-3328/
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: 17 m non-swimmer pool Outdoor: paddling pool Outdoor: 17 m pool Classes mentioned: swimming lessons, aqua fitness, scuba diving, and water polo. Sources: https://www.badi-info.ch/a/martigny-freibad.html https://www.badi...
 - Su Ojou: https://ojou.ch/it/scheda/?id=2Ek56ZzWv5vYGu9PhFiveA
 
 ### Piscine de Livron, Meyrin (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Rue De-Livron 2, 1920 Meyrin
 - Sito web: https://meyrin.ch/fr/votre-mairie-administration-sports-installations-sportives/piscine-de-livron
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/meyrin-livron.html https://www.openstreetmap.org/node/284926866
@@ -731,7 +731,7 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=nvzaje8Q1aqsmHFyAzeKDA
 
 ### Piscine Couverte de l'Ancien Stand, St-Guérin, Sion (luogo)
-- Attività: Nuoto, Aqua fitness
+- Attività: Nuoto, Acquagym
 - Indirizzo: Centre Sportif, Rue St-Guérin 31, 1950 Sion
 - Sito web: https://www.sion.ch/infrastructuressportives/17954
 - Descrizione: Indoor pool. Has water slides. 3 pools: Indoor: 50 m pool Indoor: 25 m swimming pool Indoor: 10 m pool Classes mentioned: swimming lessons, aqua fitness, and artistic swimming. Sources: https://www.badi-info.ch/a/sion-guerin.html https://www.openstreetmap.org/way/210582800
