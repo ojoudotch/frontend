@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ojou</title>
+    <meta id="meta-description" name="description" content="Ojou est un annuaire gratuit de clubs/organisations, d'activités hebdomadaires, de camps/stages, d'événements et de cours privés près de chez vous. Chacun·e peut y ajouter du contenu et suggérer des modifications." />
+    <link rel="alternate" type="text/plain" href="/llms.txt" />
+    <meta name="directory-bytes" content="28971032" />
+    <meta name="directory-version" content="0b0a7359fcfaddcf" />
+    <link rel="icon" href="/assets/icon-BjSeRj-F.svg" type="image/svg+xml" />
+    <link rel="icon" href="/assets/icon-DsQO2RUO.png" sizes="128x128" type="image/png" />
+    <link
+      rel="preload"
+      href="/assets/inter-normal-latin-8kRkwJBP.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/commissioner-normal-latin-DH9EmWm8.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script type="module" crossorigin src="/assets/index-D-v8hsqN.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DAa1JY4W.css">
+  </head>
+  <body>
+    <noscript><p data-shell="about">Ojou est un annuaire gratuit de clubs/organisations, d'activités hebdomadaires, de camps/stages, d'événements et de cours privés près de chez vous. Chacun·e peut y ajouter du contenu et suggérer des modifications. Ojou est pensé pour les participants·es (adultes et parents) et pour les clubs.</p><p data-shell="text-version">L'annuaire en version texte : <a href="https://ojou.ch/llms/fr/activities.txt">https://ojou.ch/llms/fr/activities.txt</a></p></noscript>
+
+    <header id="site-header">
+      <div id="brand-block">
+        <a id="brand-logo-link" href="/" tabindex="-1" aria-hidden="true">
+          <img id="brand-logo" src="/assets/icon-BjSeRj-F.svg" alt="" width="44" height="44" />
+        </a>
+        <div id="brand-words">
+          <a id="brand" href="/">Ojou</a>
+          <p id="brand-tagline"></p>
+        </div>
+      </div>
+      <nav id="lang-switcher"></nav>
+      <div class="header-end">
+        <div class="account-doors" id="account-doors" hidden>
+          <a id="account-login" href="/"></a>
+          <a class="account-sign-up" id="account-sign-up" href="/"></a>
+        </div>
+        <div id="account-menu" hidden>
+          <button id="account-toggle" type="button" aria-expanded="false" aria-controls="account-panel"></button>
+          <div id="account-panel" role="menu" hidden>
+            <div class="menu-group">
+              <p id="account-who" class="menu-label"></p>
+            </div>
+            <div class="menu-separator" role="separator"></div>
+            <div id="account-clubs" class="menu-group" hidden></div>
+            <div id="account-clubs-line" class="menu-separator" role="separator" hidden></div>
+            <div class="menu-group">
+              <a id="account-review" class="menu-item" role="menuitem" href="/" hidden></a>
+              <a id="account-statistics" class="menu-item" role="menuitem" href="/" hidden></a>
+              <a id="account-contributions" class="menu-item" role="menuitem" href="/"></a>
+              <a id="account-invoices" class="menu-item" role="menuitem" href="/"></a>
+              <a id="account-settings" class="menu-item" role="menuitem" href="/"></a>
+              <a id="account-emails" class="menu-item" role="menuitem" href="/" hidden></a>
+            </div>
+            <div class="menu-separator" role="separator"></div>
+            <div class="menu-group">
+              <button id="account-logout" class="menu-item" role="menuitem" type="button"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav id="quick-actions" class="quick" hidden></nav>
+    </header>
+
+    <main>
+      <article id="page-landing" hidden>
+        <section class="hero">
+          <h1 id="hero-title"></h1>
+          <p class="lede" id="hero-body"></p>
+          <ul class="landing-cards">
+            <li class="panel">
+              <h2 id="landing-browse-title"></h2>
+              <p id="landing-browse-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-link" id="landing-search"></a>
+                <a class="icon-link" id="landing-map"></a>
+              </p>
+            </li>
+            <li class="panel">
+              <h2 id="landing-contribute-title"></h2>
+              <p id="landing-contribute-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-link" id="landing-contribute"></a>
+              </p>
+            </li>
+            <li class="panel">
+              <h2 id="landing-free-title"></h2>
+              <p id="landing-free-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-link" id="landing-club-tools"></a>
+              </p>
+            </li>
+            <li class="panel">
+              <h2 id="landing-paid-title"></h2>
+              <p id="landing-paid-body"></p>
+            </li>
+          </ul>
+        </section>
+      </article>
+
+      <section id="page-home" hidden>
+        <p class="form-status" id="home-welcome" data-state="ok" hidden></p>
+        <h1 id="home-heading"></h1>
+        <p class="lede" id="home-body"></p>
+        <div id="home-actions"></div>
+
+        <section class="home-section">
+          <h2 id="home-clubs-heading"></h2>
+          <p id="home-clubs-body"></p>
+          <a class="icon-link" id="home-clubs-more"></a>
+          <ul class="home-clubs-list" id="home-clubs-list"></ul>
+        </section>
+
+        <div id="my-children-clubs"></div>
+      </section>
+
+      <section id="page-contributor" hidden>
+        <h1 id="contributor-name"></h1>
+        <p class="form-status" id="contributor-status" role="alert" hidden></p>
+        <div id="contributor-body" hidden></div>
+      </section>
+
+      <section id="page-listing" hidden>
+        <div class="listing-page-top">
+          <h1 id="listing-page-name"></h1>
+          <div class="listing-page-actions">
+            <a class="button-quiet button-small" id="listing-page-change" hidden></a>
+            <button class="button-quiet button-small" id="listing-page-report" type="button" hidden></button>
+          </div>
+        </div>
+        <p class="form-status" id="listing-page-status" role="alert" hidden></p>
+        <div class="listing-body" id="listing-page-body" hidden></div>
+      </section>
+
+      <section id="page-club-class" hidden>
+        <div class="tab-row" id="club-class-tabs"></div>
+        <h1 id="club-class-heading"></h1>
+        <p class="lede" id="club-class-what"></p>
+        <p class="form-status" id="club-class-status" role="alert" hidden></p>
+        <div id="club-class-body" hidden></div>
+      </section>
+
+      <section id="page-club-members" hidden>
+        <div class="tab-row" id="club-members-tabs"></div>
+        <h1 id="club-members-heading"></h1>
+        <p class="form-status" id="club-members-status" role="alert" hidden></p>
+        <div id="club-members-body" hidden></div>
+      </section>
+
+      <section id="page-club-member" hidden>
+        <div class="tab-row" id="club-member-tabs"></div>
+        <h1 id="club-member-heading"></h1>
+        <p class="form-status" id="club-member-status" role="alert" hidden></p>
+        <div id="club-member-body" hidden></div>
+      </section>
+
+      <section id="page-invoice" hidden>
+        <h1 id="invoice-heading"></h1>
+        <p class="form-status" id="invoice-status" role="alert" hidden></p>
+        <div id="invoice-body" hidden></div>
+      </section>
+
+      <section id="page-my-invoices" hidden>
+        <h1 id="my-invoices-heading"></h1>
+        <p class="form-status" id="my-invoices-status" role="alert" hidden></p>
+        <div id="my-invoices-list" hidden></div>
+      </section>
+
+      <section id="page-create-club" hidden>
+        <h1 id="create-club-heading"></h1>
+        <p class="lede" id="create-club-body"></p>
+
+        <div class="plans" id="create-club-plans"></div>
+
+        <form id="create-club-form" class="form-sections create-club-form" novalidate hidden>
+          <div id="create-club-fields"></div>
+          <div class="person-check" id="create-club-check"></div>
+          <p class="form-status" id="create-club-status" role="alert"></p>
+          <div class="form-buttons">
+            <button type="submit" id="create-club-submit"></button>
+          </div>
+        </form>
+      </section>
+
+      <section id="page-contribute" hidden>
+        <h1 id="contribute-heading"></h1>
+        <div class="tabs-row" id="contribute-tabs-row">
+          <nav class="club-tabs" id="contribute-tabs"></nav>
+        </div>
+        <p class="lede" id="contribute-about"></p>
+        <p class="notice" id="contribute-review"></p>
+
+        <form id="contribute-form" class="form-sections" novalidate>
+          <div id="contribute-fields"></div>
+          <div id="contribute-check"></div>
+          <p class="form-status" id="contribute-status" role="alert"></p>
+          <div class="form-buttons contribute-buttons">
+            <button type="submit" id="contribute-submit"></button>
+            <button type="button" class="button-quiet contribute-delete" id="contribute-delete" hidden></button>
+          </div>
+        </form>
+
+        <div id="contribute-done" hidden>
+          <p class="form-status" id="contribute-done-message" data-state="ok"></p>
+        </div>
+      </section>
+
+      <section id="page-owned-club" hidden>
+        <h1 id="owned-club-name"></h1>
+        <p class="lede" id="owned-club-waiting" hidden></p>
+        <div class="tabs-row" id="owned-club-tabs-row">
+          <nav class="club-tabs" id="owned-club-tools"></nav>
+        </div>
+        <div class="listing-body" id="owned-club-details" hidden></div>
+        <p class="form-buttons record-actions" id="owned-club-links" hidden>
+          <button type="button" class="button-send" id="owned-club-edit"></button>
+        </p>
+        <div id="owned-club-editor" hidden></div>
+        <div id="owned-club-classes" hidden></div>
+        <div id="owned-club-members" hidden></div>
+        <div id="owned-club-invoices" hidden></div>
+        <div id="owned-club-settings" hidden></div>
+      </section>
+
+      <section id="page-search" hidden>
+        <h1 id="search-heading" class="visually-hidden"></h1>
+        <form id="search-form" class="form-bar">
+          <div class="ask">
+            <label class="visually-hidden" id="search-query-label" for="search-query"></label>
+            <input id="search-query" name="query" type="search" autocomplete="off" />
+          </div>
+
+          <div class="narrow" id="search-narrow"></div>
+        </form>
+
+        <progress class="load-progress" id="search-progress" max="1" hidden></progress>
+
+        <p id="search-status" role="status"></p>
+
+        <ul id="search-listings"></ul>
+        <nav class="pager" id="search-pager" hidden></nav>
+      </section>
+
+      <section id="page-map" hidden>
+        <h1 id="map-heading" class="visually-hidden"></h1>
+
+        <form id="map-filters" class="form-bar">
+          <div class="narrow" id="map-narrow"></div>
+        </form>
+        <p id="map-status" role="status"></p>
+        <div id="map-canvas"></div>
+      </section>
+
+      <section id="page-review" hidden>
+        <h1 id="review-heading"></h1>
+        <p id="review-empty" hidden></p>
+        <ul id="review-listings"></ul>
+      </section>
+
+      <section id="page-statistics" hidden>
+        <h1 id="statistics-heading"></h1>
+        <p id="statistics-status" role="status"></p>
+        <dl id="statistics-figures" hidden></dl>
+        <h2 id="statistics-languages-heading"></h2>
+        <dl id="statistics-languages" hidden></dl>
+      </section>
+
+      <section id="page-opt-out" hidden>
+        <h1 id="opt-out-heading"></h1>
+        <p class="lede" id="opt-out-body"></p>
+        <form id="opt-out-form" class="form-wide" novalidate>
+          <label id="opt-out-email-label" for="opt-out-email"></label>
+          <input id="opt-out-email" name="email" type="email" disabled />
+          <div class="person-check" id="opt-out-check"></div>
+          <p class="form-status" id="opt-out-status" role="alert"></p>
+          <button type="submit" id="opt-out-submit"></button>
+        </form>
+      </section>
+
+      <section id="page-confirm-email" hidden>
+        <h1 id="confirm-email-heading"></h1>
+        <div class="person-check" id="confirm-email-check"></div>
+        <p class="form-status" id="confirm-email-status" role="alert"></p>
+      </section>
+
+      <section id="page-privacy" hidden>
+        <h1 id="privacy-heading"></h1>
+        <p class="lede" id="privacy-collect"></p>
+        <p class="lede" id="privacy-contributions"></p>
+        <p class="lede" id="privacy-free"></p>
+        <p class="lede" id="privacy-cloudflare"></p>
+      </section>
+
+      <section id="page-settings" hidden>
+        <h1 id="settings-heading"></h1>
+        <p class="settings-identity">
+          <span id="settings-email-label"></span>
+          <strong id="settings-email"></strong>
+        </p>
+
+        <section class="panel" id="children-panel" hidden>
+          <h2 id="children-heading"></h2>
+          <p class="lede" id="children-body"></p>
+          <div id="children-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2 id="name-heading"></h2>
+          <form id="name-form" novalidate>
+            <label id="first-name-label" for="first-name"></label>
+            <input id="first-name" name="firstName" type="text" autocomplete="given-name" />
+            <p class="field-error" id="first-name-error" role="alert"></p>
+            <label id="last-name-label" for="last-name"></label>
+            <input id="last-name" name="lastName" type="text" autocomplete="family-name" />
+            <p class="field-error" id="last-name-error" role="alert"></p>
+            <label id="name-label" for="display-name"></label>
+            <p class="field-hint" id="name-hint"></p>
+            <input id="display-name" name="displayName" type="text" autocomplete="nickname" />
+            <p class="field-error" id="display-name-error" role="alert"></p>
+            <p class="form-status" id="name-status" role="status"></p>
+            <button type="submit" id="name-submit"></button>
+          </form>
+        </section>
+
+        <section class="panel" id="details-panel">
+          <h2 id="details-heading"></h2>
+          <form id="details-form" novalidate>
+            <div id="details-fields"></div>
+            <p class="form-status" id="details-status" role="alert"></p>
+            <button type="submit" id="details-submit"></button>
+          </form>
+        </section>
+
+        <section class="panel" id="details-clubs-panel" hidden>
+          <h2 id="details-clubs-heading"></h2>
+          <p class="lede" id="details-clubs-body"></p>
+          <div id="details-clubs-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2 id="password-heading"></h2>
+          <p class="lede" id="password-body"></p>
+          <form id="password-form" novalidate>
+            <label id="current-password-label" for="current-password"></label>
+            <input id="current-password" name="currentPassword" type="password" autocomplete="current-password" required />
+            <p class="field-error" id="current-password-error" role="alert"></p>
+            <label id="new-password-label" for="new-password"></label>
+            <input id="new-password" name="newPassword" type="password" autocomplete="new-password" required />
+            <p class="field-error" id="new-password-error" role="alert"></p>
+            <label id="confirm-password-label" for="confirm-password"></label>
+            <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required />
+            <p class="field-error" id="confirm-password-error" role="alert"></p>
+            <p class="form-status" id="password-status" role="alert"></p>
+            <button type="submit" id="password-submit"></button>
+          </form>
+        </section>
+
+        <section class="panel" id="super-admin-panel" hidden>
+          <h2 id="super-admin-heading"></h2>
+          <button type="button" class="invite-open" id="cookie-note-again"></button>
+        </section>
+
+        <section class="panel" id="delete-account-panel">
+          <h2 id="delete-heading"></h2>
+          <p class="lede" id="delete-body"></p>
+          <div id="delete-controls"></div>
+        </section>
+      </section>
+
+      <section id="page-login" hidden>
+        <h1 id="login-heading"></h1>
+        <form id="login-form" class="form-wide" novalidate>
+          <label id="login-email-label" for="login-email"></label>
+          <input id="login-email" name="email" type="email" autocomplete="email" required />
+          <p class="field-error" id="login-email-error" role="alert"></p>
+          <label id="login-password-label" for="login-password"></label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+          <p class="field-error" id="login-password-error" role="alert"></p>
+          <div class="person-check" id="login-check"></div>
+          <p class="form-status" id="login-status" role="alert"></p>
+          <button type="submit" id="login-submit"></button>
+        </form>
+        <p><a id="login-forgot" href="/"></a></p>
+        <p><a id="login-sign-up" href="/"></a></p>
+      </section>
+
+      <section id="page-sign-up" hidden>
+        <h1 id="sign-up-heading"></h1>
+        <div class="form-wide" id="sign-up-slot"></div>
+      </section>
+
+      <section id="page-forgot" hidden>
+        <h1 id="forgot-heading"></h1>
+        <form id="forgot-form" class="form-wide" novalidate>
+          <label id="forgot-email-label" for="forgot-email"></label>
+          <input id="forgot-email" name="email" type="email" autocomplete="email" required />
+          <p class="field-error" id="forgot-email-error" role="alert"></p>
+          <div class="person-check" id="forgot-check"></div>
+          <p class="form-status" id="forgot-status" role="alert"></p>
+          <button type="submit" id="forgot-submit"></button>
+        </form>
+        <p><a id="forgot-back" href="/"></a></p>
+      </section>
+
+      <section id="page-reset" hidden>
+        <h1 id="reset-heading"></h1>
+        <div class="person-check" id="reset-check"></div>
+        <form id="reset-form" class="form-wide" novalidate hidden>
+          <label id="reset-email-label" for="reset-email"></label>
+          <input id="reset-email" name="email" type="email" autocomplete="username" readonly />
+          <label id="reset-password-label" for="reset-password"></label>
+          <input id="reset-password" name="password" type="password" autocomplete="new-password" required />
+          <p class="field-error" id="reset-password-error" role="alert"></p>
+          <label id="reset-confirm-label" for="reset-confirm"></label>
+          <input id="reset-confirm" name="confirmPassword" type="password" autocomplete="new-password" required />
+          <p class="field-error" id="reset-confirm-error" role="alert"></p>
+          <p class="form-status" id="reset-status" role="alert"></p>
+          <button type="submit" id="reset-submit"></button>
+        </form>
+      </section>
+
+      <section id="page-emails" hidden>
+        <h1 id="emails-heading"></h1>
+        <p class="lede" id="emails-body"></p>
+        <p class="form-status" id="emails-status" role="status" hidden></p>
+        <div id="emails-list"></div>
+      </section>
+
+      <section id="page-join" hidden>
+        <h1 id="join-heading"></h1>
+        <p class="lede" id="join-body"></p>
+        <form id="join-code-form" class="form-wide" novalidate hidden>
+          <label id="join-code-email-label" for="join-code-email"></label>
+          <input id="join-code-email" name="email" type="email" autocomplete="email" required />
+          <p class="field-error" id="join-code-email-error" role="alert"></p>
+          <label id="join-code-label" for="join-code"></label>
+          <input id="join-code" name="code" type="text" autocomplete="one-time-code" required />
+          <p class="field-error" id="join-code-error" role="alert"></p>
+          <p class="form-status" id="join-code-status" role="alert"></p>
+          <button type="submit" id="join-code-submit"></button>
+        </form>
+
+        <form id="join-form" class="form-wide" novalidate hidden>
+          <label id="join-email-label" for="join-email"></label>
+          <input id="join-email" name="email" type="email" autocomplete="email" readonly />
+          <label id="join-first-label" for="join-first"></label>
+          <input id="join-first" name="firstName" type="text" autocomplete="given-name" required />
+          <label id="join-last-label" for="join-last"></label>
+          <input id="join-last" name="lastName" type="text" autocomplete="family-name" required />
+          <div id="join-children"></div>
+          <label id="join-name-label" for="join-name"></label>
+          <p class="field-hint" id="join-name-hint"></p>
+          <input id="join-name" name="displayName" type="text" autocomplete="nickname" required />
+          <p class="field-error" id="join-name-error" role="alert"></p>
+          <label id="join-password-label" for="join-password"></label>
+          <input id="join-password" name="password" type="password" autocomplete="new-password" required />
+          <p class="field-error" id="join-password-error" role="alert"></p>
+          <p class="form-status" id="join-status" role="alert"></p>
+          <button type="submit" id="join-submit"></button>
+        </form>
+      </section>
+
+      <section id="page-not-found" hidden>
+        <h1 id="notfound-heading"></h1>
+        <p class="lede" id="notfound-body"></p>
+      </section>
+    </main>
+
+    <div id="feedback-row"><a id="feedback" target="_blank" rel="noopener"></a></div>
+
+    <footer id="site-footer">
+      <p id="footer-note"></p>
+      <p id="footer-privacy"><a id="privacy-link" href="/"></a></p>
+      <nav id="lang-switcher-footer"></nav>
+    </footer>
+
+    <aside id="cookie-note" hidden>
+      <p id="cookie-note-text"></p>
+      <button type="button" id="cookie-note-dismiss"></button>
+    </aside>
+
+    <dialog id="club-invite" class="suggest-dialog"></dialog>
+    <dialog id="record-payment" class="suggest-dialog"></dialog>
+
+    <dialog id="club-add-child" class="suggest-dialog"></dialog>
+
+    <dialog id="club-class-people" class="suggest-dialog"></dialog>
+
+    <dialog id="invoice-payer" class="suggest-dialog"></dialog>
+
+    <dialog id="relationship-dialog">
+      <form id="relationship-form" method="dialog" novalidate>
+        <h2 id="relationship-legend"></h2>
+        <p class="lede" id="relationship-body"></p>
+        <div id="relationship-options"></div>
+        <div id="relationship-other-row" hidden>
+          <label id="relationship-other-label" for="relationship-other"></label>
+          <textarea id="relationship-other" name="relationshipOther" rows="3"></textarea>
+          <p class="field-error" id="relationship-other-error" role="alert"></p>
+        </div>
+        <div class="dialog-buttons">
+          <button type="submit" id="relationship-submit"></button>
+          <button type="button" class="button-quiet" id="relationship-skip"></button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toasts" role="region" aria-live="polite"></div>
+
+
+    <!-- 07b5 -->
+  </body>
+</html>

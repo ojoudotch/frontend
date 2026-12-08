@@ -24,16 +24,21 @@
       type="font/woff2"
       crossorigin
     />
-    <script type="module" crossorigin src="/assets/index-BJyEw7h6.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-BbXmdmt2.css">
+    <script type="module" crossorigin src="/assets/index-D-v8hsqN.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DAa1JY4W.css">
   </head>
   <body>
     <noscript><p data-shell="about">Ojou ist ein kostenloses Verzeichnis von Vereinen/Organisationen, wöchentlichen Aktivitäten, Lagern/Workshops, Veranstaltungen und Privatstunden in Ihrer Nähe. Alle können Inhalte beitragen und Änderungen vorschlagen. Ojou ist für Teilnehmende (Erwachsene und Eltern) und für Vereine gedacht.</p><p data-shell="text-version">Das Verzeichnis als Text: <a href="https://ojou.ch/llms/de/activities.txt">https://ojou.ch/llms/de/activities.txt</a></p></noscript>
 
     <header id="site-header">
       <div id="brand-block">
-        <a id="brand" href="/">Ojou</a>
-        <p id="brand-tagline"></p>
+        <a id="brand-logo-link" href="/" tabindex="-1" aria-hidden="true">
+          <img id="brand-logo" src="/assets/icon-BjSeRj-F.svg" alt="" width="44" height="44" />
+        </a>
+        <div id="brand-words">
+          <a id="brand" href="/">Ojou</a>
+          <p id="brand-tagline"></p>
+        </div>
       </div>
       <nav id="lang-switcher"></nav>
       <div class="header-end">
@@ -48,6 +53,8 @@
               <p id="account-who" class="menu-label"></p>
             </div>
             <div class="menu-separator" role="separator"></div>
+            <div id="account-clubs" class="menu-group" hidden></div>
+            <div id="account-clubs-line" class="menu-separator" role="separator" hidden></div>
             <div class="menu-group">
               <a id="account-review" class="menu-item" role="menuitem" href="/" hidden></a>
               <a id="account-statistics" class="menu-item" role="menuitem" href="/" hidden></a>
@@ -76,20 +83,23 @@
               <h2 id="landing-browse-title"></h2>
               <p id="landing-browse-body"></p>
               <p class="landing-card-actions">
-                <a class="icon-button" id="landing-search"></a>
-                <a class="icon-button" id="landing-map"></a>
+                <a class="icon-link" id="landing-search"></a>
+                <a class="icon-link" id="landing-map"></a>
               </p>
             </li>
             <li class="panel">
               <h2 id="landing-contribute-title"></h2>
               <p id="landing-contribute-body"></p>
               <p class="landing-card-actions">
-                <a class="icon-button" id="landing-contribute"></a>
+                <a class="icon-link" id="landing-contribute"></a>
               </p>
             </li>
             <li class="panel">
               <h2 id="landing-free-title"></h2>
               <p id="landing-free-body"></p>
+              <p class="landing-card-actions">
+                <a class="icon-link" id="landing-club-tools"></a>
+              </p>
             </li>
             <li class="panel">
               <h2 id="landing-paid-title"></h2>
@@ -100,80 +110,19 @@
       </article>
 
       <section id="page-home" hidden>
+        <p class="form-status" id="home-welcome" data-state="ok" hidden></p>
         <h1 id="home-heading"></h1>
         <p class="lede" id="home-body"></p>
         <div id="home-actions"></div>
 
+        <section class="home-section">
+          <h2 id="home-clubs-heading"></h2>
+          <p id="home-clubs-body"></p>
+          <a class="icon-link" id="home-clubs-more"></a>
+          <ul class="home-clubs-list" id="home-clubs-list"></ul>
+        </section>
+
         <div id="my-children-clubs"></div>
-      </section>
-
-      <div id="class-form-home" hidden>
-        <form id="class-form" class="form-sections" novalidate>
-          <fieldset class="panel">
-            <legend id="class-form-heading"></legend>
-
-            <label id="class-description-label" for="class-description"></label>
-            <input id="class-description" name="description" type="text" required />
-
-            <label id="class-category-label" for="class-category-input"></label>
-            <p class="field-hint" id="class-category-hint"></p>
-            <div class="typeahead">
-              <div class="field-line" id="class-category-field">
-                <input id="class-category-input" type="text" autocomplete="off"
-                       role="combobox" aria-expanded="false"
-                       aria-autocomplete="list" aria-controls="class-category-suggestions" />
-                <em class="new-note" id="class-category-new" role="status"></em>
-              </div>
-              <ul class="tag-suggestions" id="class-category-suggestions" role="listbox" hidden></ul>
-            </div>
-
-            <fieldset class="days">
-              <legend id="class-days-label"></legend>
-              <p class="field-hint" id="class-days-hint"></p>
-              <div id="class-days"></div>
-
-              <div class="when">
-                <input id="class-starts" name="startsAt" type="time" required />
-                <span class="when-between" aria-hidden="true">-</span>
-                <input id="class-ends" name="endsAt" type="time" required />
-              </div>
-            </fieldset>
-
-            <label id="class-place-label" for="class-place-address"></label>
-            <div id="class-place-field"></div>
-
-            <fieldset class="ages">
-              <legend id="class-age-legend"></legend>
-              <p class="field-hint" id="class-age-hint"></p>
-              <div class="when">
-                <input id="class-min-age" name="minAge" type="number" min="0" max="120" inputmode="numeric" />
-                <span class="when-between" aria-hidden="true">-</span>
-                <input id="class-max-age" name="maxAge" type="number" min="0" max="120" inputmode="numeric" />
-              </div>
-            </fieldset>
-
-            <label id="class-price-label" for="class-price"></label>
-            <p class="field-hint" id="class-price-hint"></p>
-            <div class="field-line" id="class-price-field">
-              <input id="class-price" name="price" type="number"
-                     min="0" max="50000" step="0.05" inputmode="decimal" />
-              <em class="new-note" id="class-price-new" role="status"></em>
-            </div>
-          </fieldset>
-
-          <p class="form-status" id="class-status" role="alert"></p>
-          <button type="submit" id="class-submit"></button>
-          <button type="button" id="class-cancel" hidden></button>
-        </form>
-      </div>
-
-      <section id="page-place" hidden>
-        <h1 id="place-page-name">
-          <span class="card-tools card-tools-corner" id="place-tools"></span>
-          <span id="place-page-name-text"></span>
-        </h1>
-        <p class="form-status" id="place-page-status" role="alert" hidden></p>
-        <div id="place-page-body" hidden></div>
       </section>
 
       <section id="page-contributor" hidden>
@@ -186,19 +135,12 @@
         <div class="listing-page-top">
           <h1 id="listing-page-name"></h1>
           <div class="listing-page-actions">
-            <a class="button-quiet" id="listing-page-change" hidden></a>
-            <button class="button-quiet" id="listing-page-report" type="button" hidden></button>
+            <a class="button-quiet button-small" id="listing-page-change" hidden></a>
+            <button class="button-quiet button-small" id="listing-page-report" type="button" hidden></button>
           </div>
         </div>
         <p class="form-status" id="listing-page-status" role="alert" hidden></p>
-        <div id="listing-page-body" hidden></div>
-      </section>
-
-      <section id="page-club-settings" hidden>
-        <div class="tab-row" id="club-settings-tabs"></div>
-        <h1 id="club-settings-heading"></h1>
-        <p class="form-status" id="club-settings-status" role="alert" hidden></p>
-        <div id="club-settings-body" hidden></div>
+        <div class="listing-body" id="listing-page-body" hidden></div>
       </section>
 
       <section id="page-club-class" hidden>
@@ -223,15 +165,7 @@
         <div id="club-member-body" hidden></div>
       </section>
 
-      <section id="page-club-invoices" hidden>
-        <div class="tab-row" id="club-invoices-tabs"></div>
-        <h1 id="club-invoices-heading"></h1>
-        <p class="form-status" id="club-invoices-status" role="alert" hidden></p>
-        <div id="club-invoices-body" hidden></div>
-      </section>
-
       <section id="page-invoice" hidden>
-        <div class="tab-row" id="invoice-tabs"></div>
         <h1 id="invoice-heading"></h1>
         <p class="form-status" id="invoice-status" role="alert" hidden></p>
         <div id="invoice-body" hidden></div>
@@ -247,21 +181,15 @@
         <h1 id="create-club-heading"></h1>
         <p class="lede" id="create-club-body"></p>
 
-        <form id="create-club-form" class="form-sections" novalidate>
-          <fieldset class="panel">
-            <label id="create-club-name-label" for="create-club-name"></label>
-            <input id="create-club-name" name="name" type="text" required />
+        <div class="plans" id="create-club-plans"></div>
 
-            <label id="create-club-website-label" for="create-club-website"></label>
-            <div class="field-line" id="create-club-website-field">
-              <span class="field-prefix" id="create-club-website-prefix" aria-hidden="true"></span>
-              <input id="create-club-website" name="website" type="text" inputmode="url" />
-            </div>
-            <p class="field-error" id="create-club-website-error" role="alert"></p>
-          </fieldset>
-
+        <form id="create-club-form" class="form-sections create-club-form" novalidate hidden>
+          <div id="create-club-fields"></div>
+          <div class="person-check" id="create-club-check"></div>
           <p class="form-status" id="create-club-status" role="alert"></p>
-          <button type="submit" id="create-club-submit"></button>
+          <div class="form-buttons">
+            <button type="submit" id="create-club-submit"></button>
+          </div>
         </form>
       </section>
 
@@ -288,39 +216,21 @@
         </div>
       </section>
 
-      <section id="page-club" hidden>
-        <div class="tab-row" id="club-tabs"></div>
-        <h1 id="club-page-name">
-          <span class="card-tools card-tools-corner" id="club-tools"></span>
-          <span id="club-page-name-text"></span>
-        </h1>
-        <p id="club-details"></p>
-        <div id="club-kind"></div>
-        <p id="club-where"></p>
-        <div id="club-credit"></div>
-        <section class="panel" id="club-next-steps" hidden>
-          <h2 id="club-next-steps-heading"></h2>
-          <ol class="next-steps">
-            <li>
-              <button type="button" class="link-button" id="club-next-classes"></button>
-              <span id="club-next-classes-why"></span>
-            </li>
-            <li>
-              <a id="club-next-members"></a>
-              <span id="club-next-members-why"></span>
-            </li>
-          </ol>
-        </section>
-        <p class="form-status" id="club-status" role="alert" hidden></p>
-        <div id="club-body" hidden>
-          <div class="button-group" id="club-view" role="group"></div>
-          <ul class="class-list" id="club-timetable"></ul>
-          <div id="club-week" hidden></div>
-          <dialog id="club-class"></dialog>
-          <p id="club-timetable-empty" hidden></p>
+      <section id="page-owned-club" hidden>
+        <h1 id="owned-club-name"></h1>
+        <p class="lede" id="owned-club-waiting" hidden></p>
+        <div class="tabs-row" id="owned-club-tabs-row">
+          <nav class="club-tabs" id="owned-club-tools"></nav>
         </div>
-
-        <div id="club-add" hidden></div>
+        <div class="listing-body" id="owned-club-details" hidden></div>
+        <p class="form-buttons record-actions" id="owned-club-links" hidden>
+          <button type="button" class="button-send" id="owned-club-edit"></button>
+        </p>
+        <div id="owned-club-editor" hidden></div>
+        <div id="owned-club-classes" hidden></div>
+        <div id="owned-club-members" hidden></div>
+        <div id="owned-club-invoices" hidden></div>
+        <div id="owned-club-settings" hidden></div>
       </section>
 
       <section id="page-search" hidden>
@@ -355,11 +265,6 @@
       <section id="page-review" hidden>
         <h1 id="review-heading"></h1>
         <p id="review-empty" hidden></p>
-        <ul id="review-list"></ul>
-
-        <h2 id="review-places-heading" hidden></h2>
-        <ul id="review-places"></ul>
-
         <ul id="review-listings"></ul>
       </section>
 
@@ -421,7 +326,7 @@
             <p class="field-error" id="last-name-error" role="alert"></p>
             <label id="name-label" for="display-name"></label>
             <p class="field-hint" id="name-hint"></p>
-            <input id="display-name" name="displayName" type="text" autocomplete="username" />
+            <input id="display-name" name="displayName" type="text" autocomplete="nickname" />
             <p class="field-error" id="display-name-error" role="alert"></p>
             <p class="form-status" id="name-status" role="status"></p>
             <button type="submit" id="name-submit"></button>
@@ -493,7 +398,6 @@
       <section id="page-sign-up" hidden>
         <h1 id="sign-up-heading"></h1>
         <div class="form-wide" id="sign-up-slot"></div>
-        <p class="form-status" id="sign-up-done" data-state="ok" hidden></p>
       </section>
 
       <section id="page-forgot" hidden>
@@ -557,7 +461,7 @@
           <div id="join-children"></div>
           <label id="join-name-label" for="join-name"></label>
           <p class="field-hint" id="join-name-hint"></p>
-          <input id="join-name" name="displayName" type="text" autocomplete="username" required />
+          <input id="join-name" name="displayName" type="text" autocomplete="nickname" required />
           <p class="field-error" id="join-name-error" role="alert"></p>
           <label id="join-password-label" for="join-password"></label>
           <input id="join-password" name="password" type="password" autocomplete="new-password" required />
@@ -589,8 +493,6 @@
     <dialog id="club-invite" class="suggest-dialog"></dialog>
     <dialog id="record-payment" class="suggest-dialog"></dialog>
 
-    <dialog id="club-enroll" class="suggest-dialog"></dialog>
-
     <dialog id="club-add-child" class="suggest-dialog"></dialog>
 
     <dialog id="club-class-people" class="suggest-dialog"></dialog>
@@ -617,6 +519,6 @@
     <div id="toasts" role="region" aria-live="polite"></div>
 
 
-    <!-- ae75 -->
+    <!-- 07b5 -->
   </body>
 </html>
