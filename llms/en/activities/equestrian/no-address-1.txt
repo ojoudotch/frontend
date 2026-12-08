@@ -1,6 +1,6 @@
-# Horse riding on Ojou: No address (part 1 of 3)
+# Horse riding on Ojou: No address (part 1 of 2)
 
-> Part of [Horse riding on Ojou](https://ojou.ch/llms/en/activities/equestrian.txt). 176 listings, sorted by postal code.
+> Part of [Horse riding on Ojou](https://ojou.ch/llms/en/activities/equestrian.txt). 197 listings, sorted by postal code.
 
 ### ACRV Association des cavaliers de la région Versoix (club or organization)
 - Activities: Horse riding
@@ -25,7 +25,7 @@
 ### Amicale des cavaliers de Torny et environs (club or organization)
 - Activities: Horse riding
 - Address: Torny
-- About: Sources: https://www.localcities.ch/fr/associations/torny/2849/6648 https://torny.ch/index.php/vie-locale/les-societes
+- About: Sources: https://torny.ch/index.php/vie-locale/les-societes
 - On Ojou: https://ojou.ch/en/listing/?id=HVdJlR_21ojAjTOgxlzQWQ
 
 ### Association Cavaliers (club or organization)
@@ -49,14 +49,13 @@
 ### BC Reitnau (club or organization)
 - Activities: Horse riding
 - Address: Reitnau
-- About: Sources: https://www.localcities.ch/fr/associations/reitnau/5717/220791
 - On Ojou: https://ojou.ch/en/listing/?id=f-ap9QryPSiEehP8t2Rgsw
 
 ### Centre équestre (club or organization)
 - Activities: Horse riding
 - Addresses: Corminboeuf; Bois-d'Amont
 - Website: https://www.centre-equestre-ependes.ch/index.php
-- About: Sources: https://www.localcities.ch/fr/associations/corminboeuf/2969/5892 https://corminboeuf.ch/loisirs-securite/societes-locales https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- About: Sources: https://corminboeuf.ch/loisirs-securite/societes-locales https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
 - On Ojou: https://ojou.ch/en/listing/?id=Hmc5by7Oq8f4fpHCwkH7GA
 
 ### Centre équestre, pension de chevaux, école (club or organization)
@@ -87,7 +86,6 @@
 ### Club d'échecs des Cavaliers Fous (club or organization)
 - Activities: Horse riding, Chess
 - Address: Carouge (GE)
-- About: Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/294582
 - On Ojou: https://ojou.ch/en/listing/?id=EaeMX7thCV3AOhFYkj-1NA
 
 ### Club équestre de la Croisée (club or organization)
@@ -111,7 +109,6 @@
 ### Club Equestre des Vannez (club or organization)
 - Activities: Horse riding
 - Address: Haute-Sorne
-- About: Sources: https://www.localcities.ch/fr/associations/haute-sorne/8749/11992
 - On Ojou: https://ojou.ch/en/listing/?id=UJfs92GskDIkO0Wer3TO-g
 
 ### Club Equestre Leysin & Environs (club or organization)
@@ -132,6 +129,12 @@
 - About: Sources: https://www.localcities.ch/fr/associations/ascona/6221/120728
 - On Ojou: https://ojou.ch/en/listing/?id=gCJ0-n7Y2c1rs94V7ci9Dw
 
+### De Luz Compétition (club or organization)
+- Activities: Horse riding
+- Address: Satigny
+- Website: https://deluz.ch/
+- On Ojou: https://ojou.ch/en/listing/?id=a-g1XRXp8tRU6JI7AGqKLA
+
 ### Equitation - Ecuries de Marnex (club or organization)
 - Activities: Horse riding
 - Addresses: Commugny; Tannay
@@ -141,13 +144,12 @@
 ### Fahrverein Marbach-Schangnau (club or organization)
 - Activities: Horse riding
 - Address: Schangnau
-- About: Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102316
 - On Ojou: https://ojou.ch/en/listing/?id=5nTKiCzY1jC35J8hGd2kQA
 
 ### Fahrverein Schangnau-Bumbach (club or organization)
 - Activities: Horse riding
 - Address: Schangnau
-- About: Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102336 https://www.schangnau.ch/unser-dorf/vereine https://www.schangnau.ch/freizeit/vereine
+- About: Sources: https://www.schangnau.ch/unser-dorf/vereine https://www.schangnau.ch/freizeit/vereine
 - On Ojou: https://ojou.ch/en/listing/?id=W0w0A0O5BDFiqftgSrs_Cw
 
 ### Fahrverein Wil & Umgebung (club or organization)
@@ -171,7 +173,6 @@
 ### Frauengemeinschaft Winikon-Reitnau-Attelwil (club or organization)
 - Activities: Horse riding
 - Address: Triengen
-- About: Sources: https://www.localcities.ch/fr/associations/triengen/2285/105168
 - On Ojou: https://ojou.ch/en/listing/?id=tZE03tvHQ83iilQliCLH3w
 
 ### Freireiter Domleschg (club or organization)
@@ -203,7 +204,6 @@
 ### Genève Club d'Échecs des Cavaliers Fous (club or organization)
 - Activities: Horse riding, Chess
 - Address: Genève
-- About: Sources: https://www.localcities.ch/fr/associations/geneve/8561/226138
 - On Ojou: https://ojou.ch/en/listing/?id=gL21RC3L_DuVKB0grYzx8Q
 
 ### Gespann-Fahrverein Rheintal (club or organization)
@@ -215,7 +215,6 @@
 ### Gespannfahrverein Engadin (club or organization)
 - Activities: Horse riding
 - Address: Scuol
-- About: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137028
 - On Ojou: https://ojou.ch/en/listing/?id=ET2i5LXN2o113jUO_1JynA
 
 ### HORSE-ADVENTURE Pferdesportverein (club or organization)
@@ -264,19 +263,17 @@
 ### Kavallerie Reitverein Brandis (club or organization)
 - Activities: Horse riding
 - Address: Hasle bei Burgdorf
-- About: Sources: https://www.localcities.ch/fr/associations/hasle-bei-burgdorf/921/26456
 - On Ojou: https://ojou.ch/en/listing/?id=FYqMdslcN-XMYve-fTe5fg
 
 ### Kavallerie Reitverein Gürbetal (club or organization)
 - Activities: Horse riding
 - Addresses: Schwarzenburg; Riggisberg
-- About: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18380 https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- About: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
 - On Ojou: https://ojou.ch/en/listing/?id=v_GHe2oQlFwjEjWAL7QWTA
 
 ### Kavallerie Reitverein Interlaken (club or organization)
 - Activities: Horse riding
 - Address: Beatenberg
-- About: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36136
 - On Ojou: https://ojou.ch/en/listing/?id=uwz3_FRCJ9ptSmjOIb9k0A
 
 ### Kavallerie Reitverein Konolfingen (club or organization)
@@ -294,19 +291,17 @@
 ### Kavallerie Reitverein Neuenegg (club or organization)
 - Activities: Horse riding
 - Address: Neuenegg
-- About: Sources: https://www.localcities.ch/fr/associations/neuenegg/1421/19244 https://www.neuenegg.ch/de/vereinsverzeichnis/
+- About: Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
 - On Ojou: https://ojou.ch/en/listing/?id=i8qW7r2N33LoSKovaf7RFg
 
 ### Kavallerie Reitverein Niederbipp (club or organization)
 - Activities: Horse riding
 - Address: Niederbipp
-- About: Sources: https://www.localcities.ch/fr/associations/niederbipp/1985/64432
 - On Ojou: https://ojou.ch/en/listing/?id=zpBKcsk4HzHlOKS-fmOkiQ
 
 ### Kavallerie Reitverein Thun und Umgebung (club or organization)
 - Activities: Horse riding
 - Address: Thun
-- About: Sources: https://www.localcities.ch/fr/associations/thun/1933/283051
 - On Ojou: https://ojou.ch/en/listing/?id=qu6ia_7yfL-kg24TSooLBQ
 
 ### Kavallerie und Reitverein Gossau (club or organization)
@@ -324,7 +319,6 @@
 ### Kavallerie- Reitverein Oberwiggertal (KRVO) (club or organization)
 - Activities: Horse riding
 - Address: Altishofen
-- About: Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105460
 - On Ojou: https://ojou.ch/en/listing/?id=Df3qbAWzq0XSMXHkd2VmmQ
 
 ### Kavallerie- und Reitverein Aarau u.U. (club or organization)
@@ -372,7 +366,6 @@
 ### Kavallerie- und Reitverein Oberwiggertal (KRVO) (club or organization)
 - Activities: Horse riding
 - Address: Altishofen
-- About: Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105484
 - On Ojou: https://ojou.ch/en/listing/?id=JIMt7_63saqAy0nAoq8LHw
 
 ### Kavallerie- und Reitverein Olten-Gösgen (club or organization)
@@ -402,13 +395,11 @@
 ### Kavallerie-Reitverein Dürrenroth (club or organization)
 - Activities: Horse riding
 - Address: Dürrenroth
-- About: Sources: https://www.localcities.ch/fr/associations/durrenroth/1917/28100
 - On Ojou: https://ojou.ch/en/listing/?id=4QqaCIf0iBBjIOFREs8k_g
 
 ### Kavallerie-Reitverein Hindelbank (club or organization)
 - Activities: Horse riding
 - Address: Kernenried
-- About: Sources: https://www.localcities.ch/fr/associations/kernenried/929/23676
 - On Ojou: https://ojou.ch/en/listing/?id=uNlYPhULK8TceXywPaHPYw
 
 ### Kavallerie-Reitverein Hindelbank und Umgebung (club or organization)
@@ -420,13 +411,12 @@
 ### Kavallerie-Reitverein Huttwil (club or organization)
 - Activities: Horse riding
 - Address: Huttwil
-- About: Sources: https://www.localcities.ch/fr/associations/huttwil/1925/68916 https://www.huttwil.ch/freizeit/vereine.html/144
+- About: Sources: https://www.huttwil.ch/freizeit/vereine.html/144
 - On Ojou: https://ojou.ch/en/listing/?id=veJ7qQldUEG1z8u5f7WTqw
 
 ### Kavallerie-Reitverein Laupen (club or organization)
 - Activities: Horse riding
 - Address: Laupen
-- About: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19544
 - On Ojou: https://ojou.ch/en/listing/?id=kDAhlJxUK_zcHZiyu62jTw
 
 ### Kavallerie-Reitverein Lyssbachtal (club or organization)
@@ -438,7 +428,6 @@
 ### Kavallerie-Reitverein Lyssbachtal (Schwarzenburg) (club or organization)
 - Activities: Horse riding
 - Address: Schwarzenburg
-- About: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18552
 - On Ojou: https://ojou.ch/en/listing/?id=cTOLKM6lYBle7CiGUwxpGQ
 
 ### Kavallerie-Reitverein Niederscherli (club or organization)
@@ -457,19 +446,17 @@
 ### Kavallerie-Reitverein Wangen an der Aare (club or organization)
 - Activities: Horse riding
 - Address: Wangen an der Aare
-- About: Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25248 https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- About: Sources: https://www.wangen-a-a.ch/de/vereinsverzeichnis/
 - On Ojou: https://ojou.ch/en/listing/?id=cS6MpoaqOMHOkvLf9GFZXA
 
 ### Kavallerie-Reitverein Willisau (club or organization)
 - Activities: Horse riding
 - Address: Ettiswil
-- About: Sources: https://www.localcities.ch/fr/associations/ettiswil/2317/104376
 - On Ojou: https://ojou.ch/en/listing/?id=1U5RJ2WRCYqJAEulsRVKDQ
 
 ### Kavallerie-Reitverein Wolhusen (club or organization)
 - Activities: Horse riding
 - Address: Romoos
-- About: Sources: https://www.localcities.ch/fr/associations/romoos/2065/99232
 - On Ojou: https://ojou.ch/en/listing/?id=F8CZFdO1D2L5a46oUT7bug
 
 ### Kavallerie-Reitverein Zell (club or organization)
@@ -477,6 +464,12 @@
 - Address: Zell (LU)
 - About: Sources: https://www.localcities.ch/fr/associations/zell-lu/2381/100508
 - On Ojou: https://ojou.ch/en/listing/?id=BggGoFZP39JYi0S-o7p0Dg
+
+### Kavallerieverein / Reitverein Ruswil und Umgebung (club or organization)
+- Activities: Horse riding
+- Address: Ruswil
+- Website: https://www.krvruswil.ch/
+- On Ojou: https://ojou.ch/en/listing/?id=iHFRj1BDwzar7_Ye1v9FMw
 
 ### Kinderreit- und Ponyschule Rössli Hü (club or organization)
 - Activities: Horse riding
@@ -487,7 +480,6 @@
 ### Kirchenchor Reitnau (club or organization)
 - Activities: Music, Horse riding
 - Address: Reitnau
-- About: Sources: https://www.localcities.ch/fr/associations/reitnau/5717/73064
 - On Ojou: https://ojou.ch/en/listing/?id=QRvwe3xb2EOhhV5_PpkoDA
 
 ### Kleintierzüchterverein (KTZ) Reitnau-Triengen (club or organization)
@@ -505,7 +497,6 @@
 ### Männerchor Reitnau (club or organization)
 - Activities: Music, Horse riding
 - Address: Brugg
-- About: Sources: https://www.localcities.ch/fr/associations/brugg/5265/75424
 - On Ojou: https://ojou.ch/en/listing/?id=SPsadQlOGEVcMcT3UykNsA
 
 ### Musikverein Reitnau (club or organization)
@@ -517,7 +508,6 @@
 ### NVV Reitnau-Attelwil (club or organization)
 - Activities: Horse riding
 - Address: Reitnau
-- About: Sources: https://www.localcities.ch/fr/associations/reitnau/5717/280069
 - On Ojou: https://ojou.ch/en/listing/?id=3Etl-Ggj9FfjOLo6lLuqAg
 
 ### Oberemmentalischer Reitverein Langnau (club or organization)
@@ -542,7 +532,7 @@
 ### Pferde- und Ponyfreunde Schwadernau (club or organization)
 - Activities: Horse riding
 - Address: Schwadernau
-- About: Sources: https://www.localcities.ch/fr/associations/schwadernau/1581/298087 https://www.schwadernau.ch/freizeit/vereine
+- About: Sources: https://www.schwadernau.ch/freizeit/vereine
 - On Ojou: https://ojou.ch/en/listing/?id=jxNfQJbfJqibVbJKv9j6JQ
 
 ### PferdeSport-Verein Wyden, Unterseen (club or organization)
@@ -554,7 +544,7 @@
 ### Pferdesportfreunde Rüeggisberg (club or organization)
 - Activities: Horse riding
 - Address: Rüeggisberg
-- About: Sources: https://www.localcities.ch/fr/associations/rueggisberg/1781/16316 https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- About: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
 - On Ojou: https://ojou.ch/en/listing/?id=e2pejXDEYJJI9hoBTdz1ww
 
 ### Pferdesportfreunde Wolfwil & Umgebung (club or organization)
@@ -573,7 +563,6 @@
 ### Pferdesportverein Thun (club or organization)
 - Activities: Horse riding
 - Address: Thun
-- About: Sources: https://www.localcities.ch/fr/associations/thun/1933/283087
 - On Ojou: https://ojou.ch/en/listing/?id=fatnC0fA5EFI3IV5uI_gzg
 
 ### Pferdezucht- und Pferdesportverein Burgdorf (club or organization)
@@ -585,7 +574,6 @@
 ### Pontonier-Fahrverein Biel und Umgebung (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Biel/Bienne
-- About: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8824
 - On Ojou: https://ojou.ch/en/listing/?id=Dkgut3_ZUk92H7NPR5qxtg
 
 ### Pontonier-Fahrverein Ligerz (club or organization)
@@ -633,13 +621,12 @@
 ### Pontonier-Fahrverein Worblaufen (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Ittigen
-- About: Sources: https://www.localcities.ch/fr/associations/ittigen/857/279505
 - On Ojou: https://ojou.ch/en/listing/?id=w4P_Jhn3gAxxZjFWlrqXQw
 
 ### Pontonierfahrverein Aarau (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Aarau
-- About: Sources: https://www.localcities.ch/fr/associations/aarau/5009/70092 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- About: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - On Ojou: https://ojou.ch/en/listing/?id=7qszz4kUKjKZ-hrUvIWupg
 
 ### Pontonierfahrverein Aarburg (club or organization)
@@ -651,7 +638,6 @@
 ### Pontonierfahrverein Bern (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Bern
-- About: Sources: https://www.localcities.ch/fr/associations/bern/801/12232
 - On Ojou: https://ojou.ch/en/listing/?id=OXXq5ca_6j9Y4P89ekPdCQ
 
 ### Pontonierfahrverein Buchs (club or organization)
@@ -681,7 +667,6 @@
 ### Pontonierfahrverein Mumpf (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Mumpf
-- About: Sources: https://www.localcities.ch/fr/associations/mumpf/5701/51168
 - On Ojou: https://ojou.ch/en/listing/?id=5BW7_K0ev5H8mJmKTWd61Q
 
 ### Pontonierfahrverein Murgenthal (club or organization)
@@ -711,19 +696,16 @@
 ### Pontonierfahrverein Wallbach (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Wallbach
-- About: Sources: https://www.localcities.ch/fr/associations/wallbach/5649/51256
 - On Ojou: https://ojou.ch/en/listing/?id=rCCd4_MDZGe2Td7JMhkziA
 
 ### Pontonierfahrverein Worblaufen (PFVW) (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Spiez
-- About: Sources: https://www.localcities.ch/fr/associations/spiez/1669/33632
 - On Ojou: https://ojou.ch/en/listing/?id=5uY-o0dFODbjtuCFEL9kCQ
 
 ### Pontonierfahrverein Zurzach (club or organization)
 - Activities: Pontoniers, Horse riding
 - Address: Zurzach
-- About: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/279509
 - On Ojou: https://ojou.ch/en/listing/?id=dckCCWj2PwDks4MNJ5PxyQ
 
 ### Pony-club et centre équestre de Chavannes-des-Bois (club or organization)
@@ -741,7 +723,6 @@
 ### Ponyranch Little-Billy Sunnhalte, Ried (club or organization)
 - Activities: Horse riding
 - Address: Frutigen
-- About: Sources: https://www.localcities.ch/fr/associations/frutigen/1173/34776
 - On Ojou: https://ojou.ch/en/listing/?id=LBE7nTzlYBwUAMmhP2eeAw
 
 ### Ponyspielgruppe Buhwil (club or organization)
@@ -754,19 +735,16 @@
 ### Rad- und Motorfahrverein Rekingen (club or organization)
 - Activities: Horse riding
 - Address: Zurzach
-- About: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78840
 - On Ojou: https://ojou.ch/en/listing/?id=_hwDFrmxFB3Wd7kXUvXX2A
 
 ### Radfahrverein SRB Wynau (club or organization)
 - Activities: Cycling, Horse riding
 - Address: Wynau
-- About: Sources: https://www.localcities.ch/fr/associations/wynau/797/68116
 - On Ojou: https://ojou.ch/en/listing/?id=JctIiqhe8CmMy6_aX6BbUg
 
 ### RAE Reitverein Amt Erlach (club or organization)
 - Activities: Horse riding
 - Address: Tschugg
-- About: Sources: https://www.localcities.ch/fr/associations/tschugg/1085/20712
 - On Ojou: https://ojou.ch/en/listing/?id=3wLn9NOmTuvdwBOMMzDqRQ
 
 ### Reit- und Fahrverein Ägerital (club or organization)
@@ -784,13 +762,11 @@
 ### Reit- und Fahrverein Laubberg, Gansingen (club or organization)
 - Activities: Horse riding
 - Address: Mönthal
-- About: Sources: https://www.localcities.ch/fr/associations/monthal/5325/76372
 - On Ojou: https://ojou.ch/en/listing/?id=ewaaAPUoDduExZ4YgsdPhQ
 
 ### Reit- und Fahrverein Lenk (club or organization)
 - Activities: Horse riding
 - Address: Lenk
-- About: Sources: https://www.localcities.ch/fr/associations/lenk/1673/35560
 - On Ojou: https://ojou.ch/en/listing/?id=aCXey7CRkyvzYf3SVCtZgw
 
 ### Reit- und Fahrverein Meggen (club or organization)
@@ -802,13 +778,12 @@
 ### Reit- und Fahrverein Schangnau und Umgebung (club or organization)
 - Activities: Horse riding
 - Address: Schangnau
-- About: Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102408
 - On Ojou: https://ojou.ch/en/listing/?id=6qATuxyWOHyXQbwHHjuSjA
 
 ### Reit- und Fahrverein Spiez-Wimmis (club or organization)
 - Activities: Horse riding
 - Addresses: Spiez; Wimmis
-- About: Sources: https://www.localcities.ch/fr/associations/spiez/1669/32072 https://www.spiez.ch/de/vereinsverzeichnis/ https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
+- About: Sources: https://www.spiez.ch/de/vereinsverzeichnis/ https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
 - On Ojou: https://ojou.ch/en/listing/?id=kUhaub_KfedEpinxga-XMw
 
 ### Reit- und Fahrverein Stäfa und Umgebung (club or organization)
@@ -838,7 +813,6 @@
 ### Reitbahngesellschaft Burgdorf (club or organization)
 - Activities: Horse riding
 - Address: Burgdorf
-- About: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25772
 - On Ojou: https://ojou.ch/en/listing/?id=OiuXWODOBfZ9a6zt5c2B5Q
 
 ### Reitbahnverein Frauenfeld (club or organization)
@@ -892,19 +866,17 @@
 ### Reitclub Brittnau (club or organization)
 - Activities: Horse riding
 - Address: Brittnau
-- About: Sources: https://www.localcities.ch/fr/associations/brittnau/5705/66268
 - On Ojou: https://ojou.ch/en/listing/?id=1qWo75g9q5w-aoLI_tCzVw
 
 ### Reitclub Burgdorf (club or organization)
 - Activities: Horse riding
 - Address: Rüdtligen-Alchenflüh
-- About: Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26684
 - On Ojou: https://ojou.ch/en/listing/?id=-AhPmdc0NN5BGLJ8iHJU8A
 
 ### Reitclub Eichberg (club or organization)
 - Activities: Horse riding
 - Address: Eich
-- About: Sources: https://www.localcities.ch/fr/associations/eich/2205/102772 https://www.eich.ch/freizeit-wirtschaft/freizeit/vereine/
+- About: Sources: https://www.eich.ch/freizeit-wirtschaft/freizeit/vereine/
 - On Ojou: https://ojou.ch/en/listing/?id=i4f0GB8sKECWPD4Imd6whA
 
 ### Reitclub Flawil (club or organization)
@@ -928,7 +900,6 @@
 ### Reitclub Forst (club or organization)
 - Activities: Horse riding
 - Address: Bösingen
-- About: Sources: https://www.localcities.ch/fr/associations/bosingen/3169/19612
 - On Ojou: https://ojou.ch/en/listing/?id=gLPBdgvk-6X13czFUPg7dw
 
 ### Reitclub Forst Neuenegg (club or organization)
@@ -941,19 +912,16 @@
 ### Reitclub Geuensee (club or organization)
 - Activities: Horse riding
 - Address: Geuensee
-- About: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104836
 - On Ojou: https://ojou.ch/en/listing/?id=BQlPABUX0SMR4-Sl09EUgA
 
 ### Reitclub Heimenhaus, Kirchlindach (club or organization)
 - Activities: Horse riding
 - Address: Bern
-- About: Sources: https://www.localcities.ch/fr/associations/bern/801/13004
 - On Ojou: https://ojou.ch/en/listing/?id=WYZsCw2LZAPTM-lufu2zkg
 
 ### Reitclub Langenthal (club or organization)
 - Activities: Horse riding
 - Address: Langenthal
-- About: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67208
 - On Ojou: https://ojou.ch/en/listing/?id=ePrVQwmLtqJHE5ktL4AJ2g
 
 ### Reitclub Leimental (club or organization)
@@ -965,7 +933,6 @@
 ### Reitclub Nottwil (club or organization)
 - Activities: Horse riding
 - Address: Buttisholz
-- About: Sources: https://www.localcities.ch/fr/associations/buttisholz/2201/92544
 - On Ojou: https://ojou.ch/en/listing/?id=O3PXpaMjv-JwGD-_UqLGvA
 
 ### Reitclub Pegasus Maienfeld (club or organization)
@@ -977,7 +944,7 @@
 ### Reitclub Saane Laupen (club or organization)
 - Activities: Horse riding
 - Address: Laupen
-- About: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19520 https://laupen.ch/leben/freizeit/
+- About: Sources: https://laupen.ch/leben/freizeit/
 - On Ojou: https://ojou.ch/en/listing/?id=9-otTrg-7PL1hOLg0d3h9A
 
 ### Reitclub Seerücken Homburg (club or organization)
@@ -1007,14 +974,18 @@
 ### Reitclub St. Hubertus Luzern und Umgebung (club or organization)
 - Activities: Horse riding, Hunting
 - Address: Luzern
-- About: Sources: https://www.localcities.ch/fr/associations/luzern/2181/91116
 - On Ojou: https://ojou.ch/en/listing/?id=7Ksvf8yBreHL_SDzT1akGw
 
 ### Reitclub St. Moritz (club or organization)
 - Activities: Horse riding
 - Address: Silvaplana
-- About: Sources: https://www.localcities.ch/fr/associations/silvaplana/4813/136436
 - On Ojou: https://ojou.ch/en/listing/?id=OhcYN8-rx8A0HXGHoogXmQ
+
+### Reitclub St. Urs (club or organization)
+- Activities: Horse riding
+- Address: Bettlach
+- About: Sources: https://bettlach.ch/site.html?sid=21
+- On Ojou: https://ojou.ch/en/listing/?id=im93bWDVm7fR98mxniTM_Q
 
 ### Reitclub St. Urs (Bettlach) (club or organization)
 - Activities: Horse riding
@@ -1061,11 +1032,114 @@
 ### Reiter-Interessen-Gruppe Gerzensee (club or organization)
 - Activities: Horse riding
 - Address: Gerzensee
-- About: Sources: https://www.localcities.ch/fr/associations/gerzensee/1721/17400
 - On Ojou: https://ojou.ch/en/listing/?id=U-dl8HzQdh1lz_2nTEFhIA
 
 ### Reiterclub Frenke, Oberdorf BL (club or organization)
 - Activities: Horse riding
 - Address: Zunzgen
-- About: Sources: https://www.localcities.ch/fr/associations/zunzgen/3985/55468
 - On Ojou: https://ojou.ch/en/listing/?id=BPk_6Cne-wwdIgZdchYDOg
+
+### Reiterclub Sissach (club or organization)
+- Activities: Horse riding
+- Address: Zunzgen
+- About: Sources: https://www.localcities.ch/fr/associations/zunzgen/3985/55484
+- On Ojou: https://ojou.ch/en/listing/?id=5Yg-WEcdDTGJIUlxWgIoRA
+
+### Reitergruppe Oberembrach (club or organization)
+- Activities: Horse riding
+- Address: Oberembrach
+- About: Sources: https://www.localcities.ch/fr/associations/oberembrach/205/159936
+- On Ojou: https://ojou.ch/en/listing/?id=PDG3u4bTZc2vO29WPE-BdA
+
+### Reitergruppe OGW/OGZU (club or organization)
+- Activities: Horse riding
+- Address: Schlatt (TG)
+- About: Sources: https://www.localcities.ch/fr/associations/schlatt-tg/5921/223382
+- On Ojou: https://ojou.ch/en/listing/?id=Glw1Q4LsyGfDv2koO7ArSA
+
+### Reiterinteressengemeinschaft Forst (RIG-Forst) (club or organization)
+- Activities: Horse riding
+- Address: Bern
+- On Ojou: https://ojou.ch/en/listing/?id=19i7zAAAxokd-iRWbs8LQg
+
+### Reiterkameraden Pratteln (club or organization)
+- Activities: Horse riding
+- Address: Pratteln
+- On Ojou: https://ojou.ch/en/listing/?id=zOwc31UsjFbIWo_sLlg4zA
+
+### Reitermusik Elgg (club or organization)
+- Activities: Music, Horse riding
+- Address: Altikon
+- About: Sources: https://www.localcities.ch/fr/associations/altikon/541/162228
+- On Ojou: https://ojou.ch/en/listing/?id=chXn_u_FJQU0gu-19WNHZQ
+
+### Reitermusik Gunzwil (club or organization)
+- Activities: Music, Horse riding
+- Address: Beromünster
+- About: Sources: https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=a9_nVHXDDxl6h68KHWGDTg
+
+### Reiterverband Pfannenstiel (club or organization)
+- Activities: Horse riding
+- Address: Herrliberg
+- About: Sources: https://www.localcities.ch/fr/associations/herrliberg/417/178564
+- On Ojou: https://ojou.ch/en/listing/?id=B_B7UQevXS7SYtWvl63eRQ
+
+### Reiterverein Birkenhof Affoltern am Albis (club or organization)
+- Activities: Horse riding
+- Address: Affoltern am Albis
+- About: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/192636
+- On Ojou: https://ojou.ch/en/listing/?id=mA815MdpHlx916oScL0RIg
+
+### Reitgesellschaft "An der Limmat" Dietikon (club or organization)
+- Activities: Horse riding
+- Address: Dietikon
+- About: Sources: https://www.localcities.ch/fr/associations/dietikon/629/194576
+- On Ojou: https://ojou.ch/en/listing/?id=XA7TouCLUT89BtCsjDnGkA
+
+### Reitgesellschaft Thayngen (club or organization)
+- Activities: Horse riding
+- Address: Thayngen
+- About: Sources: https://www.localcities.ch/fr/associations/thayngen/4065/147792
+- On Ojou: https://ojou.ch/en/listing/?id=xMFFAJ6h6OGR9oQSJhQGiQ
+
+### Reitgesellschaft Volketswil (club or organization)
+- Activities: Horse riding
+- Address: Volketswil
+- About: Sources: https://www.localcities.ch/fr/associations/volketswil/529/172132
+- On Ojou: https://ojou.ch/en/listing/?id=YWWvq39WYqvwFA6pnXXQpw
+
+### Reitnau (club or organization)
+- Activities: Horse riding
+- Address: Reitnau
+- On Ojou: https://ojou.ch/en/listing/?id=3NKTcf0p2qrlqFHWHyZF5A
+
+### Reitnau STV (club or organization)
+- Activities: Gymnastics, Horse riding
+- Address: Reitnau
+- On Ojou: https://ojou.ch/en/listing/?id=4HCVswqSTX_h4m68fhQcoA
+
+### Reitschule Burgdorf (club or organization)
+- Activities: Horse riding
+- Address: Burgdorf
+- About: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=EGijARoqd2hAcRQ1Zbx3gw
+
+### Reitschule HPR Feldheim (club or organization)
+- Activities: Horse riding
+- Address: Erlen
+- About: Sources: https://www.localcities.ch/fr/associations/erlen/5901/169644
+- On Ojou: https://ojou.ch/en/listing/?id=T1UxuQg6SgAsZ7mpUzswSA
+
+### Reitschule Voegeli (club or organization)
+- Activities: Horse riding
+- Address: Unterseen
+- Website: https://reitschulevoegeli.ch/68/home
+- About: Sources: https://www.unterseen.ch/informationen/freizeitangebote_unterseen.html
+- On Ojou: https://ojou.ch/en/listing/?id=7jC_xcr58n1Ybs4F_GTCRA
+
+### Reitsportverein Oberwallis (club or organization)
+- Activities: Horse riding
+- Address: Brig-Glis
+- Website: https://www.rsvo.ch/
+- On Ojou: https://ojou.ch/en/listing/?id=5Ga0MtNDPWQq5_DPAvISRA

@@ -1,6 +1,6 @@
 # Nuoto su Ojou: Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 56 annunci, ordinati per codice postale.
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 60 annunci, ordinati per codice postale.
 
 ### Hallenbad Volksbad, St. Gallen (luogo)
 - Attività: Nuoto
@@ -64,6 +64,20 @@
 - Sito web: https://hallenbad-appenzell.ch/
 - Descrizione: Indoor pool. Has water slides. 3 pools: Indoor: 25 m swimming pool, 28°C Indoor: multipurpose pool, 30°C Indoor: paddling pool, 30°C Sources: https://www.badi-info.ch/a/appenzell-hallenbad.html https://www.openstreetmap.org/way/194191853
 - Su Ojou: https://ojou.ch/it/scheda/?id=QSdIp-39ytTGrDADHBAiMQ
+
+### Schwimm-Club Appenzell (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Appenzell
+- Sito web: https://www.schwimmclub-appenzell.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=P58MO43mvIyDr2WEOo0JZQ
+
+### Schwimmschule Sitterefisch (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Appenzell
+- Sito web: https://www.sitterefisch.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=TlX56l52udy8jgwnslMXvg
 
 ### Schwimmbad Teufen (luogo)
 - Attività: Nuoto
@@ -219,6 +233,13 @@
 - Descrizione: Outdoor pool. 4 pools: 50 m swimming pool Diving pool 18 m non-swimmer pool Paddling pool Classes mentioned: scuba diving. Sources: https://www.badi-info.ch/a/heiden.html https://www.openstreetmap.org/node/7235679757
 - Su Ojou: https://ojou.ch/it/scheda/?id=uZ7yu2uts2Xqi9IICw32tw
 
+### Schwimmbad Heiden (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Schwimmbad Heiden, Kohlplatz 5, 9410 Heiden; Badi Horn, Horn
+- Sito web: https://www.badi-heiden.ch/
+- Descrizione: Sources: https://www.badi-heiden.ch/kontakt/
+- Su Ojou: https://ojou.ch/it/scheda/?id=AK4kvG0uluvRmXFAYgr63w
+
 ### Freibad Speck, Staad (luogo)
 - Attività: Nuoto
 - Indirizzo: Hauptstrasse 101b, 9422 Staad SG
@@ -287,6 +308,13 @@
 - Sito web: https://shop.aquarii.ch/de/
 - Descrizione: Indoor and outdoor pools. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: multipurpose pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/sg/altstaetten.html https://www.openstreetmap.org/no...
 - Su Ojou: https://ojou.ch/it/scheda/?id=Gkj_b5F-y1dHxdkzNNw6sQ
+
+### Rhy Swimming (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: aquaRii, Tobelbachstrasse 4, 9450 Lüchingen
+- Sito web: https://rhyswimming.clubdesk.com/rhyswimming/home
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=cZu01WdqFNkGd0EOMkO-cQ
 
 ### Schwimmbad Bildstöckli, Oberriet (luogo)
 - Attività: Nuoto

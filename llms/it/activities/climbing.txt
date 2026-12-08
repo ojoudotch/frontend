@@ -1,6 +1,6 @@
 # Arrampicata su Ojou
 
-> Gli annunci su Ojou con l'attività Arrampicata (Climbing (en), Escalade (fr), Klettern (de)). 26 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Arrampicata (Climbing (en), Escalade (fr), Klettern (de)). 29 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
 
 Pareti d'arrampicata, palestre di boulder e arrampicata all'aperto.
 
@@ -32,6 +32,12 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 - Descrizione: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=UIMP1bdkbRTpKMW_BsCmJA
 
+### Club d'escalade 1869 (società o organizzazione)
+- Attività: Arrampicata
+- Indirizzo: Massongex
+- Descrizione: Sources: https://www.massongex.ch/vivre-ensemble/liste-des-societes-locales/
+- Su Ojou: https://ojou.ch/it/scheda/?id=EgeoOP8AeAlMR24i2XUS8A
+
 ### Club d’escalade 1869 (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Massongex
@@ -47,13 +53,11 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 ### Hillclimbing (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Obersaxen Mundaun
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/obersaxen-mundaun/5017/129296
 - Su Ojou: https://ojou.ch/it/scheda/?id=dYMrN3e1-Zx6sng3eJ_pBw
 
 ### IG Kletterwand Mumpf (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Wallbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wallbach/5649/51192
 - Su Ojou: https://ojou.ch/it/scheda/?id=ORvPZZF40raMd8euylbnCg
 
 ### IG-Klettersteig (società o organizzazione)
@@ -104,10 +108,14 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/zug/2677/107960
 - Su Ojou: https://ojou.ch/it/scheda/?id=foq3SqUlmPdFs89sfrnsfg
 
+### Les Pétardiers : organisation de l'Escalade (società o organizzazione)
+- Attività: Arrampicata
+- Indirizzo: Avusy
+- Su Ojou: https://ojou.ch/it/scheda/?id=jKqSzQ4zL7ce4lx2BikG1Q
+
 ### Les Pétardiers : organisation de l’Escalade (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Avusy
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/avusy/8505/2120
 - Su Ojou: https://ojou.ch/it/scheda/?id=K7uG8WU_152L820axKikFQ
 
 ### SAC Bodan Kletterwand (società o organizzazione)
@@ -125,7 +133,6 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 ### SRD Sportklettern - Raiver a Domat (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Domat/Ems
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127636
 - Su Ojou: https://ojou.ch/it/scheda/?id=tQmztAV8ZAUQMgNOKS9pbw
 
 ### UNA climbing team (società o organizzazione)
@@ -150,13 +157,11 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 ### Verein Kletteranlagen Linthgebiet (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189996
 - Su Ojou: https://ojou.ch/it/scheda/?id=o415v4emMjGnMQ3lXP_YyA
 
 ### Verein Klettersteig Mürren-Gimmelwald (società o organizzazione)
 - Attività: Arrampicata
 - Indirizzo: Lauterbrunnen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lauterbrunnen/1249/306374
 - Su Ojou: https://ojou.ch/it/scheda/?id=dfyRwofeA6G7Y75MPZLbLw
 
 ### Verein Kletterwand Münsingen (società o organizzazione)
@@ -164,3 +169,9 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt).
 - Indirizzo: Münsingen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/17044 https://www.muensingen.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=0ijdeXdkKrifsEH-96tFnw
+
+### Societa' Alpinistica Ticinese, sezione Chiasso (società o organizzazione)
+- Attività: Arrampicata
+- Indirizzo: Chiasso
+- Sito web: http://www.satchiasso.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=dkCxWWGHfIF-UqBZfP4i4A

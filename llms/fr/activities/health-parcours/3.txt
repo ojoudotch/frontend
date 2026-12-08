@@ -1,6 +1,6 @@
 # Parcours Santé sur Ojou : Codes postaux 3000-3999 : Berne et Haut-Valais
 
-> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 89 annonces, triées par code postal.
+> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 88 annonces, triées par code postal.
 
 ### Zurich vitaparcours Wohlen BE (lieu)
 - Activités : Parcours Santé
@@ -8,6 +8,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4485fe9b-ab15-4809-a867-dba9023ab388
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iwqUt5r9DxNLJ84gNZsIww
+
+### Zurich vitaparcours Zollikofen (lieu)
+- Activités : Parcours Santé
+- Adresse : Zollikofen
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/8a5fdc54-63e4-4206-8b55-785504a553d4
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aMpCjMT5Yzdj4TttTv8WtA
 
 ### Helsana-Trails Münchenbuchsee BE (lieu)
 - Activités : Parcours Santé
@@ -29,13 +36,6 @@
 - Site web : https://www.helsana.ch/fr/prives/services/trails.html
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HnpD_UwvU0ycG3y-7DAvxQ
-
-### Zurich vitaparcours Zollikofen (lieu)
-- Activités : Parcours Santé
-- Adresse : Zollikofen
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/8a5fdc54-63e4-4206-8b55-785504a553d4
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=aMpCjMT5Yzdj4TttTv8WtA
 
 ### Helsana-Trails Ostermundigen BE (lieu)
 - Activités : Parcours Santé
@@ -93,6 +93,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bLnt0KZxJrNG2dY7FOPbOw
 
+### Zurich vitaparcours Ueberstorf (lieu)
+- Activités : Parcours Santé
+- Adresse : Ueberstorf
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c089a107-6fd8-435a-acbf-8db358c99fa1
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WG2fVoge4HF3zLzGgLQlrA
+
 ### Zurich vitaparcours Flamatt (lieu)
 - Activités : Parcours Santé
 - Adresse : Flamatt
@@ -107,26 +114,12 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Kkwuz06u_iT7M8DHlawx7w
 
-### Zurich vitaparcours Ueberstorf (lieu)
-- Activités : Parcours Santé
-- Adresse : Ueberstorf
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c089a107-6fd8-435a-acbf-8db358c99fa1
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WG2fVoge4HF3zLzGgLQlrA
-
 ### Zurich vitaparcours Düdingen (lieu)
 - Activités : Parcours Santé
 - Adresse : Düdingen
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/f4e82c6a-e4cd-4776-bc42-75015bd0c2d4
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=t9Kf94q9zXp2NeAGRijttg
-
-### Zurich vitaparcours Kallnach (lieu)
-- Activités : Parcours Santé
-- Adresse : Kallnach
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/7c5110d8-b07b-492f-94bf-a4f20640c69b
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7WwwpWnHjS9wxStgYlXRvw
 
 ### Zurich vitaparcours Kerzers (lieu)
 - Activités : Parcours Santé
@@ -148,6 +141,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ac4fd565-cc5a-4cc5-b1cb-2800dff439ea
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=WtVL31Q4dQqXXA3M7iAEoA
+
+### Zurich vitaparcours Gampelen (lieu)
+- Activités : Parcours Santé
+- Adresse : Gampelen
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/2b3a9649-4fa3-4319-8e38-f10cab710baf
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OUHRhnLOIafA9Uh8ePj8JA
 
 ### Helsana-Trails Aarberg - Lyss BE (lieu)
 - Activités : Parcours Santé
@@ -191,19 +191,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wgDUc91B_GNJOSxq9QBrQA
 
+### Zurich vitaparcours Kallnach (lieu)
+- Activités : Parcours Santé
+- Adresse : Kallnach
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/7c5110d8-b07b-492f-94bf-a4f20640c69b
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7WwwpWnHjS9wxStgYlXRvw
+
 ### Zurich vitaparcours Büren an der Aare (lieu)
 - Activités : Parcours Santé
 - Adresse : Büren an der Aare
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ec050e2c-edb8-48e2-b03f-b3d79a1cf76d
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3vBvXoK5reTsDf87UpFsog
-
-### Zurich vitaparcours Bäriswil (lieu)
-- Activités : Parcours Santé
-- Adresse : Bäriswil
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/0ec7d539-375f-4ddd-b396-d3cca9201963
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oqR_TzcBfXF-xdw8L7S8pA
 
 ### Zurich vitaparcours Jegenstorf (lieu)
 - Activités : Parcours Santé
@@ -212,19 +212,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SxHrJP2pOgHkPWdQdDqtYw
 
+### Zurich vitaparcours Bäriswil (lieu)
+- Activités : Parcours Santé
+- Adresse : Bäriswil
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/0ec7d539-375f-4ddd-b396-d3cca9201963
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oqR_TzcBfXF-xdw8L7S8pA
+
 ### Helsana-Trails Herzogenbuchsee BE (lieu)
 - Activités : Parcours Santé
 - Adresse : 3360 Herzogenbuchsee BE
 - Site web : https://www.helsana.ch/fr/prives/services/trails.html
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rwjEc88qOcwt7gBUxy599w
-
-### Zurich vitaparcours Bleienbach (lieu)
-- Activités : Parcours Santé
-- Adresse : Bleienbach
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ff3b0ab9-0e9b-44a8-8d66-1704608f07ad
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hZPdkjVByBidsAvf8IsNkA
 
 ### Zurich vitaparcours Herzogenbuchsee (lieu)
 - Activités : Parcours Santé
@@ -296,12 +296,12 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7tDxGpmH95UvpikSc4m9fA
 
-### Zurich vitaparcours Latterbach (lieu)
+### Zurich vitaparcours Uetendorf (lieu)
 - Activités : Parcours Santé
-- Adresse : Latterbach
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/7de3c1f0-9648-40b0-be48-9a302ee03b7d
+- Adresse : Uetendorf
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/f5c2bc2e-a1e3-401d-bef3-c50fac4f62cd
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JLuyjLOSF_TFpa1glyHGIg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6gZon2Dddn_g1NafuY_UwQ
 
 ### Zurich vitaparcours Thun (lieu)
 - Activités : Parcours Santé
@@ -309,13 +309,6 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/e61349df-931c-4a12-a66d-5bb6780658b2
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mOSmXPPZBJdhkW6DIKICyQ
-
-### Zurich vitaparcours Uetendorf (lieu)
-- Activités : Parcours Santé
-- Adresse : Uetendorf
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/f5c2bc2e-a1e3-401d-bef3-c50fac4f62cd
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6gZon2Dddn_g1NafuY_UwQ
 
 ### Helsana-Trails Steffisburg BE (lieu)
 - Activités : Parcours Santé
@@ -401,6 +394,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=k2jKk3hMxb09qkIUGKdQAg
 
+### Zurich vitaparcours Latterbach (lieu)
+- Activités : Parcours Santé
+- Adresse : Latterbach
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/7de3c1f0-9648-40b0-be48-9a302ee03b7d
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JLuyjLOSF_TFpa1glyHGIg
+
 ### Helsana-Trails Simmental BE (lieu)
 - Activités : Parcours Santé
 - Adresse : 3765 Oberwil im Simmental BE
@@ -485,13 +485,6 @@
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EVWFPXZjZRMwdnmEgOEV1Q
 
-### Zurich vitaparcours Hasliberg-Reuti (lieu)
-- Activités : Parcours Santé
-- Adresse : Hasliberg-Reuti
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ef771f8c-e46e-453e-a10d-10b71f265034
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1AXAlJLokTgfOJXp7HEIYw
-
 ### Helsana-Trails Brig-Glis VS (lieu)
 - Activités : Parcours Santé
 - Adresse : 3902 Brig-Glis VS
@@ -520,19 +513,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FChIz4SBVqQJRO9bmLYUVQ
 
-### Zurich vitaparcours Simplon Dorf (lieu)
-- Activités : Parcours Santé
-- Adresse : Simplon Dorf
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/e7793292-61bd-4da4-be7b-ec5ffb3b5cf0
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hxRmsGnyuf0Yg6JA9jngqw
-
 ### Helsana-Trails Saas-Fee (lieu)
 - Activités : Parcours Santé
 - Adresse : 3906 Saas-Fee VS
 - Site web : https://www.helsana.ch/fr/prives/services/trails.html
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SVJl7jZRbkP-v1mCaCNaIA
+
+### Zurich vitaparcours Simplon Dorf (lieu)
+- Activités : Parcours Santé
+- Adresse : Simplon Dorf
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/e7793292-61bd-4da4-be7b-ec5ffb3b5cf0
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hxRmsGnyuf0Yg6JA9jngqw
 
 ### Zurich vitaparcours Zermatt (lieu)
 - Activités : Parcours Santé

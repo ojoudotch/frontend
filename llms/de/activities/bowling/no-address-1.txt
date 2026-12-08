@@ -1,6 +1,6 @@
 # Bowling auf Ojou: Ohne Adresse (Teil 1 von 2)
 
-> Teil von [Bowling auf Ojou](https://ojou.ch/llms/de/activities/bowling.txt). 178 Einträge, nach Postleitzahl sortiert.
+> Teil von [Bowling auf Ojou](https://ojou.ch/llms/de/activities/bowling.txt). 179 Einträge, nach Postleitzahl sortiert.
 
 ### Association Vaudoise de Bowling (Verein oder Organisation)
 - Aktivitäten: Bowling
@@ -184,6 +184,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/ufhusen/2373/100764
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jBnHKGyMVXvX1VhQNWp5Tw
 
+### Gehörlosen Kegel-Klub Aargau (Verein oder Organisation)
+- Aktivitäten: Bowling
+- Adresse: Aarau
+- Beschreibung: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G42g0WKjbI0FVKu5Y6J2TQ
+
 ### Gehörlosen Kegel-Klub Aargau (Aarau) (Verein oder Organisation)
 - Aktivitäten: Bowling
 - Adresse: Aarau
@@ -231,6 +237,11 @@
 - Adresse: Küttigen
 - Beschreibung: Sources: https://www.kuettigen.ch/freizeit-kultur/vereine.html/64
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uq2im6M-iw21lC5c-l5cLA
+
+### Kegelclub "Alles um" (Verein oder Organisation)
+- Aktivitäten: Bowling
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=erkKyAGWyG61DtgJbpfFnA
 
 ### Kegelclub "Alles um" (Gampel-Bratsch) (Verein oder Organisation)
 - Aktivitäten: Bowling
@@ -814,6 +825,11 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29764
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1rDSiTQr3IVZBbU5zIZ_Mg
 
+### Kegelklub Edelweiss (Verein oder Organisation)
+- Aktivitäten: Bowling
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=r0BcxuLr7MnxuLai5JpRpw
+
 ### Kegelklub Edelweiss (Gampel-Bratsch) (Verein oder Organisation)
 - Aktivitäten: Bowling
 - Adresse: Gampel-Bratsch
@@ -953,6 +969,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sarmenstorf/5193/84724
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BG89sBhcAzPqZT8Q5lK_FQ
 
+### Kegelklub Pinte (Verein oder Organisation)
+- Aktivitäten: Bowling
+- Adresse: Bottenwil
+- Beschreibung: Sources: https://www.bottenwil.ch/leben-und-freizeit/vereine.html/78
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-dPtbY6xlHSs251KodZ4Ow
+
 ### Kegelklub Pinte (Bottenwil) (Verein oder Organisation)
 - Aktivitäten: Bowling
 - Adresse: Bottenwil
@@ -1054,21 +1076,3 @@
 - Adresse: Eich
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/eich/2205/102752
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-BdBJNYhXt8XiKh9bY_Xlg
-
-### Kegelklub Vou Gföhrlech (Verein oder Organisation)
-- Aktivitäten: Bowling
-- Adresse: Ruswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruswil/2277/92368
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vPRibvgGMtao9JIjpTKWQA
-
-### Kegelklub Vreni (Verein oder Organisation)
-- Aktivitäten: Bowling
-- Adresse: Dottikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dottikon/5197/83624
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MFl1KtfuwaPPMtnbKhS7jQ
-
-### Kegelklub Waldegg Grünenmatt (Verein oder Organisation)
-- Aktivitäten: Bowling
-- Adresse: Wichtrach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/17260
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=h2AFJ-kybC4Hicw9NuxG4w

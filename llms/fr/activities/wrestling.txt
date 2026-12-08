@@ -1,6 +1,6 @@
 # Lutte sur Ojou
 
-> Les annonces sur Ojou avec l'activité Lutte (Wrestling (en), Ringen (de), Lotta (it)). 304 annonces, triées par code postal. Annonces publiées au 2026-12-08.
+> Les annonces sur Ojou avec l'activité Lutte (Wrestling (en), Ringen (de), Lotta (it)). 316 annonces, triées par code postal. Annonces publiées au 2026-12-08.
 
 Lutte, y compris la lutte suisse.
 
@@ -8,5 +8,8 @@ Lutte, y compris la lutte suisse.
 
 ## Par région
 
-- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/wrestling/no-address-1.txt) : 170 annonces
-- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/wrestling/no-address-2.txt) : 134 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/wrestling/1.txt) : 1 annonce
+- [Codes postaux 4000-4999 : Bâle et Soleure](https://ojou.ch/llms/fr/activities/wrestling/4.txt) : 1 annonce
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/wrestling/6.txt) : 2 annonces
+- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/wrestling/no-address-1.txt) : 187 annonces
+- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/wrestling/no-address-2.txt) : 125 annonces

@@ -1,6 +1,6 @@
 # Parcours Santé sur Ojou : Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale
 
-> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 41 annonces, triées par code postal.
+> Fait partie de [Parcours Santé sur Ojou](https://ojou.ch/llms/fr/activities/health-parcours.txt). 40 annonces, triées par code postal.
 
 ### Zurich vitaparcours St.Gallen - Hätterenwald (Kurzparcours) (lieu)
 - Activités : Parcours Santé
@@ -58,26 +58,12 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MC87LCrAZcOT2BDd_9BnDw
 
-### Zurich vitaparcours Sulgen (lieu)
-- Activités : Parcours Santé
-- Adresse : Sulgen
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/704a3bad-314e-4b3e-b60a-cccbaf25716e
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UwxAU_47aYjBn5EbWnKT1g
-
 ### Zurich vitaparcours Bischofszell (lieu)
 - Activités : Parcours Santé
 - Adresse : Bischofszell
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3dd975c0-1e6d-49bc-bdf4-cd8ec417de65
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kxEw32LE2fRdrwsPG71mhw
-
-### Zurich vitaparcours Niederbüren (Kurzparcours) (lieu)
-- Activités : Parcours Santé
-- Adresse : Niederbüren (Kurzparcours)
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c8f87fbf-0252-4e8b-a504-4e319e7feba2
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4m-lAc7fbdCm5owAOpM9_g
 
 ### Zurich vitaparcours Flawil (lieu)
 - Activités : Parcours Santé
@@ -93,13 +79,6 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=f479lWM2kksgUIjvDCFQ0g
 
-### Zurich vitaparcours Berg SG (lieu)
-- Activités : Parcours Santé
-- Adresse : Berg SG
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/fffcbcb2-a028-422f-9985-e2b9252ccc01
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Lg7_Gsisf1QA0FRCJEN6HA
-
 ### Zurich vitaparcours Wittenbach (lieu)
 - Activités : Parcours Santé
 - Adresse : Wittenbach
@@ -113,6 +92,13 @@
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/4d0091ee-2c20-4ad1-8ffe-449685cbd3ab
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=S8DfbAZbphZ5goO12eJlAA
+
+### Zurich vitaparcours Berg SG (lieu)
+- Activités : Parcours Santé
+- Adresse : Berg SG
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/fffcbcb2-a028-422f-9985-e2b9252ccc01
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Lg7_Gsisf1QA0FRCJEN6HA
 
 ### Zurich vitaparcours Goldach (lieu)
 - Activités : Parcours Santé
@@ -226,6 +212,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jRZx5TvrFtInS8I3hNkexw
 
+### Zurich vitaparcours Triesenberg (lieu)
+- Activités : Parcours Santé
+- Adresse : Triesenberg
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/d19f84da-4894-483c-b72e-156e1e754bcf
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pWupDGwhphXgMl9Ha9YFTw
+
 ### Zurich vitaparcours Balzers (Kurzparcours) (lieu)
 - Activités : Parcours Santé
 - Adresse : Balzers (Kurzparcours)
@@ -240,26 +233,12 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=20JVTO_RgyTInlIOFfz0KQ
 
-### Zurich vitaparcours Triesenberg (lieu)
-- Activités : Parcours Santé
-- Adresse : Triesenberg
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/d19f84da-4894-483c-b72e-156e1e754bcf
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pWupDGwhphXgMl9Ha9YFTw
-
 ### Zurich vitaparcours Wartau - Weite (lieu)
 - Activités : Parcours Santé
 - Adresse : Wartau - Weite
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/ab5dbbb3-1070-4e90-bbfa-46f4b5af4f77
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IWH-8swre9H1elo9jwFYBA
-
-### Zurich vitaparcours Littenheid (lieu)
-- Activités : Parcours Santé
-- Adresse : Littenheid
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c053fb11-2d18-4b1a-af3c-f746b13274be
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pUUFtqeLSi4c7utqsMkP5g
 
 ### Zurich vitaparcours Wil SG (lieu)
 - Activités : Parcours Santé
@@ -268,12 +247,26 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UnRmltPbD4AMoXPupwK7IQ
 
+### Zurich vitaparcours Niederbüren (Kurzparcours) (lieu)
+- Activités : Parcours Santé
+- Adresse : Niederbüren (Kurzparcours)
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c8f87fbf-0252-4e8b-a504-4e319e7feba2
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4m-lAc7fbdCm5owAOpM9_g
+
 ### Helsana-Trails Kirchberg SG (lieu)
 - Activités : Parcours Santé
 - Adresse : 9533 Kirchberg SG
 - Site web : https://www.helsana.ch/fr/prives/services/trails.html
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=A4Crc4WhUytJq_O8ZRN4Gg
+
+### Zurich vitaparcours Littenheid (lieu)
+- Activités : Parcours Santé
+- Adresse : Littenheid
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/c053fb11-2d18-4b1a-af3c-f746b13274be
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pUUFtqeLSi4c7utqsMkP5g
 
 ### Zurich vitaparcours Wattwil (lieu)
 - Activités : Parcours Santé

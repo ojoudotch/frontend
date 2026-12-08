@@ -30,6 +30,13 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qDpYq9Dow4hV2noKQ2XnuQ
 
+### Zurich vitaparcours Herznach (lieu)
+- Activités : Parcours Santé
+- Adresse : Herznach
+- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3f2def97-905a-4ee8-ac6e-11507759a909
+- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SbXRChg-ec7anxYRMd6c3A
+
 ### Zurich vitaparcours Buchs AG (lieu)
 - Activités : Parcours Santé
 - Adresse : Buchs AG
@@ -71,13 +78,6 @@
 - Site web : https://www.helsana.ch/fr/prives/services/trails.html
 - Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=K-R05RhhWNHfDblZaE_dGw
-
-### Zurich vitaparcours Herznach (lieu)
-- Activités : Parcours Santé
-- Adresse : Herznach
-- Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/3f2def97-905a-4ee8-ac6e-11507759a909
-- Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=SbXRChg-ec7anxYRMd6c3A
 
 ### Helsana-Trails Laufenburg AG (lieu)
 - Activités : Parcours Santé
@@ -240,19 +240,19 @@
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sodaxVCk6o1qrw2q6CV1BQ
 
-### Helsana-Trails Menziken AG (lieu)
-- Activités : Parcours Santé
-- Adresse : 5737 Menziken AG
-- Site web : https://www.helsana.ch/fr/prives/services/trails.html
-- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Dsa4NE9iz0XfkThpJH4JCw
-
 ### Zurich vitaparcours Reinach - Menziken (lieu)
 - Activités : Parcours Santé
 - Adresse : Reinach - Menziken
 - Site web : https://www.zurichvitaparcours.ch/fr/Finder/Details/62de202c-5e3f-49d6-a271-8e372365e4d5
 - Description : Source: https://www.zurichvitaparcours.ch/fr/Finder
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KndrX3oakaR9J4l0SYQR-A
+
+### Helsana-Trails Menziken AG (lieu)
+- Activités : Parcours Santé
+- Adresse : 5737 Menziken AG
+- Site web : https://www.helsana.ch/fr/prives/services/trails.html
+- Description : Source: https://www.helsana.ch/fr/prives/services/trails.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Dsa4NE9iz0XfkThpJH4JCw
 
 ### Zurich vitaparcours Kölliken (lieu)
 - Activités : Parcours Santé

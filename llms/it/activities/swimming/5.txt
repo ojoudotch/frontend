@@ -1,6 +1,6 @@
 # Nuoto su Ojou: Codici postali 5000-5999: Argovia
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 45 annunci, ordinati per codice postale.
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 47 annunci, ordinati per codice postale.
 
 ### Schwimmbad Schachen, Aarau (luogo)
 - Attività: Nuoto
@@ -204,6 +204,13 @@
 - Descrizione: Indoor and outdoor pools. Has water slides. 7 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Indoor: 25 m pool Indoor: non-swimmer pool Indoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-i...
 - Su Ojou: https://ojou.ch/it/scheda/?id=5zxPixZma9okIS_eAu9PLQ
 
+### Schwimmclub Tägi Wettingen (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Hardstrasse 40b, 5430 Wettingen; Tägerhardstrasse 122, 5430 Wettingen
+- Sito web: https://www.sc-taegi.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.localcities.ch/fr/associations/wettingen/5141/80936 https://www.sc-taegi.ch/de/kontakt/ http://www.sc-taegi.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=vW2HJ2otx74_piAknNNK2g
+
 ### Schwimmbad Wiemel, Würenlos (luogo)
 - Attività: Nuoto, Immersione subacquea
 - Indirizzo: Büntenstrasse 39, 5436 Würenlos
@@ -299,6 +306,12 @@
 - Sito web: https://www.unterkulm.ch/freizeit-und-kultur/freizeitangebote/schwimmbad.html/566
 - Descrizione: Outdoor pool. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: 25 m non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Outdoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/unterkulm.html https://www.openstreet...
 - Su Ojou: https://ojou.ch/it/scheda/?id=K1FOL6tlHJKE2KY1orMiYQ
+
+### Regionales Schwimmbad (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Regionales Schwimmbad mittl. Wynental, Unterkulm
+- Sito web: https://www.badi-mittlereswynental.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=py-B_WDVPUtxoptSFAVfsQ
 
 ### Freibad und Hallenbad Menziken (luogo)
 - Attività: Nuoto, Acquagym

@@ -1,6 +1,6 @@
 # Équitation sur Ojou
 
-> Les annonces sur Ojou avec l'activité Équitation (Horse riding (en), Reiten (de), Equitazione (it)). 374 annonces, triées par code postal. Annonces publiées au 2026-12-08.
+> Les annonces sur Ojou avec l'activité Équitation (Horse riding (en), Reiten (de), Equitazione (it)). 388 annonces, triées par code postal. Annonces publiées au 2026-12-08.
 
 Équitation, manèges, écuries et poney-clubs.
 
@@ -8,6 +8,9 @@
 
 ## Par région
 
-- [Sans adresse (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-1.txt) : 172 annonces
-- [Sans adresse (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-2.txt) : 172 annonces
-- [Sans adresse (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-3.txt) : 30 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/equestrian/1.txt) : 2 annonces
+- [Codes postaux 5000-5999 : Argovie](https://ojou.ch/llms/fr/activities/equestrian/5.txt) : 1 annonce
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/equestrian/8.txt) : 1 annonce
+- [Sans adresse (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-1.txt) : 194 annonces
+- [Sans adresse (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-2.txt) : 187 annonces
+- [Sans adresse (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/equestrian/no-address-3.txt) : 3 annonces

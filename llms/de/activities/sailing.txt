@@ -1,6 +1,6 @@
 # Segeln auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Segeln (Sailing (en), Voile (fr), Vela (it)). 180 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Segeln (Sailing (en), Voile (fr), Vela (it)). 197 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
 
 Segelclubs und Segelschulen.
 
@@ -8,5 +8,8 @@ Siehe auch: [Rudern](https://ojou.ch/llms/de/activities/rowing.txt), [Kanu](http
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/sailing/no-address-1.txt): 173 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/sailing/no-address-2.txt): 7 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/sailing/1.txt): 6 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/sailing/3.txt): 1 Eintrag
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/sailing/5.txt): 3 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/sailing/8.txt): 2 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/sailing/no-address.txt): 185 Einträge

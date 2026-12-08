@@ -1,6 +1,6 @@
 # Società giovanile su Ojou: Senza indirizzo (parte 1 di 3)
 
-> Parte di [Società giovanile su Ojou](https://ojou.ch/llms/it/activities/youth-society.txt). 165 annunci, ordinati per codice postale.
+> Parte di [Società giovanile su Ojou](https://ojou.ch/llms/it/activities/youth-society.txt). 166 annunci, ordinati per codice postale.
 
 ### Action Jeunesse Régionale (società o organizzazione)
 - Attività: Società giovanile
@@ -69,6 +69,11 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/251374
 - Su Ojou: https://ojou.ch/it/scheda/?id=BZxeKl5XzOqqmm-K9eX3ew
 
+### Association Jeunesse & Camps (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Gimel
+- Su Ojou: https://ojou.ch/it/scheda/?id=lVhMdf3XjqBx2UbYz5484Q
+
 ### Association Jeunesse & Camps (Gimel) (società o organizzazione)
 - Attività: Società giovanile
 - Indirizzo: Gimel
@@ -133,7 +138,6 @@
 ### Chambésy-Jeunesse FSG (società o organizzazione)
 - Attività: Società giovanile, Ginnastica
 - Indirizzo: Pregny-Chambésy
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/pregny-chambesy/8625/259153
 - Su Ojou: https://ojou.ch/it/scheda/?id=33pncX8uPrN6TwmF_Hz_7Q
 
 ### Cohésion sociale, jeunesse, logement (società o organizzazione)
@@ -162,6 +166,13 @@
 - Descrizione: Sources: https://www.monthey.ch/N13653/malevoz-quartier-culturel.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=4-6t-IjUaTlNWmxwUdlMbw
 
+### Cugy Gym Jeunesse (società o organizzazione)
+- Attività: Ginnastica, Società giovanile
+- Indirizzo: Cugy (VD)
+- Sito web: https://gymjeunessecugy.ch/
+- Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=22&cHash=7ce99c77b4be3cd7ee37d4c87bad1a7a
+- Su Ojou: https://ojou.ch/it/scheda/?id=e2F8NyZMjrKiNwWgSd2Cpg
+
 ### Diablerets Jeunesse (società o organizzazione)
 - Attività: Società giovanile
 - Indirizzo: Ormont-Dessus
@@ -173,6 +184,12 @@
 - Indirizzo: Crans-Montana
 - Descrizione: Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685 https://www.commune-cransmontana.ch/pages/association-des-communes-de-crans-montana-1041
 - Su Ojou: https://ojou.ch/it/scheda/?id=IwuqvHCciVNEI0rOqdLojA
+
+### Ecoles / Jeunesse (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Orbe
+- Descrizione: Sources: https://www.orbe.ch/officiel/services-communaux/vie-local/societes-locales/societes.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=886V_cq1yZM5pDyY16Y9Ww
 
 ### Ecoles / Jeunesse (Orbe) (società o organizzazione)
 - Attività: Società giovanile
@@ -219,7 +236,6 @@
 ### GONG, Jeunesses Musicales Aargau (società o organizzazione)
 - Attività: Società giovanile, Musica
 - Indirizzo: Aarau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69532
 - Su Ojou: https://ojou.ch/it/scheda/?id=JUJmS5JzmVlBB9LdK-Hhow
 
 ### Groupe Jeunesse (società o organizzazione)
@@ -249,7 +265,6 @@
 ### Gym jeunesse (Basse-Vendline) (società o organizzazione)
 - Attività: Società giovanile, Ginnastica
 - Indirizzo: Basse-Vendline
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basse-vendline/8970/304411
 - Su Ojou: https://ojou.ch/it/scheda/?id=PowEdT6qXmZutJtzp1E0BQ
 
 ### Gym Jeunesse (Cugy (VD)) (società o organizzazione)
@@ -337,11 +352,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lyss/717/21156
 - Su Ojou: https://ojou.ch/it/scheda/?id=SL8z8_LenBgXJ7v-e976ig
 
+### Jeunesse d'Ardon (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Ardon
+- Descrizione: Sources: https://www.ardon.ch/fr/vie-locale/societes-locales-501/
+- Su Ojou: https://ojou.ch/it/scheda/?id=tOL9IDn156rDQ-Q4tcm26A
+
 ### Jeunesse d’Ardon (società o organizzazione)
 - Attività: Società giovanile
 - Indirizzo: Ardon
 - Descrizione: Sources: https://www.ardon.ch/fr/vie-locale/societes-locales-501/
 - Su Ojou: https://ojou.ch/it/scheda/?id=DtSDauaodDE-m88L2bkr4Q
+
+### JEUNESSE D'ÉPALINGES (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Epalinges
+- Descrizione: Sources: https://www.epalinges.ch/vivre-a-epalinges/societes-locales-et-benevolat/
+- Su Ojou: https://ojou.ch/it/scheda/?id=cNT124nqcbfgEBn9jjB7ig
 
 ### JEUNESSE D’ÉPALINGES (società o organizzazione)
 - Attività: Società giovanile
@@ -360,6 +387,12 @@
 - Indirizzo: Bois-d'Amont
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bois-d-amont/8910/6164
 - Su Ojou: https://ojou.ch/it/scheda/?id=S8gzL8Yf6MYn1cjlVMD7mQ
+
+### Jeunesse d'Essertines (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Essertines-sur-Yverdon
+- Descrizione: Sources: https://essertines-sur-yverdon.ch/vie-locale/societes-locales/
+- Su Ojou: https://ojou.ch/it/scheda/?id=HvP9cWynLlsiTECuRnkHdg
 
 ### Jeunesse d’Essertines (società o organizzazione)
 - Attività: Società giovanile
@@ -390,6 +423,11 @@
 - Indirizzo: Eysins
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/eysins/7357/299079
 - Su Ojou: https://ojou.ch/it/scheda/?id=6wR9xOfpf_v57U3Q1U7ynA
+
+### Jeunesse d'Orny (società o organizzazione)
+- Attività: Società giovanile
+- Indirizzo: Orny
+- Su Ojou: https://ojou.ch/it/scheda/?id=9pf7w-CZCQPt3JqhR-Monw
 
 ### Jeunesse d’Orny (società o organizzazione)
 - Attività: Società giovanile
@@ -961,40 +999,3 @@
 - Indirizzo: Montilliez
 - Descrizione: Sources: https://www.montilliez.ch/clubs-et-associations/
 - Su Ojou: https://ojou.ch/it/scheda/?id=GeSAuBFFKhF4cyO7T_VCvw
-
-### Jeunesse de Villarvolard (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Corbières
-- Descrizione: Sources: https://corbieres.ch/intersocietes/
-- Su Ojou: https://ojou.ch/it/scheda/?id=X0mVRoUuJJn7Bu5yi8SYmw
-
-### Jeunesse de Villarzel (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Villarzel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/villarzel/7617/294710
-- Su Ojou: https://ojou.ch/it/scheda/?id=5P806SYL1CHKeHiFn8aTdQ
-
-### Jeunesse de Villeneuve (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Surpierre
-- Descrizione: Sources: https://surpierre-fr.ch/culture-sport-loisirs/societes-locales/
-- Su Ojou: https://ojou.ch/it/scheda/?id=WhvMHgvbD_Gsig4IB3MAMg
-
-### Jeunesse de Vucherens (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Vucherens
-- Descrizione: Sources: https://vucherens.ch/vie-locale/societes-locales/
-- Su Ojou: https://ojou.ch/it/scheda/?id=cFsLytInsMgougRf4eIMLg
-
-### Jeunesse de Vuippens (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Marsens
-- Sito web: http://www.fdjg.ch/jeunesses/vuippens/
-- Descrizione: Sources: https://www.marsens.ch/fr/culture-loisir-et-sports/societes-locales
-- Su Ojou: https://ojou.ch/it/scheda/?id=kE05OFA_1JIoeANliGzVLw
-
-### Jeunesse de Vullierens (società o organizzazione)
-- Attività: Società giovanile
-- Indirizzo: Vullierens
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/vullierens/7221/303427
-- Su Ojou: https://ojou.ch/it/scheda/?id=OoIyoiNQuYACIjBgtw1KCA

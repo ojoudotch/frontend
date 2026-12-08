@@ -1,10 +1,10 @@
 # Plongeon sur Ojou
 
-> Les annonces sur Ojou avec l'activité Plongeon (Diving (en), Wasserspringen (de), Tuffi (it)). 168 annonces, triées par code postal. Annonces publiées au 2026-12-08.
+> Les annonces sur Ojou avec l'activité Plongeon (Diving (en), Wasserspringen (de), Tuffi (it)). 171 annonces, triées par code postal. Annonces publiées au 2026-12-08.
 
 Plongeon depuis le tremplin et la plateforme.
 
-À voir aussi : [Natation](https://ojou.ch/llms/fr/activities/swimming.txt).
+À voir aussi : [Natation](https://ojou.ch/llms/fr/activities/swimming.txt), [Natation artistique](https://ojou.ch/llms/fr/activities/artistic-swimming.txt).
 
 ### Abfalltaucher Schweiz (club ou organisation)
 - Activités : Plongeon
@@ -225,6 +225,13 @@ Plongeon depuis le tremplin et la plateforme.
 - Description : Sources: https://rhaezuens.ch/freizeit-kultur/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ljQ0gQeJXAj96FYIF8gFGQ
 
+### Genève Natation 1885 (club ou organisation)
+- Activités : Natation, Natation artistique, Plongeon, Water-polo
+- Adresse : Genève
+- Site web : https://www.gn1885.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zl4XrojNDgNqWc_P9OHXpQ
+
 ### L' OURS SAINT Club de Plongée (club ou organisation)
 - Activités : Plongeon
 - Adresse : Plan-les-Ouates
@@ -327,6 +334,13 @@ Plongeon depuis le tremplin et la plateforme.
 - Description : Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/208660
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=eLY3Z6J8xOdB6h8lJ6OT_Q
 
+### Schwimmclub Aarefisch (club ou organisation)
+- Activités : Natation, Plongeon
+- Adresse : Aarau
+- Site web : https://aarefisch.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=14HO9Rx0JLQ-GUYy5SRzTg
+
 ### SE ORCA - Polizeitaucher Polizei BL (club ou organisation)
 - Activités : Plongeon
 - Adresse : Liestal
@@ -336,7 +350,6 @@ Plongeon depuis le tremplin et la plateforme.
 ### SLRG Sektion Hallwilersee - Tauchgruppe (club ou organisation)
 - Activités : Natation, Plongeon
 - Adresse : Windisch
-- Description : Sources: https://www.localcities.ch/fr/associations/windisch/5317/75700
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=A5BoLfYTBYhD9kJgGYyXMg
 
 ### Sporttauchclub Delphin (club ou organisation)
@@ -896,7 +909,6 @@ Plongeon depuis le tremplin et la plateforme.
 ### Tauchgruppe SLRG Chur (club ou organisation)
 - Activités : Natation, Plongeon
 - Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/228010
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=F6nZtreMEvV4CRny4_nvdQ
 
 ### Tauchgruppe Sunshine Divers, St. Gallen (club ou organisation)
@@ -1016,7 +1028,6 @@ Plongeon depuis le tremplin et la plateforme.
 ### Verbandstaucher Thunersee VTT (club ou organisation)
 - Activités : Plongeon, VTT
 - Adresse : Wichtrach
-- Description : Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/228202
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5A1uZ8CXViAPHJhz2Y9tUQ
 
 ### Zürich-Obersee-Taucherli (club ou organisation)
@@ -1024,3 +1035,10 @@ Plongeon depuis le tremplin et la plateforme.
 - Adresse : Benken (SG)
 - Description : Sources: https://www.localcities.ch/fr/associations/benken-sg/4425/180176
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=t1tqvM7BGdM5DeqpQHTceA
+
+### Lausanne Aquatique (club ou organisation)
+- Activités : Natation, Natation artistique, Plongeon, Water-polo
+- Adresses : Chemin du Viaduc 14, 1008 Prilly; Piscine de Grand-Vennes, Chemin des Abeilles 11, 1010 Lausanne; Piscine de Rovéréaz, Chemin de Rovéréaz 25, 1012 Lausanne
+- Site web : https://www.lausanneaquatique.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lFey9KwN_zkt97uVYik22g

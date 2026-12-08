@@ -1,6 +1,6 @@
 # Hockey sur glace sur Ojou : Codes postaux 7000-7999 : Grisons
 
-> Fait partie de [Hockey sur glace sur Ojou](https://ojou.ch/llms/fr/activities/ice-hockey.txt). 20 annonces, triées par code postal.
+> Fait partie de [Hockey sur glace sur Ojou](https://ojou.ch/llms/fr/activities/ice-hockey.txt). 25 annonces, triées par code postal.
 
 ### Trainingseishalle Obere Au (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
@@ -40,11 +40,31 @@
 - Description : Indoor rink. Home rink of EHC Vaduz-Schellenberg, HC Prättigau-Herrschaft. Sources: https://www.sihf.ch/de/game-center/club/teams/101041 https://www.openstreetmap.org/way/49167902
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nqw0UQ429ynBACPpVlxWjg
 
+### HC Prättigau-Herrschaft (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Eishalle Grüsch, Au 148, 7214 Grüsch
+- Site web : https://www.hcph.ch/de
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101041 https://www.localcities.ch/fr/associations/grusch/4957/271189 https://www.gruesch.ch/uenschas-dorf/vereine.html/62 https://www.localcities.ch/fr/associations/klosters-serneus/4893/271189 https://www.localcities.ch/fr/associations/kublis/4873...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qMASe55ba944sNPNCMul1w
+
 ### Eisbahn Schiers (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
 - Adresse : Sagastägstrasse 23, 7220 Schiers
 - Description : Sources: https://www.openstreetmap.org/way/515474276 https://www.myswitzerland.com/en-ch/experiences/eisbahn-schiers/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BAhnqhYaNm32nckYDYevJg
+
+### HC Davos (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : VAT Arena, Talstrasse 41, 7270 Davos-Platz
+- Site web : https://www.hcd.ch/de
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101151 https://www.localcities.ch/fr/associations/davos/4861/132380 https://www.localcities.ch/fr/associations/davos/4861/132396
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ODqdCCGCkzLUWyJkDN4umw
+
+### HC Davos (NAFS) (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : VAT Arena, Talstrasse 41, 7270 Davos-Platz
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101016
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3EqoODbMHfj0K9UHPiaR9Q
 
 ### VAT Arena (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
@@ -106,11 +126,23 @@
 - Description : Home rink of HC Zernez. Sources: https://www.sihf.ch/de/game-center/club/teams/101089 https://www.myswitzerland.com/en-ch/experiences/natural-ice-field-zernez/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9RLyKoPt10PYoLOd5TeP_g
 
+### Club da Hockey Engiadina (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Eishalle Gurlaina, 7550 Scuol
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101069
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aIlw10UR9F_2GSBf1Chl7A
+
 ### Eishalle Gurlaina (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
 - Adresse : Via da Gurlaina 5, 7550 Scuol
 - Description : Indoor rink. Home rink of Club da Hockey Engiadina, Hockey Grischun Sud. Sources: https://www.sihf.ch/de/game-center/club/teams/101338 https://www.openstreetmap.org/way/232270418 https://www.myswitzerland.com/en-ch/experiences/gurlaina-ice-rink/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MQ3PBYJRVbsN3KY-H4WnYQ
+
+### Hockey Grischun Sud (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Eishalle Gurlaina, 7550 Scuol
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101338
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aMC-gY4QvesfOTQ5zkX3VQ
 
 ### Campo Sportivo Vicosoprano (lieu)
 - Activités : Patinoire, Hockey sur glace

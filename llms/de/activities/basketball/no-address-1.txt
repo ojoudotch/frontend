@@ -1,11 +1,11 @@
 # Basketball auf Ojou: Ohne Adresse (Teil 1 von 2)
 
-> Teil von [Basketball auf Ojou](https://ojou.ch/llms/de/activities/basketball.txt). 172 Einträge, nach Postleitzahl sortiert.
+> Teil von [Basketball auf Ojou](https://ojou.ch/llms/de/activities/basketball.txt). 185 Einträge, nach Postleitzahl sortiert.
 
 ### Aarau Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/239198 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Beschreibung: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-vvBao4tu_4BrKsvqPt84A
 
 ### Aigle Basket (Verein oder Organisation)
@@ -17,8 +17,13 @@
 ### Aka Basketball (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/282627
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nj7ItENwzXav2hYHMbT3Hw
+
+### Allstar (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Aarau 4 Telli
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UcLuCYTSedKnrZfsSipBUQ
 
 ### Anières Basket Club (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -45,6 +50,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/mathod/7801/2468
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LcHlvQPHxRY2yvo4DnUpSQ
 
+### Associazione Basket Lugano Tigers (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=krtdnzHJnSyt-_VUOBEimg
+
 ### Associazione Basket Viganello Lugano (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Lugano
@@ -64,11 +75,28 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/125432
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1O1hgZrckPRHXMukEVoAOg
 
+### Baar Bumble Bees (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Baar
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o3RE2zsvRk9CA62C8Jj-Dg
+
 ### Baden Basket 54 (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Wettingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/239194
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jjaRp09xvDOihzncX69AIQ
+
+### Ballsport Seeblick (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Hünenberg
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EP0YQ99k_iCKoOlC6ruE9A
+
+### Basel Que Si (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Muttenz
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1ZTRw5f6bSWsMZVnmQhfrA
 
 ### Basket 4 Fun (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -115,13 +143,12 @@
 ### Basket Club Latino Carouge (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adressen: Carouge (GE); Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/293042 https://www.localcities.ch/fr/associations/geneve/8561/239158
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q7pqdJcne-ZqOyzeltgW9A
 
 ### Basket Club Perrefitte (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Perrefitte
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/perrefitte/1461/302567 https://perrefitte.ch/loisirs/societes-locales/
+- Beschreibung: Sources: https://perrefitte.ch/loisirs/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-Ugl3XJ5s-YS98JIAzCurw
 
 ### Basket Club Vedeggio (Verein oder Organisation)
@@ -141,6 +168,12 @@
 - Adresse: Blonay - Saint-Légier
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/blonay-saint-legier/8954/239370
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w5VZxQ5TUBki3CmxGL6GRg
+
+### Basket Ours Genève (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Bernex
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=srfV4amRF1mK4pd3W_Ddrw
 
 ### Basket pour enfants (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -177,7 +210,6 @@
 ### Basket-Ball Club (Saintibasket) (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Saint-Imier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11524
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Fv8um8dkfO8DRNR_j7tdgw
 
 ### Basket-Ball Club Hélios (Verein oder Organisation)
@@ -213,7 +245,6 @@
 ### Basketball - school - Schliern (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Köniz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/16472
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=upEtoKMEdUyF1dkikHz3Qg
 
 ### Basketball Boppelsen (Verein oder Organisation)
@@ -305,7 +336,6 @@
 ### Basketball Club Uni Bern (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12960
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S0CpvzkhTg0FzJW3jiJcUQ
 
 ### Basketball Club UNICORN 02 Spreitenbach (Verein oder Organisation)
@@ -327,6 +357,18 @@
 - Beschreibung: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L6Av3gq5Ce_32DEvYhzV7A
 
+### Basketball Club Zürich 93 (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NG8tN9q_Q8Do4O5etuzfmA
+
+### Basketball im Quartier (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Maur
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PeAB8Y1EJu3ZFl3wWXa5ug
+
 ### Basketball Oberthurgau (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Arbon
@@ -342,7 +384,6 @@
 ### Basketball Puplinge Club (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Puplinge
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/puplinge/8649/293090
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_Ez-mmTfKfXMy73PYuETVw
 
 ### Basketball Regensdorf (Verein oder Organisation)
@@ -356,6 +397,12 @@
 - Adresse: Gottlieben
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/gottlieben/6005/149664
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ETQodhysl0ZjfpeE7divjA
+
+### Basketball Züri Oberland (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Wetzikon
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_CR8_3hlhUFAByJv2bsD9A
 
 ### Basketball Zürich Unterland (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -434,13 +481,11 @@
 ### Basketballclub Aarburg (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Oftringen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oftringen/5729/239202
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E3HCZWfVVXR0nd0A-aF3bw
 
 ### Basketballclub Alstom Baden (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Wettingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80480
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mK-3riAlSrBK4e9_00RI-Q
 
 ### Basketballclub Arlesheim (Verein oder Organisation)
@@ -458,7 +503,6 @@
 ### Basketballclub BC Alte Kanti Aarau (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Hirschthal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hirschthal/5021/72696
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=svz7J0vLwKLBtHGxe9OYWw
 
 ### Basketballclub BC Buchrain-Ebikon (Verein oder Organisation)
@@ -470,19 +514,22 @@
 ### Basketballclub BCTV Sursee (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Sursee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103364
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aTgoYARQfGp7j-AGxu_p9A
+
+### Basketballclub Brunnen (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Brunnen
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EyEJ71fyywtWmwMw7APUiA
 
 ### Basketballclub Gelterkinden (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Gelterkinden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55728
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LpjHT6erZKzR_dklT1ShPQ
 
 ### Basketballclub Glarus (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Glarus
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus/2661/181536
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PA4rHgvsFQH337rfQAJNzg
 
 ### Basketballclub Horgen (Verein oder Organisation)
@@ -509,22 +556,31 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/greifensee/469/172376
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KA_5TCl3Y5kweVBYUr21kA
 
+### Basketballclub Landquart Rivers (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Landquart
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NJzX3RG_16Moc8G1nBEdkw
+
 ### Basketballclub Laufen (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Laufen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laufen/3785/46356
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=A4-Hb-TXbyt2ACKlYVnqPA
+
+### Basketballclub Marmotas (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Domat/Ems
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z-QfbV-GfDKOt9eAoIhgAw
 
 ### Basketballclub Mutschellen (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Künten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kunten/5081/81856
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7PHYGeY9vIJSdVIz8wdyXQ
 
 ### Basketballclub Oberdorf BL (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Diegten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/diegten/4009/55628
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4DlNr62e14vFRw8I8L2Jag
 
 ### Basketballclub Oetwil am See (Verein oder Organisation)
@@ -558,6 +614,12 @@
 - Beschreibung: Sources: https://www.kilchberg.ch/themen/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AfFW1g4P6exk1OnMXkoRjA
 
+### Basketballclub Uster (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Uster
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R37aoizZLaHe2vqP90--oQ
+
 ### Basketballclub Uzwil (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Gossau (SG)
@@ -579,7 +641,6 @@
 ### Basketballclub Worb (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Worb
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/15688
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=20H608UdwP0akIKIU_tdww
 
 ### Basketballschule Arth-Goldau (Verein oder Organisation)
@@ -591,7 +652,6 @@
 ### Basketballschule Kriens (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91236 https://www.localcities.ch/fr/associations/root/2157/239210
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ubfuwukLxVbZX3hzsRhz5A
 
 ### Basketballverein Kantonsschule Romanshorn (Verein oder Organisation)
@@ -609,7 +669,6 @@
 ### Baskettball Club TV Appenzell "BLESS HOUNDS" (Verein oder Organisation)
 - Aktivitäten: Turnen, Basketball
 - Adresse: Schwende-Rüte
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198192
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Q7Mg7HoD9d-cI63jwz6GYw
 
 ### BBC Agaune (Verein oder Organisation)
@@ -617,6 +676,12 @@
 - Adresse: Saint-Maurice
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-maurice/8197/239214 https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vsY6ZVDVkW2qwyzPPjjOhg
+
+### BBC Anniviers (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Anniviers
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KiAuxxqK5vwwTAuCYKaVSQ
 
 ### BBC Bagnes (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -627,7 +692,6 @@
 ### BBC Basel-Stadt (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/41964
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SoWUKCK5iRob906iYw9sdQ
 
 ### BBC Bouveret (Verein oder Organisation)
@@ -651,7 +715,6 @@
 ### BBC Etoile Courtepin (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Courtepin
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/courtepin/3077/293122
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pWPbwbaWcvpKNguj9X9GpA
 
 ### BBC Etoile Courtepin Courtaman (Verein oder Organisation)
@@ -669,7 +732,6 @@
 ### BBC Glarus (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Glarus Nord
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/239230
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=d_4kCFIONyFDnmn5utRqug
 
 ### BBC Hélios (Verein oder Organisation)
@@ -693,7 +755,6 @@
 ### BBC Laufen (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Laufen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laufen/3785/239242
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zUE2dO1iCMcmjXLC8sGExQ
 
 ### BBC Leytron (Verein oder Organisation)
@@ -720,6 +781,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/epalinges/7069/1056
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dX_DVzZy7KcpH5EmN7aB-A
 
+### BBC Saillon (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Saillon
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=coTqOijEh7fF6aOHEq9c4Q
+
 ### BBC Troistorrents (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Troistorrents
@@ -735,7 +802,6 @@
 ### BBC Veveyse (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Attalens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/attalens/3193/293142
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wKyFMvzZn77CmDbEpX4Dng
 
 ### BBC Yvonand (Verein oder Organisation)
@@ -744,6 +810,24 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/cheseaux-noreaz/7753/292826 https://www.localcities.ch/fr/associations/yverdon-les-bains/7885/239238
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9YXMrRJhkjWNq4SGQ3hEnQ
 
+### BC Aigle (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Aigle
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5KlRxk6YLMvWzXG8PLEa_A
+
+### BC Altstetten (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0hGThjU-mmBXCjeAH6b0wQ
+
+### BC Bears Wil Basketball (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Wil
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LNClcpaGixRT2QOkjaYJLQ
+
 ### BC Olten-Zofingen (Basketball) (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Olten
@@ -751,16 +835,20 @@
 - Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YKbPkk6Y6MaPqSJ69K7ryA
 
+### BC Sins (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Sins
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31 https://www.sins.ch/leben/freizeit/vereine.html/176
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HsKyQ9r8ETaWBdpXXO0F-w
+
 ### BCS Basketbalclub Suhr (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Suhr
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/suhr/5065/71696
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=P6Irv4zKW-c_F7H50VhoFw
 
 ### Bears Basketball Bern (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/239366
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pjNyc800Y7lVAoiSrpYkrw
 
 ### Bernex Basket (Verein oder Organisation)
@@ -779,7 +867,6 @@
 ### Boniswil-Seengen Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Seengen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seengen/5505/239394
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Rf710UmDWYNvZ6KmDaltyA
 
 ### Bottighofen Lions Basketball Verein (Verein oder Organisation)
@@ -806,6 +893,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116320
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5aAfc4wRA0fcnDvCCEZ74A
 
+### BSC Obfelden (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Obfelden
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Jwr4mqSPGp-0pjDvXyOx5w
+
 ### Bulle Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Bulle
@@ -818,17 +911,48 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25452
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gbaJ6CTlof36ui9HSLNgMA
 
+### Bussigny Dunkers (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Bussigny
+- Website: https://bussignydunkers.my.canva.site/les-bussigny-dunkers/
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mbCbxfni43fGg5juhX7swQ
+
+### BV Bregenz 1983 (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Bregenz
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VfXWBGwK3GBotIWnWNBv_Q
+
+### ça c'est basket chavannes (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Chavannes-près-Renens
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=q1PcFDOIyhgwum2XVs4RZQ
+
 ### Cassarate basket Lugano (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Lugano
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124284
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RIuOFMMnR1OF2SnsC2xVWg
 
+### Cassarate Basket Lugano-Ceresio (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y80W4sbCshkTVZOKdhV_uw
+
 ### Céligny Bucks Basketball club (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Céligny
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/celigny/8521/304799 https://www.celigny.ch/vivre-a-celigny/culture-loisirs/societes-locales/ https://www.celigny.ch/vivre-a-celigny/sport/clubs-de-sport/
+- Beschreibung: Sources: https://www.celigny.ch/vivre-a-celigny/culture-loisirs/societes-locales/ https://www.celigny.ch/vivre-a-celigny/sport/clubs-de-sport/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zA2Lo80Rse1-rxbP2NaX6A
+
+### Centre National du Basket Suisse (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Magglingen
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=41X5pafGjhGjl92_-zcuWA
 
 ### Charrat Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
@@ -852,7 +976,6 @@
 ### Chur-Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/126512
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7-fwuj-YFgUlkqDrIsQsMg
 
 ### Club de Basket Arzier-Le Muids (Verein oder Organisation)
@@ -864,19 +987,23 @@
 ### Collonge Basket Club (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Collonge-Bellerive
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/collonge-bellerive/8553/239386
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=h2YTUHCdy_4ER_-wPZoUcA
 
 ### Cologny Basket (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Cologny
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cologny/8541/293022 https://www.cologny.ch/culture-loisirs/sport/clubs-et-associations
+- Beschreibung: Sources: https://www.cologny.ch/culture-loisirs/sport/clubs-et-associations
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ub58WhmIz9iU7ARy0pq0Wg
+
+### Corsier Basket (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Corsier (GE)
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BiYg4drRxLqzE-OQnlNPJw
 
 ### Courtepin-Courtaman BBC (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Fribourg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/239382
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qyIj_8LL3dB6ogxRLcvqiQ
 
 ### CVJM Basketball Frauenfeld (Verein oder Organisation)
@@ -888,7 +1015,6 @@
 ### CVJM Riehen Basketballabteilung (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Arlesheim
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46632
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jhYpBx7EZnug9AY8MnpELw
 
 ### CVJM-Basketball Frauenfeld (Verein oder Organisation)
@@ -933,6 +1059,12 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/292842
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IM0fjTvx-pnlmKvOFt8i9g
 
+### Dlang SBC (Verein oder Organisation)
+- Aktivitäten: Basketball
+- Adresse: Lausanne
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UkCpLkTCZtcPdaiVHwudHg
+
 ### Dlang Sports Basketball Club (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Lausanne
@@ -942,7 +1074,6 @@
 ### Dudes Basketball Basel (Verein oder Organisation)
 - Aktivitäten: Basketball
 - Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42208
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RC8kbuk1bQOTA18MpNfaCA
 
 ### Echallens Basket (Verein oder Organisation)
@@ -957,92 +1088,8 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/echallens/6881/292850
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cbqYnt3vxKkCKeU8kUVLrg
 
-### Ecole de basket Terre Sainte (Verein oder Organisation)
+### Echallens Basketball Club (Verein oder Organisation)
 - Aktivitäten: Basketball
-- Adressen: Bogis-Bossey; Chavannes-de-Bogis; Chavannes-des-Bois; Coppet; Founex; Mies; Tannay
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bogis-bossey/7309/299351 https://www.localcities.ch/fr/associations/chavannes-de-bogis/7373/299351 https://www.localcities.ch/fr/associations/chavannes-des-bois/7369/299351 https://www.localcities.ch/fr/associations/coppet/7361/299351 https://ww...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GpCIJaEsmovmbefk1yf0og
-
-### Elfic Fribourg Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Fribourg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/239438
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kHTcsKP2QDYouDDba5wRtg
-
-### Emmen Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Emmen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/emmen/2101/303823
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CzwZSI-c6Q8_GxPkeH9BUg
-
-### ES Vernier Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Vernier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vernier/8673/293026
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KIRmlgwFCvbHOPr6H0BPJw
-
-### Espérance Sportive Pully Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Pully
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pully/7089/292854
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3uEoBPPKVAFQ2JwprERTpA
-
-### Etoile Sportive Vernier Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Vernier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vernier/8673/239430
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=R85QM3pvBqnrHxOVj9IF1A
-
-### Foggy Baskets Aargau (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Auenstein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/auenstein/5229/287210
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=s3bwQCA8lw4BAVQagbQN2A
-
-### Genève Basketball Académie (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Lancy
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lancy/8605/239422
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xRe7JvZzwZAgHk_7enc-OQ
-
-### Genève Pâquis-Seujet Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/293086
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GEN9I2WZqbAN3JD4RW10FA
-
-### Genthod Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Plan-les-Ouates
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/plan-les-ouates/8613/239442
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=qHnTkmD-dJA9aVNzWfEHhg
-
-### Grand-Saconnex Basketballclub (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Nyon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nyon/7397/2004
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=XcxKVBvVm6AQ1tPeMU3ITQ
-
-### Grand-Saconnex BBC (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Le Grand-Saconnex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/le-grand-saconnex/8577/239458
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kfnDv7GJ57EaOhZAZPnsLg
-
-### Grasshopper Club Zürich Basketball Sektion (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Zürich
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/239454
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=R6nSJrECDeDiYUO1gYCg6w
-
-### Graubünden Basketball (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/239466
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ja8S4UyQzEptAPWsS7F5EA
-
-### Green Fox Gland Basketball (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Gland
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gland/7393/292858
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gAOfV7dqqZTFFQ5bXdVY2A
+- Adresse: Echallens
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3NfVbc66v8U068SraLQFlA

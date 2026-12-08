@@ -1,6 +1,6 @@
 # Eishockey auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 5 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 10 Einträge, nach Postleitzahl sortiert.
 
 ### Eissportzentrum Lerchenfeld (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -9,17 +9,41 @@
 - Beschreibung: Indoor rink. Home rink of EHC Teufen, Flawil, Gekkos, HC Eisbären St. Gallen, HC Gallusbären, HC Ice Breakers, Hallo Velo, Polysport, Red Bulls, SC Eisbären Wil. Sources: https://www.sihf.ch/de/game-center/club/teams/101168 https://www.openstreetmap.org/way/160840169 https://www.openstreetmap.org...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bknohD5AWx5vbfpARvRqfg
 
+### HC Eisbären St. Gallen (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eissportzentrum Lerchenfeld, Zürcher Strasse 152, 9014 St. Gallen
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101168
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4EQicuftsnhMPlie9AGSFw
+
 ### Eishalle Herisau (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Kasernenstrasse 71, 9100 Herisau
 - Beschreibung: Indoor rink. Home rink of Blue Guard Hockey Team, Schlittschuh-Club Herisau. Sources: https://www.sihf.ch/de/game-center/club/teams/101037 https://www.openstreetmap.org/node/4241275546 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1YtGeLNl1kaq3W7kRjI4vQ
 
+### Schlittschuh-Club Herisau (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Sportzentrum Herisau, Kasernenstrasse 71, 9100 Herisau
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101037
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fKvoQZ1HHshRru9lKOLpBg
+
 ### Kunsteisbahn Uzehalle (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Sportstrasse, 9244 Niederuzwil
 - Beschreibung: Indoor rink. Home rink of EHC Uzwil. Sources: https://www.sihf.ch/de/game-center/club/teams/101079 https://www.openstreetmap.org/way/29267506 https://www.openstreetmap.org/way/448945119 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=I2OL25DSG0jiUIGH257eIw
+
+### Rheintal Future (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Sportanlagen Aegeten Rheintal, Aegetenstrasse 62, 9443 Widnau
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101341
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=11qzl8Mq-U_7ql_9-MRNzw
+
+### Schlittschuhclub Rheintal (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Sportanlagen Aegeten Rheintal, Aegetenstrasse 62, 9443 Widnau
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101052
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tXNC3ldV5IfWRqK_5wCVUg
 
 ### Sportanlagen Aegeten Rheintal (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -32,3 +56,10 @@
 - Adresse: Feldstrasse 40, 9500 Wil
 - Beschreibung: Indoor rink. Home rink of Eisclub Wil, HC Bandits, HC Hinterthurgau. Sources: https://www.sihf.ch/de/game-center/club/teams/101084 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4HGiFYcnj79vrHV7U1wzxQ
+
+### United Toggenburg Bazenheid (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adressen: Ifang, 9602 Bazenheid; Turnhalle Rietstein, Ebnaterstrasse 40, 9630 Wattwil; Schöntalstrasse 7, 9244 Niederuzwil
+- Website: https://www.unitedtoggenburg.ch/
+- Beschreibung: Sources: https://wc.swissunihockey.ch/clubs https://www.kirchberg.ch/freizeit/vereine.html/40 https://www.unitedtoggenburg.ch/wp/category/hallen/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=v6rB02t8gsCQ4Z34eppZKw

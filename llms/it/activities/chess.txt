@@ -1,6 +1,6 @@
 # Scacchi su Ojou
 
-> Gli annunci su Ojou con l'attività Scacchi (Chess (en), Échecs (fr), Schach (de)). 266 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Scacchi (Chess (en), Échecs (fr), Schach (de)). 275 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
 
 Circoli e lezioni di scacchi.
 
@@ -8,5 +8,8 @@ Circoli e lezioni di scacchi.
 
 ## Per regione
 
-- [Senza indirizzo (parte 1 di 2)](https://ojou.ch/llms/it/activities/chess/no-address-1.txt): 180 annunci
-- [Senza indirizzo (parte 2 di 2)](https://ojou.ch/llms/it/activities/chess/no-address-2.txt): 86 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/chess/1.txt): 2 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/chess/3.txt): 1 annuncio
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/chess/4.txt): 1 annuncio
+- [Senza indirizzo (parte 1 di 2)](https://ojou.ch/llms/it/activities/chess/no-address-1.txt): 204 annunci
+- [Senza indirizzo (parte 2 di 2)](https://ojou.ch/llms/it/activities/chess/no-address-2.txt): 67 annunci

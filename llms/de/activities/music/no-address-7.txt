@@ -1,49 +1,436 @@
-# Musik auf Ojou: Ohne Adresse (Teil 7 von 50)
+# Musik auf Ojou: Ohne Adresse (Teil 7 von 49)
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 174 Einträge, nach Postleitzahl sortiert.
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 209 Einträge, nach Postleitzahl sortiert.
+
+### Choeur-mixte Porsel (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Le Flon
+- Beschreibung: Sources: https://leflon.ch/vie-locale/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5iw1cuWsT80ByLg_mbKX4Q
+
+### Choeur-mixte Sainte Cécile (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ardon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ardon/7893/240470
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mHi64YV5A2bWKShiuZHMjg
+
+### Choeur-mixte St Jean-Baptiste (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Prez
+- Website: https://www.choeurprezversnoreaz.ch/
+- Beschreibung: Sources: https://prez.ch/culture-loisirs/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_EqwFExNUn4Z5b45f3nMWQ
+
+### Choeur-Mixte St-André Onnens (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Onnens
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2ASaNTPWNvqL1yusaSL5Ng
+
+### Choeur-Mixte St-Aubin-Delley-Portalban (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Delley-Portalban
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur https://www.delley-portalban.ch/vie-locale/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ikth9c2RgRZ65ThvScfZYg
+
+### Choeur-Mixte St-Jacques (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Prez
+- Website: http://www.saintjacques.ch/
+- Beschreibung: Sources: https://prez.ch/culture-loisirs/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9oahwqUuWj0ucWng3QBRRg
+
+### Choeur-Mixte St-Jean-Baptiste Prez-vers-Noréaz (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Prez
+- Website: https://www.choeurprezversnoreaz.ch/notre-choeur
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur https://prez.ch/culture-loisirs/societes-locales https://www.localcities.ch/fr/associations/prez/8895/6596
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vYp48rOUiRtL96tT_Uz40Q
+
+### Chœur-Mixte St-Julien (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Matran
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q-KYX2Tp6q2Zf1zP3jX-ww
+
+### Choeur-Mixte St-Laurent Estavayer-le-Lac (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Lully (FR)
+- Website: https://www.choeurmixtesaintlaurent.ch/
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_ET0uPyDuLN9zH0iVlWCig
+
+### Choeur-mixte Ste Cécile (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ardon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ardon/7893/7880 https://www.ardon.ch/fr/vie-locale/societes-locales-501/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-0j04IpiGfEMEs52vTFT9g
+
+### Choeur-Mixte Ste-Cécile Lentigny (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Lentigny
+- Website: https://choeur-lentigny.ch/
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xltJmpaGogwvhdfG82ETgg
+
+### Chœur-Mixte Thierrens (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Montanaire
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/montanaire/7325/2400
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=i0mh2aNsm1uGp3NSGdfA_g
+
+### Choeur-mixte Ursy (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Rue
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=99FkgYKTLBN4PESNA7SjwA
+
+### Chœur-mixte Villarepos (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Courtepin
+- Beschreibung: Sources: https://courtepin.ch/societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_qtDPurwwidzkORc7V4lEQ
+
+### Choeur-Mixte Vuisternens-dt-Romont (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Vuisternens-devant-Romont
+- Website: https://choeur-vuisternens.ch/
+- Beschreibung: Sources: https://www.chant.ch/fr/choeurs/trouver-un-choeur https://www.localcities.ch/fr/associations/vuisternens-devant-romont/2857/4800
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WTKIEEcQZ-qt-hC2yc8TKQ
+
+### Chœur–Mixte La Cécilienne Villaraboud (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Siviriez
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qEzxQJjkeHJz7NGBcR7kLg
+
+### Chœurs du Bouveret (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Port-Valais
+- Beschreibung: Sources: https://www.port-valais.ch/fr/societes-locales-1904.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BKM1xAS28ELpnza2ay_umQ
+
+### CHŒURS SEMSA’S (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Semsales
+- Website: http://semsas.semsales.ch/
+- Beschreibung: Sources: https://www.semsales.ch/inter-societes/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rLByQWKpNpRb34iK_ThJIg
+
+### Chor "al-dente" (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Wiedlisbach
+- Beschreibung: Sources: https://www.wiedlisbach.ch/freizeit/vereine.html/479
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GLbBRg-735oi6n0ElA3y2w
+
+### Chor "al-dente" Wiedlisbach (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Solothurn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/56972
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NykgWgWi-JtWpaQL9W4y8A
+
+### Chor "Ars Ragaz" (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Bad Ragaz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bad-ragaz/4397/302759
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Vgb7-kY1LSeRJgQhRKB71w
+
+### Chor "Gränzelos Graben-Berken" (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Graben
+- Beschreibung: Sources: https://www.graben.ch/leben-und-freizeit
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hULVsF1bAbMkwwZ15ch_Hg
+
+### Chor "Joy of life" Hergiswil (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ennetbürgen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ennetburgen/2617/112144
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VellztVAzqKtxLS7qJ8mCw
+
+### Chor "the waves" Goldach (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Goldach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/goldach/4277/206760
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tiRuOICxvyvxP-3ExTmkJA
+
+### Chor 14plus (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Entlebuch
+- Beschreibung: Sources: https://www.entlebuch.ch/freizeit/vereine.html/165
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=v-_pk1yHY3UA4s0SRyT5Og
+
+### Chor 1666 (Verein oder Organisation)
+- Aktivitäten: Musik
+- Beschreibung: Sources: https://www.glkgv.ch/sektionen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jLcY78qY7jjxLDghyUdDGA
+
+### Chor 50 Basel (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=T4yeWN3QCdUlNxT2uoid7Q
+
+### Chor 60+ Glarnerland (Verein oder Organisation)
+- Aktivitäten: Musik
+- Beschreibung: Sources: https://www.glkgv.ch/sektionen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HlsvLdIv1JzcX89XFG8CcQ
+
+### Chor Aawangen Häuslenen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Aadorf
+- Website: https://www.chorandmore.ch/
+- Beschreibung: Sources: https://thurgau-singt.ch/chor/chor-aawangen-haeuslenen/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5svPyUGEswcaeTNSw_y6yw
+
+### chor aemmesplit, aemmesplit, chor (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Zäziwil
+- Website: https://www.aemmesplit.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_IKHLgSX-f0PCyjGmviRvg
+
+### Chor Aequivox (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Courtepin
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/courtepin/3077/7064
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uvKRB2x0FVOdvlGD6eRM-Q
+
+### Chor Alegria (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Tafers
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eIhIBnvcW8Z1NsnldLx6sA
+
+### Chor Allegria (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Felsberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=C4nMrCOwoZpcGbn25lfTLA
+
+### Chor Alpina Mittelschule Davos (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Davos
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=v_awG2TeWu45PjRnwtg0Qg
+
+### Chor Amazonas Egnach (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Steinach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steinach/4301/205904 https://steinach.ch/leben-freizeit-gewerbe/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aUaXD3paIEPQ-kIBK4pB9Q
+
+### Chor Ammerswil (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ammerswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/83376 https://ammerswil.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vADaiYJQOqXeVWXLIrWdyQ
+
+### Chor Ämmesplit Zäziwil (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Zäziwil
+- Beschreibung: Sources: https://www.zaeziwil.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uZQIZ51DY0dcXpEA4Qt9Lw
+
+### Chor an der Lonza (Gampel-Bratsch) (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Gampel-Bratsch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/284639
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JFmwszsxqI0lstpow7YOlA
+
+### Chor an der Lonza (Steg-Hohtenn) (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Steg-Hohtenn
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/284639
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qw5ZXofgMbN6tHFhEDHMrQ
+
+### Chor Appenzell (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Appenzell
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/appenzell/4237/304927
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=g4kCO9xW8gNTU_Avi13j_Q
+
+### Chor Ars Cantandi - Oekum. Kantorei Mutschellen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Widen
+- Beschreibung: Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mMeuD58z9CGo-9S34D1NrQ
+
+### Chor Audite Nova Zug (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Cham
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cham/2681/109500
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xtEwWBDrBxmpIQAgR6zJsQ
+
+### Chor AufTakt (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Speicher
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u9y6iJ9fXhh1oLu1Tcc6ig
+
+### Chor Baselga (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Domat/Ems
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EQ8Ayh3nRSQK58tgJs1DhQ
+
+### CHOR BASELGIA BREIL / KIRCHENCHOR BRIGELS (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Breil/Brigels
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GOEwpLErblihFzUCIG0OvQ
+
+### Chor baselgia catolic Sagogn (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Sagogn
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-IAspRCSP4OK14OxpMaPCw
+
+### Chor baselgia ecumen Sagogn (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Sagogn
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t5JtYQ4w-V9fFnmAQxdmGA
+
+### Chor baselgia s. Gions (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Disentis/Mustér
+- Beschreibung: Sources: https://www.disentis.ch/formaziun-veta-e-lavur/sport-e-cultura/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EO7vDZuS3N_16psRGMwrWg
+
+### Chor baselgia Sedrun / Kirchenchor Sedrun (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Tujetsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pVKmtL2jZt0jzz8k5WhbJw
+
+### Chor baselgia Segnas (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Disentis/Mustér
+- Beschreibung: Sources: https://www.disentis.ch/formaziun-veta-e-lavur/sport-e-cultura/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dYknLb9Q9knDI0Jgl9s7Uw
+
+### Chor Bettingen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Bettingen
+- Website: https://chor-bettingen.ch/index.html#
+- Beschreibung: Sources: https://www.bs.ch/bettingen/kultur-und-freizeit/vereine-und-vereinsveranstaltungen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=c7jThdlLnwbxyQnY5p777w
+
+### Chor Bözberg (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Bözberg
+- Beschreibung: Sources: https://www.boezberg.ch/freizeit-kultur/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jQxflwhS6Lev-se9PKoiTQ
+
+### Chor Braunau (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Braunau
+- Beschreibung: Sources: https://www.braunau.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GyFrirOpZj1yoYQJdH-Vmg
+
+### Chor Bruder Klaus Oberwil (Verein oder Organisation)
+- Aktivitäten: Musik, Rudern
+- Adresse: Zug
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zug/2677/294854
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NLSVWsWQpP7jzCxY8WJqiw
+
+### Chor Buckten (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Buckten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FB0ANIj94pLNysd5-gSXBg
+
+### Chor Bündner Verein St. Gallen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196888
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ej5rlN-tLA767YtUr85tqQ
+
+### Chor Cantamos (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Sargans
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sargans/4385/133652
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-C0z2Z3za4qyXgTwv0itdg
+
+### Chor Cantate Jona (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Rapperswil-Jona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/177228
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eQuFDk-vsPTGvSjyH6fHeg
+
+### Chor CECILIA Aigle (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Aigle
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aigle/6605/7412
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UjCUJUVhvfZwSraFuf_y9Q
+
+### Chor cecilian Glion / Ilanz (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ilanz/Glion
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7IA-ABGABT8NGpdj-hs39Q
+
+### Chor cecilian Glion/Ilanz (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ilanz/Glion
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=irdFY7psCa5te8OTvAfF3A
+
+### Chor cecilian Tinizong (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Surses
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9wokC6aKjfDz1Zc4sMSZGw
+
+### Chor cecilian Trun (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Trun
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9TO3msfVJecO3eKg7zKD2w
+
+### Chor Club der Aeltern Frauenfeld (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Felben-Wellhausen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/felben-wellhausen/5933/166292
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zvSjlQiuYlJIyk9nJIGcPg
+
+### Chor Con Fuoco Langenbruck (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Langenbruck
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenbruck/4013/54220 https://langenbruck.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ARiBjNRBs8j0fkqCqjQPeQ
 
 ### Chor d'affons Sumvitg (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sumvitg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumvitg/4973/296834
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bErMRlg167yZMpCUvJniCg
 
 ### Chor d'affons Surselva (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129404
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yQ6gEoEY2Z73kH_tdbWrnA
 
 ### Chor d'affons vischnaunca Sumvitg (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sumvitg
 - Website: https://affons-sumvitg.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumvitg/4973/130272 https://sumvitg.ch/de/portrait/vereine/
+- Beschreibung: Sources: https://sumvitg.ch/de/portrait/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=twhNKPveMO4NKJtuyTkTpQ
 
 ### Chor da donnas Vaz (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lantsch/Lenz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lantsch-lenz/4553/128896
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=42yMbpYEsEhq1LM7tYoMaA
 
 ### Chor da giuvenils Surselva (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Schluein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schluein/4605/129548
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WI1rd6LkvphLd9tMsIw2fg
 
 ### Chor da sepultura Trun/Zignau (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Trun
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trun/4985/130128
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yis10aGPyvtNUung2nyirg
+
+### Chor Dachsen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Beschreibung: Sources: https://www.shkcv.ch/choere/gemischte-choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NJXhN5uFC2-psQOUZJ8VoA
 
 ### Chor dalla Scola claustrala Mustér (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Schluein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schluein/4605/129544
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5ZwEcKuqKnRtCyYJfbScDw
+
+### Chor dals Paslers (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Domat/Ems
+- Website: https://www.paslers.ch/
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere https://www.localcities.ch/fr/associations/domat-ems/4745/127400
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7_Hsh6_C-UaaHjR2Z37QxA
 
 ### Chor dals Paslers Domat (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -60,7 +447,6 @@
 ### Chor der Fricktalerbühne Rheinfelden (Verein oder Organisation)
 - Aktivitäten: Musik, Theater
 - Adresse: Rheinfelden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/49896
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=i96S9_s4qMjtC0oln4MDPQ
 
 ### Chor der Kantonsschule Rychenberg, Winterthur (Verein oder Organisation)
@@ -90,7 +476,6 @@
 ### Chor der Pfarrei Laufen (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Laufen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laufen/3785/294310
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KP7CWjxpf9pZ6M9Ntg23Lw
 
 ### Chor der St. Nikolauskirche Frauenfeld (Verein oder Organisation)
@@ -102,13 +487,12 @@
 ### Chor der Stadtkirche Brugg (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Brugg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brugg/5265/293222
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ot4zxpmscppJYG8ZrXRbcw
 
 ### Chor des EGW Worb (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Worb
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/15696 https://www.worb.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.worb.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Xv6MXMINJe5YQkOyQ-s0Hg
 
 ### Chor des Universitätsspitals Zürich (Verein oder Organisation)
@@ -120,19 +504,29 @@
 ### Chor Diegten (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Diegten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/diegten/4009/297730
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KrwVuKCCmW_1nT05Uim0yA
 
 ### Chor dils Larischs (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/126496
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OQ7sEwUyCx8Oi9OkOMEPQg
+
+### Chor Dozwil und Umgebung (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Dozwil
+- Beschreibung: Sources: https://thurgau-singt.ch/chor/chor-dozwil-und-umgebung/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fnMD7brrrKtT2YpAQ3CfSw
+
+### Chor Ensemble TonArt Ringgenberg (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Ringgenberg (BE)
+- Beschreibung: Sources: https://bkgv.ch/verband/choere/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nsMnADHOSHnnfh1h-iv8Iw
 
 ### Chor Evilard/Magglingen / Choeur Evilard/Macolin (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Evilard
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/evilard/837/9180 https://www.evilard.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.evilard.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nnGWRjbdLQvKF6jbWvafkA
 
 ### Chor Fehraltorf (Verein oder Organisation)
@@ -144,14 +538,13 @@
 ### Chor für alte Musik Baden (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Baden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baden/5057/297790
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6akSeuN20Xfutr9q6-ZNZA
 
 ### Chor Gais (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Gais
 - Website: https://www.chorgais.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gais/4165/199064 https://www.gais.ch/kultur-freizeit/vereine
+- Beschreibung: Sources: https://www.gais.ch/kultur-freizeit/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jWk4MQbYrabQJF4Bx4as5Q
 
 ### Chor Gempen Hochwald (Verein oder Organisation)
@@ -189,13 +582,11 @@
 ### Chor Kultur und Volk Basel (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/294278
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LoBoA6nodDq6JNkddZSpyg
 
 ### Chor La Brunegg (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Brunegg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brunegg/5473/82600
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6hu6Mr8XzzGbZh-oQLvemw
 
 ### Chor La Farfalla (Verein oder Organisation)
@@ -213,7 +604,6 @@
 ### Chor Ligia Grischa (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Disentis/Mustér
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/disentis-muster/4969/130392
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jzm3A0ZZF9z-gY6tMbedHA
 
 ### Chor Lubanco (Verein oder Organisation)
@@ -225,7 +615,6 @@
 ### Chor Lumnicant (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129436
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M8a8qSTa28QAvmEsFL4Z2A
 
 ### Chor Mammoth Voices (Verein oder Organisation)
@@ -237,20 +626,23 @@
 ### Chor maschado Donat a danturn (Verein oder Organisation)
 - Aktivitäten: Musik, Turnen
 - Adresse: Muntogna da Schons
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muntogna-da-schons/8918/135124
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=D5Qw5MDi_k5Dtr1W7XLMSw
 
 ### Chor masdo Alvra / Gemischter Chor Albula (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Albula/Alvra
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/albula-alvra/4577/135624
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IVt832uIEc4m9GYZuuovEw
 
 ### Chor masdo Stierva-Mon (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Albula/Alvra
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/albula-alvra/4577/135436
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rSKMZ6QLcU0ho0Krryu8RQ
+
+### Chor masdo Stierva-Mon-Salouf (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Albula/Alvra
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QlRGKF5cphJxUHcPC7NoWw
 
 ### Chor Matzingen-Stettfurt (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -261,122 +653,118 @@
 ### Chor mischedau (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Trin
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trin/4749/127960
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3pG1eA9LTpc5r_k1UcPJXA
+
+### Chor mischedau Andiast (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Breil/Brigels
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xKEMmNId9VXiSDRjhzNi0A
 
 ### Chor mischedau Castrisch (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Ilanz/Glion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/128972
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AcpEUD9HQBpiflOaFP26ng
 
 ### Chor mischedau Cumbel/Morissen (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129388
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WoG3D2uOj1Kw6_yY0rJcDw
 
 ### Chor mischedau Degen (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129496
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vT4X5wv-DYAf-5PhzznmSA
 
 ### Chor mischedau Flond (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Obersaxen Mundaun
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/obersaxen-mundaun/5017/129312
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-cyOVRTSV6HLWylCf-boIA
 
 ### Chor mischedau Laax (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Laax
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laax/4597/128240
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eP-p2xfxC8FiVDmw_UeZdA
 
 ### CHOR MISCHEDAU MEDEL (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Medel (Lucmagn)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/medel-lucmagn/4989/130464
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NxzeZ_t5-8ZaAtNmFz3mdQ
 
 ### Chor mischedau Rabius (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sumvitg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumvitg/4973/130192
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IYe6pxCUETyd-RwQU8nwDg
 
 ### Chor mischedau Razén (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Rhäzüns
 - Website: http://www.chor-razen.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rhazuns/4721/134460 https://rhaezuens.ch/freizeit-kultur/vereine/
+- Beschreibung: Sources: https://rhaezuens.ch/freizeit-kultur/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xd1_Wwt0_yumBjpViK2_ww
+
+### Chor mischedau Razén/Rhäzüns (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Rhäzüns
+- Website: https://www.chor-razen.ch/wp6/
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere https://rhaezuens.ch/freizeit-kultur/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IpBr6SaZ31wC7ZAt-CDr5g
 
 ### Chor mischedau Rueras / Gemischter Chor Rueras (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Tujetsch
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tujetsch/5001/130624
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nFbe3iMzNgC09feNQkgArg
 
 ### Chor mischedau Rueun-Siat (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Ilanz/Glion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129804
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j--K0V8gXB4Xj1uVcQzaUg
 
 ### Chor mischedau Ruschein (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Ilanz/Glion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129744
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EAtkwc38MJNit2jL_R2UsQ
 
 ### Chor mischedau Schluein (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Schluein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schluein/4605/129564
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GLl_hBNfWBDvNH5vEwtClQ
 
 ### Chor mischedau Sedrun / Gemischter Chor Sedrun (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Tujetsch
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tujetsch/5001/130656
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fEvnXC29rsRqGMnL1QSt2w
 
 ### Chor mischedau Sevgein (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Ilanz/Glion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129008
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dVI94B1OyYfGwpleHbhtaw
 
 ### Chor mischedau Sumvitg/Cumpadials (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sumvitg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumvitg/4973/130256 https://sumvitg.ch/de/portrait/vereine/
+- Beschreibung: Sources: https://sumvitg.ch/de/portrait/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2S9K4fKDR8lWQBYXaKkxyA
 
 ### Chor mischedau Surrein (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sumvitg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumvitg/4973/130208 https://sumvitg.ch/de/portrait/vereine/
+- Beschreibung: Sources: https://sumvitg.ch/de/portrait/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Say1TeXtJHZn_wxVhQDh0w
 
 ### Chor mischedau Trin (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Trin
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trin/4749/127932
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ra73L2gQbS-KuIPrj7QSTg
 
 ### Chor mischedau Vignogn (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129440
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2MaZtqjonbYk6lY686jWhg
 
 ### Chor mischedau Vrin/Surin (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lumnezia
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/129528
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=G6y8U-UMbaim085zDf4_2Q
 
 ### Chor Montlingen (Verein oder Organisation)
@@ -432,7 +820,6 @@
 ### Chor Pro Musica Vocale (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Wohlen (AG)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/297482
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K4_LzLRB-RQP3b_LOLxKhg
 
 ### Chor Rezeptfrei Wädenswil (Verein oder Organisation)
@@ -444,19 +831,16 @@
 ### Chor Rezia Cuera (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/128108
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=s0C2nO0lM5czU_Ua57emRg
 
 ### Chor Rondo Vocale (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Malters
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/malters/2185/98960
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2l9vn2kxfth3sgnN0reh7A
 
 ### Chor rootissimo (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Root
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/root/2157/94864
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5yQGvnv3e5XHFcuzKXL95A
 
 ### Chor Rubigen (Verein oder Organisation)
@@ -511,19 +895,17 @@
 ### Chor Santa Maria (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Ebikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94024 https://www.ebikon.ch/directories/vereinsverzeichnis
+- Beschreibung: Sources: https://www.ebikon.ch/directories/vereinsverzeichnis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=F_4KvZ0lxVwwaNx-4siHgw
 
 ### Chor Schenkenbergertal (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Schinznach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schinznach/5293/75204
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9oZ-6cwNO_Mscnswa6AMjQ
 
 ### Chor Schlosskirche Interlaken (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Beatenberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/35916
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xRyO4Gj42sNRrjDwmbvm-A
 
 ### Chor Seltisberg (Verein oder Organisation)
@@ -541,7 +923,6 @@
 ### Chor St. Johann (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Maienfeld
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/maienfeld/4937/132908
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KYOY-Lk4G9rgxQDzUvnn3g
 
 ### Chor St. Marien Oberwinterthur (Verein oder Organisation)
@@ -553,7 +934,7 @@
 ### Chor St. Martin Hochdorf (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Hochdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106852 https://www.hochdorf.ch/freizeit/vereine.html/249
+- Beschreibung: Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VEycelziNqoQaMzBcuwXSQ
 
 ### Chor St. Niklaus (Verein oder Organisation)
@@ -565,20 +946,18 @@
 ### Chor St. Niklaus Geuensee (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Geuensee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/295690
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4qBpOzbxYF7X05YDdUqePA
 
 ### Chor St. Stephens Hasle (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Hasle (LU)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hasle-lu/2041/101188
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FkxZZyxmEiP9V1zO9PCrrg
 
 ### Chor Staffelbach (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Staffelbach
 - Website: http://www.chorstaffelbach.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/staffelbach/5737/297374 https://staffelbach.ch/index.php/59/Kultur_Freizeit/Vereine
+- Beschreibung: Sources: https://staffelbach.ch/index.php/59/Kultur_Freizeit/Vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=B9HxO97srlpC_aTE8nb9Eg
 
 ### Chor Surselva (Verein oder Organisation)
@@ -602,13 +981,11 @@
 ### Chor Theater Biel-Solothurn · Chor théâtre Bienne-Soleure (Verein oder Organisation)
 - Aktivitäten: Musik, Theater
 - Adresse: Biel/Bienne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8436
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kvNpKAL-gCikXTSXNftppA
 
 ### Chor über dem Bodensee (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Walzenhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/walzenhausen/4241/208400
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ydysmKtENUVmD6IV6zzgRg
 
 ### Chor Uri (Verein oder Organisation)
@@ -627,49 +1004,41 @@
 ### CHOR UVRIU DANIS/TAVANASA (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Breil/Brigels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/breil-brigels/4941/129976
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CdALBmH_sCrN-fMndVmvpQ
 
 ### Chor viril (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sagogn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sagogn/4617/129612
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=s31qfBKe71EypfuW2FCY_w
 
 ### Chor viril Alpina Flem (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Flims
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/flims/4725/128092
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6Z6g0blD0jTNYdw3S1yRvg
 
 ### Chor viril Alvra (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Albula/Alvra
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/albula-alvra/4577/135308
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3hcgFMUOdw-vGJxg0FiBsQ
 
 ### Chor viril baselgia Falera (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Falera
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/falera/4585/129664
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M7eCBxCJZLhNm49GieDzew
 
 ### Chor viril baselgia Savognin (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Surses
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/surses/4581/135444
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ypjHN5v_SxicGJpyuWqwaw
 
 ### Chor viril baselgia Vaz (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Vaz/Obervaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128816
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lhzM_sk6JwmKccL64AB3sg
 
 ### Chor viril Domat (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Domat/Ems
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127452
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ff_jRpisDFl2ntNaLVaniQ
 
 ### Chor viril Laax (Verein oder Organisation)
@@ -681,13 +1050,12 @@
 ### Chor viril Lantsch (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Lantsch/Lenz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lantsch-lenz/4553/128872 https://www.lantsch-lenz.ch/leben/vereine/vereine
+- Beschreibung: Sources: https://www.lantsch-lenz.ch/leben/vereine/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mUPcteburnBBEGHVIogxYA
 
 ### Chor viril Ligia Grischa (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Disentis/Mustér
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/disentis-muster/4969/130360
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=R1XYDoAV1TQKLph8eC7PGA
 
 ### Chor viril Lumnezia (Verein oder Organisation)
@@ -696,34 +1064,35 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/disentis-muster/4969/130348
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZM7x1KWDlTuzB-Q21gKlyQ
 
+### Chor viril Riom-Parsonz-Cunter (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Surses
+- Beschreibung: Sources: https://www.buendner-choere.ch/de/choere
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E0R1TfYNRa5XRN3grm-oAQ
+
 ### Chor viril Sagogn (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sagogn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sagogn/4617/129592
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YMtI1shLy1xQ2RTPdmtBGQ
 
 ### Chor viril Salouf (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Surses
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/surses/4581/135480
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_vZcCktlqyvJCyinQWhs3A
 
 ### Chor viril Surses (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Albula/Alvra
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/albula-alvra/4577/135408
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wzgcpCTFt17ybOL32MZveQ
 
 ### Chor viril Trin (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Trin
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trin/4749/127768
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VefXlyhZMHj7WvTy3FoDMA
 
 ### Chor viril Vaz (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Vaz/Obervaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128844
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Lxn2QB7NTzqeQ4peQqKRuQ
 
 ### Chor vocal emotions (Verein oder Organisation)
@@ -741,14 +1110,19 @@
 ### Chor Voix-là (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Hohenrain
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hohenrain/2105/106724
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XB4wuKFM1LMto73t-8EBaQ
 
 ### Chor Waltensburg/Vuorz (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Breil/Brigels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/breil-brigels/4941/129840
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hk3dZUi7g_kOr0Af5QN2mw
+
+### Chor Wangen-Brüttisellen (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Olten
+- Website: https://www.chorwangen-bruettisellen.com/
+- Beschreibung: Sources: https://www.zkgv.ch/choere/suedost
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sYop_iRsyOG4JhF5mJyb8Q
 
 ### Chor Wimbaway Schinznach (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -789,13 +1163,12 @@
 ### Chor-baselgia catolic (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sagogn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sagogn/4617/129596 https://www.sagogn.ch/unser-dorf/vereine/
+- Beschreibung: Sources: https://www.sagogn.ch/unser-dorf/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Rmp2rxeGC62cPMg-cXY34Q
 
 ### Chor-baselgia evangelic (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Sagogn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sagogn/4617/129604
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1f8jN0qjHzfefE8U1rXUZg
 
 ### Chor-viril baselgia (Kirchenchor) (Verein oder Organisation)
@@ -804,258 +1177,20 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/surses/4581/135424
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1n58d3hx_skHgUwIpUCGAA
 
+### Chor'hom - Chœur d'hommes Yverdon - Montagny (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Montagny-près-Yverdon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NcTWBka8YAhAD0j4S02QdA
+
 ### Chor’hom - Chœur d'hommes Yverdon - Montagny (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adressen: Montagny-près-Yverdon; Yverdon-les-Bains
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/montagny-pres-yverdon/7805/2476 https://www.localcities.ch/fr/associations/yverdon-les-bains/7885/2476
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=m_pUaXXyI7Nh2cp_M_0RDA
 
-### Chor&bündig (Verein oder Organisation)
+### Chor'hom Yverdon-Montagny (Verein oder Organisation)
 - Aktivitäten: Musik
-- Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69424
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mrlGQnCZWtQ2u7fnYoxKJA
-
-### Chorale "Génération Relax" (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Conthey
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/conthey/7905/8004 https://www.conthey.ch/fr/annuaire-67/?_address%5Bcategory%5D=2570 https://www.conthey.ch/fr/annuaire-67/?_address[category]=2570
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4dpG5rEoKkyhZuJLqWTNig
-
-### Chorale Artémisia (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Val-de-Travers
-- Beschreibung: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MUx5tkV-YDcewmN_a3SJJA
-
-### Chorale Choeur à Coeur (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Valbirse
-- Website: http://choeuracoeur-valbirse.ch/
-- Beschreibung: Sources: https://www.valbirse.ch/1135-culture,-loisirs-tourisme-societes-culturelles
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=W431n59v6zPvAZqCuA9lcw
-
-### Chorale Coup d'Choeur (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Develier
-- Beschreibung: Sources: https://www.develier.ch/fr/Vivre/Societes-locales.html https://www.develier.ch/Scripts/Index.aspx?idn=9717
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iTGfIj5POcBaZ76MQQBBuQ
-
-### Chorale de "La Feuillée" (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Soral
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/soral/8621/2184 https://www.soral.ch/vie-locale/culture-et-loisirs/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mncrS3umC-J7K80uSAb7XQ
-
-### Chorale de Châtel-St-Denis (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Châtel-Saint-Denis
-- Website: https://www.chorale-chatel.ch/
-- Beschreibung: Sources: https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=06XNAQEo6wk3IrIn56bhKA
-
-### Chorale de Cossonay (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Cossonay
-- Website: https://choraledecossonay.ch/
-- Beschreibung: Sources: https://www.cossonay.ch/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6-afOwc0V9EA20fiwJJpPQ
-
-### Chorale de Petit-Val (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Petit-Val
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/petit-val/1521/301947
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PZOJoj_1TS_hH2Z3CyysuQ
-
-### Chorale des chasseurs de Nendaz (Verein oder Organisation)
-- Aktivitäten: Musik, Hunting
-- Adresse: Nendaz
-- Beschreibung: Sources: https://www.nendaz.org/fr/vie-locale/societes-culturelles-77/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=yLrdAp4572bRzWycYzS0Xw
-
-### Chorale des coteaux de l'Orbe (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Arnex-sur-Orbe
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arnex-sur-orbe/7437/302939
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KyGZxz--NSoQ1pTr8wy4oQ
-
-### Chorale des enfants (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Lully (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lully-fr/2725/2568
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZXLXLJXSGU81Cf3_iQbwnA
-
-### Chorale du Petit St-Bernard (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Conthey
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/conthey/7905/8176
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rEg-1lx-D2Jqx5H5qCTmfQ
-
-### Chorale l'Espérance (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Fahy
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fahy/8829/301259
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uDANFVjJcdoGUxzKcU5bpA
-
-### Chorale Le Pèlerin (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adressen: Chardonne; Jongny
-- Website: http://choralepelerin.ch/
-- Beschreibung: Sources: https://www.chardonne.ch/societes-locales-2/ https://jongny.ch/de/gemeindeleben/lokale-vereine/liste-der-vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PacKHaf15CwRyZHEcwCqKA
-
-### Chorale Mille et une Notes (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Saint-Imier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11748 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oRCrb8apAuzfU9LTmdMqrA
-
-### Chorale Mixte de Puidoux (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Puidoux
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/puidoux/7109/299543
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dewNo3vNoA-_PnQBmlekTw
-
-### Chorale Orbe-Montcherand (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Orbe
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/orbe/7517/2388
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1DOIh1JpkLtdtURGUqP05A
-
-### Chorale paroissiale (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Meinier
-- Beschreibung: Sources: https://www.meinier.ch/vivre-meinier/associations-clubs-societes/societes-communales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=UIoj_4h9iSByT828lYoKZA
-
-### Chorale Sainte Cécile (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Grandfontaine
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grandfontaine/8841/301891 https://grandfontaine.ch/societes/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CrgnKVh42ipiTK9fDz3B-w
-
-### Chorale Sainte Marie-Madeleine (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Poliez-Pittet
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/poliez-pittet/6949/303975 https://www.poliez-pittet.ch/culture-loisirs-et-sports/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=XCxGCR4aoUcGDnRjhY17og
-
-### Chorale Sainte-Cécile (Courrendlin) (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Courrendlin
-- Beschreibung: Sources: https://www.courrendlin.ch/fr/Tourisme-culture-et-loisirs/Societes-locales/Liste-des-societes/Liste-des-societes-locales.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LOpWBCxF-mnXVTAjSs0r3g
-
-### Chorale Sainte-Cécile (Val-d'Illiez) (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Val-d'Illiez
-- Beschreibung: Sources: https://www.illiez.ch/fr/annuaire-communal-38.html?aAnnuaireSearch%5Bmotscles%5D=Mots+cl%C3%A9s&aAnnuaireSearch%5Bidcategorie%5D=26&aAnnuaireSearch%5Bidsubcategorie%5D=0&dosearch=Recherche
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q2ZlZooX111WORmrRvLdCA
-
-### Chorale St-Théobald (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Conthey
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/conthey/7905/7988
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=brmfybBebS8Dfai-NEDr1Q
-
-### Chorale Ste-Cécile (Assens) (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adressen: Assens; Villars-le-Terroir
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/assens/6901/270785 https://assens.ch/vivre-a-assens/sport-loisirs/societes-locales.html https://www.localcities.ch/fr/associations/villars-le-terroir/6941/301591
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_qoOgi-l5k632aU_l649ag
-
-### Chorale Ste-Cécile (Saint-Martin (VS)) (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Saint-Martin (VS)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-martin-vs/8005/304771 https://www.saint-martin.ch/fr/vivre-a-saint-martin/societes-locales-21/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=axNlp0HwyYp7eXIhbNHlkA
-
-### Chorales et folklores (Verein oder Organisation)
-- Aktivitäten: Musik, Tanz
-- Adresse: Val-de-Travers
-- Beschreibung: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yk6_k9ahwyB2OEE-dTwPEg
-
-### Choralschola St. Michael Zug (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Zug
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zug/2677/107816
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pCmvaRswGyi4CR05rjQULg
-
-### Chores Fraubrunnen (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Fraubrunnen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fraubrunnen/1117/294818
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4q2x5DmMvYDSiDk7idFrGQ
-
-### Chorgemeinschaft "contrapunkt" (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/41676
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=27HJcY9bSpgXSnFH6Dh-8g
-
-### Chorgemeinschaft Arn-Stocken (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Horgen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/horgen/625/185548
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=stnJdwTGtAzsrpXAqho1Jg
-
-### Chorgemeinschaft Ebnat-Kappel - Neu St. Johann (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Nesslau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218428
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Lt2nmDP5zWpj5s4cew1LZQ
-
-### Chorgemeinschaft Ebnat-Kappel/Neu St.Johann (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Nesslau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218436
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mZbHPDwVs9dS_Nmbe4ME_w
-
-### Chorgemeinschaft Gempen-Hochwald (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Hochwald
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hochwald/3361/46868
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=X71vMBcnVN1ieg9dl14cYQ
-
-### Chorgemeinschaft Kappelen (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Kappelen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kappelen/669/22316
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rCjqiDa153q1XufcmQFREQ
-
-### Chorgemeinschaft Landenberg (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Wildberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wildberg/505/162832
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Slo_EMXfVHdQCtiSK-EPHg
-
-### Chorgemeinschaft Leuzigen (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Buchegg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchegg/3385/60668
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=stGYS_8yYIHIa6LHJi8_mg
-
-### Chorgemeinschaft Lichtensteig-Oberhelfenschwil (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Lichtensteig
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lichtensteig/4465/217128
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7XKPaKGru-KYRQPu4p9UbA
-
-### Chorgemeinschaft Männerchor Berg-Küsnacht/Sängerbund Küsnacht (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Küsnacht (ZH)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/141056
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oa2VkqcWxKBmTE1wwyQo5Q
-
-### Chorgemeinschaft Männerchor Mönchaltorf / Männerchor Niederuster (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Uster
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uster/513/173032
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bWp6dlhWJmPVBuV2jG36Aw
-
-### Chorgemeinschaft Oberbipp (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Deitingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/deitingen/3469/58996
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EAMHHxHh5qomwSb5w2qZ3A
+- Adresse: Montagny (FR)
+- Website: https://chorhom.ch/
+- Beschreibung: Sources: https://sccv.clubdesk.com/choeur/membre_sccv
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=m3_hcYPzgKJoH7i6EryVDQ

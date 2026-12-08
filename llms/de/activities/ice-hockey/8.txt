@@ -1,6 +1,6 @@
 # Eishockey auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 24 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 34 Einträge, nach Postleitzahl sortiert.
 
 ### Kunsteisbahn Dolder (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -8,6 +8,18 @@
 - Website: https://www.doldersports.com/winter-front-page/
 - Beschreibung: Outdoor rink. Home rink of Akademischer EC Zürich, Grasshopper Club Zürich, HC Zürich Jaguars. Sources: https://www.sihf.ch/de/game-center/club/teams/101094 https://www.openstreetmap.org/way/136032932 https://www.openstreetmap.org/way/312295851 https://skateconnect.ch/patinoires.html https://www....
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SZAemgOlOnzaAFq6NVVGaQ
+
+### Aktionen und Weinshop (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Zürich
+- Website: https://www.denner.ch/de
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nMduRaiuzB-vRi1A5zwGAA
+
+### GCK/ZSC Lions Nachwuchs AG (ZSC) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Swiss Life Arena, Vulkanstrasse 130, 8048 Zürich
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101098
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JR3QkC3epnjAhxdqFc9qCQ
 
 ### Swiss Life Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -30,6 +42,12 @@
 - Beschreibung: Indoor rink. Home rink of Absolut Zürich, Die Toten Hosen, HC Condors, Kloten Sharks. Sources: https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=22 https://www.openstreetmap.org/way/96846092 https://www.openstreetmap.org/way/383620585 https://www.openstreetmap.org/way/383620...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wDrjb_O1TSJl5KkX8PI6rQ
 
+### Trainerinnen und Trainer (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Glattbrugg
+- Website: https://prod-c0akhzfqehfnc3be.z02.azurefd.net/de/breitensport/trainerinnen-und-trainer/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TnsRelWMkT0j0hmPT74gAw
+
 ### Eishalle Erlen (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Niederhaslistrasse 20, 8157 Dielsdorf
@@ -49,11 +67,35 @@
 - Beschreibung: Indoor rink. Home rink of EHC Gipfelstürmer, EHC Schaffhausen, HC Winti Lions. Sources: https://www.sihf.ch/de/game-center/club/teams/101065 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=18 https://www.openstreetmap.org/way/25787339 https://www.openstreetmap.org/way/2578...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SekWrm7qNiAvisEQAwcnQw
 
+### HCT Young Lions AG (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Bodensee-Arena AG, Seestrasse 11B, 8280 Kreuzlingen
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101165
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oG9GZuQr0yDC-BgD0-PNeA
+
+### EHC Kloten (NAFS) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: SWISS Arena, Schluefweg 10, 8302 Kloten
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101042
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yRZIhHZLffkl_BkJrE5dmg
+
 ### SWISS Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Schluefweg 10, 8302 Kloten
 - Beschreibung: Indoor rink. Home rink of EHC Bassersdorf, EHC Glattbrugg, EHC Kloten, EHC Swissair, HC Road Runners, HC Zürich Dolphins. Sources: https://www.sihf.ch/de/game-center/club/teams/101006 https://www.sihf.ch/de/game-center/team/heimarena/36-1-104196 https://www.zep.ch/index.php?target=saison&subtarge...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NsbW3rXqcLttCoMJYX6L5Q
+
+### Bassersdorf Nürensdorf (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Turnhalle Hatzenbühl, Nürensdorf
+- Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mFs1NfrMAUEfRJl3v90Ncw
+
+### EHC Wallisellen (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Sportanlagen AG Wallisellen, Zielackerstrasse 26, 8304 Wallisellen
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101081
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IAmKqDc8rxelOFP_uS5-nw
 
 ### Kunsteisbahn Wallisellen (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -67,6 +109,12 @@
 - Adresse: Sportplatzstrasse 4, 8307 Effretikon
 - Beschreibung: Indoor rink. Home rink of EHC Illnau-Effretikon, Red Devils, Snus Brothers, Sportclub Nänikon, Team Grafstal. Sources: https://www.sihf.ch/de/game-center/club/teams/101039 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=7 https://www.openstreetmap.org/way/87923048 https://...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AGAhDTGPTRKWIYdhBTDE_g
+
+### EHC Fortuna Bäretswil 02 Grizzlys (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eissporthalle Bäretswil, Schürlistrasse 7, 8344 Bäretswil
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101335
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qWZhVteAjdK8OhGPShI0Lw
 
 ### Eissporthalle Bäretswil (Ort)
 - Aktivitäten: Eisbahn, Eishockey
@@ -120,6 +168,12 @@
 - Beschreibung: Indoor rink. Home rink of SC Rapperswil-Jona Lakers. Sources: https://www.sihf.ch/de/game-center/club/teams/101153 https://www.openstreetmap.org/way/34257732 https://www.openstreetmap.org/way/235030648 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eisanla...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=X4f_bfFXjdd4sWLEHAnylQ
 
+### GCK/ZSC Lions Nachwuchs AG (GCK) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Kunsteisbahn Küsnacht, Johannisburgstrasse 11, 8700 Küsnacht
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101155
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BVv5GrXvEpOyeO22K9dAOg
+
 ### Kunsteisbahn Küsnacht (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Johannisburgstrasse 11, 8700 Küsnacht
@@ -150,6 +204,12 @@
 - Adresse: Erlenmoosweg 15, 8832 Wollerau
 - Beschreibung: Indoor rink. Home rink of EHC Black-Hawks, EHC Einsiedeln, HC White Wolves Wollerau. Sources: https://www.sihf.ch/de/game-center/club/teams/101023 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=43 https://www.openstreetmap.org/way/1337766257 https://www.openstreetmap.org/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=52Im8CP7rRbjYGgcdlQP6g
+
+### HC White Wolves Wollerau (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: FARFAR Eishalle Wollerau, Erlenmoosweg 15, 8832 Wollerau
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101182
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5MbunPAJX7JVBSXqxlm2Lg
 
 ### Kunsteisbahn Weihermatt (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling

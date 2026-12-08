@@ -1,6 +1,6 @@
 # Schwimmen auf Ojou: Postleitzahlen 5000-5999: Aargau
 
-> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 45 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 47 Einträge, nach Postleitzahl sortiert.
 
 ### Schwimmbad Schachen, Aarau (Ort)
 - Aktivitäten: Schwimmen
@@ -204,6 +204,13 @@
 - Beschreibung: Indoor and outdoor pools. Has water slides. 7 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Indoor: 25 m pool Indoor: non-swimmer pool Indoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-i...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5zxPixZma9okIS_eAu9PLQ
 
+### Schwimmclub Tägi Wettingen (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adressen: Hardstrasse 40b, 5430 Wettingen; Tägerhardstrasse 122, 5430 Wettingen
+- Website: https://www.sc-taegi.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.localcities.ch/fr/associations/wettingen/5141/80936 https://www.sc-taegi.ch/de/kontakt/ http://www.sc-taegi.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vW2HJ2otx74_piAknNNK2g
+
 ### Schwimmbad Wiemel, Würenlos (Ort)
 - Aktivitäten: Schwimmen, Tauchen
 - Adresse: Büntenstrasse 39, 5436 Würenlos
@@ -299,6 +306,12 @@
 - Website: https://www.unterkulm.ch/freizeit-und-kultur/freizeitangebote/schwimmbad.html/566
 - Beschreibung: Outdoor pool. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: 25 m non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Outdoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/unterkulm.html https://www.openstreet...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K1FOL6tlHJKE2KY1orMiYQ
+
+### Regionales Schwimmbad (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Regionales Schwimmbad mittl. Wynental, Unterkulm
+- Website: https://www.badi-mittlereswynental.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=py-B_WDVPUtxoptSFAVfsQ
 
 ### Freibad und Hallenbad Menziken (Ort)
 - Aktivitäten: Schwimmen, Aquafit

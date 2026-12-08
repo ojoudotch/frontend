@@ -1,6 +1,6 @@
 # Fitnessparcours auf Ojou: Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel
 
-> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 41 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 38 Einträge, nach Postleitzahl sortiert.
 
 ### Helsana-Trails Neuenburg NE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -9,19 +9,12 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6N0u0VDNcrLZTJp4OFaejA
 
-### Zurich vitaparcours Hauterive NE (Ort)
+### Zurich vitaparcours Bevaix (Ort)
 - Aktivitäten: Fitnessparcours
-- Adresse: Hauterive NE
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ca5048d6-902a-4478-9a0d-f8a0772144d3
+- Adresse: Bevaix
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lUYFOwOE5MM7V0frz1yedA
-
-### Zurich vitaparcours La Tène (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: La Tène
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/517ada62-dc26-4a3d-9b96-c8c6bf8e524e
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vU7bCVpa1KBm-AigTSI7Rw
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KQsVq19PN3Yuefv1i1irlA
 
 ### Zurich vitaparcours Les Geneveys-sur-Coffrane (Ort)
 - Aktivitäten: Fitnessparcours
@@ -37,6 +30,27 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=y4HcMqHrZ0ipPZfMwhDTmg
 
+### Helsana-Trails Val-de-Ruz (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: 2056 Dombresson
+- Website: https://www.helsana.ch/de/private/services/trails.html
+- Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kzRJiwNfU2XzAOEdh64WqQ
+
+### Zurich vitaparcours Cornaux-Cressier (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Cornaux-Cressier
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/33c61c74-9c8a-4bfb-85f7-bc99d6777c9e
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1EqS24EAJ2cz_SiJjNaxCw
+
+### Zurich vitaparcours Hauterive NE (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Hauterive NE
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ca5048d6-902a-4478-9a0d-f8a0772144d3
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lUYFOwOE5MM7V0frz1yedA
+
 ### Zurich vitaparcours Saint-Blaise (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Saint-Blaise
@@ -44,33 +58,12 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KRWp83DAckAzX7i48tbcfg
 
-### Zurich vitaparcours Gletterens (Ort)
+### Zurich vitaparcours La Tène (Ort)
 - Aktivitäten: Fitnessparcours
-- Adresse: Gletterens
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
+- Adresse: La Tène
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/517ada62-dc26-4a3d-9b96-c8c6bf8e524e
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3L9towmnxMN66A7axnChLQ
-
-### Zurich vitaparcours Bevaix (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Bevaix
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/275afd5b-c149-4f6d-ac9e-eb02be247530
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KQsVq19PN3Yuefv1i1irlA
-
-### Zurich vitaparcours Fontainemelon (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Fontainemelon
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/6c3bd561-9ee6-4136-98bc-daa8ac66436b
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CLdGyTLAQu4nd7YBdoiCDQ
-
-### Helsana-Trails Val-de-Ruz (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: 2056 Dombresson
-- Website: https://www.helsana.ch/de/private/services/trails.html
-- Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kzRJiwNfU2XzAOEdh64WqQ
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vU7bCVpa1KBm-AigTSI7Rw
 
 ### Helsana-Trails Couvet NE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -99,6 +92,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4b9637c4-58f5-4e03-89f0-3f55e37b3dc5
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3bHD2v6HF5HBqxArMcv5sw
+
+### Zurich vitaparcours Fontainemelon (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Fontainemelon
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/6c3bd561-9ee6-4136-98bc-daa8ac66436b
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CLdGyTLAQu4nd7YBdoiCDQ
 
 ### Zurich vitaparcours La Chaux-de-Fonds (Ort)
 - Aktivitäten: Fitnessparcours
@@ -135,19 +135,19 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S3El3xFsbcyuXJexWXoTwA
 
-### Zurich vitaparcours Biel - Längholz (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Biel - Längholz
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/84188fcd-daa3-4b38-b496-32d3936e1afb
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=whsJu7ujmRtw8Ou0qopTKw
-
 ### Zurich vitaparcours Biel - Vogelsang (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Biel - Vogelsang
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/210656f7-af97-4046-b55e-e17d6ef03971
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yrxkj6UQNdiyikSNiSPBLQ
+
+### Zurich vitaparcours Biel - Längholz (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Biel - Längholz
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/84188fcd-daa3-4b38-b496-32d3936e1afb
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=whsJu7ujmRtw8Ou0qopTKw
 
 ### Helsana-Trails La Neuveville BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -156,20 +156,6 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=O1YlvBfhGTbHtkJWM4fKEg
 
-### Zurich vitaparcours Cornaux-Cressier (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Cornaux-Cressier
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/33c61c74-9c8a-4bfb-85f7-bc99d6777c9e
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1EqS24EAJ2cz_SiJjNaxCw
-
-### Zurich vitaparcours Gampelen (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Gampelen
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/2b3a9649-4fa3-4319-8e38-f10cab710baf
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=OUHRhnLOIafA9Uh8ePj8JA
-
 ### Helsana-Trails Magglingen BE (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: 2532 Magglingen BE
@@ -177,19 +163,19 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fBBYZa5x6UgNmY3U9FlukA
 
-### Zurich vitaparcours Grenchen (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Grenchen
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/924781b3-e7e7-4327-86b5-c6a665801ac0
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HSI7EDcH0w2kuVVWVEK3og
-
 ### Zurich vitaparcours Pieterlen (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Pieterlen
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/c1b84f11-e078-44af-a3f7-106d8aa3a5d9
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hpxCkVUmDIKiZ5CaF_4suw
+
+### Zurich vitaparcours Grenchen (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Grenchen
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/924781b3-e7e7-4327-86b5-c6a665801ac0
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HSI7EDcH0w2kuVVWVEK3og
 
 ### Zurich vitaparcours Orpund (Ort)
 - Aktivitäten: Fitnessparcours
@@ -233,13 +219,6 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2YdBA1ncBqS-4K08DMwjug
 
-### Zurich vitaparcours Bassecourt (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Bassecourt
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/519573fb-b189-48e5-9fc8-3299c8ea61e8
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Io1B30pj7JMbh8E0hwFWnA
-
 ### Zurich vitaparcours Rossemaison (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Rossemaison
@@ -247,12 +226,12 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gp5DsY5OYNZS1yIQnnYGsw
 
-### Zurich vitaparcours Liesberg (Ort)
+### Zurich vitaparcours Bassecourt (Ort)
 - Aktivitäten: Fitnessparcours
-- Adresse: Liesberg
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/735fa4fb-003f-44f5-ae1c-1952977fb3a6
+- Adresse: Bassecourt
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/519573fb-b189-48e5-9fc8-3299c8ea61e8
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VSXr_xXo5jfYmqBgOliS-Q
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Io1B30pj7JMbh8E0hwFWnA
 
 ### Zurich vitaparcours Courtedoux (parcours court) (Ort)
 - Aktivitäten: Fitnessparcours

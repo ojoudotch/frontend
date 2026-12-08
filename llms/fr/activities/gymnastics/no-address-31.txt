@@ -1,990 +1,10 @@
-# Gymnastique sur Ojou : Sans adresse (partie 31 sur 48)
+# Gymnastique sur Ojou : Sans adresse (partie 31 sur 47)
 
-> Fait partie de [Gymnastique sur Ojou](https://ojou.ch/llms/fr/activities/gymnastics.txt). 180 annonces, triées par code postal.
-
-### Satus TSV Obersiggenthal (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Obersiggenthal
-- Site web : http://www.satusobersiggenthal.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79804 https://www.obersiggenthal.ch/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=E3-WnAoE4JZDZ5o-VtaNUw
-
-### Satus Turn- und Sportverein Luzern (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Emmen
-- Description : Sources: https://www.localcities.ch/fr/associations/emmen/2101/92964
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ilI14UrTd6OnlLfMtAP9eg
-
-### SATUS Turnverein Aefligen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Aefligen
-- Description : Sources: https://www.localcities.ch/fr/associations/aefligen/889/27012 https://www.aefligen.ch/de/soziales-gesellschaft-freizeit/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cuDtcGQwuIKzgwlUume1oA
-
-### SATUS Turnverein Attiswil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Flumenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/flumenthal/3565/58408
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WeiFj-iPRgNmqvw22ZQdwA
-
-### SATUS Turnverein Belp (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Beatenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36248
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=L_o41tJLIq5DxdSFXgvlMw
-
-### Satus Turnverein Birsfelden (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Birsfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/45216
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=I9y9RGm3g_P6GiAT8RVbuA
-
-### SATUS Turnverein Bützberg-Thunstetten (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Gunzgen
-- Description : Sources: https://www.localcities.ch/fr/associations/gunzgen/3633/61908
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=R3q5YcAmuyQKhVSgOemoMw
-
-### SATUS Turnverein Felsenau-Bremgarten (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12252
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7CPtrwL6dduYNSW3GK5zlQ
-
-### SATUS Turnverein Gontenschwil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Menziken
-- Description : Sources: https://www.localcities.ch/fr/associations/menziken/5369/89020
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=8dy2Ni4XuXbrYDo28j-Skg
-
-### SATUS Turnverein Heimberg (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Brenzikofen
-- Description : Sources: https://www.localcities.ch/fr/associations/brenzikofen/1297/33168
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5_R-IZycd8sHPsvkYL5fQA
-
-### SATUS Turnverein Köniz (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Köniz
-- Description : Sources: https://www.localcities.ch/fr/associations/koniz/821/16140
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YbXYHuDchT3D7sjY_tgP-w
-
-### SATUS Turnverein Krauchthal (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Jegenstorf
-- Description : Sources: https://www.localcities.ch/fr/associations/jegenstorf/1141/23512
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vx0esN6FhZqxLsUKUBhs9A
-
-### SATUS Turnverein Langenthal (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Langenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/langenthal/733/67256
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FyF7ky6rf-vSYwe8Khw2lw
-
-### SATUS Turnverein Lostorf (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Lostorf
-- Description : Sources: https://www.localcities.ch/fr/associations/lostorf/3409/63184
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=jc-A5v4OcT9bpjfqC_wvPw
-
-### SATUS Turnverein Münchenbuchsee (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Rapperswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14232
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9x94EnRtZyoSUUTdoMtDBg
-
-### Satus Turnverein Münsingen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Münsingen
-- Description : Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16940
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cuGiwhl3rV7Pr59Ky5eQgw
-
-### SATUS Turnverein Oftringen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Oftringen
-- Description : Sources: https://www.localcities.ch/fr/associations/oftringen/5729/63848
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NyML-dzRxXoyNXZOkUdThA
-
-### SATUS Turnverein Roggwil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Roggwil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/roggwil-be/745/67748
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UBH0Me18bAOiUfDttI5Asw
-
-### SATUS Turnverein Urtenen-Schönbühl (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Urtenen-Schönbühl
-- Description : Sources: https://www.localcities.ch/fr/associations/urtenen-schonbuhl/1153/24120
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vMK1MZYV5ZTloGiYREkj7g
-
-### SATUS Turnverein Wädenswil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wädenswil
-- Description : Sources: https://www.localcities.ch/fr/associations/wadenswil/389/185868
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Hd3zZHQpKJUCLGw-zR0Gbw
-
-### SATUS Turnverein Wangen bei Olten (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12632
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hAXcBRungAvry-Onr6qsGw
-
-### SATUS Turnverein Worb (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Worb
-- Description : Sources: https://www.localcities.ch/fr/associations/worb/1341/15816
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JAz4nrkViVeBUI60H8dWvQ
-
-### SATUS Turnverein Zollikofen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zollikofen
-- Description : Sources: https://www.localcities.ch/fr/associations/zollikofen/845/14056
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Iam60FUWoLhvUnwTZQmDoQ
-
-### Satus TV Birsfelden (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Birsfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/227614
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=AQ9KeLYyVkgabfitBzb3Zg
-
-### Satus TV Münchenstein (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Münchenstein
-- Description : Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46284
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=L0L8oF_liH14h4sofo1lLA
-
-### Satus TV Olten (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Olten
-- Description : Sources: https://www.localcities.ch/fr/associations/olten/3617/281683
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Gr-3VRwH1z73iANRdWBipQ
-
-### SATUS Unihockey Derendingen (club ou organisation)
-- Activités : Gymnastique, Unihockey
-- Adresse : Solothurn
-- Description : Sources: https://www.localcities.ch/fr/associations/solothurn/3625/57188
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Wa5rfgBQHD6Zapa99Df4Pw
-
-### SATUS Unihockey Richterswil (club ou organisation)
-- Activités : Gymnastique, Unihockey
-- Adresse : Freienbach
-- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184468
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oK1q5qNfeqOae2q_KKw_Qw
-
-### SATUS Unterkulm - Turnverein (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Unterkulm
-- Description : Sources: https://www.localcities.ch/fr/associations/unterkulm/5377/88016
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=h3ILXd3JWwAuGTYq3e3Bzg
-
-### SATUS Wald ZH (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wald (ZH)
-- Description : Sources: https://www.localcities.ch/fr/associations/wald-zh/369/176464
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MbylQm_6NpwIzNZEdIh7gQ
-
-### SATUS Wettingen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wettingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80960
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=R6wHa1EnWmwsigrq-9Mr1Q
-
-### SATUS Wil Männer (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/276649
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=d_KeRWWnqMV6Z0ntHmgrSg
-
-### SATUS Wil SG - Frauenriege (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Winterthur
-- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/157980
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=prwS2QgTyKJKeaWGHxj_yQ
-
-### SATUS Wil SG - Männerriege (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wil (SG)
-- Description : Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/213756
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cudoIeU9uki7nUR7ZMojuw
-
-### Satus Züri 12 (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/278789
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=keWYghjk_mysuL8QY0Wcew
-
-### Satus Zürich-Altstetten (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/278821
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Qk3b_9U0WpYkWeAHoEbmtg
-
-### Satus Zürich-Oerlikon (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/278781
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=yc3t39W-4hj_wBPaZiNerA
-
-### Satus Zürich-Wipkingen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/278801
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Qzx-RTvbGuKnQW56KqHCgQ
-
-### Savagnier Sté de gym. FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Val-de-Ruz
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-ruz/8465/260605
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=li_D_XUni39XgavG-6vy-A
-
-### Savièse Gym-Dames "Olympia" FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Savièse
-- Description : Sources: https://www.localcities.ch/fr/associations/saviese/8265/263397
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hFRKv2UPmJOjvn6yLCe_7A
-
-### SAWIN (Swiss Aerobics Winterthur) (club ou organisation)
-- Activités : Gymnastique, Fitness
-- Adresse : Winterthur
-- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/265137
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=45nqBkdFmJshdQGHRtZNoA
-
-### Sax TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Sennwald
-- Description : Sources: https://www.localcities.ch/fr/associations/sennwald/4381/260929
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=O0z5pL801rOonSxF9t2qCw
-
-### Saxon Sté de gym "Espérance" FS (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Saxon
-- Description : Sources: https://www.localcities.ch/fr/associations/saxon/8081/263357
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3jhvcZKWCbSizvNsNO5WMQ
-
-### SC Chaima (Sport- und Turnverein) (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Twann-Tüscherz
-- Description : Sources: https://www.localcities.ch/fr/associations/twann-tuscherz/1637/283468
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bjHlLpml-876uHFlTSkFFA
-
-### SC Gym Leonhard (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42368
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=p8EPZmSrfApo4lVuTlPdyA
-
-### Schaffhausen Buchthalen FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261225
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=jdrpEKpfNMosCORjxyLSPw
-
-### Schaffhausen Fäsenstaub TV VB (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261245
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=aghuvPFJlFYTBosv1ZPdxA
-
-### Schaffhausen Geräteriege des SHTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261257
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hbTWgtDWXzMZ3dtjTjMBWQ
-
-### Schaffhausen Gymnastikzentrum (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261301
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HhOwcLSM7Acphg_9B8CHgw
-
-### Schaffhausen Herblingen TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261265
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_mcq6WfRWub48HRAHQLNoQ
-
-### Schaffhausen Kaufleute TV/MR (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261277
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bGsGTJ7Hx21hd_6ajZjwYg
-
-### Schaffhausen TV Satus (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261209
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VRmP7WBq-PrYrd3JmJx7IQ
-
-### Schaffhauser Turnverband (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schaffhausen
-- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/145756
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KsFbBLEunhFD70He_M7_zQ
-
-### Schafisheim DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schafisheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/256349
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2PatFbtFCZ7-2XTRwd9IsA
-
-### Schafisheim FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schafisheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/256337
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NqWBV4xJnKtXN9yE3uq_Hg
-
-### Schafisheim MTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schafisheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/256329
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=eP2ptvSIYOIn7E66l81hNA
-
-### Schafisheim TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schafisheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/256321
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=b4PHtmdFhrnvGVTMyq6L8g
-
-### Schalchen-Wildberg TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wildberg
-- Description : Sources: https://www.localcities.ch/fr/associations/wildberg/505/265469
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7L8hwFuKxi0f2bbsP7Qpvw
-
-### Schänis TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schänis
-- Description : Sources: https://www.localcities.ch/fr/associations/schanis/4437/261005
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VASeHZNr9EEL3tmQpZzPzQ
-
-### Schattdorf Ringerriege (club ou organisation)
-- Activités : Gymnastique, Lutte
-- Adresse : Schattdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/schattdorf/2529/263237
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MeGXB1wRFRqA85VHjZISJQ
-
-### Schattdorf TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schattdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/schattdorf/2529/263209
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0y1V0kFSb-z8G9S3tdzm2w
-
-### Schenkon FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schenkon
-- Description : Sources: https://www.localcities.ch/fr/associations/eich/2205/260101 https://www.localcities.ch/fr/associations/geuensee/2273/260101 https://www.localcities.ch/fr/associations/oberkirch/2245/260101 https://www.localcities.ch/fr/associations/schenkon/2265/260101 https://www.localcities.ch/fr/assoc...
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3p4W8w-8Op6XR3sNOPaoYw
-
-### Schenkon STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schenkon
-- Description : Sources: https://www.localcities.ch/fr/associations/schenkon/2265/260097
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=t2zP31GChfQsD21K9J5z1g
-
-### Scherz FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Lupfig
-- Description : Sources: https://www.localcities.ch/fr/associations/lupfig/5261/255733
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=d-wIY0aToje86rO9ravRRA
-
-### Schiers BTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schiers
-- Description : Sources: https://www.localcities.ch/fr/associations/schiers/4933/259629
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qbTjKoeRtvTlBT3_www_WQ
-
-### Schiers FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schiers
-- Description : Sources: https://www.localcities.ch/fr/associations/schiers/4933/259645
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NZ3cbonHxhcke0L_noMglg
-
-### Schindellegi FR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Feusisberg
-- Description : Sources: https://www.localcities.ch/fr/associations/feusisberg/2477/261609
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5firxUCdxDaoW2eOCfdKow
-
-### Schinznach-Dorf FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schinznach
-- Description : Sources: https://www.localcities.ch/fr/associations/schinznach/5293/255565
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tYzKcyjjiL5tvJcCdDPxaA
-
-### Schinznach-Dorf MTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schinznach
-- Description : Sources: https://www.localcities.ch/fr/associations/schinznach/5293/255553
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bjPSLTuJmwPB2ebqjPQANw
-
-### Schinznach-Dorf TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schinznach
-- Description : Sources: https://www.localcities.ch/fr/associations/schinznach/5293/255549
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1FYhNIpeMf4LFtDGnZ0k_A
-
-### Schiriege Buchsi (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Ochlenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/ochlenberg/1977/28288
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PTlYTLf6rroG8DbIkNlzfA
-
-### Schlatt TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlatt (TG)
-- Description : Sources: https://www.localcities.ch/fr/associations/schlatt-tg/5921/292806
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=CiLd0YkomDXYC5ecoMI7nw
-
-### Schleitheim FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schleitheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schleitheim/4121/261369
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=uTvakAn70XUaAU5Vq178Ng
-
-### Schlierbach Sportgruppe STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlierbach
-- Description : Sources: https://www.localcities.ch/fr/associations/schlierbach/2269/260185
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GiaWs_JDLXevYCKPoQDRBw
-
-### Schlieren FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlieren
-- Description : Sources: https://www.localcities.ch/fr/associations/schlieren/613/264997
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6uIWvKC1l8Yqh9EKCHRPBw
-
-### Schlieren SATUS (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlieren
-- Description : Sources: https://www.localcities.ch/fr/associations/schlieren/613/265905
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YXvtk6oNyW_rnnuD58qapQ
-
-### Schlossrued FR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlossrued
-- Description : Sources: https://www.localcities.ch/fr/associations/schlossrued/5341/255293
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Aj0TQnDuil5t-22xr57B7g
-
-### Schlossrued STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schlossrued
-- Description : Sources: https://www.localcities.ch/fr/associations/schlossrued/5341/255233
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MA2J_tWh16nLXMMmqQRslg
-
-### Schlusshock Männerriege (intern) (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Staffelbach
-- Description : Sources: https://staffelbach.ch/index.php/59/Kultur_Freizeit/Vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4k1Mfibgks4vVc97TWB2zw
-
-### Schmerikon DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmerikon
-- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/260961
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JdhAU9ccPkegJz9OGGxVoA
-
-### Schmerikon FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmerikon
-- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/260977
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ld5i9qjyGDWVSGPvcQScEQ
-
-### Schmerikon Gymnastikverein STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmerikon
-- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/260953
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zcjo-_F1aEDi1zdUg6NQ2w
-
-### Schmerikon MTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmerikon
-- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/260985
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UPcmRTuVSXg0nGD4OVfYSw
-
-### Schmerikon TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmerikon
-- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/261013
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=BTJz8NS37m39TvmcCz9dAg
-
-### Schmiedrued - Walde FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmiedrued
-- Description : Sources: https://www.localcities.ch/fr/associations/schmiedrued/5381/255225
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lu39y8KmiCugkEP7-pOXqw
-
-### Schmiedrued TV/DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schmiedrued
-- Description : Sources: https://www.localcities.ch/fr/associations/schmiedrued/5381/255241 https://www.schmiedrued.ch/freizeit-kultur/vereine.html/48
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zj8YFz2SE0Zv7NRNBfevxw
-
-### Schneisingen MR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schneisingen
-- Description : Sources: https://www.localcities.ch/fr/associations/schneisingen/5809/256817
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hjzdT35mc8Ih18h77-Lb9Q
-
-### Schnottwil TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schnottwil
-- Description : Sources: https://www.localcities.ch/fr/associations/schnottwil/3337/261637
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KHaje0qtmmN5AydKZeJvAg
-
-### Schöftland TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schöftland
-- Description : Sources: https://www.localcities.ch/fr/associations/schoftland/5365/256569
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LGOy0GClsSIBSw8QYV3Pkg
-
-### Schönenberg FR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wädenswil
-- Description : Sources: https://www.localcities.ch/fr/associations/wadenswil/389/264329
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=x7tBksTX63PaskkW_cwrxA
-
-### Schönenberg Kradolf TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Kradolf-Schönenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/262969
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gbW06sXXjRmgM78CSKAH2g
-
-### Schönenberg TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wädenswil
-- Description : Sources: https://www.localcities.ch/fr/associations/wadenswil/389/264305
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IXn-QvZGyGui_k3EBTTfxQ
-
-### Schönenberg-Kradolf FR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Kradolf-Schönenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/263021
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=SXmhJSFsQEI9nAvnIojYBg
-
-### Schönenberg-Kradolf Männer-TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Kradolf-Schönenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/263005
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nm7nx1pzUObvs-NdheZeVw
-
-### Schönengrund-Wald DTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schönengrund
-- Description : Sources: https://www.localcities.ch/fr/associations/schonengrund/4173/256985
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JBKbhyLScMTXfJoly8TTQg
-
-### Schönengrund-Wald FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schönengrund
-- Description : Sources: https://www.localcities.ch/fr/associations/schonengrund/4173/256977
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z5eqURN-VF_GtNoDJkensQ
-
-### Schönengrund-Wald TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schönengrund
-- Description : Sources: https://www.localcities.ch/fr/associations/schonengrund/4173/256961
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EmvnMz7owHeCrwF7ttsgUA
-
-### Schötz TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schötz
-- Description : Sources: https://www.localcities.ch/fr/associations/schotz/2361/260217
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ourOcuEjD5EbjHWJWSnhZA
-
-### Schule für Jazzgymnastik (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seengen
-- Description : Sources: https://www.localcities.ch/fr/associations/seengen/5505/87188
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bJ7SWf1V_3qJ9u_1QTkZeQ
-
-### Schupfart DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schupfart
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfart/5653/256081
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ADg0rvsSltwmgZLByRvYQA
-
-### Schupfart FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schupfart
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfart/5653/256109
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Yfp5uJ52qT1rhY3xlYN7aQ
-
-### Schupfart MR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schupfart
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfart/5653/256097
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=xh7ZH66-z8MqabwAPCdDHA
-
-### Schupfart TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schupfart
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfart/5653/256089
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pfY4AZvYOLl1IQ1rSJJvjQ
-
-### Schüpfen TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schüpfen
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfen/685/258565
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=fkjHKGDyl13gb8mUBp9kQQ
-
-### Schüpfheim TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schüpfheim
-- Description : Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/260033
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wB0c9UPpsHDhahL7fGNx7g
-
-### Schwanden b. Sigriswil DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Sigriswil
-- Description : Sources: https://www.localcities.ch/fr/associations/sigriswil/1885/258257
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cTVq4kw4i5JWCJdyy3PnQQ
-
-### Schwanden DTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/259285
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7ngJGMZDeJAY6ZXe6GHL3w
-
-### Schwanden FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/259241
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lAcux8bqTLxfTeazZDuRKQ
-
-### Schwanden MR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/259245
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=uk6RHsTjZ5grbAvviQ20kQ
-
-### Schwanden TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/259237
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Wrwt-3hgux6rCwrnJM6pvg
-
-### Schwarzenberg DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwarzenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenberg/2173/259949
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=S8aXHxSc-rQZY5RuYem8-Q
-
-### Schwarzenberg Muki STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwarzenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenberg/2173/259957
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dcj4UlEXKbBCnk7tTNpwFw
-
-### Schwarzenburg FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwarzenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/257833
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=xVy9PGanz6gvL6S7kKkrZQ
-
-### Schwarzenburg TV Stv (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwarzenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/306818
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tc3c7f3WeF89IwWLsQuDqw
-
-### Schweizerischer Turnverband - STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/271473
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=v6or28mjI4ourpTte71-Sw
-
-### Schwellbrunn FTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwellbrunn
-- Description : Sources: https://www.localcities.ch/fr/associations/schwellbrunn/4181/256945
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kCBual4t-aO0cfJArNlhIg
-
-### Schwellbrunn TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwellbrunn
-- Description : Sources: https://www.localcities.ch/fr/associations/schwellbrunn/4181/256941
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qsypkupXg0qSX7Qop5Rq6g
-
-### Schwerzenbach DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwerzenbach
-- Description : Sources: https://www.localcities.ch/fr/associations/schwerzenbach/473/264969
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PSuhdgB3tbahxl3nHn3YzA
-
-### Schwimm- und Wasser-Gymnastikklub Subingen (club ou organisation)
-- Activités : Gymnastique, Natation
-- Adresse : Subingen
-- Description : Sources: https://www.localcities.ch/fr/associations/subingen/3545/59384
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6b7bDOBDK2EzpZ7UaTcFdA
-
-### Schwimmen - Muki/Baby/Aquafit (club ou organisation)
-- Activités : Gymnastique, Natation
-- Adresse : Wettswil am Albis
-- Description : Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192168
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2DcNYKFG5mqUN8v10Bkzmg
-
-### Schwinger- und Nationaler Turnerverband, Laufen (club ou organisation)
-- Activités : Gymnastique, Lutte
-- Adresse : Erschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/erschwil/3673/48620
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nNMCCtomen30ry88FjX7jg
-
-### Schwyz, FSG Burg-Schwyz (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Schwyz
-- Description : Sources: https://www.localcities.ch/fr/associations/schwyz/2573/229838
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EgS8h5q0R_OX-DKgDXx1Ug
-
-### Sedrun Muki (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Tujetsch
-- Description : Sources: https://www.localcities.ch/fr/associations/tujetsch/5001/259521
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kYjo1xl2BF8zSI6-Qe1gmg
-
-### Seebach Turnverein (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/264509
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=8_HzXUsZp2IVqASsLD57zg
-
-### Seedorf TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seedorf (UR)
-- Description : Sources: https://www.localcities.ch/fr/associations/seedorf-ur/2445/263189
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=joZQyhCDKvdzs3wJZMZvXg
-
-### Seengen FTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seengen
-- Description : Sources: https://www.localcities.ch/fr/associations/seengen/5505/256485
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ipG_YMq-LFB19AmPoXU9Nw
-
-### Seengen MTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seengen
-- Description : Sources: https://www.localcities.ch/fr/associations/seengen/5505/256493
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=VFmLqHd_YvAbg2yrLKDymA
-
-### Seewen DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seewen
-- Description : Sources: https://www.localcities.ch/fr/associations/seewen/3397/257617
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IrOTiHYUmoqEKu-4nuunVA
-
-### Seewen TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seewen
-- Description : Sources: https://www.localcities.ch/fr/associations/seewen/3397/262077
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7hTkE3OvTOBvR-Ey-803YQ
-
-### Seewis DTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seewis im Prättigau
-- Description : Sources: https://www.localcities.ch/fr/associations/seewis-im-prattigau/4977/259617
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=G0GBT3uYTJH3JvVfxasNYQ
-
-### Seewis MR STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seewis im Prättigau
-- Description : Sources: https://www.localcities.ch/fr/associations/seewis-im-prattigau/4977/259641
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Lj4EbECKs2Fk5MQTW-Xb_A
-
-### Seewis-Dorf TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seewis im Prättigau
-- Description : Sources: https://www.localcities.ch/fr/associations/seewis-im-prattigau/4977/259609
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2iwclyG3zG4ndiNcK4gcZg
-
-### Seftigen TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seftigen
-- Description : Sources: https://www.localcities.ch/fr/associations/seftigen/1761/258357
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=O1CXTr6YVpTc7Ta6rcQsgA
-
-### Selbständiger Damenturnverein (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Mörel-Filet
-- Description : Sources: https://www.moerel-filet.ch/leben-wohnen/freizeit-kultur/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1ADer3MIVCcEFtUz3TCwcg
-
-### Seltisberg TV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Seltisberg
-- Description : Sources: https://www.localcities.ch/fr/associations/seltisberg/3925/257233
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hSTfiFwI7N8lCmwwHJDTcA
-
-### Selzach DTV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Selzach
-- Description : Sources: https://www.localcities.ch/fr/associations/selzach/3593/261665
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=AMdqmsxBL7iLqODd7x9xxQ
-
-### Selzach TV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Selzach
-- Description : Sources: https://www.localcities.ch/fr/associations/selzach/3593/261661
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y9L0CtcOukwyU6Ic1S3hcQ
-
-### Sementina Stà di Ginnastica FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Bellinzona
-- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/263093
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YKrS2DB4aJAviTMbwrxO0g
-
-### Sempach MTV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Sempach
-- Description : Sources: https://www.localcities.ch/fr/associations/sempach/2281/260049
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=XmhViqw1uNN5cTJ6l_ig6Q
-
-### Sempach TiV STV (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Sempach
-- Description : Sources: https://www.localcities.ch/fr/associations/sempach/2281/260037
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=67smsdTDz74s-guU4GI26w
-
-### Senioren - Turnen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/128164
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hzRKh_11LM2mtX5-TlPIXA
-
-### Senioren Frauenturnen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Siblingen
-- Description : Sources: https://www.localcities.ch/fr/associations/siblingen/4125/147152
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=FikoCL_cvvqFZ2lJWmE0BQ
-
-### Senioren Gymnastik Greifensee (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Greifensee
-- Description : Sources: https://www.localcities.ch/fr/associations/greifensee/469/172612
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MGDg2SOuwFRFpEF-LgTNyQ
-
-### Senioren Männerriege (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Siblingen
-- Description : Sources: https://www.localcities.ch/fr/associations/siblingen/4125/147176
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oAL_cTJk77GEYdkRAJiQrA
-
-### Senioren Turnen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Wildhaus-Alt St. Johann
-- Description : Sources: https://www.localcities.ch/fr/associations/wildhaus-alt-st-johann/4461/218732
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0c4AMWwaHPNt1OXAhNAjjg
-
-### Senioren Turner Zuchwil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zuchwil
-- Description : Sources: https://www.localcities.ch/fr/associations/zuchwil/3525/58124
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9yyRcOdT0s23d2ugQtf0HA
-
-### Senioren Turngruppe Strengelbach (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Strengelbach
-- Description : Sources: https://www.localcities.ch/fr/associations/strengelbach/5725/66052
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IDqtQ_XINk4CpSgoL05TRg
-
-### Senioren Turngruppe Volketswil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Volketswil
-- Description : Sources: https://www.volketswil.ch/freizeit-und-kultur/vereine-und-organisationen.html/69
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2p-XD9R9iP5iaZwqawkZAw
-
-### Senioren- und Frauenturnen Pfeffikon (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Rickenbach (LU)
-- Description : Sources: https://www.localcities.ch/fr/associations/rickenbach-lu/2261/88792
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tVBWmImJzp3sRFeTYwIWUQ
-
-### Senioren-Fit/Gym Ilanz und Umgebung (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Ilanz/Glion
-- Description : Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129024
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3CFYVyV3O07-_IIki3yPIQ
-
-### Senioren-Gesundheitsturnen / Frauengruppe Rheinau (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Rheinau
-- Description : Sources: https://www.localcities.ch/fr/associations/rheinau/125/161244
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=8SW_ZBj0GJ8rsMmlXbN6Ew
-
-### Senioren-Gesundheitsturnen Alpthal (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Alpthal
-- Description : Sources: https://www.localcities.ch/fr/associations/alpthal/2513/187828
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2VTtu83kqa8d8KjvgvTY2A
-
-### Senioren-Gymnastik Seltisberg (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zunzgen
-- Description : Sources: https://www.localcities.ch/fr/associations/zunzgen/3985/55480
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LRCrxK-QVNcZPWmRXJRo9A
-
-### Senioren-Sportturnen Effingen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Böztal
-- Description : Sources: https://www.localcities.ch/fr/associations/boztal/8938/74160
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gGGo2FKw5Tt06G3bRC3Zlw
-
-### Senioren-Turnen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Hochwald
-- Description : Sources: https://www.localcities.ch/fr/associations/hochwald/3361/46876
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nldwt23eDWnmu47pzjfEdQ
-
-### Senioren-Turnen (Männer) Rheinau-Marthalen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Laufen-Uhwiesen
-- Description : Sources: https://www.localcities.ch/fr/associations/laufen-uhwiesen/101/146228
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=LSoNzslghYDN0eRdSfVAVw
-
-### Senioren-Turnen Eschenbach (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Eschenbach (SG)
-- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/181144
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mQJKCc02TSR9_rwjnGvsQw
-
-### Senioren-Turnen Kaiseraugst (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Kaiseraugst
-- Description : Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49712
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QlaSSZ_kyT0NoebMx0hzvg
-
-### Senioren-Turnen Mülligen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Mülligen
-- Description : Sources: https://www.localcities.ch/fr/associations/mulligen/5273/76680
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zv2DL-tMLmIJHUdOKI0-ag
-
-### Senioren-Turnen Rekingen (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78740
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oJ_RAaFRK3V4fghFuObKrg
-
-### Senioren-Turnen Sitterdorf (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Zihlschlacht-Sitterdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/zihlschlacht-sitterdorf/5917/169848 https://www.zihlschlacht-sitterdorf.ch/freizeit-kultur/vereine.html/140
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_1RTrP4MX5fQwfOFNQpsSg
-
-### Senioren-Turnen Trimmis (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Trimmis
-- Description : Sources: https://www.localcities.ch/fr/associations/trimmis/4905/130804
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NyqT5WqqDTfpHvTsZW83FQ
-
-### Senioren-Turnen Walchwil (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Walchwil
-- Description : Sources: https://www.localcities.ch/fr/associations/walchwil/2717/109428
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1Kzb3PT7pjuFN3nws7zPCA
+> Fait partie de [Gymnastique sur Ojou](https://ojou.ch/llms/fr/activities/gymnastics.txt). 209 annonces, triées par code postal.
 
 ### Senioren-Turnen Wintersingen (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Wintersingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wintersingen/3977/55256
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HMTXjFh3PlMrnwhEGP4Idw
 
 ### Senioren-Turnen/Frauen Flaach (club ou organisation)
@@ -1002,7 +22,6 @@
 ### Senioren-Turngruppe Frauen Schinznach-Bad (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Brugg
-- Description : Sources: https://www.localcities.ch/fr/associations/brugg/5265/75292
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=brqUvwvfENwnsFSbMMsuRg
 
 ### Senioren-Turngruppe Kallern - ab Ende 2024 eingestellt (club ou organisation)
@@ -1014,7 +33,6 @@
 ### Senioren-Turngruppe Männer Schinznach-Bad (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Brugg
-- Description : Sources: https://www.localcities.ch/fr/associations/brugg/5265/75316
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SA8oEHZAn05GgNGF7bDCTg
 
 ### Senioren-Turngruppe Oberdorf (club ou organisation)
@@ -1026,13 +44,11 @@
 ### Senioren-Turngruppe Rothenburg (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Rothenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93588
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fgylvWxvxWevV0qwBZkbLQ
 
 ### Senioren-Turnriege Hofstattmatten, Suhr (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Suhr
-- Description : Sources: https://www.localcities.ch/fr/associations/suhr/5065/71892
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KnHWvFoAALklXHQRG7PJ5A
 
 ### Senioren-Turnverein Häggenschwil (club ou organisation)
@@ -1068,8 +84,13 @@
 ### Seniorenriege Ziefen (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Ziefen
-- Description : Sources: https://www.localcities.ch/fr/associations/ziefen/3881/53260 https://www.ziefen.ch/freizeit-kultur/vereine.html/86
+- Description : Sources: https://www.ziefen.ch/freizeit-kultur/vereine.html/86
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kvnHzJne-qTuf9NU34M4jQ
+
+### Seniorenturnen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Grabs
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GhfmGo0WtQ3SvRMCqiWeDw
 
 ### Seniorenturnen (Altendorf) (club ou organisation)
 - Activités : Gymnastique
@@ -1080,5 +101,1063 @@
 ### Seniorenturnen (FitGym) Lüscherz (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Lüscherz
-- Description : Sources: https://www.localcities.ch/fr/associations/luscherz/1101/11272 https://www.luescherz.ch/vereine
+- Description : Sources: https://www.luescherz.ch/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HcXC3xPDmp5sViAtuqewGA
+
+### Seniorenturnen (Grabs) (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Grabs
+- Description : Sources: https://www.localcities.ch/fr/associations/grabs/4361/283279
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DYGyeDt2HATOtpwuEKAqsA
+
+### Seniorenturnen (Langrickenbach) (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Langrickenbach
+- Description : Sources: https://www.localcities.ch/fr/associations/langrickenbach/6009/242954
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=buuaHYl595Q33HO4EYRSCA
+
+### Seniorenturnen 55+ (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hochfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/hochfelden/169/144184
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Qeth1SLTnnqhxwmG-TmKng
+
+### Seniorenturnen 60 plus (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Jenins
+- Description : Sources: https://www.jenins.ch/leben/sport-kultur-und-freizeit/vereine.html/41
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mxO0VGxygnoL6lEwqePp0w
+
+### Seniorenturnen 60 Plus Itingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Itingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uXMIaP3kpnS5HMGofbqaRg
+
+### Seniorenturnen 60+ Hallau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hallau
+- Description : Sources: https://www.localcities.ch/fr/associations/hallau/4153/146548
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4Z7tLaW7LzH9t9nRna0g2A
+
+### Seniorenturnen 60+ Niedermuhlern (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wald (BE)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bl2lLjqTNbwCn_ViEWwROw
+
+### Seniorenturnen Abtwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Abtwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JeaEk1_3ofrUh0znX6Xz1A
+
+### Seniorenturnen Aesch ZH (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Aesch (ZH)
+- Description : Sources: https://www.localcities.ch/fr/associations/aesch-zh/593/191680
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WlVplwueF-aRjeV3MlnShw
+
+### Seniorenturnen Affeltrangen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wängi
+- Description : Sources: https://www.localcities.ch/fr/associations/wangi/6077/215656
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IrXcibqlXTqEb_XajHnPSg
+
+### Seniorenturnen Alchenstorf (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hellsau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PYrSteGAhN7Q0LGtKDMvog
+
+### Seniorenturnen Andeer (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Andeer
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=C8bAoe7TNA6fhk6h6hc8lg
+
+### Seniorenturnen Bachs (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bachs
+- Description : Sources: https://www.localcities.ch/fr/associations/bachs/221/143156
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HSdyjVVInCO-xVDIG8UHhg
+
+### Seniorenturnen Bad Zurzach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Zurzach
+- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78620
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CML6ONODqECmLZarsNKxQA
+
+### Seniorenturnen Berlingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Salenstein
+- Description : Sources: https://www.localcities.ch/fr/associations/salenstein/6145/149460
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=A5WyyBGnpesMdWIF4lc-9A
+
+### Seniorenturnen Birr-Lupfig (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Lupfig
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zm7t_YzRXPAWmU4WXnNn4A
+
+### Seniorenturnen Bözen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Böztal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zp0rO1Uw6LdZ2LT-Yh_iBA
+
+### Seniorenturnen Brüttisellen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wangen-Brüttisellen
+- Description : Sources: https://www.localcities.ch/fr/associations/wangen-bruttisellen/517/174636
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oSxYP6HClLUTJRXPvVAYaw
+
+### Seniorenturnen Bubendorf (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bubendorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uHpCPp62sn-nKu0VthfM1g
+
+### Seniorenturnen Bubikon (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bubikon
+- Description : Sources: https://www.localcities.ch/fr/associations/bubikon/317/172852
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rid6wt3CwxpYPWGaBTjxYg
+
+### Seniorenturnen Bünzen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Rudolfstetten-Friedlisberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PGmTfFfE1VbaSTaqHfdu4w
+
+### Seniorenturnen Churwalden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Churwalden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QunctNQ0dGRQxzHA1rdEsg
+
+### Seniorenturnen Dachsen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Dachsen
+- Description : Sources: https://www.localcities.ch/fr/associations/dachsen/89/160544
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Lmz0uDLQPzy0ATcVsSm5Cw
+
+### Seniorenturnen Dallenwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Dallenwil
+- Description : Sources: https://www.localcities.ch/fr/associations/dallenwil/2613/113052
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XYGvBpoxQmsbaq0drxcrOQ
+
+### Seniorenturnen Dänikon (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Dänikon
+- Description : Sources: https://www.localcities.ch/fr/associations/danikon/245/140340
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5O1-3MU7ZxLVOXLj0cml_Q
+
+### Seniorenturnen der Pro Senectute (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Römerswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=A8gkHHx2zwdlAOdpLDtNhg
+
+### Seniorenturnen Dettighofen-Lanzenneunforn (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Felben-Wellhausen
+- Description : Sources: https://www.localcities.ch/fr/associations/felben-wellhausen/5933/166328
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=S6ymiWit4H7iDkkcwMqgUQ
+
+### Seniorenturnen Doppleschwand (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Doppleschwand
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=spKIvU4PDq_zqLTtVw6zTw
+
+### Seniorenturnen Ebnat-Kappel (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ebnat-Kappel
+- Description : Sources: https://www.localcities.ch/fr/associations/ebnat-kappel/4457/218136
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kYvs0LvridF_d7BjDKeFJw
+
+### Seniorenturnen Egerkingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Mümliswil-Ramiswil
+- Description : Sources: https://www.localcities.ch/fr/associations/mumliswil-ramiswil/3317/65272
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iohypgU0y1p4i9Y8EyTzaw
+
+### Seniorenturnen Egolzwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Egolzwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Md2EVjKwsKMj6hLojMPy-Q
+
+### Seniorenturnen Erlen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Erlen
+- Description : Sources: https://www.localcities.ch/fr/associations/erlen/5901/169656
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JTnNJ5QXC51IgMfYh_BU7w
+
+### Seniorenturnen Eschenbach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Eschenbach (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/180708
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=62apZtaCjsMgqg_PzxitCw
+
+### Seniorenturnen Evergreens (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Schänis
+- Description : Sources: https://www.localcities.ch/fr/associations/schanis/4437/180384
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_-uUuvDlfBQpCkm9O2c3tw
+
+### Seniorenturnen Fanas (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Grüsch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=30Mx0GGcGhupLAcPEbtjiQ
+
+### Seniorenturnen Felsberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Felsberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bMP6G-E-4jzOCAi-Qo6siw
+
+### Seniorenturnen Ferenbalm (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Mühleberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SUiNe5pY-qlwzU87Pu9s9Q
+
+### Seniorenturnen Fit und Zwäg Etzgen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Mettauertal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aNuYSE5N1yUeIsG9Pmy5Vg
+
+### Seniorenturnen Frauen / Männer Wangen bei Olten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wangen bei Olten
+- Description : Sources: https://www.localcities.ch/fr/associations/wangen-bei-olten/3629/61440
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PyyyZ7w1u4aH_3LlfEoe9A
+
+### Seniorenturnen Frauen Domat/Ems (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Domat/Ems
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=irP65TMSYF5yuSWtr3wnHQ
+
+### Seniorenturnen Frauen Meisterschwanden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Meisterschwanden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lPGpE1ONg7XR25zQKuu_fQ
+
+### Seniorenturnen Frauen Schinznach-Dorf (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Schinznach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JWcXarClKOXIDDAEw-MnvA
+
+### Seniorenturnen Frauen Seengen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seengen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZcT23ePOGMXkZ1VKkc2CxQ
+
+### Seniorenturnen Full-Reuenthal (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Full-Reuenthal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ckQ9l1hvXnHcIYEmla7LKw
+
+### Seniorenturnen Gachnang (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Gachnang
+- Description : Sources: https://www.localcities.ch/fr/associations/gachnang/5945/166184 https://www.gachnang.ch/freizeit/vereine.html/285
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=czAzRrJEm5ENF-YXdWPxTA
+
+### Seniorenturnen Gadmen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Innertkirchen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=asYeemge_T0f3r6qaySOCw
+
+### Seniorenturnen Gelfingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hitzkirch
+- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EKNvuzI-1xaHovI6NbRQUg
+
+### Seniorenturnen Gelterkinden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Gelterkinden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TIvSqLw4Iwn-MZWF_Ps-MQ
+
+### Seniorenturnen Gempen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Gempen
+- Description : Sources: https://www.localcities.ch/fr/associations/gempen/3381/46872
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=w2T2swrBZVOO4_1xNQHWOw
+
+### Seniorenturnen Golaten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kallnach
+- Description : Sources: https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xBtjA9u7B0SwEF98lgrVEQ
+
+### Seniorenturnen Greifensee (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Greifensee
+- Description : Sources: https://www.localcities.ch/fr/associations/greifensee/469/172596
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XjgBBuAZ2flEiyQDsgnqiA
+
+### Seniorenturnen Gündelhart (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Homburg
+- Description : Sources: https://www.localcities.ch/fr/associations/homburg/6089/164820
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=26Kxblq_iQ5U5x2FumqQnQ
+
+### Seniorenturnen Guttannen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Guttannen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ap69Gk2CeopTMqZFnEnTDg
+
+### Seniorenturnen Gym 60 Elgg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Elgg
+- Description : Sources: https://www.localcities.ch/fr/associations/elgg/653/155008
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tPFMYXdAcZCYdhwTywXsdA
+
+### Seniorenturnen GymFit Sissach - Frauen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sissach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a-P5QbTsKCzhGemff0DCKg
+
+### Seniorenturnen GymFit Sissach - Männer (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seltisberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zmz53bLcHFnB3yrVVr4xwQ
+
+### Seniorenturnen Hämikon-Müswangen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hitzkirch
+- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rSQnUBpp1coTUCMGbVPQBw
+
+### Seniorenturnen Hausen AG (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hausen (AG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z0CKWcBz3XzRXBhcyTrU1w
+
+### Seniorenturnen Heiden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Heiden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Fa3UpQFzMSAyUJ4P95uMTQ
+
+### Seniorenturnen Hildisrieden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hildisrieden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sy1x6R8jWBZyP6yRS7GpsQ
+
+### Seniorenturnen Hittnau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hittnau
+- Description : Sources: https://www.localcities.ch/fr/associations/hittnau/437/153984
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ywdjWO_joHOywR4RKihIww
+
+### Seniorenturnen Hitzkirch (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hitzkirch
+- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RueiTfLR40AjwddaS1rTVQ
+
+### Seniorenturnen Höchstetten-Hellsau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hellsau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=h6DqNk-d3C1x7kYuW4uePA
+
+### Seniorenturnen Höri (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Glattfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/glattfelden/197/144792
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IwTFkKtDfbNLGrqRiiFtgA
+
+### Seniorenturnen Hornussen - Gemischt (club ou organisation)
+- Activités : Gymnastique, Hornuss
+- Adresse : Böztal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OJ5ivjI5jSUdmgyt2sxCqQ
+
+### Seniorenturnen Hornussen - Männer (club ou organisation)
+- Activités : Gymnastique, Hornuss
+- Adresse : Böztal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QlLlvIE5M9dLt19CHrpQxA
+
+### Seniorenturnen Kaltbrunn (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kaltbrunn
+- Description : Sources: https://www.localcities.ch/fr/associations/kaltbrunn/4441/180476 https://www.kaltbrunn.ch/kultur-und-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8fPJzP38ASFSIQhTaCSKgA
+
+### Seniorenturnen Känerkinden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Känerkinden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nvX9IKrpXoKunYuExDCoEg
+
+### Seniorenturnen Kirchberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Rüdtligen-Alchenflüh
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vIDoTcKOAk0GQv5-_PDipQ
+
+### Seniorenturnen Kleinandelfingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kleinandelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kleinandelfingen/109/160892
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ui9rSgLaASf6tyaW_bo0BA
+
+### Seniorenturnen Kleinlützel (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kleinlützel
+- Description : Sources: https://www.localcities.ch/fr/associations/kleinlutzel/3717/49224
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CecGb9BKpZTZT7vyElTbbA
+
+### Seniorenturnen Koblenz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Koblenz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Xz7FggjNt4kZfxKRwlLSwg
+
+### Seniorenturnen Koppigen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Fraubrunnen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=y7hAGrYGPJ3PI7wbDdOCCg
+
+### Seniorenturnen Kradolf-Schönenberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kradolf-Schönenberg
+- Description : Sources: https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/202544
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bzsmolvcDvq0qod8tWsbrA
+
+### Seniorenturnen Kriegstetten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Kriegstetten
+- Description : Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/60404
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mcoA1-4TsvAwrmAoRsHGHA
+
+### Seniorenturnen Langnau am Albis (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Langnau am Albis
+- Description : Sources: https://www.localcities.ch/fr/associations/langnau-am-albis/377/141864
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1FMyiGLp31gH4RJ6fsCnDA
+
+### Seniorenturnen Lantsch/Lenz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Lantsch/Lenz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=psM0vUkU7LkPosLTwohcwA
+
+### Seniorenturnen Leimbach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Leimbach (AG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=L01rf_SNkIlqL0RVs5SWGw
+
+### Seniorenturnen Maisprach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Maisprach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TQJsczzIXA8pNhK7gFjmhQ
+
+### Seniorenturnen Männer Altstätten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Altstätten
+- Description : Sources: https://www.localcities.ch/fr/associations/altstatten/4337/210412
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fBjM4P1bdMNIVv3ZbM1Fmw
+
+### Seniorenturnen Männer Domat/Ems (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Domat/Ems
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IiOl3pDnRpNU5gnwfrQVcA
+
+### Seniorenturnen Männer Seengen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seengen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3y8ZwakKjUDD14eWxgZG_g
+
+### Seniorenturnen Märwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Affeltrangen
+- Description : Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216176 https://www.affeltrangen.ch/gesellschaft-kultur/vereine.html/76
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZL53FnK1TTTLRsq_EOeArw
+
+### Seniorenturnen Merenschwand (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Merenschwand
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IUt78kcsqoQN0V8vk5KDKA
+
+### Seniorenturnen Mirchel (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Mirchel
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=krYIOVrmo1xCyXzN9grpJg
+
+### Seniorenturnen Mühlethurnen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Toffen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aVkXBeVcT9cuHsMws8Gllw
+
+### Seniorenturnen Müllheim (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Müllheim
+- Description : Sources: https://www.localcities.ch/fr/associations/mullheim/6129/166560
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-O-i-rCT8ZfLl7RqEl4EAw
+
+### Seniorenturnen Nuglar-St. Pantaleon (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Nuglar-St. Pantaleon
+- Description : Sources: https://www.localcities.ch/fr/associations/nuglar-st-pantaleon/3369/52500
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xD2cGuaZgWw7XN7lqA4VqA
+
+### Seniorenturnen Obergösgen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Obergösgen
+- Description : Sources: https://www.localcities.ch/fr/associations/obergosgen/3425/63064
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vG9IGfz1n7W1FrfZOhM78w
+
+### Seniorenturnen Oberkulm (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Oberkulm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sAHCB5VDau-nF-aY8ipPDw
+
+### Seniorenturnen Oberwil-Lieli (Pro Senectute) (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bremgarten (AG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nNP7N0uK_aAzSvrEzbKp1A
+
+### Seniorenturnen Paspels, Tomils, Scheid (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Domleschg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ywh260V7Bjm0MB1OLSQHeg
+
+### Seniorenturnen Peist (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Arosa
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xHNyTctg84fxy16LxBGBxw
+
+### Seniorenturnen Pro Senectute Birrwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Birrwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mpwgMI6hywKMqVGODUhDDA
+
+### Seniorenturnen Pro Senectute Bottenwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bottenwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XIZSa3ETE1PtgJSzv2sekA
+
+### Seniorenturnen Pro Senectute Bünzen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bünzen
+- Description : Sources: https://www.buenzen.ch/leben-wohnen/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zhp5kp5UHTNTpKLzqmyDOg
+
+### Seniorenturnen Pro Senectute Diepoldsau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Diepoldsau
+- Description : Sources: https://www.localcities.ch/fr/associations/diepoldsau/4325/209968
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wiO3J-w2xtajZjwS5nBAgQ
+
+### Seniorenturnen Pro Senectute Safenwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Safenwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Vj44h0b40Ih8eZr3z6sZpg
+
+### Seniorenturnen Pro Senectute Starrkirch-Wil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Trimbach
+- Description : Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62788
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jeJyk-mzjTChmUTLQStq6Q
+
+### Seniorenturnen Raperswilen für Frauen und Männer ab 55 Jahren (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Raperswilen
+- Description : Sources: https://www.localcities.ch/fr/associations/raperswilen/6093/166780 https://www.raperswilen.ch/gemeinde/freizeit/vereine.html/65
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UZ8WINHOXin7nG7l4YQuiQ
+
+### Seniorenturnen Retschwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hitzkirch
+- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jy7RSklS6NNsju0tmyPr_w
+
+### Seniorenturnen Riedholz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Riedholz
+- Description : Sources: https://www.localcities.ch/fr/associations/riedholz/3561/58312
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=h8_sAJp-9BLXvtqeCzetsg
+
+### Seniorenturnen Riggisberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Riggisberg
+- Description : Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Llo5Tau4Jr6KLH7NQxvJhw
+
+### Seniorenturnen Rünenberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Rünenberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=H5iwSzn9mOYtYQFtB36sYg
+
+### Seniorenturnen Schänis (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Gommiswald
+- Description : Sources: https://www.localcities.ch/fr/associations/gommiswald/4469/180636
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GE950jnjUdJQQ-bfjazKrQ
+
+### Seniorenturnen Schenkon (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Oberkirch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hFYB9f8ISngfzoyACOjeTg
+
+### Seniorenturnen Schindellegi (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Feusisberg
+- Description : Sources: https://www.localcities.ch/fr/associations/feusisberg/2477/186836 https://www.feusisberg.ch/leben/vereine.html/47
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1tiSSH-mZUlGTRDuDf4QBw
+
+### Seniorenturnen Schmerikon (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Schmerikon
+- Description : Sources: https://www.localcities.ch/fr/associations/schmerikon/4505/179852
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=v-0mQLhi6lUgrvhrKGR8Sw
+
+### Seniorenturnen Schmitten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Schmitten (GR)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xSVvvd1GMS_uSfbCDgsUKA
+
+### Seniorenturnen Schupfart (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Obermumpf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ujZeMFHh6DpId4PI_n0lLQ
+
+### Seniorenturnen Schwarzenberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Schwarzenberg
+- Description : Sources: https://www.schwarzenberg.ch/leben-arbeiten/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d8E5I1PjUfjUbtfvvymUmQ
+
+### Seniorenturnen Seeberg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hellsau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=30QZX9mtOO1zSLaysSmOOQ
+
+### Seniorenturnen Sevelen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sevelen
+- Description : Sources: https://www.localcities.ch/fr/associations/sevelen/4377/212372
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pcSc2kp8tGALkDPWIiAoRg
+
+### Seniorenturnen Siselen-Finsterhennen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Finsterhennen
+- Description : Sources: https://finsterhennen.ch/kultur-und-freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jgEe50LqaeZKFgVVuhqxgA
+
+### Seniorenturnen Stein SG (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Nesslau
+- Description : Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218524
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MqbKRghlWMrvndVsnpWrWA
+
+### Seniorenturnen Tamins (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bonaduz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fJGy1QxxQnStRDs4DKjjBA
+
+### Seniorenturnen Täuffelen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hagneck
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=b9pNS0oJxx8FxTJbsnk0yg
+
+### Seniorenturnen Tecknau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Tecknau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cFXNSRbpFzhVPfm6qTLj2A
+
+### Seniorenturnen Thürnen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Thürnen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iPqeMSLIMqhMVsCryjfnSg
+
+### Seniorenturnen Tobel (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Affeltrangen
+- Description : Sources: https://www.localcities.ch/fr/associations/affeltrangen/6029/216152
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YEgYNWok7kdBhEnM72tggg
+
+### Seniorenturnen Trüllikon - Frauen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Henggart
+- Description : Sources: https://www.localcities.ch/fr/associations/henggart/105/160444
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4wQKUyxESj3aIclwigXDrQ
+
+### Seniorenturnen Trüllikon - Männer (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Trüllikon
+- Description : Sources: https://www.localcities.ch/fr/associations/trullikon/129/161292 https://www.localcities.ch/de/vereine/truellikon/129
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=da56nPSn8_hQBAaHp5SCvw
+
+### Seniorenturnen Udligenswil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Udligenswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HZd2dRHDxL-8A8BI_yaLLw
+
+### Seniorenturnen Ueberstorf (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Köniz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5OF3PenrqjHWwBPn9IPOmw
+
+### Seniorenturnen Unterschächen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Unterschächen
+- Description : Sources: https://www.localcities.ch/fr/associations/unterschachen/2469/118136
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FabORoqBFNuLLFls8O0Nmw
+
+### Seniorenturnen Vaz/Obervaz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Vaz/Obervaz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BxTOizdUmWs0nHOYO-TYdQ
+
+### Seniorenturnen Waldkirch (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Waldkirch
+- Description : Sources: https://www.localcities.ch/fr/associations/waldkirch/4613/202256
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=R3XCVg8zorjgOjmcKsAtyA
+
+### Seniorenturnen Wallisellen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wallisellen
+- Description : Sources: https://www.localcities.ch/fr/associations/wallisellen/233/152008
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RwQMltZ4_85dlyfApftEsQ
+
+### Seniorenturnen Wangen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wangen-Brüttisellen
+- Description : Sources: https://www.localcities.ch/fr/associations/wangen-bruttisellen/517/171672
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QHkJA8xPjc_TzS3jWfr-Zw
+
+### Seniorenturnen Wauwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wauwil
+- Description : Sources: https://www.localcities.ch/fr/associations/wauwil/2385/105272 https://www.wauwil.ch/gesellschaft/freizeit/vereinsliste.html/24
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4K22zEvgs0NaZuKBDKlNTw
+
+### Seniorenturnen Wegenstetten (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wegenstetten
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xcWj0J2aRXzVYE8VMxArvA
+
+### Seniorenturnen Weiach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Zurzach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-KRVAMbJiCYv5pFYm3sMmQ
+
+### Seniorenturnen Wenslingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wenslingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lxQ35fZPAOpZFNDrIh6k2Q
+
+### Seniorenturnen Werthenstein (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Romoos
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vzJazzrTUl6g691Ap_ZJgw
+
+### Seniorenturnen Wigoltingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Frauenfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164192
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=P7ueMgiChFQxLNJ-ityxPw
+
+### Seniorenturnen Zuzwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Zuzwil (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/zuzwil-sg/4529/214520
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vZ5MsL0L6rfVCSQj31iANw
+
+### Seniorenturnen/Gym60 Laufenburg (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Laufenburg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TlYgP0OHfIXeR1D3Aq78qA
+
+### Seniorenturner 60+ Giswil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Giswil
+- Description : Sources: https://www.localcities.ch/fr/associations/giswil/2553/98212
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=N4I8NiCGNJE9CEb9LAE03w
+
+### Seniorenturner Belp (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Belp
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x6sF0UxA_XShlmhKwKoZmw
+
+### Seniorenturner Brunnen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ingenbohl
+- Description : Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116660
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ofl-LzygQCH0Fa86hfEV_w
+
+### Seniorenturner Bürglen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bürglen (TG)
+- Description : Sources: https://www.localcities.ch/fr/associations/burglen-tg/6141/168328 https://www.buerglen-tg.ch/leben/freizeit/vereine.html/148?domainID=1&language=de&treeID=14
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yLuhhp7ChZ4ePRIdw_zAKg
+
+### Seniorenturner Sulgen und Umgebung (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sulgen
+- Description : Sources: https://www.localcities.ch/fr/associations/sulgen/5909/169284 https://www.sulgen.ch/dorfleben/vereine.html/30
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=03IRel4G2v93NgBat93WJg
+
+### Seniorenturner Wallisellen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Wallisellen
+- Description : Sources: https://www.localcities.ch/fr/associations/wallisellen/233/282871
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bAWXQJX6L-K-DX-BDT8-PA
+
+### Seniorenturner Weinfelden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Weinfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167660
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=04MhGjCuikSqs9DeYMElQg
+
+### Seniorenturnerinnen Belp (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Belp
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FT0jbMWbdseLmiz7hVR37g
+
+### Seniorenturnerinnen Bürglen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bürglen (TG)
+- Description : Sources: https://www.localcities.ch/fr/associations/burglen-tg/6141/168332 https://www.buerglen-tg.ch/leben/freizeit/vereine.html/148?domainID=1&language=de&treeID=14
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QqaIJUz6g3sL7sR4LRJCnA
+
+### Seniorenturnerinnen Ilanz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ilanz/Glion
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VuUyQj1ExGY77-QFTEKRQA
+
+### Seniorenturnerinnen Unterengstringen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Unterengstringen
+- Description : Sources: https://www.localcities.ch/fr/associations/unterengstringen/633/139336
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V9KMV0-1c8fUPI8ffOrgkQ
+
+### Seniorenturngruppe Bettwil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bettwil
+- Description : Sources: https://www.localcities.ch/fr/associations/bettwil/5569/85044
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gmpJVUrKvIE8emw2wbfbIQ
+
+### Seniorenturngruppe Eglisau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Eglisau
+- Description : Sources: https://www.localcities.ch/fr/associations/eglisau/157/144936
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a5Zocn-mM8WDDW4RT7gtag
+
+### Seniorenturngruppe Egliswil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Egliswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WhUAEehbcPryMnCe7UDooQ
+
+### Seniorenturngruppe Ehrendingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ehrendingen
+- Description : Sources: https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zr-HKnrjeEhG0uqmvns40w
+
+### Seniorenturngruppe FitGym Lauenen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Lauenen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=brbzZyCJpWbJb-enAvY1gg
+
+### Seniorenturngruppe Kallern (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Buttwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iPoNCPw0uzVKDKsj-V6sgQ
+
+### Seniorenturngruppe Muolen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Muolen
+- Description : Sources: https://www.localcities.ch/fr/associations/muolen/4265/205224
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NF1exEmP-dEGuBe9Hkgl7g
+
+### Seniorenturngruppe Neuenkirch (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Neuenkirch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ph-Gbs37nUDkZgayZ1q3hQ
+
+### Seniorenturngruppe Ringgenberg-Goldswil (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ringgenberg (BE)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2Ufvdh1Oqz6cDMtY3z5ssA
+
+### Seniorenturntruppe Ehrendingen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Ehrendingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9XuD9ElI2k1QYv8AuQ6wfg
+
+### Seniorenturnverein Maienfeld (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Landquart
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DTsJ6RqukMKu-Q_ZKotLJA
+
+### Seniorinnen Turnen activ 60plus Pro Senectute (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Vaz/Obervaz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0UiDlTKdGLhQ1jCZrrO0jQ
+
+### Seniorinnen Turngruppe Leuggern (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Leuggern
+- Description : Sources: https://www.localcities.ch/fr/associations/leuggern/5785/78000
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SNfXsIR37CRy7Pcm2O6Nlw
+
+### SeniorInnen-Gymnastik Feldis-Scheid (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Domleschg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-_tCdX89YRNMDLUaOfpddg
+
+### Seniorinnen-Turnen Saas (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Klosters
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zi5K4ehGlD13mf07soO4_A
+
+### Seniorinnenturnen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sissach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IopzcVA9_zhIhF2dKHl2xg
+
+### Seniorinnenturnen Bad Zurzach (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Zurzach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CzqMklKOejVl1kiXSrfApQ
+
+### Seniorinnenturnen des FTV Uster (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Uster
+- Description : Sources: https://www.localcities.ch/fr/associations/uster/513/173560
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VRiqfolD9qP-J54NgC_kVg
+
+### Seniorinnenturnen Dinhard (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/157100
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r1fsWvBXmmcFksEXkjprpA
+
+### Seniorinnenturnen Hochfelden (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Hochfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/hochfelden/169/144216
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fIEHY-4pP-snT_a_nTUjMQ
+
+### Seniorinnenturnen Höri (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Stadel
+- Description : Sources: https://www.localcities.ch/fr/associations/stadel/321/143728
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LJsMT5o14VG2rEJVntoyFQ
+
+### Seniorinnenturnen Lantsch/Lenz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Lantsch/Lenz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=inQAtLMD7GxM4_xJV1rgWg
+
+### SeniorInnenturnen Münchwilen (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Münchwilen (TG)
+- Description : Sources: https://www.localcities.ch/fr/associations/munchwilen-tg/6065/215492
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ITVZPJlAealh82NVtIP8aA
+
+### Seniorinnenturngruppe Eglisau (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Eglisau
+- Description : Sources: https://www.localcities.ch/fr/associations/eglisau/157/144904
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oJ-eB93NnUzFxytKMo7ONQ
+
+### Seniorinnenturnverein (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Val Müstair
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nfR5QOWY2lu0tREa5u8ZIg
+
+### Sennwald TV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sennwald
+- Description : Sources: https://www.localcities.ch/fr/associations/sennwald/4381/260937
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hQe3MPwhpsETn386yIuwuw
+
+### Sentoo Muay Thaï Gym (club ou organisation)
+- Activités : Gymnastique, Kick-boxing
+- Adresse : La Sarraz
+- Site web : https://sentooclub.ch/
+- Description : Sources: https://www.lasarraz.ch/vivre-a-la-sarraz/vie-culturelle/societes-locales.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-Z9WHeXvYtNiCoE6vvfUIw
+
+### Seon DTV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=toJbxsvV6IT5qFnTZZ-KMQ
+
+### Seon MTV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=caKLWl4FLmFd_s8aiJ76sA
+
+### Seon TV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PH4uBdNsMJ853lZ2ZD3tmw
+
+### Seuzach DTV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Seuzach
+- Description : Sources: https://www.localcities.ch/fr/associations/seuzach/577/265353
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=n6mxzbGLBq6zGImDeVbgmw
+
+### Sevelen TV STV (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Sevelen
+- Description : Sources: https://www.localcities.ch/fr/associations/sevelen/4377/260725
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AGEgg2rHzFt8PuTQh4fOfg
+
+### SFG «La Comberette» (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Veysonnaz
+- Description : Sources: https://www.localcities.ch/fr/associations/veysonnaz/8297/303227 https://veysonnaz.org/vie-locale/societes-locales
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2CGKw8zqgpy7SfA2lmPt3g
+
+### SFG (Société féminine de gymnastique) (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Collombey-Muraz
+- Description : Sources: https://www.collombey-muraz.ch/commune/clubs-sportifs-166.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x-sQjlEnqtTMTUhGUNfpsw
+
+### SFG Ambri-Piotta (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Quinto
+- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=g0RPU6Qn-ggGeOoMT89K9Q
+
+### SFG Balerna (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Balerna
+- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rt9SYi2RVAY4lTtSrXBwrw
+
+### SFG Bodio (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Giornico
+- Description : Sources: https://www.localcities.ch/fr/associations/giornico/6209/121468
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IQUDLBQg7tfAN8gXr7GN9g
+
+### SFG Boécourt (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Boécourt
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bGOhI_2yfUuZ_93by-tE4A
+
+### SFG Breganzona (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Lugano
+- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HkgaHSPzk-MdijZJUOBLOw
+
+### SFG Brissago (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Brissago
+- Description : Sources: https://www.brissago.ch/comune/enti-associazioni/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=77W-3w5YA209f72DEGSQ8Q
+
+### SFG Claro (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Bellinzona
+- Site web : http://www.sfgclaro.ch/
+- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_Sp7ohvO21Yw98BT8N_T-A
+
+### SFG Collombey-Muraz (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Collombey-Muraz
+- Description : Sources: https://www.localcities.ch/fr/associations/collombey-muraz/8089/263313
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EddGbkKaTraso1o8utVepQ
+
+### SFG Conthey (club ou organisation)
+- Activités : Gymnastique
+- Adresse : Conthey
+- Description : Sources: https://www.localcities.ch/fr/associations/conthey/7905/225282
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0e4K5L7j8XkYsjxQqOokfQ

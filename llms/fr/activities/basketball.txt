@@ -1,6 +1,6 @@
 # Basketball sur Ojou
 
-> Les annonces sur Ojou avec l'activité Basketball (Basketball (en), Basketball (de), Pallacanestro (it)). 302 annonces, triées par code postal. Annonces publiées au 2026-12-08.
+> Les annonces sur Ojou avec l'activité Basketball (Basketball (en), Basketball (de), Pallacanestro (it)). 380 annonces, triées par code postal. Annonces publiées au 2026-12-08.
 
 Sport d'équipe avec ballon, en salle ou sur des terrains extérieurs.
 
@@ -8,5 +8,8 @@ Sport d'équipe avec ballon, en salle ou sur des terrains extérieurs.
 
 ## Par région
 
-- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/basketball/no-address-1.txt) : 176 annonces
-- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/basketball/no-address-2.txt) : 126 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/basketball/1.txt) : 5 annonces
+- [Codes postaux 5000-5999 : Argovie](https://ojou.ch/llms/fr/activities/basketball/5.txt) : 1 annonce
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/basketball/8.txt) : 4 annonces
+- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/basketball/no-address-1.txt) : 190 annonces
+- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/basketball/no-address-2.txt) : 180 annonces

@@ -1,12 +1,23 @@
 # Scout su Ojou: Senza indirizzo (parte 1 di 10)
 
-> Parte di [Scout su Ojou](https://ojou.ch/llms/it/activities/scouts.txt). 178 annunci, ordinati per codice postale.
+> Parte di [Scout su Ojou](https://ojou.ch/llms/it/activities/scouts.txt). 193 annunci, ordinati per codice postale.
 
 ### 2011 Jubiläum Blauring (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Birmenstorf (AG)
 - Descrizione: Sources: https://www.birmenstorf.ch/leben/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=7mO2rFkyQqqb1kixI2iO_w
+
+### Abbaye (società o organizzazione)
+- Attività: Scout
+- Sito web: https://scouts-bevaix.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1348/abbaye/
+- Su Ojou: https://ojou.ch/it/scheda/?id=rlOgUGyE17Z7RTu84nV4lg
+
+### Abteilung Luegisland-Schirmerturm (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/8970/abteilung-luegisland-schirmerturm/
+- Su Ojou: https://ojou.ch/it/scheda/?id=ITgbmQBuYWKewRequZvI-w
 
 ### AEEC Scout Medio Vedeggio (società o organizzazione)
 - Attività: Scout
@@ -41,13 +52,12 @@
 ### Alt-Pfadfinderverein Habsburg (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Udligenswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/udligenswil/2221/95376
 - Su Ojou: https://ojou.ch/it/scheda/?id=ySXMU0eheisfGZXtfPkxEQ
 
 ### Alt-Pfadi-Verein Siggenthal (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Obersiggenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79640 https://www.obersiggenthal.ch/freizeit/vereine/
+- Descrizione: Sources: https://www.obersiggenthal.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=rRfFOPoxbokbq0oGKKYNVw
 
 ### Altjungwacht (società o organizzazione)
@@ -77,7 +87,7 @@
 ### Altpfadfinder Verein Farnsburg (APV) (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Gelterkinden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/223294 https://www.gelterkinden.ch/de/vereinsverzeichnis/
+- Descrizione: Sources: https://www.gelterkinden.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=-x05tLxjjXf6rFqfRn_OiA
 
 ### Altpfadfinder-Verein (società o organizzazione)
@@ -131,7 +141,6 @@
 ### Altpfadfinderverein Oensingen APV (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Zofingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65416
 - Su Ojou: https://ojou.ch/it/scheda/?id=z1x5yCbVYoGPJ8PgfaQiaQ
 
 ### Altpfadfinderverein Rüthi (società o organizzazione)
@@ -155,7 +164,6 @@
 ### Altpfadi Kleinlützel (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/42428
 - Su Ojou: https://ojou.ch/it/scheda/?id=XSFgBqvAoR1gJ0er7rWTUA
 
 ### Altpfadi Muur (società o organizzazione)
@@ -181,6 +189,12 @@
 - Indirizzo: Neftenbach
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/neftenbach/553/158884
 - Su Ojou: https://ojou.ch/it/scheda/?id=tqRoBrRakcqG6Nw5Kkz0XQ
+
+### Altpfadiverein (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Trogen
+- Descrizione: Sources: https://www.trogen.ch/html/53
+- Su Ojou: https://ojou.ch/it/scheda/?id=BU136tdvHLVmB4YUFmlQSQ
 
 ### Altpfadiverein (APV) Delta Ettiswil - Alberswil - Kottwil (società o organizzazione)
 - Attività: Scout
@@ -237,6 +251,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/119792
 - Su Ojou: https://ojou.ch/it/scheda/?id=_WnWFmmvqfPWOFO7adSwCg
 
+### Associazione Poschiavina Esploratori (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.apeposchiavo.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/3326/associazione-poschiavina-esploratori/
+- Su Ojou: https://ojou.ch/it/scheda/?id=HtVU3ROaSPwU3M46lQKFag
+
 ### Associazione Scout San Giorgio Agno – Bioggio (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Bioggio
@@ -249,11 +269,68 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/stabio/6537/122592
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZKTl3T6y4iFnTRr7Y28dvg
 
+### Attinghausen (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Attinghausen
+- Sito web: https://pfadiat.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1715/attinghausen/
+- Su Ojou: https://ojou.ch/it/scheda/?id=yLFqNQxdN2HHa7Flm3FP-w
+
+### Baden-Powell Bern (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Baden
+- Sito web: https://badenpowellberna.wordpress.com/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/4438/baden-powell-bern/
+- Su Ojou: https://ojou.ch/it/scheda/?id=8ZjuGKLvChZECDNxQbmKpQ
+
+### Bärenfels (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.pfadibaerenfels.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/796/barenfels/
+- Su Ojou: https://ojou.ch/it/scheda/?id=olCWvJxMP-rSDiUeMB_new
+
+### Bäseris Hildisrieden (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Hildisrieden
+- Sito web: https://www.pfadi-baeseris.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/326/baseris-hildisrieden/ https://www.localcities.ch/fr/associations/hildisrieden/2257/93644
+- Su Ojou: https://ojou.ch/it/scheda/?id=iWFW_Y6e-YVB61TBa9U1Nw
+
+### Baslac (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1349/baslac/
+- Su Ojou: https://ojou.ch/it/scheda/?id=vnrqc_aOoUAjbIeLYzokfQ
+
+### Battasendas Capricorn Engadina Bassa (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Scuol
+- Sito web: https://bceb.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/3321/battasendas-capricorn-engadina-bassa/
+- Su Ojou: https://ojou.ch/it/scheda/?id=yUDDwP_enXMQWuyPTpt-Pw
+
 ### Battasendas Capricorn Engiadina Bassa (Pfadfinder) (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Scuol
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137036
 - Su Ojou: https://ojou.ch/it/scheda/?id=DpniygwHLKYh0YBgbqmnJg
+
+### Battasendas Engadin'Ota (società o organizzazione)
+- Attività: Scout
+- Indirizzo: St. Moritz
+- Sito web: https://www.pfadibeo.ch/home/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/3314/battasendas-engadinota/ https://www.localcities.ch/fr/associations/st-moritz/4781/135828 https://www.localcities.ch/fr/associations/st-moritz/4781/135824
+- Su Ojou: https://ojou.ch/it/scheda/?id=6xo7AtIOljOUVxuZQZf2TQ
+
+### Benoît de Pontverre (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1794/benoit-de-pontverre/
+- Su Ojou: https://ojou.ch/it/scheda/?id=QWB8r6HUjD5OjNPV0xypLQ
+
+### Beringen (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Beringen
+- Sito web: https://www.pfadiberingen.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1059/beringen/ https://www.beringen.ch/de/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=8E7IfrmCcEgRz3bfkwcK9g
 
 ### Bilder andere Informationen zum Pfadiheim (società o organizzazione)
 - Attività: Scout
@@ -261,6 +338,24 @@
 - Sito web: https://www.pfadiriko.ch/pfadiheim/
 - Descrizione: Sources: https://www.killwangen.ch/freizeit/vereine/ https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=-_XeJ5_9hsK9PjcplDmm7g
+
+### Bischofstein (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/820/bischofstein/
+- Su Ojou: https://ojou.ch/it/scheda/?id=ABM-wsDW7iNA89T_5rpZsw
+
+### Blauen (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Blauen
+- Sito web: https://pfadiblauen.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/787/blauen/
+- Su Ojou: https://ojou.ch/it/scheda/?id=1gaGPj8qiokUK7KeKM2QHQ
+
+### Blauenstein (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.pfadiblauenstein.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/798/blauenstein/
+- Su Ojou: https://ojou.ch/it/scheda/?id=TXnZXdBHnyyiI6Xp-HiTSA
 
 ### Blauring (società o organizzazione)
 - Attività: Scout
@@ -283,7 +378,6 @@
 ### Blauring & Jungwacht Luzern (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/90252
 - Su Ojou: https://ojou.ch/it/scheda/?id=HLe019vAYYXpl-OwM8v3UA
 
 ### Blauring & Jungwacht Zürich (società o organizzazione)
@@ -307,7 +401,6 @@
 ### Blauring Aarau (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Küttigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kuttigen/5029/71052
 - Su Ojou: https://ojou.ch/it/scheda/?id=v5Js7Yj_HfXPgXRcQe4m8g
 
 ### Blauring Adliswil (società o organizzazione)
@@ -319,7 +412,7 @@
 ### Blauring Allschwil (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Allschwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/267017 https://www.allschwil.ch/de/vereinsverzeichnis/
+- Descrizione: Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=1-W7E_WjM8oqV3L1mHp4AQ
 
 ### Blauring Alpnach (società o organizzazione)
@@ -338,7 +431,6 @@
 ### Blauring Altishofen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Altishofen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/altishofen/2293/267557
 - Su Ojou: https://ojou.ch/it/scheda/?id=KfwRGMYzC4nuBXmfCPjj7A
 
 ### Blauring Altstätten (società o organizzazione)
@@ -368,7 +460,6 @@
 ### Blauring Baden (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Baden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/267161
 - Su Ojou: https://ojou.ch/it/scheda/?id=YfjNSme5Fz2VtJdjs4p5jA
 
 ### Blauring Balgach (società o organizzazione)
@@ -392,13 +483,12 @@
 ### Blauring Berneck (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Oberegg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberegg/4249/209292
 - Su Ojou: https://ojou.ch/it/scheda/?id=AVgt4bWM0fvYhpyLR6rdgA
 
 ### Blauring Binningen-Bottmingen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Binningen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/binningen/3733/267013 https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Descrizione: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
 - Su Ojou: https://ojou.ch/it/scheda/?id=7fyUVEwtOa8wHrvlq94www
 
 ### Blauring Binningen/Bottmingen (società o organizzazione)
@@ -423,13 +513,12 @@
 - Attività: Scout
 - Indirizzo: Boswil
 - Sito web: http://www.jwbrboswil.ch/
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/boswil/5589/267277 https://www.kallern.ch/leben/vereine
+- Descrizione: Sources: https://www.kallern.ch/leben/vereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=-S33fh1ij1kY36SzQEqszQ
 
 ### Blauring Bremgarten (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Zollikofen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13840
 - Su Ojou: https://ojou.ch/it/scheda/?id=8jfJgHg6-3E1KwnX-nJw3g
 
 ### Blauring Bremgarten b. Bern (società o organizzazione)
@@ -531,7 +620,6 @@
 ### Blauring Egolzwil (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Egolzwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/egolzwil/2333/105400
 - Su Ojou: https://ojou.ch/it/scheda/?id=b06Fu-o6a4HZW3IXD7MN2A
 
 ### Blauring Einsiedeln (società o organizzazione)
@@ -543,7 +631,6 @@
 ### Blauring Emmen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Emmen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/emmen/2101/267397
 - Su Ojou: https://ojou.ch/it/scheda/?id=lL2-_2t_gyiQOB8cwQjFpA
 
 ### Blauring Entlebuch (società o organizzazione)
@@ -574,7 +661,6 @@
 ### Blauring Fislisbach (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Fislisbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/fislisbach/5061/81600
 - Su Ojou: https://ojou.ch/it/scheda/?id=1nby9Rqn0J0q2OTlmT3tSA
 
 ### Blauring Flawil (società o organizzazione)
@@ -634,7 +720,6 @@
 ### Blauring Herisau (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Herisau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199548
 - Su Ojou: https://ojou.ch/it/scheda/?id=-1CwJzmt84B2lQpJ-2FpRg
 
 ### Blauring Hilaritas Näfels (società o organizzazione)
@@ -646,19 +731,17 @@
 ### Blauring Hitzkirch (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Hitzkirch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hitzkirch/2117/107416 https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Descrizione: Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
 - Su Ojou: https://ojou.ch/it/scheda/?id=Fk0nYAmS0xufSD23B9Nplg
 
 ### Blauring Hohenrain (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Hohenrain
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hohenrain/2105/106644
 - Su Ojou: https://ojou.ch/it/scheda/?id=i6WJKMpOjD9hVjOEFsfoBQ
 
 ### Blauring Horw (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/95952
 - Su Ojou: https://ojou.ch/it/scheda/?id=TzdcH0ghXFZs5yBDplItSA
 
 ### Blauring Hünenberg (società o organizzazione)
@@ -695,7 +778,7 @@
 - Attività: Scout
 - Indirizzi: Obersiggenthal; Untersiggenthal
 - Sito web: https://www.blauring-kirchdorf.ch/
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/266965 https://www.obersiggenthal.ch/freizeit/vereine/ https://www.localcities.ch/fr/associations/untersiggenthal/5125/79844
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/266965 https://www.obersiggenthal.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZpLeJQZGhQiqnqnLSkrB7w
 
 ### Blauring Küssnacht (società o organizzazione)
@@ -707,7 +790,6 @@
 ### Blauring Laufen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Laufen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/laufen/3785/48760
 - Su Ojou: https://ojou.ch/it/scheda/?id=zF6_GtbwYRO4jgcI_lifcQ
 
 ### Blauring Laufenburg / Kaisten (società o organizzazione)
@@ -719,7 +801,6 @@
 ### Blauring Leuggern (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Böttstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bottstein/5781/77856
 - Su Ojou: https://ojou.ch/it/scheda/?id=wktvWT8zf8dGm-FoeoBfwQ
 
 ### Blauring Leuk & Umgebung (società o organizzazione)
@@ -755,7 +836,7 @@
 ### Blauring Meggen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Meggen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/meggen/2177/95552 https://www.meggen.ch/directories/vereinsliste
+- Descrizione: Sources: https://www.meggen.ch/directories/vereinsliste
 - Su Ojou: https://ojou.ch/it/scheda/?id=hTB37lrfw6rsgoT-HIEuDA
 
 ### Blauring Mels (società o organizzazione)
@@ -779,7 +860,6 @@
 ### Blauring Muri (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Muri (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/muri-ag/5585/267281
 - Su Ojou: https://ojou.ch/it/scheda/?id=-X_UXDlGhO-ABw_RPiN4jQ
 
 ### Blauring Naters (società o organizzazione)
@@ -791,25 +871,22 @@
 ### Blauring Neuenhof (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Neuenhof
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/neuenhof/5089/81176
 - Su Ojou: https://ojou.ch/it/scheda/?id=23rWsxNKTdVDZYkbgCYczg
 
 ### Blauring Niederurnen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189716
 - Su Ojou: https://ojou.ch/it/scheda/?id=o71GIwWgL91ISKlrBIyRdg
 
 ### Blauring Niederwil (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Niederwil (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/niederwil-ag/5173/83088
 - Su Ojou: https://ojou.ch/it/scheda/?id=iiI-djX1I9-9VlxxEZHGyQ
 
 ### Blauring Oberegg (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Oberegg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberegg/4249/207460 https://www.oberegg.ch/freizeit/vereine/vereinsverzeichnis.html/165
+- Descrizione: Sources: https://www.oberegg.ch/freizeit/vereine/vereinsverzeichnis.html/165
 - Su Ojou: https://ojou.ch/it/scheda/?id=yWRe_MJ_zz4N_NbSzwfUZg
 
 ### Blauring Oberi St. Marien (società o organizzazione)
@@ -833,7 +910,6 @@
 ### Blauring Oberwil (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Oberwil (BL)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43360
 - Su Ojou: https://ojou.ch/it/scheda/?id=WPheb4MAHIDs1aHB8clk2g
 
 ### Blauring Pfäffikon (società o organizzazione)
@@ -851,7 +927,6 @@
 ### Blauring Pfeffikon (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rickenbach (LU)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rickenbach-lu/2261/88756
 - Su Ojou: https://ojou.ch/it/scheda/?id=AFazTnalcKG6nI8oniSycw
 
 ### Blauring Rebstein - Marbach (società o organizzazione)
@@ -875,7 +950,6 @@
 ### Blauring Rothenburg (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rothenburg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rothenburg/2109/93276
 - Su Ojou: https://ojou.ch/it/scheda/?id=ddmcd-e1-beDJeAUNeLKrQ
 
 ### Blauring Rotkreuz (società o organizzazione)
@@ -888,7 +962,6 @@
 ### Blauring Ruswil (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Ruswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ruswil/2277/92320
 - Su Ojou: https://ojou.ch/it/scheda/?id=Lw85yjydM8EKxwzYPx3kYA
 
 ### Blauring Rüti–Tann (società o organizzazione)
@@ -930,13 +1003,12 @@
 ### Blauring Schötz (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Schötz
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schotz/2361/105572
 - Su Ojou: https://ojou.ch/it/scheda/?id=zuWNX42MVjTA7cfv0TLmNQ
 
 ### Blauring Schüpfheim (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Schüpfheim
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/101340 https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/ https://www.localcities.ch/fr/associations/fluhli/2073/101340
+- Descrizione: Sources: https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=gnNIGDzCrKhHD1-s5HGIow
 
 ### Blauring Schwyz (società o organizzazione)
@@ -960,19 +1032,16 @@
 ### Blauring St. Anton (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Wettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80496
 - Su Ojou: https://ojou.ch/it/scheda/?id=9n82qa4Q9Rtp30xK_r8wIQ
 
 ### Blauring St. Anton Wettingen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Wettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/267217
 - Su Ojou: https://ojou.ch/it/scheda/?id=xAwhZgDD6lLe9S-R15ETQg
 
 ### Blauring St. Johannes (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/267353
 - Su Ojou: https://ojou.ch/it/scheda/?id=IGeOvV101-jQNHrOCdQQkw
 
 ### Blauring St. Johannes Zug (società o organizzazione)
@@ -984,7 +1053,6 @@
 ### Blauring St. Karl (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/267317
 - Su Ojou: https://ojou.ch/it/scheda/?id=QE3qlXq38SK8bwxZ3QY3PQ
 
 ### Blauring St. Konrad (società o organizzazione)
@@ -1002,19 +1070,16 @@
 ### Blauring St. Paul (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/268021
 - Su Ojou: https://ojou.ch/it/scheda/?id=OqIoKdmRsJz4K2oKNYAiJw
 
 ### Blauring St. Sebastian (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Wettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80500
 - Su Ojou: https://ojou.ch/it/scheda/?id=PSakiuh0Hau5JaD21EGg3A
 
 ### Blauring St. Sebastian Wettingen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Wettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/267209
 - Su Ojou: https://ojou.ch/it/scheda/?id=ah5ye6p2QduvDu6u-ahdjQ
 
 ### Blauring St.Gallenkappel (società o organizzazione)
@@ -1044,7 +1109,6 @@
 ### Blauring Sursee (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Sursee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103372
 - Su Ojou: https://ojou.ch/it/scheda/?id=XY5iO9XJv1E3ENIo_vDYUg
 
 ### Blauring Termen (società o organizzazione)
@@ -1070,9 +1134,3 @@
 - Indirizzo: Trimbach
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62692
 - Su Ojou: https://ojou.ch/it/scheda/?id=NeljBUoJ5FFGKOe4UldNSA
-
-### Blauring und Jungwacht Boswil (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Besenbüren
-- Descrizione: Sources: https://www.besenbueren.ch/directories/vereinsverzeichnisse https://www.besenbueren.ch/topics/freizeit-tourismus/vereine/turnverein-besenbueren https://www.besenbueren.ch/topics/freizeit-tourismus/vereine/samariterverein-boswil-und-umgebung
-- Su Ojou: https://ojou.ch/it/scheda/?id=v2voz8beh05KcpibQaiJKg

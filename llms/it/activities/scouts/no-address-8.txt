@@ -1,6 +1,53 @@
 # Scout su Ojou: Senza indirizzo (parte 8 di 10)
 
-> Parte di [Scout su Ojou](https://ojou.ch/llms/it/activities/scouts.txt). 167 annunci, ordinati per codice postale.
+> Parte di [Scout su Ojou](https://ojou.ch/llms/it/activities/scouts.txt). 175 annunci, ordinati per codice postale.
+
+### Pfadi Meggen (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Meggen
+- Su Ojou: https://ojou.ch/it/scheda/?id=SHWU6off38GQyo03gcgefg
+
+### Pfadi Meilen-Herrliberg (società o organizzazione)
+- Attività: Scout
+- Indirizzi: Herrliberg; Meilen
+- Descrizione: Sources: https://www.herrliberg.ch/leben/vereine.html/234 https://www.localcities.ch/fr/associations/meilen/445/178852
+- Su Ojou: https://ojou.ch/it/scheda/?id=gqrNdb7VkmiJ9i9sNKZnfg
+
+### Pfadi Menzingen (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Menzingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/menzingen/2657/108800
+- Su Ojou: https://ojou.ch/it/scheda/?id=SjlzEkjvSLrN_nQrDuu1DA
+
+### Pfadi Mittelrheintal (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Au (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/254232
+- Su Ojou: https://ojou.ch/it/scheda/?id=XZsKDBoi1PrSvYXXkvq6_g
+
+### Pfadi Möhlin (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Möhlin
+- Descrizione: Sources: https://www.moehlin.ch/de/vereinsverzeichnis/index.php https://www.localcities.ch/fr/associations/zeiningen/5673/50848
+- Su Ojou: https://ojou.ch/it/scheda/?id=jXP-VIOVwh6O49EMdOzGuw
+
+### Pfadi Mönchsberg (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Pfeffingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/pfeffingen/3761/47168
+- Su Ojou: https://ojou.ch/it/scheda/?id=iswPGkmhdZ78f09WQYP5Og
+
+### Pfadi Morea (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.morea.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1165/pfadi-morea/
+- Su Ojou: https://ojou.ch/it/scheda/?id=_Dzic25c8mC8eVC8RohqsQ
+
+### Pfadi Morgarten (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Unterägeri
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/unterageri/2693/109024
+- Su Ojou: https://ojou.ch/it/scheda/?id=KZJojjsJbMRdu8bXPcHb_w
 
 ### Pfadi Morgestärn (società o organizzazione)
 - Attività: Scout
@@ -17,7 +64,7 @@
 ### Pfadi Mülistei (società o organizzazione)
 - Attività: Scout
 - Indirizzi: Vechigen; Grosshöchstetten
-- Descrizione: Sources: https://www.vechigen.ch/de/leben-arbeiten/leben/Vereine/ https://www.localcities.ch/fr/associations/grosshochstetten/1293/16068
+- Descrizione: Sources: https://www.vechigen.ch/de/leben-arbeiten/leben/Vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=k_Aiavg1mLdRmOJZXFuoLA
 
 ### Pfadi Münchenstein (società o organizzazione)
@@ -29,13 +76,11 @@
 ### Pfadi Musegg 3.Stamm (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/91056
 - Su Ojou: https://ojou.ch/it/scheda/?id=uSoL2jOxWRJmc6cZOhX0Fw
 
 ### Pfadi Mutschellen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Arni (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/arni-ag/5157/191808
 - Su Ojou: https://ojou.ch/it/scheda/?id=i_z3T1-Lb1BM3yoFTJXMhg
 
 ### Pfadi Muur (società o organizzazione)
@@ -60,19 +105,17 @@
 ### Pfadi Neumöischter (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Beromünster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beromunster/2253/104300 https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
+- Descrizione: Sources: https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=ubApxyrEza18Fr33bHpFrg
 
 ### Pfadi Niederurnen, Abteilung Windegg (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189788
 - Su Ojou: https://ojou.ch/it/scheda/?id=Oy0rNmDS6aa5dteqxbmsvQ
 
 ### Pfadi Nünegg Hochdorf (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Hochdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/107248
 - Su Ojou: https://ojou.ch/it/scheda/?id=28yitbQRpnbfUG3Oo8wfiQ
 
 ### Pfadi Oberrhi (società o organizzazione)
@@ -157,8 +200,14 @@
 ### Pfadi Peter & Paul (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Inwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/inwil/2097/266597
 - Su Ojou: https://ojou.ch/it/scheda/?id=-YrSvq8wcN45Qg_DGpxQPg
+
+### Pfadi Pfäffikon (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Fehraltorf
+- Sito web: https://www.pfadi-pfaeffikon.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1620/pfadi-pfaffikon/
+- Su Ojou: https://ojou.ch/it/scheda/?id=iPi3OGAcXV53iuyahjvnrA
 
 ### Pfadi Pfäffikon ZH (società o organizzazione)
 - Attività: Scout
@@ -175,7 +224,6 @@
 ### Pfadi Phoenix Chur (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Chur
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/chur/4865/266453
 - Su Ojou: https://ojou.ch/it/scheda/?id=nsQEfpMEpkP7MkMJ1u4OQQ
 
 ### Pfadi Pro Patria St. Gallen (società o organizzazione)
@@ -212,7 +260,6 @@
 ### Pfadi Rain (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rain
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rain/2161/93848
 - Su Ojou: https://ojou.ch/it/scheda/?id=8HB0n4aFgHBvxmRi7u32MQ
 
 ### Pfadi Ramschwag (società o organizzazione)
@@ -282,10 +329,15 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/gommiswald/4469/180584 https://gommiswald.ch/gemeinde/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=ofFjzwc07QNFu0LVG_H0Zw
 
+### Pfadi Reuss (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.pfadi-reuss.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/183/pfadi-reuss/
+- Su Ojou: https://ojou.ch/it/scheda/?id=gj2ElK_qrRAShv0xeq5ZdQ
+
 ### Pfadi Rhätikon Schiers (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Schiers
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schiers/4933/266457
 - Su Ojou: https://ojou.ch/it/scheda/?id=Wc5MfgZk-ySioMNlM_ZtQQ
 
 ### Pfadi Rhätikon Schiers (Domat/Ems) (società o organizzazione)
@@ -305,6 +357,12 @@
 - Indirizzo: Rheinfelden
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/50032 https://www.rheinfelden.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=CB_HOp-7jVnjBcX1EdTBcw
+
+### Pfadi Rhenania (società o organizzazione)
+- Attività: Scout
+- Sito web: https://pfadi-rhenania.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1606/pfadi-rhenania/
+- Su Ojou: https://ojou.ch/it/scheda/?id=UBpFhvaqQuy2YGwaviTz9Q
 
 ### Pfadi Rhenania (Buchberg) (società o organizzazione)
 - Attività: Scout
@@ -337,11 +395,23 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/spreitenbach/5101/195064 https://www.spreitenbach.ch/leben/freizeit/vereine/ https://www.killwangen.ch/freizeit/vereine/ https://www.neuenhof.ch/leben/freizeit/vereine/ https://www.wuerenlos.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=qzRFd22TQyFy_IG8MmcMAQ
 
+### Pfadi Rohrdorf (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Remetschwil
+- Sito web: https://pfadirohrdorf.ch/heimverein/
+- Descrizione: Sources: https://www.remetschwil.ch/leben/vereine/ https://www.remetschwil.ch/leben/kultur-freizeit/vereine/ https://www.oberrohrdorf.ch/freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=g9WQsGk8ghOBGmIf62aPrg
+
 ### Pfadi Rothburg Rothrist (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rothrist
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66720
 - Su Ojou: https://ojou.ch/it/scheda/?id=_9BtY2y5CJCXaZfP6ztMNw
+
+### Pfadi Rothenburg (società o organizzazione)
+- Attività: Scout
+- Sito web: https://pfadi-rothenburg.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/342/pfadi-rothenburg/
+- Su Ojou: https://ojou.ch/it/scheda/?id=LO0YNA06LYBI_YSw9krUIg
 
 ### Pfadi Rothenthurm (società o organizzazione)
 - Attività: Scout
@@ -377,7 +447,6 @@
 ### Pfadi Rymenzburg von Flüe, Menziken (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Menziken
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/menziken/5369/88964
 - Su Ojou: https://ojou.ch/it/scheda/?id=wbv1_rOGjCOD71kmxaiPWQ
 
 ### Pfadi Rymenzburg Wyna (società o organizzazione)
@@ -401,7 +470,6 @@
 ### Pfadi Rymenzburg Wyna, Reinach (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Reinach (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/88604
 - Su Ojou: https://ojou.ch/it/scheda/?id=6x9vM0ZUaeeLJg-iaEZyHQ
 
 ### Pfadi Rynach St. Nikolaus (società o organizzazione)
@@ -421,7 +489,6 @@
 ### Pfadi Schalberg (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/41632
 - Su Ojou: https://ojou.ch/it/scheda/?id=-JximwSOd4o8GO-QrmmVpw
 
 ### Pfadi Schattdorf (società o organizzazione)
@@ -437,11 +504,17 @@
 - Descrizione: Sources: https://iffwil.ch/freizeit-kultur/
 - Su Ojou: https://ojou.ch/it/scheda/?id=alQf86ttQuwivvzL5dm1Eg
 
+### Pfadi Schekka (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Bäriswil
+- Descrizione: Sources: https://www.baeriswil.ch/de/vereinsverzeichnis/index.php https://www.fraubrunnen.ch/de/vereinsverzeichnis/ https://www.mattstetten.ch/de/vereinsverzeichnis/index.php https://www.localcities.ch/fr/associations/moosseedorf/1125/23396 https://www.hindelbank.ch/de/vereinsverzeichnis/Vereine.php
+- Su Ojou: https://ojou.ch/it/scheda/?id=r7rcBlSKBuDgr9mi2xCfDQ
+
 ### Pfadi Schekka (Bäriswil) (società o organizzazione)
 - Attività: Scout
 - Indirizzi: Bäriswil; Fraubrunnen; Mattstetten; Moosseedorf
 - Sito web: http://www.pfadischekka.ch/
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bariswil/877/307475 https://www.baeriswil.ch/de/vereinsverzeichnis/index.php https://www.localcities.ch/fr/associations/fraubrunnen/1117/266529 https://www.fraubrunnen.ch/de/vereinsverzeichnis/ https://www.mattstetten.ch/de/vereinsverzeichnis/in...
+- Descrizione: Sources: https://www.baeriswil.ch/de/vereinsverzeichnis/index.php https://www.fraubrunnen.ch/de/vereinsverzeichnis/ https://www.mattstetten.ch/de/vereinsverzeichnis/index.php https://www.localcities.ch/fr/associations/moosseedorf/1125/23396
 - Su Ojou: https://ojou.ch/it/scheda/?id=ec1W70D-eAxuFLVGOeaLXA
 
 ### Pfadi Schekka (Hindelbank) (società o organizzazione)
@@ -449,6 +522,12 @@
 - Indirizzo: Hindelbank
 - Descrizione: Sources: https://www.hindelbank.ch/de/vereinsverzeichnis/Vereine.php
 - Su Ojou: https://ojou.ch/it/scheda/?id=DUHTdjPuhWzh0Dde7MEkRA
+
+### Pfadi Schenkenberg (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.pfadischenkenberg.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/824/pfadi-schenkenberg/
+- Su Ojou: https://ojou.ch/it/scheda/?id=lq6bTPMOw9-7tlgoXW7Yvw
 
 ### Pfadi Schnitzturm Stansstad (società o organizzazione)
 - Attività: Scout
@@ -462,10 +541,16 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/schoftland/5365/72596
 - Su Ojou: https://ojou.ch/it/scheda/?id=U8gdbkNROyB676yr83Rh9g
 
+### Pfadi Schöftland Diana von May (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Schöftland
+- Sito web: https://www.pfadi-schoeftle.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/5407/pfadi-schoftland-diana-von-may/ https://www.localcities.ch/fr/associations/schoftland/5365/72596
+- Su Ojou: https://ojou.ch/it/scheda/?id=PeE6oNoiQsxdLEJ3XAjqNg
+
 ### Pfadi Schönenwerd und Umgebung (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Suhr
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/suhr/5065/71872
 - Su Ojou: https://ojou.ch/it/scheda/?id=4KCqoPkTIxXL3CgxlFLihQ
 
 ### Pfadi Schwan Walchwil (società o organizzazione)
@@ -492,6 +577,13 @@
 - Indirizzo: Bern
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/13008
 - Su Ojou: https://ojou.ch/it/scheda/?id=Xsgn_7MlDSSaGwSoXBUDoQ
+
+### Pfadi Scouting Seedorf (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Seedorf
+- Sito web: https://www.scoutingseedorf.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/91/pfadi-scouting-seedorf/
+- Su Ojou: https://ojou.ch/it/scheda/?id=-ziuAAMovPIpTkMUqM2Y-w
 
 ### Pfadi Seebachtal (società o organizzazione)
 - Attività: Scout
@@ -520,8 +612,15 @@
 ### Pfadi Sins (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Sins
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sins/5617/86492 https://www.sins.ch/leben/freizeit/vereine.html/176
+- Descrizione: Sources: https://www.sins.ch/leben/freizeit/vereine.html/176
 - Su Ojou: https://ojou.ch/it/scheda/?id=YTxOBkrEa0ILSWEvPWmprQ
+
+### Pfadi Sirius (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Uster
+- Sito web: https://pfadi-sirius.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/1624/pfadi-sirius/ https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Su Ojou: https://ojou.ch/it/scheda/?id=Awcz97wTLgB5eRIUPSnR_Q
 
 ### Pfadi SIRIUS (Uster) (società o organizzazione)
 - Attività: Scout
@@ -540,6 +639,12 @@
 - Indirizzo: Roggwil (BE)
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/roggwil-be/745/67696
 - Su Ojou: https://ojou.ch/it/scheda/?id=kg8xHPXS74hpJFHDegeJ7A
+
+### Pfadi SMB (società o organizzazione)
+- Attività: Scout
+- Sito web: https://pfadismb.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/417/pfadi-smb/
+- Su Ojou: https://ojou.ch/it/scheda/?id=iEfyxfBjrC5UXWavsORXeg
 
 ### Pfadi Sodales (società o organizzazione)
 - Attività: Scout
@@ -578,16 +683,25 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14220
 - Su Ojou: https://ojou.ch/it/scheda/?id=MXm-iVaq-e6hIJOlXZ5Zag
 
+### Pfadi St-Sebastian (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Brig-Glis
+- Su Ojou: https://ojou.ch/it/scheda/?id=ehWrwvajOTiAT_BUl8r5gg
+
 ### Pfadi St-Sebastian (Brig) (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Brig-Glis
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/266517
 - Su Ojou: https://ojou.ch/it/scheda/?id=NT3d7xXBMf9Q3-k-YLSpGw
 
+### Pfadi St. Anna (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/2830/pfadi-st-anna/
+- Su Ojou: https://ojou.ch/it/scheda/?id=XXpMzi_K6etYn0A7a2GX-g
+
 ### Pfadi St. Anton Luzern (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90752
 - Su Ojou: https://ojou.ch/it/scheda/?id=aymNs_Qm1rxekcfGl28xgQ
 
 ### Pfadi St. Benno (società o organizzazione)
@@ -624,7 +738,7 @@
 ### Pfadi St. Franziskus (società o organizzazione)
 - Attività: Scout
 - Indirizzi: Bremgarten bei Bern; Zollikofen
-- Descrizione: Sources: https://www.3047.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/zollikofen/845/13960
+- Descrizione: Sources: https://www.3047.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=5ti59Ae-B6kgKlpgpg9zKQ
 
 ### Pfadi St. Gallus (società o organizzazione)
@@ -637,7 +751,7 @@
 ### Pfadi St. Georg Aarau (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Aarau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69664 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Descrizione: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=Xjdz3ffQa9VQJ-mc2kqGrA
 
 ### Pfadi St. Georg Gossau-Niederwil (società o organizzazione)
@@ -667,7 +781,6 @@
 ### Pfadi St. Hedwig Sursee (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Sursee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/mauensee/2225/266653 https://www.localcities.ch/fr/associations/oberkirch/2245/266653 https://www.localcities.ch/fr/associations/schenkon/2265/266653 https://www.localcities.ch/fr/associations/sursee/2249/266653
 - Su Ojou: https://ojou.ch/it/scheda/?id=DOH2-n6auBeSUKg-CAML5w
 
 ### Pfadi St. Jakob Eschenbach (società o organizzazione)
@@ -691,13 +804,12 @@
 ### Pfadi St. Karl (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rickenbach (LU)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rickenbach-lu/2261/104580 https://www.rickenbach.ch/rickenbacher/vereine/
+- Descrizione: Sources: https://www.rickenbach.ch/rickenbacher/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=sijK4fFeSX8cacetXb_f8Q
 
 ### Pfadi St. Karl Rickenbach (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Rickenbach (LU)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rickenbach-lu/2261/266649
 - Su Ojou: https://ojou.ch/it/scheda/?id=qseyaYbUs3NWC38XCZi6bQ
 
 ### Pfadi St. Laurentius (società o organizzazione)
@@ -706,6 +818,12 @@
 - Sito web: http://www.laurentius.ch/
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/degersheim/4501/203408 https://www.degersheim.ch/DE/53/Vereine.htm https://www.localcities.ch/fr/associations/flawil/4513/203408
 - Su Ojou: https://ojou.ch/it/scheda/?id=R0lYz0-8Sgh1PbqCRHdJmg
+
+### Pfadi St. Laurentius Dallenwil (società o organizzazione)
+- Attività: Scout
+- Sito web: https://www.pfadi-dallenwil.ch/
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/508/pfadi-st-laurentius-dallenwil/
+- Su Ojou: https://ojou.ch/it/scheda/?id=-R1cG2AJsxNjQgxAJNy0Kg
 
 ### Pfadi St. Leodegar Pratteln (società o organizzazione)
 - Attività: Scout
@@ -741,7 +859,6 @@
 ### Pfadi St. Martin Sursee (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Sursee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sursee/2249/296482
 - Su Ojou: https://ojou.ch/it/scheda/?id=uwRc699oS6A0gW0VrJl_jQ
 
 ### Pfadi St. Martin, Altdorf (società o organizzazione)
@@ -765,7 +882,6 @@
 ### Pfadi St. Martin, Sursee (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Sursee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103676
 - Su Ojou: https://ojou.ch/it/scheda/?id=Yq822fSgUzim-kJqjuM6hA
 
 ### Pfadi St. Mauritius-Nansen (società o organizzazione)
@@ -783,7 +899,6 @@
 ### Pfadi St. Michael Luzern (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/90716
 - Su Ojou: https://ojou.ch/it/scheda/?id=9aKYe4exiNxFv1PKsR0TbA
 
 ### Pfadi St. Nikolaus Frauenfeld (società o organizzazione)
@@ -791,6 +906,11 @@
 - Indirizzo: Frauenfeld
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164052
 - Su Ojou: https://ojou.ch/it/scheda/?id=iwHj5u52TOs3XfA1dE6WsA
+
+### Pfadi St. Oswald (società o organizzazione)
+- Attività: Scout
+- Descrizione: Sources: https://pfadi.swiss/de/go/mitmachen/detail/2841/pfadi-st-oswald/
+- Su Ojou: https://ojou.ch/it/scheda/?id=39WC2ei1mzoBnqB1sXwY2Q
 
 ### Pfadi St. Oswald Sargans (società o organizzazione)
 - Attività: Scout
@@ -880,7 +1000,7 @@
 ### Pfadi Steibruch Ostermundigen (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Ostermundigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15216 https://www.ostermundigen.ch/de/vereinsverzeichnis/
+- Descrizione: Sources: https://www.ostermundigen.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=QEtxBRm2zSe8zCgG2zVwRw
 
 ### Pfadi Stein am Rhein (società o organizzazione)
@@ -895,16 +1015,19 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/150732
 - Su Ojou: https://ojou.ch/it/scheda/?id=VBslea_-m4_enlP6AvzrKQ
 
+### Pfadi Sunnebärg (società o organizzazione)
+- Attività: Scout
+- Indirizzo: Basel
+- Su Ojou: https://ojou.ch/it/scheda/?id=nlZ7mN6mk9plNvFPytVk8w
+
 ### Pfadi Sunnebärg (Basel) (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/42480
 - Su Ojou: https://ojou.ch/it/scheda/?id=M70y3CBUQK_8E-dnQubrkQ
 
 ### Pfadi Sunnebärg (Ederswiler) (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Ederswiler
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ederswiler/8705/266609
 - Su Ojou: https://ojou.ch/it/scheda/?id=0HZy86YZXw_yv2mGfUkwgw
 
 ### Pfadi TEO Bärgstai (società o organizzazione)
@@ -923,101 +1046,4 @@
 ### Pfadi Thierstein (società o organizzazione)
 - Attività: Scout
 - Indirizzo: Stein (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/stein-ag/5677/266465
 - Su Ojou: https://ojou.ch/it/scheda/?id=f03C42KeOgQPN64ssQBaeg
-
-### Pfadi Thierstein Breitenbach (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Breitenbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/breitenbach/3669/266577
-- Su Ojou: https://ojou.ch/it/scheda/?id=Jms16Uu9n7zF-cfoWptF6A
-
-### Pfadi Thierstein Stein AG (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Stein (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/stein-ag/5677/266585
-- Su Ojou: https://ojou.ch/it/scheda/?id=ZuSxEtXygugQjirrXx7SXg
-
-### Pfadi Thierstein, Stein AG (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Mumpf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/mumpf/5701/51100
-- Su Ojou: https://ojou.ch/it/scheda/?id=bLAXJz5I0qgfoqYvr1KMyA
-
-### Pfadi Thurgau (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Frauenfeld
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/266753
-- Su Ojou: https://ojou.ch/it/scheda/?id=q_JDEXO_yfbEQrWMVhmHTg
-
-### Pfadi Tödi (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Glarus
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus/2661/181740
-- Su Ojou: https://ojou.ch/it/scheda/?id=Bu5bF8bsBG_X9WZ7Smlx8w
-
-### Pfadi Tornado Neuenegg (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Neuenegg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/neuenegg/1421/19316
-- Su Ojou: https://ojou.ch/it/scheda/?id=wHhJoXLvB46tPf0dEfS7eg
-
-### Pfadi Trogen (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Trogen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/trogen/4193/266829
-- Su Ojou: https://ojou.ch/it/scheda/?id=WioQsvnTrlsVi-DFT-67uw
-
-### Pfadi Trotz Allem - PTA (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Altdorf (UR)
-- Descrizione: Sources: https://altdorf.ch/themen/kultur-sport-freizeit/vereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=tpx9ucWKi83pGbYot744NQ
-
-### Pfadi Turmfalken Kirchberg (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Rüdtligen-Alchenflüh
-- Descrizione: Sources: https://www.ruedtligen-alchenflueh.ch/de/vereinsverzeichnis/index.php
-- Su Ojou: https://ojou.ch/it/scheda/?id=B8JfCBJSY4vdMskQk68IzQ
-
-### Pfadi Turmfalken Kirchberg | Natur (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Ersigen
-- Descrizione: Sources: https://www.ersigen.ch/directories/vereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=kZEiAv0xu5IWSw1hjniqMA
-
-### Pfadi und Wölfe Höfe (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Freienbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186384
-- Su Ojou: https://ojou.ch/it/scheda/?id=LMChqJK-1A3BQIy6nbrt7Q
-
-### Pfadi Unspunne (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Matten bei Interlaken
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/matten-bei-interlaken/1237/266417
-- Su Ojou: https://ojou.ch/it/scheda/?id=BiJCt0XazSEWex53jpGomw
-
-### Pfadi Uri (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Erstfeld
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/erstfeld/2393/266945
-- Su Ojou: https://ojou.ch/it/scheda/?id=N9oToxGSy1wYRhkjVRgBkw
-
-### Pfadi URO (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Urdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/urdorf/617/191348
-- Su Ojou: https://ojou.ch/it/scheda/?id=7EiUdeNCaj3lDqKHJItA_Q
-
-### Pfadi Urstein (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Herisau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/herisau/4141/266845
-- Su Ojou: https://ojou.ch/it/scheda/?id=aRkyslVwgNBMHRFxij4pBw
-
-### Pfadi Urstein Herisau (società o organizzazione)
-- Attività: Scout
-- Indirizzo: Herisau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199884
-- Su Ojou: https://ojou.ch/it/scheda/?id=asUv4iAI2qW7Vt4rzWb5Sg

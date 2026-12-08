@@ -1,10 +1,10 @@
 # Hockey in-line su Ojou
 
-> Gli annunci su Ojou con l'attività Hockey in-line (Inline hockey (en), Hockey inline (fr), Inlinehockey (de)). 122 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Hockey in-line (Inline hockey (en), Hockey inline (fr), Inlinehockey (de)). 125 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
 
 Hockey sui pattini in linea con il disco, al coperto o all'aperto.
 
-Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.txt).
+Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.txt), [Hockey su pista](https://ojou.ch/llms/it/activities/rink-hockey.txt).
 
 ### Berner Landhockey-Club 1945 (società o organizzazione)
 - Attività: Hockey in-line
@@ -33,7 +33,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### FIH Muri - Freiämter Inline Hockey Club Muri (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Bremgarten (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85676
 - Su Ojou: https://ojou.ch/it/scheda/?id=uyKWP8lXrTe-cP9LZjXlfQ
 
 ### Frauenrollhockey. 1989 gründete Diessbach als erst zweiter Verein der Schweiz (società o organizzazione)
@@ -64,7 +63,7 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Wengi
 - Sito web: http://www.wengidevils.ch/
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wengi/917/21480 https://wengi-be.ch/dorfleben/vereine/ https://www.localcities.ch/fr/associations/rapperswil-be/693/21480
+- Descrizione: Sources: https://wengi-be.ch/dorfleben/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=SK53ctO57QEq1MYHdBa9Wg
 
 ### IHC Scallywags (Inlinehockeyclub) (società o organizzazione)
@@ -76,7 +75,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### IHC Wettingen (Inlinehockeyclub Wettingen) (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Würenlos
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81388
 - Su Ojou: https://ojou.ch/it/scheda/?id=H05IS78blZqNB_6dM1Tmuw
 
 ### IHCS Inline Hockey-Club Stansstad (società o organizzazione)
@@ -112,8 +110,13 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Inline Hockey Club Buchrain/Ebikon (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Buchrain
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/buchrain/2133/94584
 - Su Ojou: https://ojou.ch/it/scheda/?id=tWYH1b013zbiC3ZOrFgdDQ
+
+### Inline Hockey Club Cobras Escholzmatt (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Schangnau
+- Descrizione: Sources: https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=RZTR24gCKG916z0aBLs0Pw
 
 ### Inline Hockey Club Cobras Escholzmatt (Escholzmatt-Marbach) (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
@@ -124,7 +127,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Inline Hockey Club Cobras Escholzmatt (Schangnau) (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Schangnau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102344
 - Su Ojou: https://ojou.ch/it/scheda/?id=OJB5sK0iJorMiHHSbVECgQ
 
 ### Inline Hockey Club Flyers Capolago (società o organizzazione)
@@ -184,7 +186,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Inline Hockey Klub Hurricanes Lenzburg (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Ammerswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/83312
 - Su Ojou: https://ojou.ch/it/scheda/?id=w3cRsQG98tK-0UWi_Wl83A
 
 ### Inline Hockey Rangers Lugano-Sorengo (società o organizzazione)
@@ -204,6 +205,11 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 - Indirizzo: Boppelsen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/boppelsen/253/140232
 - Su Ojou: https://ojou.ch/it/scheda/?id=FjuIfrEss5QP4ODT0m-aAw
+
+### Inline Team Limmattal (società o organizzazione)
+- Attività: Hockey in-line
+- Indirizzo: Dübendorf
+- Su Ojou: https://ojou.ch/it/scheda/?id=3zkTBOpg9m9T_MSPGQg-Eg
 
 ### Inline Team Limmattal (Dübendorf) (società o organizzazione)
 - Attività: Hockey in-line
@@ -305,7 +311,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Inlinehockey Club Mad Skulls, Koblenz (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Leuggern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/leuggern/5785/77988
 - Su Ojou: https://ojou.ch/it/scheda/?id=x0wF6vYFvr1lS1pB6hRLvA
 
 ### Inlinehockey-Club Bulldogs Horgen (società o organizzazione)
@@ -341,7 +346,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Inlinehockeyclub IHC Wie Gseehsch Us?!, Kirchberg (società o organizzazione)
 - Attività: Calcio, Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Rüdtligen-Alchenflüh
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26600
 - Su Ojou: https://ojou.ch/it/scheda/?id=bOEjDmyf1bMSWdrcnsjkZw
 
 ### Inlineracer (società o organizzazione)
@@ -437,7 +441,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Servette HC Hockey sur gazon (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/240250
 - Su Ojou: https://ojou.ch/it/scheda/?id=mZW0J9yEMrTVCI8vl-YLQw
 
 ### SHC Aegerten Brügg (Strassenhockeyclub) (società o organizzazione)
@@ -643,13 +646,11 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Skater-Hockey "SHC Dzos-Volants" (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Sévaz
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sevaz/2729/300495
 - Su Ojou: https://ojou.ch/it/scheda/?id=e_3rmsyPCbYeafKG-3U4Sw
 
 ### Skater/Inline Hockey Club La Neuveville (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: La Neuveville
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/la-neuveville/1497/248030
 - Su Ojou: https://ojou.ch/it/scheda/?id=CCL77cMoyBPiYIPdX4PneA
 
 ### Speed Inliner Basilisk (società o organizzazione)
@@ -715,7 +716,6 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 ### Streethockeyclub Langenthal Devils (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
 - Indirizzo: Langenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67308
 - Su Ojou: https://ojou.ch/it/scheda/?id=lmxmoy5qkwiKJj-i9eDSDw
 
 ### Streethockeyclub Strassenteufel Züri Oberland Stäfa (società o organizzazione)
@@ -741,3 +741,10 @@ Vedi anche: [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.t
 - Indirizzi: Bogis-Bossey; Chavannes-de-Bogis; Chavannes-des-Bois; Commugny; Coppet; Crans (VD); Founex; Mies; Tannay
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bogis-bossey/7309/298935 https://www.localcities.ch/fr/associations/chavannes-de-bogis/7373/298935 https://www.localcities.ch/fr/associations/chavannes-des-bois/7369/298935 https://www.localcities.ch/fr/associations/commugny/7353/298935 https://...
 - Su Ojou: https://ojou.ch/it/scheda/?id=DX2-vA4rJljbQCoPpBq3UA
+
+### Streethockey Club Seetal Admirals (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Lenzburg
+- Sito web: https://seetal-admirals.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/durrenasch/5329/244434 https://www.localcities.ch/fr/associations/hallwil/5541/244434 https://www.localcities.ch/fr/associations/hunzenschwil/5537/244434 https://www.localcities.ch/fr/associations/lenzburg/5481/244434 https://www.localcities.ch/...
+- Su Ojou: https://ojou.ch/it/scheda/?id=vnU9INNNaUbf-zfIR4Tgng

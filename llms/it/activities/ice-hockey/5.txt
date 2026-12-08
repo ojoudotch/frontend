@@ -1,6 +1,6 @@
 # Hockey su ghiaccio su Ojou: Codici postali 5000-5999: Argovia
 
-> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 4 annunci, ordinati per codice postale.
+> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 8 annunci, ordinati per codice postale.
 
 ### Kunsteisbahn Region Aarau (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -8,11 +8,24 @@
 - Descrizione: Indoor rink. Home rink of Argovia Stars, EHC Kleindöttingen. Sources: https://www.sihf.ch/de/game-center/club/teams/102039 https://www.openstreetmap.org/node/12374005841 https://www.openstreetmap.org/node/12374005842 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=ng_ktUVePtY-alQ6DRaygg
 
+### UHC T.S. Unterkulm (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Sporthalle Hofstatt, Kaisten
+- Descrizione: Sources: https://wc.swissunihockey.ch/clubs https://www.localcities.ch/fr/associations/unterkulm/5377/88036
+- Su Ojou: https://ojou.ch/it/scheda/?id=CybWSBvVn9uEwEbMXiemWw
+
 ### Kunsteisbahn Tägerhard (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Tägerhardstrasse 122, 5430 Wettingen
 - Descrizione: Home rink of HC Limmattal Wings. Sources: https://www.sihf.ch/de/game-center/club/teams/101019 https://www.myswitzerland.com/en-ch/experiences/eisbahn-taegi-wettingen/
 - Su Ojou: https://ojou.ch/it/scheda/?id=Z0kX3qHaf-ZLaCjyJ0s5NA
+
+### Streethockey Club Seetal Admirals (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Lenzburg
+- Sito web: https://seetal-admirals.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/durrenasch/5329/244434 https://www.localcities.ch/fr/associations/hallwil/5541/244434 https://www.localcities.ch/fr/associations/hunzenschwil/5537/244434 https://www.localcities.ch/fr/associations/lenzburg/5481/244434 https://www.localcities.ch/...
+- Su Ojou: https://ojou.ch/it/scheda/?id=vnU9INNNaUbf-zfIR4Tgng
 
 ### Eishalle Schüwo Park (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -21,8 +34,20 @@
 - Descrizione: Indoor rink. Home rink of Full Flash Rangers, HC Fischbach-Göslikon, HC Wohlen Freiamt. Sources: https://www.sihf.ch/de/game-center/club/teams/102027 https://www.zshl.ch/ https://www.openstreetmap.org/way/651603007 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZMO7O8QTTaUPNOv_ncEaOw
 
+### Hockey Reinach (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Kunsteisbahn Oberwynental, Im Moos, 5734 Reinach
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102155
+- Su Ojou: https://ojou.ch/it/scheda/?id=F85icVik_6_3Ruk0bBRpHw
+
 ### Kunsteisbahn Oberwynental (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Im Moos, 5734 Reinach
 - Descrizione: Indoor rink. Home rink of Hockey Innerschwyz HCI, Hockey Reinach, SC Reinach. Sources: https://www.sihf.ch/de/game-center/club/teams/101179 https://www.openstreetmap.org/way/206318294 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-oberwynental/
 - Su Ojou: https://ojou.ch/it/scheda/?id=6GejiP6fF1CO-fG8kG3VEQ
+
+### SC Reinach (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Kunsteisbahn Oberwynental, Im Moos, 5734 Reinach
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102067
+- Su Ojou: https://ojou.ch/it/scheda/?id=aqVEUgtdw2upLgAIJVCLzQ

@@ -1,6 +1,6 @@
 # Basketball auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Basketball (Basketball (en), Basketball (fr), Pallacanestro (it)). 302 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Basketball (Basketball (en), Basketball (fr), Pallacanestro (it)). 380 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
 
 Mannschaftssport mit Ball, in der Halle oder auf Aussenplätzen.
 
@@ -8,5 +8,8 @@ Siehe auch: [Volleyball](https://ojou.ch/llms/de/activities/volleyball.txt), [Ha
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-1.txt): 172 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-2.txt): 130 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/basketball/1.txt): 5 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/basketball/5.txt): 1 Eintrag
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/basketball/8.txt): 4 Einträge
+- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-1.txt): 185 Einträge
+- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-2.txt): 185 Einträge

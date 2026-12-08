@@ -1,6 +1,6 @@
 # Hockey sur glace sur Ojou : Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale
 
-> Fait partie de [Hockey sur glace sur Ojou](https://ojou.ch/llms/fr/activities/ice-hockey.txt). 5 annonces, triées par code postal.
+> Fait partie de [Hockey sur glace sur Ojou](https://ojou.ch/llms/fr/activities/ice-hockey.txt). 10 annonces, triées par code postal.
 
 ### Eissportzentrum Lerchenfeld (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace, Curling
@@ -9,17 +9,41 @@
 - Description : Indoor rink. Home rink of EHC Teufen, Flawil, Gekkos, HC Eisbären St. Gallen, HC Gallusbären, HC Ice Breakers, Hallo Velo, Polysport, Red Bulls, SC Eisbären Wil. Sources: https://www.sihf.ch/de/game-center/club/teams/101168 https://www.openstreetmap.org/way/160840169 https://www.openstreetmap.org...
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bknohD5AWx5vbfpARvRqfg
 
+### HC Eisbären St. Gallen (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Eissportzentrum Lerchenfeld, Zürcher Strasse 152, 9014 St. Gallen
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101168
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4EQicuftsnhMPlie9AGSFw
+
 ### Eishalle Herisau (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
 - Adresse : Kasernenstrasse 71, 9100 Herisau
 - Description : Indoor rink. Home rink of Blue Guard Hockey Team, Schlittschuh-Club Herisau. Sources: https://www.sihf.ch/de/game-center/club/teams/101037 https://www.openstreetmap.org/node/4241275546 https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1YtGeLNl1kaq3W7kRjI4vQ
 
+### Schlittschuh-Club Herisau (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Sportzentrum Herisau, Kasernenstrasse 71, 9100 Herisau
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101037
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fKvoQZ1HHshRru9lKOLpBg
+
 ### Kunsteisbahn Uzehalle (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace, Curling
 - Adresse : Sportstrasse, 9244 Niederuzwil
 - Description : Indoor rink. Home rink of EHC Uzwil. Sources: https://www.sihf.ch/de/game-center/club/teams/101079 https://www.openstreetmap.org/way/29267506 https://www.openstreetmap.org/way/448945119 https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=I2OL25DSG0jiUIGH257eIw
+
+### Rheintal Future (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Sportanlagen Aegeten Rheintal, Aegetenstrasse 62, 9443 Widnau
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101341
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=11qzl8Mq-U_7ql_9-MRNzw
+
+### Schlittschuhclub Rheintal (club ou organisation)
+- Activités : Hockey sur glace
+- Adresse : Sportanlagen Aegeten Rheintal, Aegetenstrasse 62, 9443 Widnau
+- Description : Sources: https://www.sihf.ch/de/game-center/club/101052
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tXNC3ldV5IfWRqK_5wCVUg
 
 ### Sportanlagen Aegeten Rheintal (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
@@ -32,3 +56,10 @@
 - Adresse : Feldstrasse 40, 9500 Wil
 - Description : Indoor rink. Home rink of Eisclub Wil, HC Bandits, HC Hinterthurgau. Sources: https://www.sihf.ch/de/game-center/club/teams/101084 https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4HGiFYcnj79vrHV7U1wzxQ
+
+### United Toggenburg Bazenheid (club ou organisation)
+- Activités : Unihockey, Hockey sur glace
+- Adresses : Ifang, 9602 Bazenheid; Turnhalle Rietstein, Ebnaterstrasse 40, 9630 Wattwil; Schöntalstrasse 7, 9244 Niederuzwil
+- Site web : https://www.unitedtoggenburg.ch/
+- Description : Sources: https://wc.swissunihockey.ch/clubs https://www.kirchberg.ch/freizeit/vereine.html/40 https://www.unitedtoggenburg.ch/wp/category/hallen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=v6rB02t8gsCQ4Z34eppZKw

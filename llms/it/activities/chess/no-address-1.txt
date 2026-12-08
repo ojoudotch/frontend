@@ -1,11 +1,10 @@
 # Scacchi su Ojou: Senza indirizzo (parte 1 di 2)
 
-> Parte di [Scacchi su Ojou](https://ojou.ch/llms/it/activities/chess.txt). 180 annunci, ordinati per codice postale.
+> Parte di [Scacchi su Ojou](https://ojou.ch/llms/it/activities/chess.txt). 204 annunci, ordinati per codice postale.
 
 ### Achterclub Schachen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Malters
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/malters/2185/98420
 - Su Ojou: https://ojou.ch/it/scheda/?id=vaBuMfzB3qnX-WWoMReuAQ
 
 ### Akademischer Schachsclub Reti (società o organizzazione)
@@ -23,31 +22,27 @@
 ### Badminton-Club Schachen-Malters (società o organizzazione)
 - Attività: Badminton, Scacchi
 - Indirizzo: Werthenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/werthenstein/2045/98916
 - Su Ojou: https://ojou.ch/it/scheda/?id=-aqgdKaOvgm7l9qJF7jfbQ
 
 ### Badmintonclub Schachen-Malters (società o organizzazione)
 - Attività: Badminton, Scacchi
 - Indirizzo: Werthenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/werthenstein/2045/98920 https://werthenstein.ch/freizeit-tourismus/freizeit/vereinsverzeichnis/
+- Descrizione: Sources: https://werthenstein.ch/freizeit-tourismus/freizeit/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=LZsGT0AyRuYvNPJMzc1NCw
 
 ### Basel Schachverein Ladia (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/225946
 - Su Ojou: https://ojou.ch/it/scheda/?id=6zBfr5UPgMbiDVwbJEljrA
 
 ### Basel Schachverein Ladja (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/296638
 - Su Ojou: https://ojou.ch/it/scheda/?id=DDJ3y4l92sPP-bFxHJI6iA
 
 ### Basel Sportclub Novartis Sektion Schach (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/226326
 - Su Ojou: https://ojou.ch/it/scheda/?id=p0VOqhiY2r_jWPBDb05_mA
 
 ### Brass Band Werthenstein-Schachen (società o organizzazione)
@@ -59,7 +54,6 @@
 ### CDE Porrentruy Cercle d'échecs Ajoie (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Porrentruy
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/porrentruy/8869/226462
 - Su Ojou: https://ojou.ch/it/scheda/?id=t64zh9L4Npj4gledmfTyow
 
 ### CDS Massagno Scacchi (società o organizzazione)
@@ -78,7 +72,6 @@
 ### Cercle d'Echecs du JURA (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Delémont
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/delemont/8681/226018
 - Su Ojou: https://ojou.ch/it/scheda/?id=TBqflakL-tsowBnlmzcHAg
 
 ### Cercle d'échecs et d'art Valaisan (società o organizzazione)
@@ -96,7 +89,6 @@
 ### Chur Schachfreunde (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Chur
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/chur/4865/226030
 - Su Ojou: https://ojou.ch/it/scheda/?id=h6jesaqEp0MYU0AWJXPzqQ
 
 ### Circolo scacchistico BiancoNero (società o organizzazione)
@@ -154,23 +146,27 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222599
 - Su Ojou: https://ojou.ch/it/scheda/?id=BDIkH_bI4XYeSicPRkFMqg
 
+### Club d'échecs de Court (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Court
+- Descrizione: Sources: https://www.court.ch/vivre/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=6TszOm2kI7pTOUBag7xPaA
+
 ### Club d’échecs de Court (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Court
 - Sito web: http://www.cecourt.com/
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/court/1465/11780 https://www.court.ch/vivre/societes-locales
+- Descrizione: Sources: https://www.court.ch/vivre/societes-locales
 - Su Ojou: https://ojou.ch/it/scheda/?id=TYYGQT2wE3r40nKiJ-IOBg
 
 ### Club d'échecs de Fribourg (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Fribourg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/294650
 - Su Ojou: https://ojou.ch/it/scheda/?id=Q00FytLmP-sJjMG9ybzzGg
 
 ### Club d'échecs de Genève (CEG) (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/294570
 - Su Ojou: https://ojou.ch/it/scheda/?id=AE6n1Bdduk02j3CiShBs0w
 
 ### Club d'échecs de La Béroche (società o organizzazione)
@@ -182,7 +178,6 @@
 ### Club d'échecs de la Ville de Genève (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/294578
 - Su Ojou: https://ojou.ch/it/scheda/?id=rpmF1-kISKpA6VYcpgQ_8A
 
 ### Club d'échecs de Monthey (società o organizzazione)
@@ -206,7 +201,6 @@
 ### Club d'échecs de Romont (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Romont (FR)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/294658
 - Su Ojou: https://ojou.ch/it/scheda/?id=6NUhXf1WrRzodzbUrOlIRg
 
 ### Club d'échecs de Sierre (società o organizzazione)
@@ -224,7 +218,6 @@
 ### Club d'échecs des Cavaliers Fous (società o organizzazione)
 - Attività: Equitazione, Scacchi
 - Indirizzo: Carouge (GE)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/294582
 - Su Ojou: https://ojou.ch/it/scheda/?id=EaeMX7thCV3AOhFYkj-1NA
 
 ### CLUB D'ÉCHECS ÉPALINGES (società o organizzazione)
@@ -284,7 +277,6 @@
 ### Club des amateurs d'échecs (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/294562
 - Su Ojou: https://ojou.ch/it/scheda/?id=0piqqfvnx59-UQ5OG-un4Q
 
 ### Clubs d'échecs Val-de-Travers (società o organizzazione)
@@ -309,19 +301,16 @@
 ### Échecs-Club Bois-Gentil (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/294566
 - Su Ojou: https://ojou.ch/it/scheda/?id=9-WoLcH-Ne7Adxd3QgkdhA
 
 ### École d'échecs de Genève (EEG) (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/294574
 - Su Ojou: https://ojou.ch/it/scheda/?id=gONx1zIT4ayrxxcHJgf6Xg
 
 ### Ecole Échecs de la Gruyère (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Bulle
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bulle/2897/294662
 - Su Ojou: https://ojou.ch/it/scheda/?id=Omv5IMbhzumPa06y0XXuxg
 
 ### ESV Schach (società o organizzazione)
@@ -340,13 +329,11 @@
 ### Genève Club d'Échecs des Cavaliers Fous (società o organizzazione)
 - Attività: Equitazione, Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/226138
 - Su Ojou: https://ojou.ch/it/scheda/?id=gL21RC3L_DuVKB0grYzx8Q
 
 ### Genève Ecole d'Echecs (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Genève
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/226154
 - Su Ojou: https://ojou.ch/it/scheda/?id=amvH2pAzrC_efqrdGG2ozg
 
 ### Gewerbeverein Malters Schwarzenberg Schachen (società o organizzazione)
@@ -384,7 +371,7 @@
 ### Jugendschach Schachklub Aarau (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Aarau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69568 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Descrizione: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=nPrgOfvFT2p0E9eouDidBA
 
 ### L'Areuse Club d'échecs (società o organizzazione)
@@ -396,7 +383,6 @@
 ### Lesegesellschaft Schachen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Oberegg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberegg/4249/207632
 - Su Ojou: https://ojou.ch/it/scheda/?id=tyY5mqdIlsDsEmd2h7rjBg
 
 ### Männersportverein Schachen (società o organizzazione)
@@ -444,7 +430,7 @@
 ### Riehen Schachgesellschaft (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Riehen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/riehen/3705/226486 https://www.riehen.ch/vereinsverzeichnis/
+- Descrizione: Sources: https://www.riehen.ch/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=ABzEjJIaPiFNeqYdP7At0g
 
 ### Rümlig-Buebe Schachen (società o organizzazione)
@@ -458,6 +444,12 @@
 - Indirizzo: Malters
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/malters/2185/98668
 - Su Ojou: https://ojou.ch/it/scheda/?id=rVlBMey9uXeGrJ0HiK0N4A
+
+### SC Zimmerberg (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Horgen
+- Sito web: https://www.schachclubzimmerberg.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=XR96hmknmWvNRqd2zYT8Bg
 
 ### Schach Club Embrach (società o organizzazione)
 - Attività: Scacchi
@@ -474,25 +466,26 @@
 ### Schach Klub Birseck (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Münchenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46272
 - Su Ojou: https://ojou.ch/it/scheda/?id=ALqX9SQNAxSxyXijKVga4Q
+
+### Schach Senioren Zentralschweiz ZSS (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Ebikon
+- Su Ojou: https://ojou.ch/it/scheda/?id=Upcv0hXt0T2pkkJ5CitRnQ
 
 ### Schach Senioren Zentralschweiz ZSS (Ebikon) (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Ebikon
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94232
 - Su Ojou: https://ojou.ch/it/scheda/?id=VUl9IL3oG_trfisuXc0i7g
 
 ### Schach Senioren Zentralschweiz ZSS (Luzern) (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/92000
 - Su Ojou: https://ojou.ch/it/scheda/?id=p8jWreHAtuZI5T2gLpwfYA
 
 ### Schach-Club Birseck (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Münchenstein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46292
 - Su Ojou: https://ojou.ch/it/scheda/?id=3b2-cwWVGlgxaWMdIprycw
 
 ### Schach-Club Dübendorf (società o organizzazione)
@@ -504,7 +497,6 @@
 ### Schach-Club Kaiseraugst (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Kaiseraugst
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49704
 - Su Ojou: https://ojou.ch/it/scheda/?id=3Ndvc0E0JRMM_gPNWZZH_g
 
 ### Schach-Club Romanshorn (società o organizzazione)
@@ -516,7 +508,6 @@
 ### Schach-Club Rothrist (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Aarburg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarburg/5697/63668
 - Su Ojou: https://ojou.ch/it/scheda/?id=18Mn4p7bVuUfmHtPDpNUHg
 
 ### Schach-Nächtler Schachen (società o organizzazione)
@@ -540,7 +531,6 @@
 ### Schachclub Belp (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Belp
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/belp/1729/17756
 - Su Ojou: https://ojou.ch/it/scheda/?id=K3WKHRVzXe0b9_9eGOzlkg
 
 ### Schachclub Bischofszell (società o organizzazione)
@@ -588,7 +578,6 @@
 ### Schachclub Dagmersellen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Dagmersellen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dagmersellen/2313/105876
 - Su Ojou: https://ojou.ch/it/scheda/?id=tSf0ylKcFX3K0JswHpm_5A
 
 ### Schachclub Diessenhofen (società o organizzazione)
@@ -618,7 +607,7 @@
 ### Schachclub Escholzmatt (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Escholzmatt-Marbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/escholzmatt-marbach/2057/102096 https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
+- Descrizione: Sources: https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=djI_phabnxMWpU72AOAAQQ
 
 ### Schachclub Frauenfeld (società o organizzazione)
@@ -630,13 +619,11 @@
 ### Schachclub Freiamt (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Wohlen (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/296118
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZlOSGT0cHb5QmUC8CHcKqw
 
 ### Schachclub Gelterkinden (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Gelterkinden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55904
 - Su Ojou: https://ojou.ch/it/scheda/?id=LVwqHyXTYocedPMRLbj2eA
 
 ### Schachclub Glattbrugg (società o organizzazione)
@@ -666,7 +653,6 @@
 ### Schachclub Homberg (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Beinwil am See
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/87440
 - Su Ojou: https://ojou.ch/it/scheda/?id=XzW-bU3k0a9q-Zd5Z2SXow
 
 ### Schachclub Höngg (società o organizzazione)
@@ -684,7 +670,6 @@
 ### Schachclub Interlaken (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Spiez
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/spiez/1669/34040
 - Su Ojou: https://ojou.ch/it/scheda/?id=ce001Hh1-QpwyOcv6l86Gg
 
 ### Schachclub Kaltbrunn (società o organizzazione)
@@ -702,7 +687,6 @@
 ### Schachclub Laufenburg e.V. (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Poschiavo
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/poschiavo/4589/137584
 - Su Ojou: https://ojou.ch/it/scheda/?id=dk042InK3lrSal99X6dt4A
 
 ### Schachclub Lauftental-Thierstein (società o organizzazione)
@@ -726,7 +710,6 @@
 ### Schachclub Littau (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/91992
 - Su Ojou: https://ojou.ch/it/scheda/?id=A5udc1oDvvWPr5X9gzv4wg
 
 ### Schachclub Löhningen (società o organizzazione)
@@ -745,14 +728,18 @@
 ### Schachclub Muhen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Muhen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/muhen/5025/72368
 - Su Ojou: https://ojou.ch/it/scheda/?id=3ovyOtc9yLnFLhhEY9ufVw
 
 ### Schachclub Musegg (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/96240
 - Su Ojou: https://ojou.ch/it/scheda/?id=9t54r9nrE4Gs7y-U-YU4vw
+
+### Schachclub Mutschellen (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Widen
+- Descrizione: Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
+- Su Ojou: https://ojou.ch/it/scheda/?id=i9Lassk6FSrHnYDTuDIayg
 
 ### Schachclub Mutschellen (Dielsdorf) (società o organizzazione)
 - Attività: Scacchi
@@ -769,7 +756,6 @@
 ### Schachclub Neu-Allschwil (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Allschwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/277141
 - Su Ojou: https://ojou.ch/it/scheda/?id=tyU3cBdi1wYD4H4IYq98qg
 
 ### Schachclub Niederlenz (società o organizzazione)
@@ -805,7 +791,6 @@
 ### Schachclub Oftringen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Oftringen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/oftringen/5729/226438
 - Su Ojou: https://ojou.ch/it/scheda/?id=K09ihCfqeKT49d2trD1_rw
 
 ### Schachclub Pfäffikon (società o organizzazione)
@@ -817,13 +802,11 @@
 ### Schachclub Pfeffingen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Pfeffingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/pfeffingen/3761/47192
 - Su Ojou: https://ojou.ch/it/scheda/?id=_JUfDU4k-34cCWIgsAAFJA
 
 ### Schachclub Prättigau (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Küblis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kublis/4873/131740
 - Su Ojou: https://ojou.ch/it/scheda/?id=-LSDJQ532b1JkMLRcWimXA
 
 ### Schachclub Rapperswil-Jona (società o organizzazione)
@@ -883,7 +866,6 @@
 ### Schachclub Schiers (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Küblis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kublis/4873/131748
 - Su Ojou: https://ojou.ch/it/scheda/?id=xlpM85MzgSLMtLo4_EectQ
 
 ### Schachclub Schlieren (società o organizzazione)
@@ -895,7 +877,6 @@
 ### Schachclub Scuol (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Scuol
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137144
 - Su Ojou: https://ojou.ch/it/scheda/?id=btw3N-NEk2TCRW269LQpUQ
 
 ### Schachclub Sins (società o organizzazione)
@@ -907,7 +888,6 @@
 ### Schachclub Sissach (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Sissach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sissach/3957/55048
 - Su Ojou: https://ojou.ch/it/scheda/?id=RH2la5HHZosj_GW9_V4KZw
 
 ### Schachclub Spiez (società o organizzazione)
@@ -937,7 +917,6 @@
 ### Schachclub Thal und Umgebung (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Lutzenberg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lutzenberg/4197/208100
 - Su Ojou: https://ojou.ch/it/scheda/?id=hVBxiRfLl3wV7QLDXvdxOA
 
 ### Schachclub Therwil (società o organizzazione)
@@ -961,13 +940,11 @@
 ### Schachclub Unterlimmattal (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Obersiggenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79788
 - Su Ojou: https://ojou.ch/it/scheda/?id=-Wd1-ez4v48M7Zc5h0vhXw
 
 ### Schachclub Utzenstorf (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Utzenstorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/utzenstorf/1129/27128
 - Su Ojou: https://ojou.ch/it/scheda/?id=qmIP4NycU7PxXm7wvyvZ7w
 
 ### Schachclub Uznach (società o organizzazione)
@@ -985,13 +962,11 @@
 ### Schachclub Villmergen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Wohlen (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/84312
 - Su Ojou: https://ojou.ch/it/scheda/?id=RH4JnE4ajwnNW8K8uU6QEA
 
 ### Schachclub Waldenburgertal (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Niederdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/niederdorf/4021/53964
 - Su Ojou: https://ojou.ch/it/scheda/?id=CKCdGGX4L3VrzeP14hXNGQ
 
 ### Schachclub Weinfelden (società o organizzazione)
@@ -1015,13 +990,11 @@
 ### Schachclub Wohlen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Wohlen (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/84304
 - Su Ojou: https://ojou.ch/it/scheda/?id=euvBkO9bcjqZrVfIRyqRlw
 
 ### Schachclub Worb (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Bern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/12700
 - Su Ojou: https://ojou.ch/it/scheda/?id=EDqNkK0MidlGjeQ5NGqdgg
 
 ### Schachclub Zimmerberg (società o organizzazione)
@@ -1033,7 +1006,6 @@
 ### Schachclub Zollikofen (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Zollikofen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13992
 - Su Ojou: https://ojou.ch/it/scheda/?id=bDFlIQonP76IIFIu8cztLQ
 
 ### Schachen Schützengesellschaft (società o organizzazione)
@@ -1051,13 +1023,11 @@
 ### Schachfreunde Brügg (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Brügg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/brugg/1517/10432
 - Su Ojou: https://ojou.ch/it/scheda/?id=80o8wVg-TYTHy9vgmqQSag
 
 ### Schachfreunde BVB (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/42616
 - Su Ojou: https://ojou.ch/it/scheda/?id=2x9IEyRr8lKEMXmTtgHMTw
 
 ### Schachfreunde Chur (società o organizzazione)
@@ -1075,7 +1045,6 @@
 ### Schachfreunde Wettingen-Spreitenbach (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Mägenwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/magenwil/5105/82736
 - Su Ojou: https://ojou.ch/it/scheda/?id=B7y8UmBlBmtQRTt9WP5t_w
 
 ### Schachgesellschaft Baden (società o organizzazione)
@@ -1087,5 +1056,116 @@
 ### Schachgesellschaft Biel · Société d'échecs Bienne (società o organizzazione)
 - Attività: Scacchi
 - Indirizzo: Biel/Bienne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8696
 - Su Ojou: https://ojou.ch/it/scheda/?id=3vxa16M1IiOa29Rpm1QwiA
+
+### Schachgesellschaft Emmenbrücke (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=1RPSMqmh8TShQDhE-wReMQ
+
+### Schachgesellschaft Luzern (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=untberHPpwdr2NyFNiOWQw
+
+### Schachgesellschaft Riehen (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Riehen
+- Su Ojou: https://ojou.ch/it/scheda/?id=EMSISQ14zOssih01mW-U-g
+
+### Schachgesellschaft Winterthur (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Winterthur
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157080
+- Su Ojou: https://ojou.ch/it/scheda/?id=msKihxYPRcWEeobkxRZzJw
+
+### Schachgesellschaft Zollikon (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Zollikon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zollikon/477/138512
+- Su Ojou: https://ojou.ch/it/scheda/?id=qom34gMry45QGUScKjOErA
+
+### Schachklub Aarau (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Aarau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69756
+- Su Ojou: https://ojou.ch/it/scheda/?id=VyzLLdrUPBNsYmi0r5H0ag
+
+### Schachklub Altdorf (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Altdorf (UR)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117584
+- Su Ojou: https://ojou.ch/it/scheda/?id=yI9Tw9u9_mOey6e8iTnTzw
+
+### Schachklub Altendorf (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Altendorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/altendorf/2453/188060
+- Su Ojou: https://ojou.ch/it/scheda/?id=kxlUw7sxSRTXxXgx-0RqoA
+
+### Schachklub Bad Zurzach (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Koblenz
+- Su Ojou: https://ojou.ch/it/scheda/?id=21_NCJE4i2hqJzDE9uiVdQ
+
+### Schachklub Bantiger (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Jegenstorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/jegenstorf/1141/23500
+- Su Ojou: https://ojou.ch/it/scheda/?id=k6Ux_yY0GMnDWPECAU6oFQ
+
+### Schachklub Brienz (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Brienz (BE)
+- Su Ojou: https://ojou.ch/it/scheda/?id=5sbNOcrK1GIsw3Pn4bL4yg
+
+### Schachklub Burgdorf (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Burgdorf
+- Su Ojou: https://ojou.ch/it/scheda/?id=1OdiH5MajnAZtv9EVnvQrg
+
+### Schachklub Cham (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Steinhausen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/steinhausen/2669/108608
+- Su Ojou: https://ojou.ch/it/scheda/?id=Yhlh3LUqVmPXoNlyLIciNQ
+
+### Schachklub Davos (I.S.K.D.) (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Davos
+- Su Ojou: https://ojou.ch/it/scheda/?id=5XwkakEQv8s4iAAJ_S5EgA
+
+### Schachklub Döttingen-Klingnau und Umgebung (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Böttstein
+- Su Ojou: https://ojou.ch/it/scheda/?id=_jfRfpntUQS9dW6ozWNdpA
+
+### Schachklub Ennetbürgen (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Ennetbürgen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/ennetburgen/2617/112264
+- Su Ojou: https://ojou.ch/it/scheda/?id=MiNYZK1xODMfTP4PvScVGw
+
+### Schachklub Entlebch (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Schüpfheim
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/schupfheim/2053/101584
+- Su Ojou: https://ojou.ch/it/scheda/?id=vXb_KFdFDv9n4R6UXsMVqg
+
+### Schachklub Entlebuch (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Wolhusen
+- Descrizione: Sources: http://www.wolhusen.ch/freizeit-wirtschaft/freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=S-oPCJhxqhZ7CQThdXehew
+
+### Schachklub Erstfeld (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Erstfeld
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/erstfeld/2393/118604
+- Su Ojou: https://ojou.ch/it/scheda/?id=HyOENJWI-tjWLAcSnzo-xg
+
+### Schachklub Flawil (società o organizzazione)
+- Attività: Scacchi
+- Indirizzo: Flawil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/flawil/4513/203440
+- Su Ojou: https://ojou.ch/it/scheda/?id=80uckPKMg7Dt-UKudxEdxg

@@ -1,12 +1,23 @@
 # Tischtennis auf Ojou: Ohne Adresse (Teil 1 von 2)
 
-> Teil von [Tischtennis auf Ojou](https://ojou.ch/llms/de/activities/table-tennis.txt). 168 Einträge, nach Postleitzahl sortiert.
+> Teil von [Tischtennis auf Ojou](https://ojou.ch/llms/de/activities/table-tennis.txt). 183 Einträge, nach Postleitzahl sortiert.
+
+### ANJTT (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Le Landeron
+- Website: https://anjtt.ch/
+- Beschreibung: Sources: https://www.landeron.ch/vie-quotidienne/cohesion-sociale/societes-locales-1
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F8Xj64LAxuUQmihNWpp7Xg
 
 ### Associazione ping-pong Breggia (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Vacallo
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/vacallo/6561/122260
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=F6rmcilwrkjLrumtkNIzVA
+
+### ATTT (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-sGeQJmTKZ0QPL0n1FI8gQ
 
 ### CLUB DE TENNIS DE TABLE - LA CÔTE-PESEUX (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -42,7 +53,7 @@
 ### Club de tennis de table (CTT) (Marly) (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Marly
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/marly/3033/6012 https://www.marly.ch/sports
+- Beschreibung: Sources: https://www.marly.ch/sports
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q6v1zinnNiVOUu6gMqPc2g
 
 ### Club de Tennis de Table (Eysins) (Verein oder Organisation)
@@ -60,7 +71,6 @@
 ### CLUB DE TENNIS DE TABLE (Moutier) (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Moutier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/moutier/1449/277985
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7uu8WYCRcl6vAM3F4YPjwg
 
 ### Club de tennis de table (Penthalaz) (Verein oder Organisation)
@@ -111,6 +121,11 @@
 - Adresse: Cortaillod
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/cortaillod/8409/222255
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WC2Q3F4w70UeSFtr6OHDWQ
+
+### Club de tennis de table CTT Bougy (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Bussigny
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eObLXgiVVSA7n03wa6-4Xw
 
 ### Club de tennis de table CTT Bougy (Bougy-Villars) (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -172,13 +187,11 @@
 ### Club de Tennis de Table de Romont-Villaz (membre USR) (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Villaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/6580 https://www.localcities.ch/fr/associations/villaz/8891/6580
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=liEeVLPHtoM87iHZFFQSgA
 
 ### Club de Tennis de Table de Versoix (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Versoix
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/versoix/8645/2248
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TjGuO9dHkheXdTSdBYS1cw
 
 ### Club de Tennis de Table de Veyrier (Verein oder Organisation)
@@ -196,7 +209,7 @@
 ### Club de Tennis de Table Saint-Imier (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Saint-Imier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11556 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- Beschreibung: Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XdBrmDWhPLFNGS24AKA_1w
 
 ### Club du Tennis de table de Chexbres (Verein oder Organisation)
@@ -208,7 +221,6 @@
 ### Club Tennis de table de Mézières (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Mézières (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mezieres-fr/2829/222279
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MonJu1TPBmpfyPY9_MMTXA
 
 ### CTT Aurora (Club de Tennis de Table Aurore) (Verein oder Organisation)
@@ -217,10 +229,42 @@
 - Beschreibung: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nuYE9mvTjwBvdu59aBWZfw
 
+### CTT Avry-Rosé (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Avry
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R1SmRWThirFxaKzTITjaVg
+
+### CTT Blonay (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Montreux
+- Website: https://www.cttblonay.ch/
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=e-L7m-osEYQu87nWG5YLWg
+
+### CTT Bougy (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Bougy-Villars
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://bougy-villars.ch/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GGIrgvneJOaQ8dfoFtEYww
+
+### CTT Château d'Oex (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Château-d'Oex
+- Website: https://ww16.quomodo.com/ttc?sub1=20261206-0636-3772-a120-35588f6cd218
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vEpmxBSDkAR2tcJzoP3Fkg
+
+### CTT Cheyres (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Estavayer
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P8kvZUwQ6HOl3iJs-e2Puw
+
 ### CTT Club Tennis de Table de Matran (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Matran
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chenens/2953/6540 https://matran.ch/culture-sport-et-loisirs/titre-par-defaut
+- Beschreibung: Sources: https://matran.ch/culture-sport-et-loisirs/titre-par-defaut
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rHNR6-VMB4a2iAifpWTzyw
 
 ### CTT Collombey-Muraz (Verein oder Organisation)
@@ -236,11 +280,35 @@
 - Beschreibung: Sources: https://belmont-broye.ch/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aa_TPVPtJsHs1ZeV4eRLNg
 
+### CTT Dorénaz (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Dorénaz
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=52FZLZpnehJId4WnQ4f0GA
+
+### CTT Ependes (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Bois-d'Amont
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jNLWnCh-HlNGF_l1ZPhR5w
+
 ### CTT EPENDES-LE MOURET (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Bois-d'Amont
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bois-d-amont/8910/6120 https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- Beschreibung: Sources: https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tiTGved16S7cEqIKT-EO-g
+
+### CTT Estavayer (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Estavayer
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O1uUtyeujUWIAX8Q7ki32A
+
+### CTT Eysins (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Eysins
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QvX5WEV7oWcont9JiT4oow
 
 ### CTT Forward Morges (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -251,8 +319,25 @@
 ### CTT Givisiez St-Louis (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Givisiez
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/givisiez/3029/222283
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Cl7cD_AoVgbgfnJJadrFiA
+
+### CTT Gland (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Gland
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZEfu-6q4paM3InLpAU1b2Q
+
+### CTT Grand-Saconnex (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Grand-Saconnex
+- Website: https://cttgrand-saconnex.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7WvQIDqHHWJwM9jpYPI9Ng
+
+### CTT Le Locle (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Le Locle
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-zsrZBIAd7YfIaNSrimH6A
 
 ### CTT Mandement – Tennis de table du Mandement (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -260,6 +345,18 @@
 - Website: http://www.cttmandement.ch/
 - Beschreibung: Sources: https://russin.ch/sport/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6nKjikJqzfV-Y0cnOoNeGQ
+
+### CTT Marly (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Marly
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.marly.ch/sports
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GRn0l1NPi_giSNXq4q5t5Q
+
+### CTT Matran (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Matran
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://matran.ch/culture-sport-et-loisirs/titre-par-defaut
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=spPUNhqy8tWGiZ7nB1aa2g
 
 ### CTT Montreux-Riviera (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -280,11 +377,29 @@
 - Beschreibung: Sources: https://www.landeron.ch/vie-quotidienne/cohesion-sociale/societes-locales-1
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Z1IU028pB2Wq8Hvu__YGCw
 
+### CTT Orbe (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Orbe
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HuXsPX-YavvnprPku-r2_g
+
 ### CTT ROLLE (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Rolle
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/rolle/7637/254321
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IH_9k109rK9oDVP9QIElrg
+
+### CTT Romont-Villaz (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Villaz
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RNGGBBZw1u1MMG8LAFNimA
+
+### CTT Sainte-Croix (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Sainte-Croix
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F_TD8otuk1X19-wt81gDmw
 
 ### CTT Sierre (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -292,11 +407,35 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sierre/8249/277709
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=13RlpC8DEF3-VkoZzIQ7SQ
 
+### CTT Trams-Renens (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Renens (VD)
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cFcx3xgK-gVzNkIiMo9Jkw
+
 ### CTT UGS-Chênois (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adressen: Chêne-Bougeries; Chêne-Bourg; Genève; Thônex
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/chene-bougeries/8493/223011 https://www.localcities.ch/fr/associations/chene-bourg/8549/223011 https://www.localcities.ch/fr/associations/geneve/8561/223011 https://www.localcities.ch/fr/associations/thonex/8653/223011
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VY-Sbq3tgWkVsvZYdrutaA
+
+### CTT Val-de-Ruz (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Val-de-Ruz
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1JRsfIUuNiM3U6ksaoyVoQ
+
+### CTT Yvonand (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Yvonand
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iTAeFZfVmBnclyAzqG8uaQ
+
+### CTT Yvorne (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Yvorne
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bm5UIJBGzdzjhMjUDx9c1g
 
 ### CTT ZZ-LANCY (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -317,6 +456,11 @@
 - Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MzkoLXF2rjL2JPNfkn6rDA
 
+### ETTU Ranking (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Website: https://www.ettu.org/current-ranking/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VZaEjS4E98r_iMm8eww17w
+
 ### Hünenberger Tischtennisclub HTTC (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Hünenberg
@@ -335,6 +479,10 @@
 - Website: http://www.luisin-sports.ch/
 - Beschreibung: Sources: https://www.salvan.ch/fr/societes-sportives-salvan-fp1097
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=difcEuJ5UDrcNmlCJsOwoQ
+
+### Resultate (click-tt) (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rAwQqcWP5PfPxITsePWisg
 
 ### Società Tennis tavolo Lugano (Verein oder Organisation)
 - Aktivitäten: Tischtennis
@@ -366,10 +514,34 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/burglen-tg/6141/169356 https://www.buerglen-tg.ch/leben/freizeit/vereine.html/148?domainID=1&language=de&treeID=14
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GvFnKJM7o7JdvSudxZ9jaA
 
+### STT Bellinzona (Verein oder Organisation)
+- Aktivitäten: Tischtennis
+- Adresse: Bellinzona
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TgAuZH5lKTeDilJ9s82LZg
+
+### STT Lugano (Verein oder Organisation)
+- Aktivitäten: Tischtennis, Tennis
+- Adresse: Lugano
+- Website: http://www.sttlugano.ch/wp3/
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GIuCQpnG419-CD2cIwiKYA
+
+### STT Riva S. Vitale (Verein oder Organisation)
+- Aktivitäten: Tischtennis, Tennis
+- Adresse: Riva San Vitale
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aHUKzEtXe1YVFndMSnoyNQ
+
+### STT Tenero (Verein oder Organisation)
+- Aktivitäten: Tischtennis, Tennis
+- Adresse: Tenero-Contra
+- Beschreibung: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=m5UgMNMtGqb7zpYXLwJv_g
+
 ### Tennis de table - Club de tennis de table UGS-Chênois (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Chêne-Bougeries
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chene-bougeries/8493/222295
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9qtwLjF2xFc2F2vzwj305w
 
 ### Tennis de table (Dorénaz) (Verein oder Organisation)
@@ -381,13 +553,12 @@
 ### Tennis de table (Saint-Aubin (FR)) (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Saint-Aubin (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-aubin-fr/2733/3340 https://saint-aubin.ch/culture-loisirs-et-sports/annuaire-des-societes-locales
+- Beschreibung: Sources: https://saint-aubin.ch/culture-loisirs-et-sports/annuaire-des-societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Y0nAVSFfIH5On88c0IG4sw
 
 ### Tennis de Table Cheyres (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Estavayer
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/estavayer/2773/2932
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=N0eYYHAXbxyBL2C185FiOg
 
 ### Tennis de table Fleur de Lys (Verein oder Organisation)
@@ -399,19 +570,16 @@
 ### Tennis de table Perl-Certoux (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Plan-les-Ouates
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/plan-les-ouates/8613/1684
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lsFO9jNSeuTHpMWPAeQkxQ
 
 ### Tennis de table romontois (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Cottens (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cottens-fr/3017/6528
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QoweDWlZBkl3YXRJ_8CsrQ
 
 ### Tennis de table Villars-sur-Glâne (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Villars-sur-Glâne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villars-sur-glane/3057/6780
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ulWnNZx8uvXfODSNvNDH6Q
 
 ### Tennistavolo Riva San Vitale (Verein oder Organisation)
@@ -423,7 +591,7 @@
 ### Tischtennis Club Aarau (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/282623 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Beschreibung: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GhHBzv4obNSB2iM3_wQEOg
 
 ### Tischtennis Club Blauweiss-Wollishofen (Verein oder Organisation)
@@ -441,7 +609,6 @@
 ### Tischtennis Club GGB Elite Bern (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12388
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lDi4PGKKP4ikNDXe4V2pDA
 
 ### Tischtennis Club Grenchen (Verein oder Organisation)
@@ -465,13 +632,11 @@
 ### Tischtennis Club Kaiseraugst (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Ettingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ettingen/3729/43984
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zhcfXJhGkF1BofK5gui7Mw
 
 ### Tischtennis Club Kehrsatz (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Belp
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/17780
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aHXODtQbofaM0AOXPsRcmA
 
 ### Tischtennis Club Möhlin (Verein oder Organisation)
@@ -514,7 +679,6 @@
 ### Tischtennis Club TTC Frick (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Frick
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frick/5397/73556
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bEwkpw5qo33sBcGwRMIm-g
 
 ### Tischtennis Club TTC Port (Verein oder Organisation)
@@ -562,19 +726,16 @@
 ### Tischtennis Krattigen (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Krattigen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/krattigen/1185/33960
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=y6pBp-e8KZryFg5ky10Ecg
 
 ### Tischtennis-Club (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Studen (BE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/studen-be/1601/283712
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NiD9kM5y5pZ19Q4lIp1U0Q
 
 ### Tischtennis-Club Aarau (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Küttigen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kuttigen/5029/71208
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OJR2DQTBovlVrAGzHfEnww
 
 ### Tischtennis-Club Altdorf (Verein oder Organisation)
@@ -623,13 +784,11 @@
 ### Tischtennis-Club Celerina (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Celerina/Schlarigna
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/celerina-schlarigna/4773/136404
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zhw9kY5X8_QfAAGPZT-Fpw
 
 ### Tischtennis-Club Diepflingen (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Diepflingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/diepflingen/3861/54480
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-9aO54ZknFNP0pEhrZlgFA
 
 ### Tischtennis-Club Embrach (Verein oder Organisation)
@@ -641,7 +800,6 @@
 ### Tischtennis-Club Entfelden (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Unterentfelden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterentfelden/5033/72040
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FfUyqm7uYSzhb3CRDL1otg
 
 ### Tischtennis-Club Ettenhausen (Verein oder Organisation)
@@ -677,7 +835,6 @@
 ### Tischtennis-Club Studen (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Meinisberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/meinisberg/945/10348
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hGNR6AO2xvvHhNdu8mbn1Q
 
 ### Tischtennis-Club Thörishaus (Verein oder Organisation)
@@ -738,7 +895,7 @@
 ### Tischtennis-Sportclub Allschwil (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Allschwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44668 https://www.allschwil.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=flNCQp8x_89HRQtrRwZHNA
 
 ### Tischtennisclub (Verein oder Organisation)
@@ -762,13 +919,11 @@
 ### Tischtennisclub Augst (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Augst
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/augst/3837/49508
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=otCBtvYTFYkCp9fm_kgDfw
 
 ### Tischtennisclub Belp (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Belp
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/17820
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UPXEU1j17s0STGCmMCCUnw
 
 ### Tischtennisclub Benninger AG Uzwil (Verein oder Organisation)
@@ -792,7 +947,6 @@
 ### Tischtennisclub Birrfeld (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Mülligen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mulligen/5273/76672
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7YgcV7i1LShREmRBsQWdhA
 
 ### Tischtennisclub Blauweiss-Wollishofen (Verein oder Organisation)
@@ -804,7 +958,6 @@
 ### Tischtennisclub Boswil (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Boswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/boswil/5589/85564
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TM5Qujtfgai6FnYG6xqMNg
 
 ### Tischtennisclub Breitenbach (Verein oder Organisation)
@@ -834,7 +987,6 @@
 ### Tischtennisclub Bubendorf (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Bubendorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bubendorf/3813/53140
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EvMblw7M9_MZ2IqwbfIX7A
 
 ### Tischtennisclub Buchs SG (Verein oder Organisation)
@@ -864,13 +1016,11 @@
 ### Tischtennisclub Celerina (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Samedan
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/samedan/4785/136172
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jFcf1VsRM89H7uG3aI7viA
 
 ### Tischtennisclub Chur (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/222231
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3kI1qJjDkdD6VBsleoCz3g
 
 ### Tischtennisclub Dierikon-Ebikon (Verein oder Organisation)
@@ -900,7 +1050,6 @@
 ### Tischtennisclub Döttingen (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Böttstein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bottstein/5781/77912
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7ucS4uOgNCcpQC7jGOTWLw
 
 ### Tischtennisclub Erlach (Verein oder Organisation)
@@ -930,95 +1079,4 @@
 ### Tischtennisclub Frenkendorf-Füllinsdorf (Verein oder Organisation)
 - Aktivitäten: Tischtennis
 - Adresse: Sisseln
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sisseln/5465/51632
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6eNS6XR6W31kAf-B3VgQng
-
-### Tischtennisclub Gampel-Steg (Gampel-Bratsch) (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Gampel-Bratsch
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/222899
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vexeol2dlCSq2giqq-cK6A
-
-### Tischtennisclub Gampel-Steg (Steg-Hohtenn) (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Steg-Hohtenn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/222899
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4iC1c_HqUC0cSHRQGLd2Cg
-
-### Tischtennisclub Gelterkinden (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Waldenburg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/waldenburg/4081/54188
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ke4BIYEzZU6VFdw2wZQcuQ
-
-### Tischtennisclub Gelterkinden 1967 (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Gelterkinden
-- Beschreibung: Sources: https://www.gelterkinden.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hA4etRLqzWUMDDmeHEPRwA
-
-### Tischtennisclub Glarus (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Kaltbrunn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaltbrunn/4441/180520
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QQM9Nz7QHaI5bTWKaE76ow
-
-### Tischtennisclub Gossau (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Gossau (SG)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gossau-sg/4573/283520
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=aOKYEUIAv59oGraXgmzkCQ
-
-### Tischtennisclub Gossau ZH (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Gossau (ZH)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gossau-zh/345/223147
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5svYXl4t92wL1SOP3wbIrA
-
-### Tischtennisclub Gossau Zürich (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Gossau (ZH)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gossau-zh/345/174944
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QlgGbUl8-6x-ACqnlOqhag
-
-### Tischtennisclub Grossaffoltern (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Grossaffoltern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grossaffoltern/673/21796
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9wq6qDnoMhBv_Rlr7xjS4A
-
-### Tischtennisclub Hergiswil (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Luzern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/90196
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7gdJKAIsB2dbaqy03sPJjg
-
-### Tischtennisclub Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Herzogenbuchsee
-- Beschreibung: Sources: https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14 https://www.localcities.ch/fr/associations/ochlenberg/1977/24928
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cYvFdmyb9mH_FCzfEs-TtQ
-
-### Tischtennisclub Homburg (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Steckborn
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steckborn/6133/149372
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WzfqRosOftfd_2vwKUliRQ
-
-### Tischtennisclub Horn (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Goldach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/goldach/4277/206920
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ar8vLQfQ3ijHm-QrWPhhPA
-
-### Tischtennisclub Hünenberg HTTC (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Hünenberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hunenberg/2697/220325
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TFW9S8VpljSiv4vokfdHMw
-
-### Tischtennisclub Huttwil (Verein oder Organisation)
-- Aktivitäten: Tischtennis
-- Adresse: Brittnau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brittnau/5705/66320
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rhvBDJls_o0PTc4jBv2NQA

@@ -1,6 +1,6 @@
 # Snowboard su Ojou
 
-> Gli annunci su Ojou con l'attività Snowboard (Snowboarding (en), Snowboard (fr), Snowboard (de)). 76 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Snowboard (Snowboarding (en), Snowboard (fr), Snowboard (de)). 90 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
 
 Club, scuole e campi di snowboard.
 
@@ -21,13 +21,11 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Club da skis e snowboard Crap Sogn Gion CSSC (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Laax
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/laax/4597/128232
 - Su Ojou: https://ojou.ch/it/scheda/?id=2o2hu7lm5MhWMObRfcS2Wg
 
 ### Club da slondas Tujetsch / Snowboardclub Tujetsch (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Tujetsch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/tujetsch/5001/130572
 - Su Ojou: https://ojou.ch/it/scheda/?id=sPJTM2Ae9nIZpD-r4TB5sw
 
 ### Ecole Suisse de ski et de Snowboard (Châtel-Saint-Denis) (società o organizzazione)
@@ -57,7 +55,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Hangloose Snowboard St. Moritz (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Silvaplana
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/silvaplana/4813/136416
 - Su Ojou: https://ojou.ch/it/scheda/?id=F8p2A5KEnQfZf1jY_1pgzw
 
 ### Ice Ripper Snowboard & Skateboardclub (società o organizzazione)
@@ -81,7 +78,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Privat-Ski- und Snowboardlehrer (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Vaz/Obervaz
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/vaz-obervaz/4557/128800
 - Su Ojou: https://ojou.ch/it/scheda/?id=GTXo_cuGQws6afpXe_aS-g
 
 ### SATUS Ski- und Snowboardclub Schlieren (società o organizzazione)
@@ -93,7 +89,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### SBCB Snowboardclub Braunwald (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Glarus
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus/2661/182604
 - Su Ojou: https://ojou.ch/it/scheda/?id=UHHJEB9Ctne1BvXY_yFdOA
 
 ### Schweiz. Ski- und Snowboardschule (società o organizzazione)
@@ -147,13 +142,25 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski & Snowboardclub Adligenswil (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Adligenswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95308
 - Su Ojou: https://ojou.ch/it/scheda/?id=gOdUKYgxi9tR2W0pbaKgNQ
+
+### Ski & Snowboardclub Domat-Ems (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Domat/Ems
+- Sito web: https://www.snowsport-ems.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/domat-ems/4745/127660
+- Su Ojou: https://ojou.ch/it/scheda/?id=Usu9C-UXhUhipbzNTlF2wQ
+
+### Ski & Snowboardclub Ueberstorf (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Schmitten (FR)
+- Sito web: http://www.sscu.ch/wp/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=olAtV96WGfiVvwZi3e-SiQ
 
 ### Ski und Snowboard Club Brittnau (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Brittnau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/brittnau/5705/66276
 - Su Ojou: https://ojou.ch/it/scheda/?id=y69KymAQ9aZOwjmODi0bVQ
 
 ### Ski- & Snowboardclub Küssnacht am Rigi (società o organizzazione)
@@ -165,7 +172,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- & Snowboardclub Schenkon (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Schenkon
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104216
 - Su Ojou: https://ojou.ch/it/scheda/?id=3kM_EFf2-SM5tgVjvEZ58w
 
 ### Ski- & Snowboardclub Weissenburg (società o organizzazione)
@@ -177,13 +183,11 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- & Snowboardklub (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Hochdorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/107232
 - Su Ojou: https://ojou.ch/it/scheda/?id=r0ALF6TiPcVM4TTdTrSa-Q
 
 ### Ski- & Snowboardschule Kandersteg (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Kandersteg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kandersteg/1213/34680
 - Su Ojou: https://ojou.ch/it/scheda/?id=JSpYG1f8jqXCggacPz87GQ
 
 ### Ski- & Snowboardschule Visperterminen (società o organizzazione)
@@ -195,13 +199,11 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- + Snowboardclub (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Villmergen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/villmergen/5217/84584
 - Su Ojou: https://ojou.ch/it/scheda/?id=DgyFZ8OcNFJ6GXD-NfFw3w
 
 ### Ski- + Snowboardclub Niederurnen (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Glarus Nord
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189832
 - Su Ojou: https://ojou.ch/it/scheda/?id=zjNitEXz3d2xHSxCySjuVA
 
 ### Ski- und Snowboard Club Trimbach (società o organizzazione)
@@ -219,7 +221,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboard-Club Ueberstorf (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Ueberstorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ueberstorf/3221/19720
 - Su Ojou: https://ojou.ch/it/scheda/?id=XTq3jOGNl5k_-gsjaClOhA
 
 ### Ski- und Snowboardclub (società o organizzazione)
@@ -249,7 +250,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Däniken (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Ebikon
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94252
 - Su Ojou: https://ojou.ch/it/scheda/?id=feD4bDH6HtAuJrWZrtSvbA
 
 ### Ski- und Snowboardclub Domat/Ems (società o organizzazione)
@@ -261,7 +261,7 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Erlenbach SSCE (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Erlenbach im Simmental
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/erlenbach-im-simmental/1617/34928 https://www.erlenbach-be.ch/de/vereinsverzeichnis/
+- Descrizione: Sources: https://www.erlenbach-be.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=_i5XEm3xPiS0oYv5wTzyhw
 
 ### Ski- und Snowboardclub Fischenthal (società o organizzazione)
@@ -273,7 +273,7 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Rüsler Neuenhof (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Neuenhof
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/neuenhof/5089/81288 https://www.neuenhof.ch/leben/freizeit/vereine/
+- Descrizione: Sources: https://www.neuenhof.ch/leben/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=IsZJzjCjYvMACAusw28Bsw
 
 ### Ski- und Snowboardclub Schenkenberg (società o organizzazione)
@@ -285,7 +285,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Schmitten (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Schmitten (FR)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schmitten-fr/3189/19904
 - Su Ojou: https://ojou.ch/it/scheda/?id=dlxgCuBa94CYlkP_3PY3OQ
 
 ### Ski- und Snowboardclub Schwanden (società o organizzazione)
@@ -297,7 +296,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub SSC Triengen (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Triengen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/triengen/2285/105080
 - Su Ojou: https://ojou.ch/it/scheda/?id=XRp4vB7RJIdQqfFtW80k0A
 
 ### Ski- und Snowboardclub St. Margrethen (società o organizzazione)
@@ -315,7 +313,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Sursee (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Sursee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sursee/2249/103788
 - Su Ojou: https://ojou.ch/it/scheda/?id=CMPLrw_TO35iJSNiyjxYDA
 
 ### Ski- und Snowboardclub Vilters (società o organizzazione)
@@ -327,7 +324,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Ski- und Snowboardclub Wimmis (società o organizzazione)
 - Attività: Sci, Snowboard
 - Indirizzo: Wimmis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wimmis/1629/34804
 - Su Ojou: https://ojou.ch/it/scheda/?id=pCS3t85h-moDtCNbkCklLA
 
 ### Ski- und Snowboardschule Bad Ragaz Wangs Pizol (società o organizzazione)
@@ -354,10 +350,22 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/richterswil/409/184324
 - Su Ojou: https://ojou.ch/it/scheda/?id=0kGc9cAIEZVYCQzrTl5QWg
 
+### Ski-Club Bad Ragaz (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Bad Ragaz
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=DZsaLNPIpzo0qpNufRtMwQ
+
+### Skiclub Allalin Saas-Fee (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Saas-Fee
+- Sito web: https://www.sc-allalin.ch/de
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=Fce54QC3K4gpS7PO6Jo-Vw
+
 ### SNAF Snowboard, Nordic, Alpin, Fun (Stützpunkt BSV Unterengadin, Samnaun, Münstertal) (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Scuol
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137244
 - Su Ojou: https://ojou.ch/it/scheda/?id=0eN1lDKajK9IBkIDFnV_QQ
 
 ### Snowboard-Club Pleasure (società o organizzazione)
@@ -369,7 +377,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Snowboard-Club Umblanas (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Scuol
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137192
 - Su Ojou: https://ojou.ch/it/scheda/?id=EWTt4t-AAvJgpqmrrDLU7g
 
 ### Snowboard-Team "White Out" (società o organizzazione)
@@ -381,7 +388,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Snowboard-Team Nordwest, Liestal (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Liestal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/liestal/3833/52264
 - Su Ojou: https://ojou.ch/it/scheda/?id=65woNALRNZ5pOfnY3uvQVg
 
 ### Snowboard-Team Uri (società o organizzazione)
@@ -393,19 +399,16 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Snowboard-Team Uri, Erstfeld (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Dietwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dietwil/5605/95140
 - Su Ojou: https://ojou.ch/it/scheda/?id=4aZ6MuX6kl7BcnyIh-5U1w
 
 ### Snowboardclub (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Widen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/widen/5209/195528
 - Su Ojou: https://ojou.ch/it/scheda/?id=w7F2Jt--olqoKdRs42bDBw
 
 ### Snowboardclub Davos (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Davos
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/davos/4861/132496
 - Su Ojou: https://ojou.ch/it/scheda/?id=QWwzVxsgBOycdZeXeTeI8w
 
 ### Snowboardclub Evolve (società o organizzazione)
@@ -441,7 +444,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Snowboardverein "Taur Alv" (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Schluein
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schluein/4605/129580
 - Su Ojou: https://ojou.ch/it/scheda/?id=WXcoGxDu9TRd4SeZZNfTJg
 
 ### Soulriders Snowboardclub Wil SG (società o organizzazione)
@@ -453,7 +455,6 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 ### Verein für Snowboardveranstaltungen Davos (società o organizzazione)
 - Attività: Snowboard
 - Indirizzo: Davos
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/davos/4861/132572
 - Su Ojou: https://ojou.ch/it/scheda/?id=LGxyk7I391YCzb3xN-TKNg
 
 ### Verein Ski- und Snowboardschule Zermatt (società o organizzazione)
@@ -461,3 +462,73 @@ Vedi anche: [Sci](https://ojou.ch/llms/it/activities/skiing.txt).
 - Indirizzo: Zermatt
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/zermatt/8361/38976
 - Su Ojou: https://ojou.ch/it/scheda/?id=GxasnreEHERXSbSWonfrVw
+
+### Ski & Snowboardclub Bärgchutze (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Heimberg
+- Sito web: https://www.baergchutze.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/linden/1357/33392
+- Su Ojou: https://ojou.ch/it/scheda/?id=fi3lAryjxW4Hu9kRPutcfQ
+
+### Ski-Club Kandersteg (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Kandersteg
+- Sito web: https://www.sckandersteg.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/kandersteg/1213/34692 https://www.gemeindekandersteg.ch/freizeit/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=HU_31-dx7LqTipQDWqiFzw
+
+### Skiclub Wimmis (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Wimmis
+- Sito web: https://www.skiclub-wimmis.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=Bfv_6A4eJLQOVnqWDvhaAg
+
+### Ski-Club Weissenburg (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Weissenburg
+- Sito web: https://www.scweissenburg.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/darstetten/1609/34992
+- Su Ojou: https://ojou.ch/it/scheda/?id=dBlTW3bjL5YbOyTlaFFFWg
+
+### Ski & Snowboardclub Schenkenberg (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Schinznach-Dorf
+- Sito web: https://ssc-schenkenberg.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.schinznach.ch/freizeit/vereine.html/286
+- Su Ojou: https://ojou.ch/it/scheda/?id=5m7t0Nluoc8Tv3NnijMkJg
+
+### Ski & Snowboardclub Sursee (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Sursee
+- Sito web: http://www.sscsursee.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=BgRT2lsG5Dx0J7yWxuHqfw
+
+### Club da skis Crap Sogn Gion (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Laax
+- Sito web: https://www.clubdaskiscsg.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=8EBIqCKJZBh77JH9b3nTUg
+
+### Ski & Snowboardclub Vilters (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Vilters
+- Sito web: https://www.sscvilters.com/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=uiGWvE5AvTWyzTWdx6afkg
+
+### Iceripper Snowboard Club (società o organizzazione)
+- Attività: Sci, Snowboard, Pattinaggio a rotelle
+- Indirizzi: Sportzentrum Josef, Zürich; Kunst- & Sportschule Zürich, Zürich; Kantonsschule Enge, Steinentischstrasse 10, 8002 Zürich
+- Sito web: https://freestyleacademy.zuerich/iceripper/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=CPZYLGpwxw5qwOMuSyVmvg
+
+### Ski & Snowboardclub Niederurnen (società o organizzazione)
+- Attività: Sci, Snowboard
+- Indirizzo: Niederurnen
+- Sito web: https://www.sscn.ch/
+- Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/
+- Su Ojou: https://ojou.ch/it/scheda/?id=izbsmW4imqaxyLKZ0KmfBg

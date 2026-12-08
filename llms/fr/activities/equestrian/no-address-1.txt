@@ -1,6 +1,6 @@
 # Équitation sur Ojou : Sans adresse (partie 1 sur 3)
 
-> Fait partie de [Équitation sur Ojou](https://ojou.ch/llms/fr/activities/equestrian.txt). 172 annonces, triées par code postal.
+> Fait partie de [Équitation sur Ojou](https://ojou.ch/llms/fr/activities/equestrian.txt). 194 annonces, triées par code postal.
 
 ### ACRV Association des cavaliers de la région Versoix (club ou organisation)
 - Activités : Équitation
@@ -25,7 +25,7 @@
 ### Amicale des cavaliers de Torny et environs (club ou organisation)
 - Activités : Équitation
 - Adresse : Torny
-- Description : Sources: https://www.localcities.ch/fr/associations/torny/2849/6648 https://torny.ch/index.php/vie-locale/les-societes
+- Description : Sources: https://torny.ch/index.php/vie-locale/les-societes
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HVdJlR_21ojAjTOgxlzQWQ
 
 ### Association Cavaliers (club ou organisation)
@@ -49,14 +49,13 @@
 ### BC Reitnau (club ou organisation)
 - Activités : Équitation
 - Adresse : Reitnau
-- Description : Sources: https://www.localcities.ch/fr/associations/reitnau/5717/220791
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=f-ap9QryPSiEehP8t2Rgsw
 
 ### Centre équestre (club ou organisation)
 - Activités : Équitation
 - Adresses : Corminboeuf; Bois-d'Amont
 - Site web : https://www.centre-equestre-ependes.ch/index.php
-- Description : Sources: https://www.localcities.ch/fr/associations/corminboeuf/2969/5892 https://corminboeuf.ch/loisirs-securite/societes-locales https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- Description : Sources: https://corminboeuf.ch/loisirs-securite/societes-locales https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Hmc5by7Oq8f4fpHCwkH7GA
 
 ### Centre équestre, pension de chevaux, école (club ou organisation)
@@ -87,7 +86,6 @@
 ### Club d'échecs des Cavaliers Fous (club ou organisation)
 - Activités : Équitation, Échecs
 - Adresse : Carouge (GE)
-- Description : Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/294582
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EaeMX7thCV3AOhFYkj-1NA
 
 ### Club équestre de la Croisée (club ou organisation)
@@ -111,7 +109,6 @@
 ### Club Equestre des Vannez (club ou organisation)
 - Activités : Équitation
 - Adresse : Haute-Sorne
-- Description : Sources: https://www.localcities.ch/fr/associations/haute-sorne/8749/11992
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UJfs92GskDIkO0Wer3TO-g
 
 ### Club Equestre Leysin & Environs (club ou organisation)
@@ -132,6 +129,12 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/ascona/6221/120728
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=gCJ0-n7Y2c1rs94V7ci9Dw
 
+### De Luz Compétition (club ou organisation)
+- Activités : Équitation
+- Adresse : Satigny
+- Site web : https://deluz.ch/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a-g1XRXp8tRU6JI7AGqKLA
+
 ### Equitation - Ecuries de Marnex (club ou organisation)
 - Activités : Équitation
 - Adresses : Commugny; Tannay
@@ -141,13 +144,12 @@
 ### Fahrverein Marbach-Schangnau (club ou organisation)
 - Activités : Équitation
 - Adresse : Schangnau
-- Description : Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102316
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5nTKiCzY1jC35J8hGd2kQA
 
 ### Fahrverein Schangnau-Bumbach (club ou organisation)
 - Activités : Équitation
 - Adresse : Schangnau
-- Description : Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102336 https://www.schangnau.ch/unser-dorf/vereine https://www.schangnau.ch/freizeit/vereine
+- Description : Sources: https://www.schangnau.ch/unser-dorf/vereine https://www.schangnau.ch/freizeit/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=W0w0A0O5BDFiqftgSrs_Cw
 
 ### Fahrverein Wil & Umgebung (club ou organisation)
@@ -171,7 +173,6 @@
 ### Frauengemeinschaft Winikon-Reitnau-Attelwil (club ou organisation)
 - Activités : Équitation
 - Adresse : Triengen
-- Description : Sources: https://www.localcities.ch/fr/associations/triengen/2285/105168
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tZE03tvHQ83iilQliCLH3w
 
 ### Freireiter Domleschg (club ou organisation)
@@ -203,7 +204,6 @@
 ### Genève Club d'Échecs des Cavaliers Fous (club ou organisation)
 - Activités : Équitation, Échecs
 - Adresse : Genève
-- Description : Sources: https://www.localcities.ch/fr/associations/geneve/8561/226138
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=gL21RC3L_DuVKB0grYzx8Q
 
 ### Gespann-Fahrverein Rheintal (club ou organisation)
@@ -215,7 +215,6 @@
 ### Gespannfahrverein Engadin (club ou organisation)
 - Activités : Équitation
 - Adresse : Scuol
-- Description : Sources: https://www.localcities.ch/fr/associations/scuol/4769/137028
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ET2i5LXN2o113jUO_1JynA
 
 ### HORSE-ADVENTURE Pferdesportverein (club ou organisation)
@@ -264,19 +263,17 @@
 ### Kavallerie Reitverein Brandis (club ou organisation)
 - Activités : Équitation
 - Adresse : Hasle bei Burgdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/hasle-bei-burgdorf/921/26456
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FYqMdslcN-XMYve-fTe5fg
 
 ### Kavallerie Reitverein Gürbetal (club ou organisation)
 - Activités : Équitation
 - Adresses : Schwarzenburg; Riggisberg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18380 https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Description : Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=v_GHe2oQlFwjEjWAL7QWTA
 
 ### Kavallerie Reitverein Interlaken (club ou organisation)
 - Activités : Équitation
 - Adresse : Beatenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36136
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uwz3_FRCJ9ptSmjOIb9k0A
 
 ### Kavallerie Reitverein Konolfingen (club ou organisation)
@@ -294,19 +291,17 @@
 ### Kavallerie Reitverein Neuenegg (club ou organisation)
 - Activités : Équitation
 - Adresse : Neuenegg
-- Description : Sources: https://www.localcities.ch/fr/associations/neuenegg/1421/19244 https://www.neuenegg.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=i8qW7r2N33LoSKovaf7RFg
 
 ### Kavallerie Reitverein Niederbipp (club ou organisation)
 - Activités : Équitation
 - Adresse : Niederbipp
-- Description : Sources: https://www.localcities.ch/fr/associations/niederbipp/1985/64432
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=zpBKcsk4HzHlOKS-fmOkiQ
 
 ### Kavallerie Reitverein Thun und Umgebung (club ou organisation)
 - Activités : Équitation
 - Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/283051
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qu6ia_7yfL-kg24TSooLBQ
 
 ### Kavallerie und Reitverein Gossau (club ou organisation)
@@ -324,7 +319,6 @@
 ### Kavallerie- Reitverein Oberwiggertal (KRVO) (club ou organisation)
 - Activités : Équitation
 - Adresse : Altishofen
-- Description : Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105460
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Df3qbAWzq0XSMXHkd2VmmQ
 
 ### Kavallerie- und Reitverein Aarau u.U. (club ou organisation)
@@ -372,7 +366,6 @@
 ### Kavallerie- und Reitverein Oberwiggertal (KRVO) (club ou organisation)
 - Activités : Équitation
 - Adresse : Altishofen
-- Description : Sources: https://www.localcities.ch/fr/associations/altishofen/2293/105484
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JIMt7_63saqAy0nAoq8LHw
 
 ### Kavallerie- und Reitverein Olten-Gösgen (club ou organisation)
@@ -402,13 +395,11 @@
 ### Kavallerie-Reitverein Dürrenroth (club ou organisation)
 - Activités : Équitation
 - Adresse : Dürrenroth
-- Description : Sources: https://www.localcities.ch/fr/associations/durrenroth/1917/28100
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4QqaCIf0iBBjIOFREs8k_g
 
 ### Kavallerie-Reitverein Hindelbank (club ou organisation)
 - Activités : Équitation
 - Adresse : Kernenried
-- Description : Sources: https://www.localcities.ch/fr/associations/kernenried/929/23676
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uNlYPhULK8TceXywPaHPYw
 
 ### Kavallerie-Reitverein Hindelbank und Umgebung (club ou organisation)
@@ -420,13 +411,12 @@
 ### Kavallerie-Reitverein Huttwil (club ou organisation)
 - Activités : Équitation
 - Adresse : Huttwil
-- Description : Sources: https://www.localcities.ch/fr/associations/huttwil/1925/68916 https://www.huttwil.ch/freizeit/vereine.html/144
+- Description : Sources: https://www.huttwil.ch/freizeit/vereine.html/144
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=veJ7qQldUEG1z8u5f7WTqw
 
 ### Kavallerie-Reitverein Laupen (club ou organisation)
 - Activités : Équitation
 - Adresse : Laupen
-- Description : Sources: https://www.localcities.ch/fr/associations/laupen/1413/19544
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kDAhlJxUK_zcHZiyu62jTw
 
 ### Kavallerie-Reitverein Lyssbachtal (club ou organisation)
@@ -438,7 +428,6 @@
 ### Kavallerie-Reitverein Lyssbachtal (Schwarzenburg) (club ou organisation)
 - Activités : Équitation
 - Adresse : Schwarzenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18552
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=cTOLKM6lYBle7CiGUwxpGQ
 
 ### Kavallerie-Reitverein Niederscherli (club ou organisation)
@@ -457,19 +446,17 @@
 ### Kavallerie-Reitverein Wangen an der Aare (club ou organisation)
 - Activités : Équitation
 - Adresse : Wangen an der Aare
-- Description : Sources: https://www.localcities.ch/fr/associations/wangen-an-der-aare/2061/25248 https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.wangen-a-a.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=cS6MpoaqOMHOkvLf9GFZXA
 
 ### Kavallerie-Reitverein Willisau (club ou organisation)
 - Activités : Équitation
 - Adresse : Ettiswil
-- Description : Sources: https://www.localcities.ch/fr/associations/ettiswil/2317/104376
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1U5RJ2WRCYqJAEulsRVKDQ
 
 ### Kavallerie-Reitverein Wolhusen (club ou organisation)
 - Activités : Équitation
 - Adresse : Romoos
-- Description : Sources: https://www.localcities.ch/fr/associations/romoos/2065/99232
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=F8CZFdO1D2L5a46oUT7bug
 
 ### Kavallerie-Reitverein Zell (club ou organisation)
@@ -477,6 +464,12 @@
 - Adresse : Zell (LU)
 - Description : Sources: https://www.localcities.ch/fr/associations/zell-lu/2381/100508
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BggGoFZP39JYi0S-o7p0Dg
+
+### Kavallerieverein / Reitverein Ruswil und Umgebung (club ou organisation)
+- Activités : Équitation
+- Adresse : Ruswil
+- Site web : https://www.krvruswil.ch/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iHFRj1BDwzar7_Ye1v9FMw
 
 ### Kinderreit- und Ponyschule Rössli Hü (club ou organisation)
 - Activités : Équitation
@@ -487,7 +480,6 @@
 ### Kirchenchor Reitnau (club ou organisation)
 - Activités : Musique, Équitation
 - Adresse : Reitnau
-- Description : Sources: https://www.localcities.ch/fr/associations/reitnau/5717/73064
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QRvwe3xb2EOhhV5_PpkoDA
 
 ### Kleintierzüchterverein (KTZ) Reitnau-Triengen (club ou organisation)
@@ -505,7 +497,6 @@
 ### Männerchor Reitnau (club ou organisation)
 - Activités : Musique, Équitation
 - Adresse : Brugg
-- Description : Sources: https://www.localcities.ch/fr/associations/brugg/5265/75424
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SPsadQlOGEVcMcT3UykNsA
 
 ### Musikverein Reitnau (club ou organisation)
@@ -517,7 +508,6 @@
 ### NVV Reitnau-Attelwil (club ou organisation)
 - Activités : Équitation
 - Adresse : Reitnau
-- Description : Sources: https://www.localcities.ch/fr/associations/reitnau/5717/280069
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3Etl-Ggj9FfjOLo6lLuqAg
 
 ### Oberemmentalischer Reitverein Langnau (club ou organisation)
@@ -542,7 +532,7 @@
 ### Pferde- und Ponyfreunde Schwadernau (club ou organisation)
 - Activités : Équitation
 - Adresse : Schwadernau
-- Description : Sources: https://www.localcities.ch/fr/associations/schwadernau/1581/298087 https://www.schwadernau.ch/freizeit/vereine
+- Description : Sources: https://www.schwadernau.ch/freizeit/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jxNfQJbfJqibVbJKv9j6JQ
 
 ### PferdeSport-Verein Wyden, Unterseen (club ou organisation)
@@ -554,7 +544,7 @@
 ### Pferdesportfreunde Rüeggisberg (club ou organisation)
 - Activités : Équitation
 - Adresse : Rüeggisberg
-- Description : Sources: https://www.localcities.ch/fr/associations/rueggisberg/1781/16316 https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Description : Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=e2pejXDEYJJI9hoBTdz1ww
 
 ### Pferdesportfreunde Wolfwil & Umgebung (club ou organisation)
@@ -573,7 +563,6 @@
 ### Pferdesportverein Thun (club ou organisation)
 - Activités : Équitation
 - Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/283087
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fatnC0fA5EFI3IV5uI_gzg
 
 ### Pferdezucht- und Pferdesportverein Burgdorf (club ou organisation)
@@ -585,7 +574,6 @@
 ### Pontonier-Fahrverein Biel und Umgebung (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8824
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Dkgut3_ZUk92H7NPR5qxtg
 
 ### Pontonier-Fahrverein Ligerz (club ou organisation)
@@ -633,13 +621,12 @@
 ### Pontonier-Fahrverein Worblaufen (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Ittigen
-- Description : Sources: https://www.localcities.ch/fr/associations/ittigen/857/279505
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=w4P_Jhn3gAxxZjFWlrqXQw
 
 ### Pontonierfahrverein Aarau (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/70092 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7qszz4kUKjKZ-hrUvIWupg
 
 ### Pontonierfahrverein Aarburg (club ou organisation)
@@ -651,7 +638,6 @@
 ### Pontonierfahrverein Bern (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12232
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OXXq5ca_6j9Y4P89ekPdCQ
 
 ### Pontonierfahrverein Buchs (club ou organisation)
@@ -681,7 +667,6 @@
 ### Pontonierfahrverein Mumpf (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Mumpf
-- Description : Sources: https://www.localcities.ch/fr/associations/mumpf/5701/51168
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5BW7_K0ev5H8mJmKTWd61Q
 
 ### Pontonierfahrverein Murgenthal (club ou organisation)
@@ -711,19 +696,16 @@
 ### Pontonierfahrverein Wallbach (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Wallbach
-- Description : Sources: https://www.localcities.ch/fr/associations/wallbach/5649/51256
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rCCd4_MDZGe2Td7JMhkziA
 
 ### Pontonierfahrverein Worblaufen (PFVW) (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/33632
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5uY-o0dFODbjtuCFEL9kCQ
 
 ### Pontonierfahrverein Zurzach (club ou organisation)
 - Activités : Pontoniers, Équitation
 - Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/279509
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=dckCCWj2PwDks4MNJ5PxyQ
 
 ### Pony-club et centre équestre de Chavannes-des-Bois (club ou organisation)
@@ -741,7 +723,6 @@
 ### Ponyranch Little-Billy Sunnhalte, Ried (club ou organisation)
 - Activités : Équitation
 - Adresse : Frutigen
-- Description : Sources: https://www.localcities.ch/fr/associations/frutigen/1173/34776
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LBE7nTzlYBwUAMmhP2eeAw
 
 ### Ponyspielgruppe Buhwil (club ou organisation)
@@ -754,19 +735,16 @@
 ### Rad- und Motorfahrverein Rekingen (club ou organisation)
 - Activités : Équitation
 - Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78840
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_hwDFrmxFB3Wd7kXUvXX2A
 
 ### Radfahrverein SRB Wynau (club ou organisation)
 - Activités : Cyclisme, Équitation
 - Adresse : Wynau
-- Description : Sources: https://www.localcities.ch/fr/associations/wynau/797/68116
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JctIiqhe8CmMy6_aX6BbUg
 
 ### RAE Reitverein Amt Erlach (club ou organisation)
 - Activités : Équitation
 - Adresse : Tschugg
-- Description : Sources: https://www.localcities.ch/fr/associations/tschugg/1085/20712
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3wLn9NOmTuvdwBOMMzDqRQ
 
 ### Reit- und Fahrverein Ägerital (club ou organisation)
@@ -784,13 +762,11 @@
 ### Reit- und Fahrverein Laubberg, Gansingen (club ou organisation)
 - Activités : Équitation
 - Adresse : Mönthal
-- Description : Sources: https://www.localcities.ch/fr/associations/monthal/5325/76372
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ewaaAPUoDduExZ4YgsdPhQ
 
 ### Reit- und Fahrverein Lenk (club ou organisation)
 - Activités : Équitation
 - Adresse : Lenk
-- Description : Sources: https://www.localcities.ch/fr/associations/lenk/1673/35560
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=aCXey7CRkyvzYf3SVCtZgw
 
 ### Reit- und Fahrverein Meggen (club ou organisation)
@@ -802,13 +778,12 @@
 ### Reit- und Fahrverein Schangnau und Umgebung (club ou organisation)
 - Activités : Équitation
 - Adresse : Schangnau
-- Description : Sources: https://www.localcities.ch/fr/associations/schangnau/1785/102408
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6qATuxyWOHyXQbwHHjuSjA
 
 ### Reit- und Fahrverein Spiez-Wimmis (club ou organisation)
 - Activités : Équitation
 - Adresses : Spiez; Wimmis
-- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/32072 https://www.spiez.ch/de/vereinsverzeichnis/ https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
+- Description : Sources: https://www.spiez.ch/de/vereinsverzeichnis/ https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kUhaub_KfedEpinxga-XMw
 
 ### Reit- und Fahrverein Stäfa und Umgebung (club ou organisation)
@@ -838,7 +813,6 @@
 ### Reitbahngesellschaft Burgdorf (club ou organisation)
 - Activités : Équitation
 - Adresse : Burgdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25772
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OiuXWODOBfZ9a6zt5c2B5Q
 
 ### Reitbahnverein Frauenfeld (club ou organisation)
@@ -892,19 +866,17 @@
 ### Reitclub Brittnau (club ou organisation)
 - Activités : Équitation
 - Adresse : Brittnau
-- Description : Sources: https://www.localcities.ch/fr/associations/brittnau/5705/66268
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1qWo75g9q5w-aoLI_tCzVw
 
 ### Reitclub Burgdorf (club ou organisation)
 - Activités : Équitation
 - Adresse : Rüdtligen-Alchenflüh
-- Description : Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26684
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-AhPmdc0NN5BGLJ8iHJU8A
 
 ### Reitclub Eichberg (club ou organisation)
 - Activités : Équitation
 - Adresse : Eich
-- Description : Sources: https://www.localcities.ch/fr/associations/eich/2205/102772 https://www.eich.ch/freizeit-wirtschaft/freizeit/vereine/
+- Description : Sources: https://www.eich.ch/freizeit-wirtschaft/freizeit/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=i4f0GB8sKECWPD4Imd6whA
 
 ### Reitclub Flawil (club ou organisation)
@@ -928,7 +900,6 @@
 ### Reitclub Forst (club ou organisation)
 - Activités : Équitation
 - Adresse : Bösingen
-- Description : Sources: https://www.localcities.ch/fr/associations/bosingen/3169/19612
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=gLPBdgvk-6X13czFUPg7dw
 
 ### Reitclub Forst Neuenegg (club ou organisation)
@@ -941,19 +912,16 @@
 ### Reitclub Geuensee (club ou organisation)
 - Activités : Équitation
 - Adresse : Geuensee
-- Description : Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104836
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BQlPABUX0SMR4-Sl09EUgA
 
 ### Reitclub Heimenhaus, Kirchlindach (club ou organisation)
 - Activités : Équitation
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/13004
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=WYZsCw2LZAPTM-lufu2zkg
 
 ### Reitclub Langenthal (club ou organisation)
 - Activités : Équitation
 - Adresse : Langenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/langenthal/733/67208
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ePrVQwmLtqJHE5ktL4AJ2g
 
 ### Reitclub Leimental (club ou organisation)
@@ -965,7 +933,6 @@
 ### Reitclub Nottwil (club ou organisation)
 - Activités : Équitation
 - Adresse : Buttisholz
-- Description : Sources: https://www.localcities.ch/fr/associations/buttisholz/2201/92544
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=O3PXpaMjv-JwGD-_UqLGvA
 
 ### Reitclub Pegasus Maienfeld (club ou organisation)
@@ -977,7 +944,7 @@
 ### Reitclub Saane Laupen (club ou organisation)
 - Activités : Équitation
 - Adresse : Laupen
-- Description : Sources: https://www.localcities.ch/fr/associations/laupen/1413/19520 https://laupen.ch/leben/freizeit/
+- Description : Sources: https://laupen.ch/leben/freizeit/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9-otTrg-7PL1hOLg0d3h9A
 
 ### Reitclub Seerücken Homburg (club ou organisation)
@@ -1007,14 +974,18 @@
 ### Reitclub St. Hubertus Luzern und Umgebung (club ou organisation)
 - Activités : Équitation, Hunting
 - Adresse : Luzern
-- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/91116
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7Ksvf8yBreHL_SDzT1akGw
 
 ### Reitclub St. Moritz (club ou organisation)
 - Activités : Équitation
 - Adresse : Silvaplana
-- Description : Sources: https://www.localcities.ch/fr/associations/silvaplana/4813/136436
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OhcYN8-rx8A0HXGHoogXmQ
+
+### Reitclub St. Urs (club ou organisation)
+- Activités : Équitation
+- Adresse : Bettlach
+- Description : Sources: https://bettlach.ch/site.html?sid=21
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=im93bWDVm7fR98mxniTM_Q
 
 ### Reitclub St. Urs (Bettlach) (club ou organisation)
 - Activités : Équitation
@@ -1045,3 +1016,111 @@
 - Adresse : Niederhelfenschwil
 - Description : Sources: https://www.localcities.ch/fr/associations/niederhelfenschwil/4521/214688
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=f9CoYTpkjHsWQvjA6iyHnA
+
+### Reitclub Wil (club ou organisation)
+- Activités : Équitation
+- Adresse : Wil (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/280431
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8NokdzRrGkIFBhA9jHkPBQ
+
+### Reiter Interessen Gemeinschaft Frienisberg Süd (club ou organisation)
+- Activités : Équitation
+- Adresse : Kirchlindach
+- Description : Sources: https://www.localcities.ch/fr/associations/kirchlindach/789/13460
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8fjIKx3EY2gaVwwPcXHHJA
+
+### Reiter-Interessen-Gruppe Gerzensee (club ou organisation)
+- Activités : Équitation
+- Adresse : Gerzensee
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=U-dl8HzQdh1lz_2nTEFhIA
+
+### Reiterclub Frenke, Oberdorf BL (club ou organisation)
+- Activités : Équitation
+- Adresse : Zunzgen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BPk_6Cne-wwdIgZdchYDOg
+
+### Reiterclub Sissach (club ou organisation)
+- Activités : Équitation
+- Adresse : Zunzgen
+- Description : Sources: https://www.localcities.ch/fr/associations/zunzgen/3985/55484
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5Yg-WEcdDTGJIUlxWgIoRA
+
+### Reitergruppe Oberembrach (club ou organisation)
+- Activités : Équitation
+- Adresse : Oberembrach
+- Description : Sources: https://www.localcities.ch/fr/associations/oberembrach/205/159936
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PDG3u4bTZc2vO29WPE-BdA
+
+### Reitergruppe OGW/OGZU (club ou organisation)
+- Activités : Équitation
+- Adresse : Schlatt (TG)
+- Description : Sources: https://www.localcities.ch/fr/associations/schlatt-tg/5921/223382
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Glw1Q4LsyGfDv2koO7ArSA
+
+### Reiterinteressengemeinschaft Forst (RIG-Forst) (club ou organisation)
+- Activités : Équitation
+- Adresse : Bern
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=19i7zAAAxokd-iRWbs8LQg
+
+### Reiterkameraden Pratteln (club ou organisation)
+- Activités : Équitation
+- Adresse : Pratteln
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zOwc31UsjFbIWo_sLlg4zA
+
+### Reitermusik Elgg (club ou organisation)
+- Activités : Musique, Équitation
+- Adresse : Altikon
+- Description : Sources: https://www.localcities.ch/fr/associations/altikon/541/162228
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=chXn_u_FJQU0gu-19WNHZQ
+
+### Reitermusik Gunzwil (club ou organisation)
+- Activités : Musique, Équitation
+- Adresse : Beromünster
+- Description : Sources: https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a9_nVHXDDxl6h68KHWGDTg
+
+### Reiterverband Pfannenstiel (club ou organisation)
+- Activités : Équitation
+- Adresse : Herrliberg
+- Description : Sources: https://www.localcities.ch/fr/associations/herrliberg/417/178564
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=B_B7UQevXS7SYtWvl63eRQ
+
+### Reiterverein Birkenhof Affoltern am Albis (club ou organisation)
+- Activités : Équitation
+- Adresse : Affoltern am Albis
+- Description : Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/192636
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mA815MdpHlx916oScL0RIg
+
+### Reitgesellschaft "An der Limmat" Dietikon (club ou organisation)
+- Activités : Équitation
+- Adresse : Dietikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dietikon/629/194576
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XA7TouCLUT89BtCsjDnGkA
+
+### Reitgesellschaft Thayngen (club ou organisation)
+- Activités : Équitation
+- Adresse : Thayngen
+- Description : Sources: https://www.localcities.ch/fr/associations/thayngen/4065/147792
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xMFFAJ6h6OGR9oQSJhQGiQ
+
+### Reitgesellschaft Volketswil (club ou organisation)
+- Activités : Équitation
+- Adresse : Volketswil
+- Description : Sources: https://www.localcities.ch/fr/associations/volketswil/529/172132
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YWWvq39WYqvwFA6pnXXQpw
+
+### Reitnau (club ou organisation)
+- Activités : Équitation
+- Adresse : Reitnau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3NKTcf0p2qrlqFHWHyZF5A
+
+### Reitnau STV (club ou organisation)
+- Activités : Gymnastique, Équitation
+- Adresse : Reitnau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4HCVswqSTX_h4m68fhQcoA
+
+### Reitschule Burgdorf (club ou organisation)
+- Activités : Équitation
+- Adresse : Burgdorf
+- Description : Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EGijARoqd2hAcRQ1Zbx3gw

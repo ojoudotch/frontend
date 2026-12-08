@@ -1,6 +1,6 @@
 # Nuoto su Ojou: Codici postali 6000-6999: Svizzera centrale e Ticino
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 67 annunci, ordinati per codice postale.
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 82 annunci, ordinati per codice postale.
 
 ### Hallenbad Allmend, Luzern (luogo)
 - Attività: Nuoto, Acquagym
@@ -162,6 +162,13 @@
 - Descrizione: Indoor pool. Has water slides. 3 pools: Indoor: 50 m swimming pool Indoor: 25 m swimming pool Indoor: paddling pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/lu/sursee-sportarena.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=cfA49AzAEOmVryzqZHHESg
 
+### Stiftung CAMPUS SURSEE (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Campus Sursee Sportarena, Leidenbergstrasse 31, 6208 Oberkirch LU
+- Sito web: https://www.campus-sursee.ch/sport/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=N9IdLO8p63Gpw8dBZvpnIA
+
 ### Freiluftbad Bachheim Beromünster (luogo)
 - Attività: Nuoto
 - Indirizzo: Bachheim, 6215 Beromünster
@@ -210,6 +217,13 @@
 - Sito web: https://stadtzug.ch/de/freizeit/freizeitanlagen/hallenbaeder
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool, 28°C Sources: https://www.badi-info.ch/a/zug-hallenbad-loreto.html https://www.openstreetmap.org/way/1118327119
 - Su Ojou: https://ojou.ch/it/scheda/?id=4_yscW5siw-oCg6ZGiK_Rg
+
+### Schwimmclub Frosch Aegeri (società o organizzazione)
+- Attività: Nuoto, Pallanuoto
+- Indirizzo: Unterägeri
+- Sito web: https://www.scfrosch.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=kfQp1ZNx2Q8OwGxnNadfXQ
 
 ### Ägeribad – Familien- & Erlebnisbad in Oberägeri (luogo)
 - Attività: Nuoto
@@ -327,12 +341,39 @@
 - Descrizione: Indoor and outdoor pools. Has water slides. 4 pools: Indoor: 25 m swimming pool Indoor: 20 m teaching pool Indoor: paddling pool Outdoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/altdorf.html https://www.openstreetmap.org/way/55684472...
 - Su Ojou: https://ojou.ch/it/scheda/?id=geL20cr707hbj45vmTOIVg
 
+### Schwimmbad Altdorf: Hallenbad & Aussenbad in Uri (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Schwimmbad Altdorf, Flüelerstrasse 104, 6460 Altdorf UR
+- Sito web: https://www.schwimmbad-altdorf.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=mCcsFCxNSvc_8S_DARTRKg
+
+### Schwimmklub Uri (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Moosbad, Flüelerstrasse 104, 6460 Altdorf UR
+- Sito web: https://new.skuri.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=raH28zNTSyYN7rnqERGXIg
+
 ### Freibad und Hallenbad Bellinzona (luogo)
 - Attività: Nuoto, Acquagym
 - Indirizzo: Via Mirasole 20, 6500 Bellinzona
 - Sito web: https://sport.bellinzona.ch/
 - Descrizione: Indoor and outdoor pools. 7 pools: Outdoor: 50 m swimming pool Outdoor: 10 m diving pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool, 27°C Indoor: 17 m non-swimmer pool, 27°C Outdoor: 10 m pool Classes mentioned: aqua fitness and swimming lessons. Sources: https://...
 - Su Ojou: https://ojou.ch/it/scheda/?id=62pqkZnJ1EsO2IDJdM8htw
+
+### Associazione Turrita Nuoto (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Via Navett 2, 6503 Bellinzona; Piscina coperta, Bellinzona
+- Sito web: https://www.turritanuoto.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.turritanuoto.ch/Campionati-Svizzeri-5-km-in-piscina-6c106700
+- Su Ojou: https://ojou.ch/it/scheda/?id=sHyG1SEkB4ajbxPYZXU2SA
+
+### Turrita Nuoto (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Via Navett 2, 6503 Bellinzona; Piscina coperta, Bellinzona
+- Sito web: https://www.turritanuoto.ch/Benvenuti-d95c6b00
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.turritanuoto.ch/Campionati-Svizzeri-5-km-in-piscina-6c106700
+- Su Ojou: https://ojou.ch/it/scheda/?id=Oc4Nk7s3xZEYIxJSnEAzRA
 
 ### Lido comunale di Tenero (luogo)
 - Attività: Nuoto
@@ -359,6 +400,13 @@
 - Indirizzo: Via Valmara 1, 6614 Brissago
 - Descrizione: Outdoor pool. Has water slides. 3 pools: 16 m pool, 28°C 16 m swimming pool, 28°C Paddling pool, 28°C Sources: https://www.badi-info.ch/ti/brissago-lido.html https://www.badi-info.ch/ti/brissago.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=P6qSUKBX6JdKRm3gD7kiUQ
+
+### Nuoto Sport Locarno (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Piscine, Via Crodolo 18, 6614 Brissago; Via della Pace 7, 6600 Locarno; Via delle Cappelle 1, 6612 Ascona
+- Sito web: https://www.nuotosportlocarno.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.nuotosportlocarno.ch/piscine-2/
+- Su Ojou: https://ojou.ch/it/scheda/?id=iURiuDyfbxV9J2C5me6dgw
 
 ### Piscina Comunale di Bignasco (luogo)
 - Attività: Nuoto
@@ -393,6 +441,13 @@
 - Descrizione: Indoor pool. Has water slides. 2 pools: 25 m swimming pool 25 m pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/ti/balerna-california.html https://www.badi-info.ch/ti/balerna.html https://www.openstreetmap.org/way/337947543
 - Su Ojou: https://ojou.ch/it/scheda/?id=9zgGX_7uwRJ-KiKGP22Bpw
 
+### Mendrisiotto Nuoto (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Piscina Chiasso, Via Francesco Soave 6, 6830 Chiasso; Piscina comunale San Martino, Mendrisio
+- Sito web: https://www.mendrisiottonuoto.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.mendrisiottonuoto.ch/contact/
+- Su Ojou: https://ojou.ch/it/scheda/?id=tesjaja6IYGMlIOyz8iqtg
+
 ### Piscina Comunale Chiasso (luogo)
 - Attività: Nuoto
 - Indirizzo: Via Spinee, 6830 Chiasso
@@ -407,11 +462,45 @@
 - Descrizione: Outdoor pool. 2 pools: 50 m pool 25 m non-swimmer pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/ti/mendrisio.html https://www.openstreetmap.org/way/172259728
 - Su Ojou: https://ojou.ch/it/scheda/?id=wM8mIGRBZNHiqObFyKLI1Q
 
+### Società Nuoto Mendrisio (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Piscina Scuola elementare Stabio, Via Pozzetto 3, 6855 Stabio; Piscina comunale San Martino, Mendrisio
+- Sito web: https://www.societanuotomendrisio.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.societanuotomendrisio.ch/contact/
+- Su Ojou: https://ojou.ch/it/scheda/?id=_tHrZ0XawPzstDICH76eaA
+
+### Lugano Aquatics (società o organizzazione)
+- Attività: Nuoto, Nuoto artistico, Pallanuoto
+- Indirizzo: Lugano
+- Sito web: https://nuoto.lugano-aquatics.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=e2Vww1o47Y_T1ToGs23F-A
+
+### Moby Dick Sagl – Swimming School Moby Dick (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Via Trevano 97, 6900 Lugano
+- Sito web: https://mobydickschool.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://mobydickschool.ch/fitness-piscina/
+- Su Ojou: https://ojou.ch/it/scheda/?id=kuJukW1eN0QFi8qZJBi3Xw
+
+### Nuotatori Luganesi 84 (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Lugano
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=nPWHemEJmSwW8MnHzyjeeg
+
 ### Schwimmbad Lido Conca D'Oro Paradiso (luogo)
 - Attività: Nuoto, Acquagym
 - Indirizzo: Riva Paradiso 9, 6900 Paradiso
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 23 m swimming pool 25 m swimming pool Classes mentioned: aqua fitness and swimming lessons. Sources: https://www.badi-info.ch/ti/paradiso-schwimmbad.html https://www.badi-info.ch/ti/paradiso.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=Jx3NzKAVZAPP1LnZ1Gnwtg
+
+### Acquatic Club Ticino (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Paradiso
+- Sito web: https://www.acquatic.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=bDDqI5sSUSAQJMLRShGmLg
 
 ### Hallenbad Lugano (luogo)
 - Attività: Nuoto
@@ -434,6 +523,13 @@
 - Descrizione: Outdoor pool. 1 pool: 50 m pool Sources: https://www.badi-info.ch/ti/carona.html https://www.openstreetmap.org/relation/17013837
 - Su Ojou: https://ojou.ch/it/scheda/?id=XLNS5KdEmYUL4gbuvzpk_w
 
+### A-Club Swimming Team Savosa (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Savosa
+- Sito web: http://www.a-clubswimmingteam.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=whNalC1kI1uWKhuRNVTwYA
+
 ### Piscina Valgersa, Savosa (luogo)
 - Attività: Nuoto
 - Indirizzo: Via Centro Sportivo 1, 6942 Crocifisso (Savosa)
@@ -454,6 +550,13 @@
 - Sito web: https://www.visitcapriasca.ch/arena-sportiva/centro-balneare
 - Descrizione: Outdoor pool. Has water slides. 1 pool: 50 m swimming pool Sources: https://www.badi-info.ch/ti/tesserete.html https://www.openstreetmap.org/way/62084259
 - Su Ojou: https://ojou.ch/it/scheda/?id=P-IX7batykg4edIWcZHFpQ
+
+### Centro Ondarte (società o organizzazione)
+- Attività: Nuoto
+- Indirizzi: Via Lugano 18, 6988 Ponte Tresa; Via Bosconi 11, 6983 Magliaso
+- Sito web: https://www.ondarte.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.ondarte.ch/sedi
+- Su Ojou: https://ojou.ch/it/scheda/?id=CPPM4j5eid_U0Qzc45h7kg
 
 ### Piscina Grappoli, Sessa (luogo)
 - Attività: Nuoto

@@ -1,6 +1,6 @@
 # Dance on Ojou
 
-> Listings on Ojou with the activity Dance (Danse (fr), Tanz (de), Danza (it)). 1027 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Dance (Danse (fr), Tanz (de), Danza (it)). 1059 listings, sorted by postal code. Published listings as of 2026-12-08.
 
 Dance classes and clubs of every style.
 
@@ -8,9 +8,14 @@ Also look at: [Gymnastics](https://ojou.ch/llms/en/activities/gymnastics.txt), [
 
 ## By region
 
-- [No address (part 1 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-1.txt): 184 listings
-- [No address (part 2 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-2.txt): 182 listings
-- [No address (part 3 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-3.txt): 186 listings
-- [No address (part 4 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-4.txt): 179 listings
-- [No address (part 5 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-5.txt): 180 listings
-- [No address (part 6 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-6.txt): 116 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/dance/1.txt): 11 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/dance/3.txt): 3 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/dance/6.txt): 2 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/dance/8.txt): 3 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/dance/9.txt): 1 listing
+- [No address (part 1 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-1.txt): 196 listings
+- [No address (part 2 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-2.txt): 201 listings
+- [No address (part 3 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-3.txt): 209 listings
+- [No address (part 4 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-4.txt): 215 listings
+- [No address (part 5 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-5.txt): 209 listings
+- [No address (part 6 of 6)](https://ojou.ch/llms/en/activities/dance/no-address-6.txt): 9 listings

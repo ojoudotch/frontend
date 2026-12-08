@@ -1,6 +1,6 @@
 # Ice hockey on Ojou: Postal codes 6000-6999: Central Switzerland and Ticino
 
-> Part of [Ice hockey on Ojou](https://ojou.ch/llms/en/activities/ice-hockey.txt). 14 listings, sorted by postal code.
+> Part of [Ice hockey on Ojou](https://ojou.ch/llms/en/activities/ice-hockey.txt). 24 listings, sorted by postal code.
 
 ### Eiszentrum Luzern (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
@@ -15,17 +15,35 @@
 - About: Indoor rink. Home rink of EHC Indianas, EHC Penguins Sursee, EHC Sursee, HC Reidermoos. Sources: https://www.sihf.ch/de/game-center/club/teams/101147 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eishalle-sursee/
 - On Ojou: https://ojou.ch/en/listing/?id=cXEFfxWgteFSyXVMQSk3Lg
 
+### LUNOXX Hockey (club or organization)
+- Activities: Ice hockey
+- Address: Sportzentrum Iceline Seetal, Industriestrasse 12, 6281 Hochdorf
+- About: Sources: https://www.sihf.ch/de/game-center/club/101136
+- On Ojou: https://ojou.ch/en/listing/?id=T4j_jCTQJQptDIv4_W-dLg
+
 ### Sportzentrum Iceline Seetal (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Industriestrasse 12, 6281 Hochdorf
 - About: Indoor rink. Home rink of HC Seetal, LUNOXX Hockey. Sources: https://www.sihf.ch/de/game-center/club/teams/101136 https://www.openstreetmap.org/way/147024596 https://www.myswitzerland.com/en-ch/experiences/iceline-seetal-hochdorf-1/
 - On Ojou: https://ojou.ch/en/listing/?id=jCjxMPPun8Znd0_k0xeuBA
 
+### EVZ Nachwuchs AG (club or organization)
+- Activities: Ice hockey
+- Address: OYM hall, General-Guisan-Strasse 4, 6303 Zug
+- About: Sources: https://www.sihf.ch/de/game-center/club/101090
+- On Ojou: https://ojou.ch/en/listing/?id=UQ5c2DRvFXLFAZotJo83VA
+
 ### Eishalle Engelberg (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Engelbergerstrasse 11, 6390 Engelberg
 - About: Indoor rink. Home rink of EHC Engelberg-Titlis. Sources: https://www.sihf.ch/de/game-center/club/teams/101026 https://www.openstreetmap.org/way/281111189 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/natureisfeld-eishalle-sporting-park-engelberg/
 - On Ojou: https://ojou.ch/en/listing/?id=vWxNFgGqkOstB1gFmjCe7w
+
+### KSC Küssnacht am Rigi (club or organization)
+- Activities: Ice hockey
+- Address: KEG Küssnachter Eisbahn-Genossenschaft, Oberdorf 71, 6403 Küssnacht am Rigi
+- About: Sources: https://www.sihf.ch/de/game-center/club/101046
+- On Ojou: https://ojou.ch/en/listing/?id=AryrkRzdpGJpexMqf7uzvA
 
 ### Kunsteisbahn Küssnacht a/Rigi (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
@@ -39,11 +57,35 @@
 - About: Indoor rink. Home rink of EHC Seewen. Sources: https://www.sihf.ch/de/game-center/team/heimarena/100-1-103216 https://www.openstreetmap.org/way/32389502 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-zingel-seewen-schwyz/
 - On Ojou: https://ojou.ch/en/listing/?id=CTrTOew7l7QdEOFGAtkFDA
 
+### EHC Uri (club or organization)
+- Activities: Ice hockey
+- Address: UKB Arena Holzboden, Dorf 10, 6464 Spiringen
+- About: Sources: https://www.sihf.ch/de/game-center/club/101003
+- On Ojou: https://ojou.ch/en/listing/?id=lBB0MCvKfoh6F5N3EohQFg
+
+### GDT Bellinzona (club or organization)
+- Activities: Ice hockey
+- Address: Centro Sportivo, Via Brunari 2, 6500 Bellinzona
+- About: Sources: https://www.sihf.ch/de/game-center/club/101007
+- On Ojou: https://ojou.ch/en/listing/?id=YpAf232vUgdmgCCUcvm4DQ
+
 ### Palaghiaccio (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Via Brunari 2, 6500 Bellinzona
 - About: Indoor rink. Home rink of Black Goat Rebels, GDT Bellinzona, GDT Bellinzona Snakes, HC Cardada Avalanche, HC Maggia, HC Monte Carasso Avalanche, Hockey Donkeys, Hornets, STDEF Dogs, Vikings Hockey Team. Sources: https://www.sihf.ch/de/game-center/club/teams/101007 https://sport.bellinzona.ch/LHAB...
 - On Ojou: https://ojou.ch/en/listing/?id=yXyReLT-wd5mzeb3y4Jvrw
+
+### HC Rivers (club or organization)
+- Activities: Ice hockey
+- Address: Pista Ghiaccio Siberia, Via Losone 14, 6612 Ascona
+- About: Sources: https://www.sihf.ch/de/game-center/club/101183
+- On Ojou: https://ojou.ch/en/listing/?id=jGkORn9rTAeMyKp_TYa7bg
+
+### Hockey Club Vallemaggia (club or organization)
+- Activities: Ice hockey
+- Address: Pista Ghiaccio Siberia, Via Losone 14, 6612 Ascona
+- About: Sources: https://www.sihf.ch/de/game-center/club/101103
+- On Ojou: https://ojou.ch/en/listing/?id=PqQVkBhyIp4wI-pmWKCFog
 
 ### Pista Ghiaccio Siberia (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
@@ -76,6 +118,18 @@
 - About: Indoor rink. Home rink of HC Ambrì-Piotta. Sources: https://www.sihf.ch/de/game-center/club/teams/102145 https://www.openstreetmap.org/way/254349114 https://www.openstreetmap.org/way/1031692790 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=yVNFzsHPabRvUcSFQA2ZLQ
 
+### HC Ambrì-Piotta (club or organization)
+- Activities: Ice hockey
+- Address: Gottardo Arena, 6775 Ambri
+- About: Sources: https://www.sihf.ch/de/game-center/club/101152
+- On Ojou: https://ojou.ch/en/listing/?id=lUEBHC_SI8ETVPX8FxDczQ
+
+### HC Ambri-Piotta Giovani (club or organization)
+- Activities: Ice hockey
+- Address: Gottardo Arena, 6775 Ambri
+- About: Sources: https://www.sihf.ch/de/game-center/club/102145
+- On Ojou: https://ojou.ch/en/listing/?id=Qr5Bjc6Kv6OC3BTNG4iD7Q
+
 ### Stadio del ghiaccio Chiasso (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Via 1. Agosto, 6830 Chiasso
@@ -88,3 +142,9 @@
 - Website: https://www.contesports.ch/
 - About: Indoor rink. Home rink of HC Lugano (SEAF), HC Pregassona Ceresio Red Fox. Sources: https://www.sihf.ch/de/game-center/club/teams/101050 https://www.openstreetmap.org/node/389504429 https://www.openstreetmap.org/node/9767014110 https://www.openstreetmap.org/way/38250650 https://www.openstreetmap....
 - On Ojou: https://ojou.ch/en/listing/?id=yUFwFZGKtIHlEpRyKvmJZg
+
+### HC Lugano (SEAF) (club or organization)
+- Activities: Ice hockey
+- Address: Cornèr Arena, Via Chiosso, 6948 Porza Ti
+- About: Sources: https://www.sihf.ch/de/game-center/club/101050
+- On Ojou: https://ojou.ch/en/listing/?id=X9dYECzkePKoTI3-IOzZ4w

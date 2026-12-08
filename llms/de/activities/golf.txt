@@ -1,6 +1,6 @@
 # Golf auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Golf (Golf (en), Golf (fr), Golf (it)). 107 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Golf (Golf (en), Golf (fr), Golf (it)). 129 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
 
 Golfplätze, Driving Ranges und Unterricht.
 
@@ -21,14 +21,17 @@ Golfplätze, Driving Ranges und Unterricht.
 ### City Golf Bachgraben-Basel (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42404
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DCV3z7W6YtaIOR1XAUWtuQ
 
 ### Club da golf Sedrun / Golfklub Sedrun (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Tujetsch
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tujetsch/5001/130568
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yTR94Qs7X1OzTUAHLWKC-Q
+
+### Collina d'Oro Disc Golf Club (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Collina d'Oro
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=B0i74tAUCSoA4EkGKenx5w
 
 ### Collina d’Oro Disc Golf Club (Verein oder Organisation)
 - Aktivitäten: Golf
@@ -51,19 +54,16 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Disc Golf Engiadina (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Pontresina
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pontresina/4793/287190
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=shpO5hpUEVvKFsIIYfWdTQ
 
 ### Disc Golf Geneve (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/287146
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=y-lNHXDkqrgcB8u7moKBqg
 
 ### Disc Golf Luzern (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Luzern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/287162
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xcA3yb6jL692c2eh8T2cGw
 
 ### Disc Golf Schaffhausen (Verein oder Organisation)
@@ -81,7 +81,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### DiscGolf Club REGIO Rheinfelden (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Rheinfelden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/49856
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0dNExu2y8P6kDBVLmguv1Q
 
 ### DiscGolf la côte (Verein oder Organisation)
@@ -93,7 +92,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Discgolfclub Walkabout Langenthal (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Langenthal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/66956
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2R3sxrsgJUNiIduTZVjl4w
 
 ### Engadin Golf (Verein oder Organisation)
@@ -119,6 +117,11 @@ Golfplätze, Driving Ranges und Unterricht.
 - Adresse: Faido
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/faido/6213/287358
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WgDiF6piy51VoJCyxiXkEQ
+
+### Golf and Country Club Basel: Home (Verein oder Organisation)
+- Aktivitäten: Golf
+- Website: https://www.gccbasel.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0b6PXSdITSW7d-W-mHA4Ww
 
 ### Golf Club Aaretal (Verein oder Organisation)
 - Aktivitäten: Golf
@@ -173,7 +176,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golf Club Laufental (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Zwingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zwingen/3793/47980
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0FMLxI5SsrmrBjzprtWudQ
 
 ### Golf Club Lenzerheide (Verein oder Organisation)
@@ -215,7 +217,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golf Club Thunersee (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Thun
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/283043
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZO6LxxZNtoXLFo6nMQuBQw
 
 ### Golf Club Vuissens (Verein oder Organisation)
@@ -227,7 +228,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golf de la Gruyère (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Pont-la-Ville
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pont-la-ville/2933/4128
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UH-Mz4HeftYQyjvEIq6rOQ
 
 ### Golf de Lausanne (Verein oder Organisation)
@@ -241,6 +241,16 @@ Golfplätze, Driving Ranges und Unterricht.
 - Adresse: Lausanne
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/40
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hhY2U6pG-iSXkpAq870gag
+
+### Golf dei castelli - PAR 54 (Verein oder Organisation)
+- Aktivitäten: Golf
+- Website: http://par54.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8LtHR6NuPFClc4SEHlocyw
+
+### Golf für alle. Alles, um den Schwung zu verbessern! GolfPark Thalwil (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Thalwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CaWZoYGl2rhF4N6EyuPJpA
 
 ### Golf Gerre Losone (Verein oder Organisation)
 - Aktivitäten: Golf
@@ -312,7 +322,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golfclub Bern (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/240314
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lNFitImPB09bHTICEDxzRA
 
 ### Golfclub Bodensee Weissensberg (Verein oder Organisation)
@@ -421,7 +430,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golfclub Schinznach-Bad (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Brugg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brugg/5265/75324
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PtC1_yz-CygmU8WXzQs5gw
 
 ### Golfclub Seeland (Verein oder Organisation)
@@ -445,7 +453,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Golfclub Vulpera (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Scuol
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/scuol/4769/137324
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QnKT3pQNh-Tc8MXrkZjsXw
 
 ### Golfclub Waldkirch (Verein oder Organisation)
@@ -528,6 +535,11 @@ Golfplätze, Driving Ranges und Unterricht.
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/agno/6329/125976
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OeZHLJ8fOsQaC2szuC0e3Q
 
+### Loterie Romande (Verein oder Organisation)
+- Aktivitäten: Kanu, Curling, Golf
+- Website: https://loro.ch/fr
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tRqViK3wOypCc4a00YQtUA
+
 ### Lucerne Golf Club (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Luzern
@@ -543,7 +555,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Miniaturgolf-Sportclub Hofmatt-Worb (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Köniz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/16564
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TYx7yzT_kaYO3NNG7Ut8ng
 
 ### Old Iron Club Golfclub (Verein oder Organisation)
@@ -555,7 +566,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Pistengolf-Club Ergolz Pratteln (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Frenkendorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frenkendorf/3821/51740
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MxgURtNhHkbdKM5IqYqyRA
 
 ### Pistengolf-Club-Seefeld Sarnen (Verein oder Organisation)
@@ -567,7 +577,6 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Pistengolfclub Ergolz Pratteln (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Pratteln
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pratteln/3857/277541
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xzvTU6j7r7wtC-w7ciQm9A
 
 ### Pitch & Putt Golf Engi (Verein oder Organisation)
@@ -581,6 +590,17 @@ Golfplätze, Driving Ranges und Unterricht.
 - Adresse: St. Moritz
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-moritz/4781/135996
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UIbd-pDfC2eUli637Hzdag
+
+### Standort Baden (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Baden
+- Website: https://www.earlybirdie-golf.ch/baden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4JxllDrOepEkNXh1lGh-vw
+
+### sustainable.golf (Verein oder Organisation)
+- Aktivitäten: Golf
+- Website: https://sustainable.golf/leaderboard/golf-club-du-domaine-imp%C3%A9rial
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DQO7kUHNsz0wYdngI3PC-g
 
 ### Swin Golf (Verein oder Organisation)
 - Aktivitäten: Golf
@@ -600,6 +620,11 @@ Golfplätze, Driving Ranges und Unterricht.
 - Adresse: Winterthur
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/244566
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j8gGDxbYhYX17qKhCkZDrQ
+
+### Turniere (Verein oder Organisation)
+- Aktivitäten: Golf
+- Website: https://www.pccaddie.net/clubs/0410098/app.php?cat=ts_calendar
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=x7ezJPDKMqA8RvKrVZCBVw
 
 ### Uitikoner Golf Trophy (Verein oder Organisation)
 - Aktivitäten: Golf
@@ -628,13 +653,12 @@ Golfplätze, Driving Ranges und Unterricht.
 ### VW Golf Eins Club Zetzwil (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Zetzwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zetzwil/5417/88460 https://www.zetzwil.ch/freizeit/vereine.html/21
+- Beschreibung: Sources: https://www.zetzwil.ch/freizeit/vereine.html/21
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JTlfJtxH-kgx7CPHliH9XA
 
 ### Walkabout SWISS Disc Golf BERN (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/287154
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w0LvFMLqXs2Yv-4Tqfyi4A
 
 ### Winner Golf Academy for Kids (Verein oder Organisation)
@@ -652,5 +676,95 @@ Golfplätze, Driving Ranges und Unterricht.
 ### Zuoz Golfclub (Verein oder Organisation)
 - Aktivitäten: Golf
 - Adresse: Zuoz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zuoz/4809/136664
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_o2IQm_xzd6mDnKRKDjNwg
+
+### Le golf pour tous à Lausanne (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Golf de Pra Roman, Epalinges
+- Website: https://www.golfpraroman.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4C5v_CoGrm4WFZwgyc30yw
+
+### L'INDOOR (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Carouge
+- Website: https://www.lindoor.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EZ97dbwV4qXiBfh8c7mXmg
+
+### Familigolf de Cremin plus accessible et moins coûteux que le golf (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Swin-golf de Cremin s/Lucens VD, Chemin des Ecoliers 5, 1526 Cremin
+- Website: https://loisirsalaferme.ch/swin-golf/
+- Beschreibung: Sources: https://loisirsalaferme.ch/contact/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RV6BymnErVVZHH3FQE0e4Q
+
+### Golf Les Coullaux (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Chessel
+- Website: https://www.golflescoullaux.ch/
+- Beschreibung: Sources: https://www.chessel.ch/decouvrir/decouvrir-chessel/golf-club-les-coullaux
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qcb70--P6vCv86unyKlP0A
+
+### Bienvenue au Golf Club de Sierre (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Granges
+- Website: http://www.golfsierre.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rDnKKS-AZjDnq3fV79hNPQ
+
+### Golfclub Wylihof (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Golfclub Wylihof, Wylihof 12, 4542 Luterbach
+- Website: https://www.golfclub.ch/
+- Beschreibung: Sources: https://www.golfclub.ch/meta-seiten/kontakt/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5QJuUJGlAT8g76Y3wPeABg
+
+### Golf (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Golfclub Entfelden, Muhenstrasse 52, 5036 Oberentfelden
+- Website: https://www.aarau-west.ch/golf/
+- Beschreibung: Sources: https://www.aarau-west.ch/golf/kontakt.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mx0j8B69CG0kpcOWTepsKw
+
+### Startseite Familie Muff, Ruswil (Verein oder Organisation)
+- Aktivitäten: Golf, Minigolf
+- Adresse: GOLF-ROTTAL, Rot 3, 6017 Ruswil
+- Website: https://www.golf-rottal.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruswil/2277/92340 https://www.golf-rottal.ch/kontakt/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SAQ5vO9du7WPhZRtRV0BcA
+
+### Luzern, Switzerland: Golf Sempach (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Hildisrieden
+- Website: https://www.golf-sempachersee.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3oWN_nWk-gmJRm2zgD0R0g
+
+### Golfreisen. Entdecke die besten Golfdestinationen mit Migros Golf (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Katharinenhof 3, 6343 Holzhäusern ZG
+- Website: https://www.migrosgolf.ch/de/genuss-erlebnis/golfreisen
+- Beschreibung: Sources: https://www.migrosgolf.ch/de/golfparks/holzhaeusern/kontakt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qeHlpEkpP1J_86qUxPmQIA
+
+### Golfclub Bürgenstock (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Stansstad
+- Website: https://www.golfclubburgenstock.com/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GZ-EJfDGD12Wmwd5VtvKOw
+
+### Graubünden golfend erleben (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Golfclub Domat/Ems, Domat/Ems
+- Website: https://www.golfdomatems.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127468
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aP_MsE2T7jIY1rxAT6tuHA
+
+### Golfclub Unterengstringen, In den Schanzen, 8103 Unterengstringen, Swi (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Unterengstringen
+- Website: https://www.golfunterengstringen.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wSqBtpdM6Z8UhXcxLkEhHA
+
+### Ostschweizerischer Golfclub (Verein oder Organisation)
+- Aktivitäten: Golf
+- Adresse: Niederbüren
+- Website: https://www.osgc.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hT-Ygqoo41HYl94SChSSBw

@@ -1,6 +1,6 @@
 # Fitnessparcours auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 89 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 88 Einträge, nach Postleitzahl sortiert.
 
 ### Zurich vitaparcours Wohlen BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -8,6 +8,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4485fe9b-ab15-4809-a867-dba9023ab388
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iwqUt5r9DxNLJ84gNZsIww
+
+### Zurich vitaparcours Zollikofen (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Zollikofen
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/8a5fdc54-63e4-4206-8b55-785504a553d4
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aMpCjMT5Yzdj4TttTv8WtA
 
 ### Helsana-Trails Münchenbuchsee BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -29,13 +36,6 @@
 - Website: https://www.helsana.ch/de/private/services/trails.html
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HnpD_UwvU0ycG3y-7DAvxQ
-
-### Zurich vitaparcours Zollikofen (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Zollikofen
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/8a5fdc54-63e4-4206-8b55-785504a553d4
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=aMpCjMT5Yzdj4TttTv8WtA
 
 ### Helsana-Trails Ostermundigen BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -93,6 +93,13 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bLnt0KZxJrNG2dY7FOPbOw
 
+### Zurich vitaparcours Ueberstorf (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Ueberstorf
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/c089a107-6fd8-435a-acbf-8db358c99fa1
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WG2fVoge4HF3zLzGgLQlrA
+
 ### Zurich vitaparcours Flamatt (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Flamatt
@@ -107,26 +114,12 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Kkwuz06u_iT7M8DHlawx7w
 
-### Zurich vitaparcours Ueberstorf (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Ueberstorf
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/c089a107-6fd8-435a-acbf-8db358c99fa1
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WG2fVoge4HF3zLzGgLQlrA
-
 ### Zurich vitaparcours Düdingen (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Düdingen
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/f4e82c6a-e4cd-4776-bc42-75015bd0c2d4
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t9Kf94q9zXp2NeAGRijttg
-
-### Zurich vitaparcours Kallnach (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Kallnach
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7c5110d8-b07b-492f-94bf-a4f20640c69b
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7WwwpWnHjS9wxStgYlXRvw
 
 ### Zurich vitaparcours Kerzers (Ort)
 - Aktivitäten: Fitnessparcours
@@ -148,6 +141,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ac4fd565-cc5a-4cc5-b1cb-2800dff439ea
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WtVL31Q4dQqXXA3M7iAEoA
+
+### Zurich vitaparcours Gampelen (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Gampelen
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/2b3a9649-4fa3-4319-8e38-f10cab710baf
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OUHRhnLOIafA9Uh8ePj8JA
 
 ### Helsana-Trails Aarberg - Lyss BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -191,19 +191,19 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wgDUc91B_GNJOSxq9QBrQA
 
+### Zurich vitaparcours Kallnach (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Kallnach
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7c5110d8-b07b-492f-94bf-a4f20640c69b
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7WwwpWnHjS9wxStgYlXRvw
+
 ### Zurich vitaparcours Büren an der Aare (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: Büren an der Aare
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ec050e2c-edb8-48e2-b03f-b3d79a1cf76d
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3vBvXoK5reTsDf87UpFsog
-
-### Zurich vitaparcours Bäriswil (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Bäriswil
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/0ec7d539-375f-4ddd-b396-d3cca9201963
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oqR_TzcBfXF-xdw8L7S8pA
 
 ### Zurich vitaparcours Jegenstorf (Ort)
 - Aktivitäten: Fitnessparcours
@@ -212,19 +212,19 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SxHrJP2pOgHkPWdQdDqtYw
 
+### Zurich vitaparcours Bäriswil (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Bäriswil
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/0ec7d539-375f-4ddd-b396-d3cca9201963
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oqR_TzcBfXF-xdw8L7S8pA
+
 ### Helsana-Trails Herzogenbuchsee BE (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: 3360 Herzogenbuchsee BE
 - Website: https://www.helsana.ch/de/private/services/trails.html
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rwjEc88qOcwt7gBUxy599w
-
-### Zurich vitaparcours Bleienbach (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Bleienbach
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ff3b0ab9-0e9b-44a8-8d66-1704608f07ad
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hZPdkjVByBidsAvf8IsNkA
 
 ### Zurich vitaparcours Herzogenbuchsee (Ort)
 - Aktivitäten: Fitnessparcours
@@ -296,12 +296,12 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7tDxGpmH95UvpikSc4m9fA
 
-### Zurich vitaparcours Latterbach (Ort)
+### Zurich vitaparcours Uetendorf (Ort)
 - Aktivitäten: Fitnessparcours
-- Adresse: Latterbach
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7de3c1f0-9648-40b0-be48-9a302ee03b7d
+- Adresse: Uetendorf
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/f5c2bc2e-a1e3-401d-bef3-c50fac4f62cd
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JLuyjLOSF_TFpa1glyHGIg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6gZon2Dddn_g1NafuY_UwQ
 
 ### Zurich vitaparcours Thun (Ort)
 - Aktivitäten: Fitnessparcours
@@ -309,13 +309,6 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/e61349df-931c-4a12-a66d-5bb6780658b2
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mOSmXPPZBJdhkW6DIKICyQ
-
-### Zurich vitaparcours Uetendorf (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Uetendorf
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/f5c2bc2e-a1e3-401d-bef3-c50fac4f62cd
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6gZon2Dddn_g1NafuY_UwQ
 
 ### Helsana-Trails Steffisburg BE (Ort)
 - Aktivitäten: Fitnessparcours
@@ -401,6 +394,13 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=k2jKk3hMxb09qkIUGKdQAg
 
+### Zurich vitaparcours Latterbach (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Latterbach
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7de3c1f0-9648-40b0-be48-9a302ee03b7d
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JLuyjLOSF_TFpa1glyHGIg
+
 ### Helsana-Trails Simmental BE (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: 3765 Oberwil im Simmental BE
@@ -485,13 +485,6 @@
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EVWFPXZjZRMwdnmEgOEV1Q
 
-### Zurich vitaparcours Hasliberg-Reuti (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Hasliberg-Reuti
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ef771f8c-e46e-453e-a10d-10b71f265034
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1AXAlJLokTgfOJXp7HEIYw
-
 ### Helsana-Trails Brig-Glis VS (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: 3902 Brig-Glis VS
@@ -520,19 +513,19 @@
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FChIz4SBVqQJRO9bmLYUVQ
 
-### Zurich vitaparcours Simplon Dorf (Ort)
-- Aktivitäten: Fitnessparcours
-- Adresse: Simplon Dorf
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/e7793292-61bd-4da4-be7b-ec5ffb3b5cf0
-- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hxRmsGnyuf0Yg6JA9jngqw
-
 ### Helsana-Trails Saas-Fee (Ort)
 - Aktivitäten: Fitnessparcours
 - Adresse: 3906 Saas-Fee VS
 - Website: https://www.helsana.ch/de/private/services/trails.html
 - Beschreibung: Source: https://www.helsana.ch/de/private/services/trails.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SVJl7jZRbkP-v1mCaCNaIA
+
+### Zurich vitaparcours Simplon Dorf (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Simplon Dorf
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/e7793292-61bd-4da4-be7b-ec5ffb3b5cf0
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hxRmsGnyuf0Yg6JA9jngqw
 
 ### Zurich vitaparcours Zermatt (Ort)
 - Aktivitäten: Fitnessparcours

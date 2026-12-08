@@ -1,6 +1,6 @@
 # Handball auf Ojou: Ohne Adresse (Teil 1 von 2)
 
-> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 171 Einträge, nach Postleitzahl sortiert.
+> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 193 Einträge, nach Postleitzahl sortiert.
 
 ### Albis Foxes Handball (Kilchberg (ZH)) (Verein oder Organisation)
 - Aktivitäten: Handball
@@ -18,38 +18,33 @@
 ### Ballspielverein BSVM - Handball (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Münchenstein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46088
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qraTYDxT4LocLQSB1d-nOg
 
 ### Beach-Handballclub Luzern (Verein oder Organisation)
 - Aktivitäten: Handball, Volleyball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91280
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZuR4_meoeiZx_rydYAg5Zw
 
 ### Beachhandball Verein Wasserschloss (Verein oder Organisation)
 - Aktivitäten: Handball, Volleyball
 - Adresse: Würenlingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlingen/5121/77172
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aOQ8qR2yMn2djOL0H6XFbA
 
 ### Beachhandballclub Kriens-Luzern (Verein oder Organisation)
 - Aktivitäten: Handball, Volleyball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91224
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oqEzjZMZMVp3X0i5jSkc1g
 
 ### Beachhandballclub Luzern (Verein oder Organisation)
 - Aktivitäten: Handball, Volleyball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91256
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XEoF6S7q3eSh6RbLzZ9FaQ
 
 ### Bernex Handball Club (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Bernex
 - Website: http://www.bernexhandball.ch/
-- Beschreibung: Sources: https://www.bernex.ch/culture-sport-et-loisirs/associations-a-bernex-1916 https://www.localcities.ch/fr/associations/carouge-ge/8513/227114
+- Beschreibung: Sources: https://www.bernex.ch/culture-sport-et-loisirs/associations-a-bernex-1916
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RFCVVPsgtg_9DhGJuBXSgg
 
 ### BSC Grosshöchstetten Handball (Verein oder Organisation)
@@ -67,7 +62,7 @@
 ### BSV Aarberg Handball (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Aarberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarberg/649/22072 https://www.aarberg.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.aarberg.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jOADq53zHwrcI8cQ_TDRGg
 
 ### BSV BORBA Luzern - Handball (Verein oder Organisation)
@@ -98,7 +93,7 @@
 - Aktivitäten: Handball
 - Adresse: Thônex
 - Website: http://www.chenoishand.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thonex/8653/227126 https://www.thonex.ch/vivre-a-thonex/mes-associations/sportives/
+- Beschreibung: Sources: https://www.thonex.ch/vivre-a-thonex/mes-associations/sportives/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8CkWtaVdx3vevEloo-hMCA
 
 ### Der Verein HSG Aargau Ost (Verein oder Organisation)
@@ -120,22 +115,26 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/epalinges/7069/1040
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ETP8GW1iBpmZkP5lA1ohfQ
 
+### FSS Aeschi Handball (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Aeschi (SO)
+- Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/307679
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ShTfPFUWycdUUbzXLMHnUA
+
 ### Genève Eaux-Vives HBC (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/227190
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FK3iMiseTWfKkux_TuT_sw
 
 ### Handball Blau Boys Binningen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Binningen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/binningen/3733/222375 https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Beschreibung: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CEJmMO0uiAH9STdowpnNYQ
 
 ### Handball Brugg (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Brugg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brugg/5265/75548 https://www.localcities.ch/fr/associations/windisch/5317/227186
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RHOTny-yH4-iaxkwEwJMvA
 
 ### Handball Brunnen (Verein oder Organisation)
@@ -204,44 +203,39 @@
 ### Handball Emme (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adressen: Kirchberg (BE); Rüdtligen-Alchenflüh
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kirchberg-be/941/227214 https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26588
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26588
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=up3bHHfkQdgSVKPV4pIK2g
 
 ### Handball Emmen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Emmen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/emmen/2101/227202
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pYShPN0orsTFXojp2_W4Tg
 
 ### Handball Emmen (Ebikon) (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Ebikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94104
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FiucXk0FqRtNq37HpjwTtw
 
 ### Handball Grauholz (Rapperswil (BE)) (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Rapperswil (BE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14128
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0Fu_NFrXh2EmAvBCvHOVig
 
 ### Handball Grauholz (Zollikofen) (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adressen: Zollikofen; Münchenbuchsee
 - Website: http://www.grauholz.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13928 https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qBs8k1CWRX7jhuW70_eLHw
 
 ### Handball Jura Club (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Delémont
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/delemont/8681/227206
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=b0mFTr9Iv7_2_1TgOBQ2YA
 
 ### Handball Langnau (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Langnau im Emmental
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/227218
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uarD7Ang3G_fYKJioPPcZA
 
 ### Handball Langnau i.E. (Verein oder Organisation)
@@ -253,7 +247,6 @@
 ### Handball Muri Halloween (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Boswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/boswil/5589/85488
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3e3f568UWeRRgQjlAvTe7Q
 
 ### Handball Pfader Neuhausen (Verein oder Organisation)
@@ -265,7 +258,7 @@
 ### Handball Riehen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Riehen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/riehen/3705/44840 https://www.riehen.ch/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.riehen.ch/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w5Ej4NjDMfJJ2BGIfi-pcA
 
 ### Handball SC Pfadi Frauenfeld (Verein oder Organisation)
@@ -274,22 +267,24 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163796
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LcpF6G1Z0v-xN4CzpBV6Og
 
+### Handball Schweiz (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Genolier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TDh57hhHLFEvsUNbT3ZsNQ
+
 ### Handball Spielgemeinschaft Aarburg/Oftringen/Rothrist (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Aarburg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarburg/5697/63612
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=J_xYOKAn2Ig_M4ftXuCf6A
 
 ### Handball Spiez (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Spiez
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/33856 https://www.localcities.ch/fr/associations/spiez/1669/227210
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Od5WBojTUdzkrXXbyuP7RA
 
 ### Handball Sport Biel (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Biel/Bienne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8532
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1dcPtx5Ys-17_DvRYPqNvQ
 
 ### Handball Sportclub Kreuzlingen (Verein oder Organisation)
@@ -313,13 +308,11 @@
 ### Handball Team Oberdiessbach (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Oberdiessbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdiessbach/1377/33208
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L2UdMr9Q9lrxNyN0VQWASg
 
 ### Handball Teufen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Bühler
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buhler/4189/198932
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hNcru6eEef0kAhuUDC7_2g
 
 ### Handball Trimbach (Verein oder Organisation)
@@ -349,13 +342,11 @@
 ### Handball TV Horw (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
 - Adresse: Horw
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/horw/2197/96040
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ErUbOUPQyDRRf6gLVuk8iw
 
 ### Handball TV Seon (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
 - Adresse: Seon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seon/5513/86912
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=D0LlpqWfSfHylNOOpU6-lA
 
 ### Handball TV Uznach (Verein oder Organisation)
@@ -373,13 +364,11 @@
 ### Handball Wegenstetten - Junioren gross (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Wegenstetten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wegenstetten/5645/50992
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Oxmrs8RKBJFivVfHmOZb-g
 
 ### Handball Wegenstetten - Junioren klein (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Wegenstetten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wegenstetten/5645/50956
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dvmBYmIV7A2SwaQpKxpRPA
 
 ### Handball Wohlen (Verein oder Organisation)
@@ -392,7 +381,7 @@
 - Aktivitäten: Handball
 - Adresse: Würenlingen
 - Website: http://www.handball-wuerenlingen.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlingen/5121/77248 https://www.wuerenlingen.ch/freizeit/vereine/
+- Beschreibung: Sources: https://www.wuerenlingen.ch/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L2WWaJulKBc13HmTRwq2wQ
 
 ### handball züri birch (Verein oder Organisation)
@@ -417,7 +406,7 @@
 - Aktivitäten: Handball
 - Adressen: Klingnau; Zurzach
 - Website: http://hbzurzibiet.ch/
-- Beschreibung: Sources: https://www.klingnau.ch/gesellschaft/vereine-kultur https://www.localcities.ch/fr/associations/zurzach/8942/227242
+- Beschreibung: Sources: https://www.klingnau.ch/gesellschaft/vereine-kultur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pGTqDWaA5rALrXo8gg9Dvg
 
 ### Handball Zurzibiet, Bad Zurzach (Verein oder Organisation)
@@ -429,7 +418,7 @@
 ### Handball-Club /(Veteranen) (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Binningen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/binningen/3733/42960 https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- Beschreibung: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gic3941oWlR4vxgJTvg1uw
 
 ### Handball-Club Auen (Verein oder Organisation)
@@ -453,7 +442,6 @@
 ### Handball-Club Rotweiss Belp (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Toffen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/toffen/1801/17864
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=J4YEQtOkrhjN3BH0dsrcPA
 
 ### Handball-Club Sunset Küttigen (Verein oder Organisation)
@@ -471,7 +459,6 @@
 ### Handball-Club Troinex (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Troinex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/troinex/8689/1916
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Mbkw0Zyd2bIuxPgQYw49pA
 
 ### Handball-Club Wädenswil (Verein oder Organisation)
@@ -489,7 +476,6 @@
 ### Handball-Verein Möriken-Wildegg (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Schafisheim
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schafisheim/5553/82508
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Tpl4DP43USmAY8MkdOs_8Q
 
 ### Handball-Verein Olten (Verein oder Organisation)
@@ -514,13 +500,12 @@
 ### Handballclub Berikon (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Rudolfstetten-Friedlisberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rudolfstetten-friedlisberg/5237/195240
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zQo4cAmfxJsHYbzJvOyNVA
 
 ### Handballclub Biglen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Biglen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/biglen/1269/28508 https://www.biglen.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.biglen.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Zfrgf8fNlTxbb3xdJ9qrtQ
 
 ### Handballclub BSV Rot-Weiss Sursee (Verein oder Organisation)
@@ -538,7 +523,6 @@
 ### Handballclub Celerina/Schlarigna (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Samedan
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/samedan/4785/136036
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5Fv4YJwhaT8y0MvFtYnxsQ
 
 ### Handballclub Dielsdorf/Bassersdorf (Verein oder Organisation)
@@ -568,7 +552,7 @@
 ### Handballclub Ehrendingen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Ehrendingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ehrendingen/5153/80108 https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
+- Beschreibung: Sources: https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=93_an1sKXyM3p2vsoA4prw
 
 ### Handballclub Einsiedeln (Verein oder Organisation)
@@ -616,7 +600,6 @@
 ### Handballclub HC Allschwil (Verein oder Organisation)
 - Aktivitäten: Handball, Eishockey
 - Adresse: Allschwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/277121
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4sR2SeSTjW_2bV1b_auX8A
 
 ### Handballclub HC Goldach-Rorschach (Verein oder Organisation)
@@ -646,7 +629,7 @@
 ### Handballclub Ins (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Ins
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ins/1077/20648 https://www.ins.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.ins.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oPEz53uKeV8ChXbQbkqmPg
 
 ### Handballclub Kaltenbach (Verein oder Organisation)
@@ -658,13 +641,11 @@
 ### Handballclub Kriens (HCK) (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91364
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LI8Cbc4EWPkb4Vc06oieGg
 
 ### Handballclub Kriens-Luzern (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Kriens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91376
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=h_xqa9ywf7ZTX9fsPwTGog
 
 ### Handballclub KTV Visp (Verein oder Organisation)
@@ -696,6 +677,12 @@
 - Adresse: Malters
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/malters/2185/227386
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w4Xhtj0tHnLOkZJ8E_DaMQ
+
+### Handballclub March-Höfe (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Altendorf
+- Beschreibung: Sources: https://www.feusisberg.ch/leben/vereine.html/47
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KYQXoUg_5FJd_tcH9brJbg
 
 ### Handballclub March-Höfe (Altendorf) (Verein oder Organisation)
 - Aktivitäten: Handball
@@ -730,7 +717,6 @@
 ### Handballclub Oberengadin (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Bever
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bever/4757/135944
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BjXTv1Mx56rPTaD3Iwnd0Q
 
 ### Handballclub Oberwil (Verein oder Organisation)
@@ -802,7 +788,7 @@
 ### Handballclub Sense (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Laupen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19444 https://laupen.ch/leben/freizeit/
+- Beschreibung: Sources: https://laupen.ch/leben/freizeit/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gdRwLIOUP3TOlEEp86B5Ew
 
 ### Handballclub Stammheim (Verein oder Organisation)
@@ -856,13 +842,11 @@
 ### Handballclub Wegenstetten (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Wegenstetten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wegenstetten/5645/50984
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kzd49p4mHOr-FOgoVx9cwQ
 
 ### Handballgruppe Bödeli (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Unterseen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/unterseen/1273/36028
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t50fUdongtAMuFIUDTaIMg
 
 ### Handballgruppen Ostermundigen, Ittigen, Bolligen ( (Verein oder Organisation)
@@ -874,7 +858,6 @@
 ### Handballgruppen Ostermundigen/Ittigen/Bolligen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Ostermundigen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15156
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=p2-j1gdgCpxZuavSj6bqbA
 
 ### Handballklub Kerzers (Verein oder Organisation)
@@ -892,7 +875,6 @@
 ### Handballriege / TV Herisau (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
 - Adresse: Herisau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199720
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9xu1IhnByamC6NppjbhqJQ
 
 ### Handballriege Erlinsbach (Verein oder Organisation)
@@ -904,13 +886,13 @@
 ### Handballriege Erlinsbach AG (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
 - Adresse: Erlinsbach (AG)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/erlinsbach-ag/4993/70876 https://www.erlinsbach.ch/freizeit-kultur/vereine.html/123
+- Beschreibung: Sources: https://www.erlinsbach.ch/freizeit-kultur/vereine.html/123
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SIfJXqLfS3gloXWfKl9f9w
 
 ### Handballriege Hochdorf (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
 - Adresse: Hochdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/107200 https://www.hochdorf.ch/freizeit/vereine.html/249
+- Beschreibung: Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Teh0J8jV-t7JLi_R-16HGA
 
 ### Handballriege TV Sarnen (Verein oder Organisation)
@@ -928,7 +910,6 @@
 ### Handballverein Huttwil (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Wyssachen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wyssachen/1949/69180
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=D6PwglkVC5UJlHQc6IK7mA
 
 ### Handballverein HV Suhrental (Verein oder Organisation)
@@ -952,13 +933,12 @@
 ### Handballverein Rotweiss Buchs AG (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Buchs (AG)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchs-ag/4981/71564 https://www.buchs-aargau.ch/freizeit-kultur/vereine.html/273
+- Beschreibung: Sources: https://www.buchs-aargau.ch/freizeit-kultur/vereine.html/273
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zNxQaA2wFokkfpMdVya6yA
 
 ### Handballverein Sutz-Lattrigen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Sutz-Lattrigen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sutz-lattrigen/1577/10812
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TMWkXypLHpn0-6YSTv0WxQ
 
 ### Handballverein Thayngen (Verein oder Organisation)
@@ -970,13 +950,11 @@
 ### Handballverein WISU (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Oftringen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oftringen/5729/63744
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FhutBYcCmMu2BDxWzCWltQ
 
 ### HBC Büren (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Büren an der Aare
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buren-an-der-aare/849/227234
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tjlVN8Q-5g-xteb632YZog
 
 ### HBC Büren Handballclub (Verein oder Organisation)
@@ -994,7 +972,6 @@
 ### HBC Ins (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Ins
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ins/1077/227246
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4GMDNF87gT0H9ihF-mgk4w
 
 ### HBC La Chaux-de-Fonds (Verein oder Organisation)
@@ -1006,13 +983,12 @@
 ### HBC Lancy (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Lancy
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lancy/8605/227250
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GyOVCaj8yUBxDglysdvZ6w
 
 ### HBC Münsingen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Münsingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/227254 https://www.muensingen.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iXd8FvsQfj1oA1OcBnTXVA
 
 ### HBC Neuchâtel (Verein oder Organisation)
@@ -1030,11 +1006,118 @@
 ### HBC Plan-Les-Ouates (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/227266
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=28c0FURGAE8IsXwfyolrzA
 
 ### HBC Rotweiss Belp (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Belp
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/227286
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JHqxylA6mvM_Iyil-KpRkQ
+
+### HBC Trélex/Chéserex/Genolier/Gland (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Gland
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gland/7393/227258
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RnBWf7KB2mGJPbCSjP0Dmg
+
+### HBC Vallée de Joux (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Le Lieu
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/le-lieu/7713/298287
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GX02LlNKdEpsXLJbDmTxSQ
+
+### HC Fides Ruswil (Handball) (Verein oder Organisation)
+- Aktivitäten: Handball, Eishockey
+- Adresse: Ruswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruswil/2277/92356
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zBw2WblTRwCN5ARlQLLaNQ
+
+### Horwer Sportverein HSV (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Horw
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=H8418CkMX8ncnnxC5O46sg
+
+### HSC Kreuzlingen ( Standort Kinderhandball Altnau) (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Altnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altnau/5981/302747
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=a6PH1KvEC2Wq5EU0MneL5g
+
+### HSG Baar/Zug (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Baar
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baar/2685/227538
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=md3rofrLSZoqKLJMqfkkIQ
+
+### HSG Lenzburg (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Lenzburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JOaQHOSuj9Yl2FkbdJsDag
+
+### HSG Pfäffikon-Fehraltorf (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Fehraltorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fehraltorf/449/227530
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5GEddH8_HKmwyz5HL2OUbQ
+
+### HSG-Big Band St. Gallen (Verein oder Organisation)
+- Aktivitäten: Musik, Handball
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/195752
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dFQRtzDsm9gwbcSH4NcCZA
+
+### HSV Halten (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Kriegstetten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/60320
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PJ7A4Vbs86ELjkNuPF3j4A
+
+### HSV Oberentfelden (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Oberentfelden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=byD3MNxnTkRlqnjzplq3eg
+
+### HSV Säuliamt (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Affoltern am Albis
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/227558
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=isdSzXJXAtr3CNXjorX3_w
+
+### HSV Sunset Küttigen (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Küttigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=icjRy2CX-lCb18I2-btxuw
+
+### HSV Sutz-Lattrigen (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Sutz-Lattrigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9tqQYmV8LjCI9GtO0Zc8Nw
+
+### HV Rothrist (Handballverein) (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Rothrist
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66668
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-OjMjNjc75FjC7igrv6O2A
+
+### KTV Altdorf - Handballclub (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Altdorf (UR)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117448 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K8kRzOQQrxH65ZFni6yswA
+
+### KTV Muotathal - Handball (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Muotathal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muotathal/2581/116044
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KEMbi6DZ9IomyJLQLXOHqQ
+
+### KTV Visp Handball (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Visp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/visp/8365/227594
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PuNE01mLmBKjn7IdJhCkeA
+
+### KTV Wil SG - Handball (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Weinfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167452
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_BWyH5pLVaDTuHJRKFfnTg

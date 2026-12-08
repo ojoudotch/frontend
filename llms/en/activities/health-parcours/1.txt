@@ -1,6 +1,6 @@
 # Health Parcours on Ojou: Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais
 
-> Part of [Health Parcours on Ojou](https://ojou.ch/llms/en/activities/health-parcours.txt). 107 listings, sorted by postal code.
+> Part of [Health Parcours on Ojou](https://ojou.ch/llms/en/activities/health-parcours.txt). 108 listings, sorted by postal code.
 
 ### Helsana-Trails Lausanne VD (place)
 - Activities: Health Parcours
@@ -22,13 +22,6 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/aae1af77-9738-4d85-9ef3-693dce8a8afa
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=6nNOE-L80O1JC21xYQy3Tw
-
-### Zurich vitaparcours Pully (place)
-- Activities: Health Parcours
-- Address: Pully
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/d1e0815f-8433-43b8-af13-42edc479ad8a
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=Gd2I1TGJtOblgdHiyHW6nA
 
 ### Zurich vitaparcours Bussigny (place)
 - Activities: Health Parcours
@@ -58,6 +51,13 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=DMK8vF1XHO4BFb1g0aLDKg
 
+### Zurich vitaparcours Pully (place)
+- Activities: Health Parcours
+- Address: Pully
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/d1e0815f-8433-43b8-af13-42edc479ad8a
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=Gd2I1TGJtOblgdHiyHW6nA
+
 ### Zurich vitaparcours Lutry (place)
 - Activities: Health Parcours
 - Address: Lutry
@@ -71,6 +71,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/98a8a92f-c5fc-4ac7-b6ee-4c163ac753c1
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=l63istFDFQ5yMPlfy7urAA
+
+### Zurich vitaparcours Montricher (place)
+- Activities: Health Parcours
+- Address: Montricher
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/9edf3c2d-d9e3-4f4b-b786-c5fe8d5831ad
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=pFBduGpLC8qTrT58QJAQfg
 
 ### Zurich vitaparcours Apples (place)
 - Activities: Health Parcours
@@ -184,13 +191,6 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=QaynwIqA8bPfBWUfUBsq2Q
 
-### Zurich vitaparcours Montricher (place)
-- Activities: Health Parcours
-- Address: Montricher
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/9edf3c2d-d9e3-4f4b-b786-c5fe8d5831ad
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=pFBduGpLC8qTrT58QJAQfg
-
 ### Zurich vitaparcours Vallorbe (place)
 - Activities: Health Parcours
 - Address: Vallorbe
@@ -226,13 +226,6 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=yCqfDk2Lr7Z1Xqcxp1bpBA
 
-### Helsana-Trails Cugy FR (place)
-- Activities: Health Parcours
-- Address: 1482 Cugy FR
-- Website: https://www.helsana.ch/en/individuals/services/trails.html
-- About: Source: https://www.helsana.ch/en/individuals/services/trails.html
-- On Ojou: https://ojou.ch/en/listing/?id=YxNM9wfXMcEGtsghnLPOTQ
-
 ### Zurich vitaparcours Les Montets - Montet (place)
 - Activities: Health Parcours
 - Address: Les Montets - Montet
@@ -240,12 +233,12 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=LRPwsfJcWt6Nd-OeWPeyog
 
-### Zurich vitaparcours Lucens (place)
+### Helsana-Trails Cugy FR (place)
 - Activities: Health Parcours
-- Address: Lucens
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/69a7fc05-2c71-4a00-83c0-c8d1791eb3f2
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=DkPGGr8XgCeCOvKDolE4BQ
+- Address: 1482 Cugy FR
+- Website: https://www.helsana.ch/en/individuals/services/trails.html
+- About: Source: https://www.helsana.ch/en/individuals/services/trails.html
+- On Ojou: https://ojou.ch/en/listing/?id=YxNM9wfXMcEGtsghnLPOTQ
 
 ### Zurich vitaparcours Moudon (place)
 - Activities: Health Parcours
@@ -254,12 +247,12 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=nRlU63y2yaFsIV9Cy-vZYw
 
-### Zurich vitaparcours Ursy (place)
+### Zurich vitaparcours Lucens (place)
 - Activities: Health Parcours
-- Address: Ursy
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/11993740-97db-4204-afa7-d9843eeac3d7
+- Address: Lucens
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/69a7fc05-2c71-4a00-83c0-c8d1791eb3f2
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=t67nuLw7h_1NTuaFzVNdiw
+- On Ojou: https://ojou.ch/en/listing/?id=DkPGGr8XgCeCOvKDolE4BQ
 
 ### Zurich vitaparcours Payerne (place)
 - Activities: Health Parcours
@@ -268,6 +261,13 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=kqKFVwbWVW1dU72WVsmJ6Q
 
+### Zurich vitaparcours Gletterens (place)
+- Activities: Health Parcours
+- Address: Gletterens
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/4415a232-736c-4ef5-b416-b872c104a53f
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=3L9towmnxMN66A7axnChLQ
+
 ### Zurich vitaparcours Domdidier (place)
 - Activities: Health Parcours
 - Address: Domdidier
@@ -275,19 +275,19 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=ayWlLSksz_jG9qwgVZyykQ
 
-### Helsana-Trails Cudrefin (place)
-- Activities: Health Parcours
-- Address: 1588 Cudrefin VD
-- Website: https://www.helsana.ch/en/individuals/services/trails.html
-- About: Source: https://www.helsana.ch/en/individuals/services/trails.html
-- On Ojou: https://ojou.ch/en/listing/?id=le4Ybt2HIKkw5OHl0uDuXA
-
 ### Zurich vitaparcours Salavaux (place)
 - Activities: Health Parcours
 - Address: Salavaux
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/99e1de5f-8928-4959-8b34-826e99c5f062
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=OEt7DqIFvjUFXqPS3F7u5w
+
+### Helsana-Trails Cudrefin (place)
+- Activities: Health Parcours
+- Address: 1588 Cudrefin VD
+- Website: https://www.helsana.ch/en/individuals/services/trails.html
+- About: Source: https://www.helsana.ch/en/individuals/services/trails.html
+- On Ojou: https://ojou.ch/en/listing/?id=le4Ybt2HIKkw5OHl0uDuXA
 
 ### Zurich vitaparcours Oron-la-Ville (place)
 - Activities: Health Parcours
@@ -345,6 +345,13 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=TNDVXEYcH6gGemrBRQnldA
 
+### Zurich vitaparcours Ursy (place)
+- Activities: Health Parcours
+- Address: Ursy
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/11993740-97db-4204-afa7-d9843eeac3d7
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=t67nuLw7h_1NTuaFzVNdiw
+
 ### Zurich vitaparcours Romont (place)
 - Activities: Health Parcours
 - Address: Romont
@@ -373,26 +380,12 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=JDIUrOHajQOFaywGp-ZMsg
 
-### Zurich vitaparcours Villars-sur-Glâne (place)
-- Activities: Health Parcours
-- Address: Villars-sur-Glâne
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/03ac4e1b-193b-497f-8df7-4257de9db9aa
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=mn9sqCS_w77l84AqLt9thQ
-
 ### Helsana-Trails Heitenried FR (place)
 - Activities: Health Parcours
 - Address: 1714 Heitenried FR
 - Website: https://www.helsana.ch/en/individuals/services/trails.html
 - About: Source: https://www.helsana.ch/en/individuals/services/trails.html
 - On Ojou: https://ojou.ch/en/listing/?id=X_4banB0F4fKyufgD4VTaA
-
-### Zurich vitaparcours Alterswil (place)
-- Activities: Health Parcours
-- Address: Alterswil
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/775742c3-88a5-413e-8551-f31a4ea526f6
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=vWQwDuT1TTWLv35MV98R6g
 
 ### Zurich vitaparcours Plaffeien (place)
 - Activities: Health Parcours
@@ -422,19 +415,26 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=Y-neJa14-PMP7xiIV5UXgg
 
-### Zurich vitaparcours Hauterive FR (place)
-- Activities: Health Parcours
-- Address: Hauterive FR
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/5a1a8a92-445b-41be-979d-379990fb6719
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=I-Oe57eaiAY7yo7kCad8ng
-
 ### Zurich vitaparcours Marly (place)
 - Activities: Health Parcours
 - Address: Marly
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/bc451db6-426c-4b98-b8ad-f18607d12afc
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=0fQSuL_VNMVUoTNT2MSS7Q
+
+### Zurich vitaparcours Rossens (place)
+- Activities: Health Parcours
+- Address: Rossens
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/f7fa817c-1734-4ad2-b9e0-7fa2360e97e6
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=NcG14l2IbD2RgV4SwcERPg
+
+### Zurich vitaparcours Hauterive FR (place)
+- Activities: Health Parcours
+- Address: Hauterive FR
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/5a1a8a92-445b-41be-979d-379990fb6719
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=I-Oe57eaiAY7yo7kCad8ng
 
 ### Zurich vitaparcours Treyvaux (place)
 - Activities: Health Parcours
@@ -443,19 +443,19 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=qffy1HF7BdNqu1R8u7jkkQ
 
+### Zurich vitaparcours Villars-sur-Glâne (place)
+- Activities: Health Parcours
+- Address: Villars-sur-Glâne
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/03ac4e1b-193b-497f-8df7-4257de9db9aa
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=mn9sqCS_w77l84AqLt9thQ
+
 ### Zurich vitaparcours Prez-vers-Noréaz (place)
 - Activities: Health Parcours
 - Address: Prez-vers-Noréaz
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/6537147c-8b85-43bf-be16-9d2e7266238d
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=wU9W6a6G1HZ_M_TyLg0oZw
-
-### Zurich vitaparcours Rossens (place)
-- Activities: Health Parcours
-- Address: Rossens
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/f7fa817c-1734-4ad2-b9e0-7fa2360e97e6
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=NcG14l2IbD2RgV4SwcERPg
 
 ### Helsana-Trails Belfaux FR (place)
 - Activities: Health Parcours
@@ -477,6 +477,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/c6d8c1ed-0375-4f86-93a5-1ef1521d8b83
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=Blu1o1zpROEFJ7C6-kV4lg
+
+### Zurich vitaparcours Alterswil (place)
+- Activities: Health Parcours
+- Address: Alterswil
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/775742c3-88a5-413e-8551-f31a4ea526f6
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=vWQwDuT1TTWLv35MV98R6g
 
 ### Zurich vitaparcours St-Légier - La Chiésaz (place)
 - Activities: Health Parcours
@@ -590,13 +597,6 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=Obx_tZv1Ww6EPaVYw1CFkA
 
-### Zurich vitaparcours Collonges (place)
-- Activities: Health Parcours
-- Address: Collonges
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/8ca9d18c-8d09-4a66-a842-021aa7ffc65e
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=h_JxBAhPdQhpIgzpqenCKA
-
 ### Zurich vitaparcours Saint-Maurice Les Bois (place)
 - Activities: Health Parcours
 - Address: Saint-Maurice Les Bois
@@ -625,6 +625,13 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=KJ3P2bD_lf-GMGUj0eCM5Q
 
+### Zurich vitaparcours Collonges (place)
+- Activities: Health Parcours
+- Address: Collonges
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/8ca9d18c-8d09-4a66-a842-021aa7ffc65e
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=h_JxBAhPdQhpIgzpqenCKA
+
 ### Zurich vitaparcours Saxon (place)
 - Activities: Health Parcours
 - Address: Saxon
@@ -638,13 +645,6 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/b6c995ac-3123-4235-b65c-13d6abc1146e
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=9WuIVXoRnz1cKK6usgj-Cg
-
-### Zurich vitaparcours Fully (place)
-- Activities: Health Parcours
-- Address: Fully
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/6295488d-38b3-44bb-8900-365d30aff212
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=fS7B-wqf9pEKW_T4APK2rA
 
 ### Zurich vitaparcours Salvan (place)
 - Activities: Health Parcours
@@ -666,6 +666,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7a16414c-b45b-448d-abce-8da0a401968a
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=H3kodg9BVT5NhJlDi1S9Jw
+
+### Zurich vitaparcours Fully (place)
+- Activities: Health Parcours
+- Address: Fully
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/6295488d-38b3-44bb-8900-365d30aff212
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=fS7B-wqf9pEKW_T4APK2rA
 
 ### Zurich vitaparcours Le Châble / Bagnes (place)
 - Activities: Health Parcours
@@ -709,6 +716,13 @@
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=IJ3JyIfDj9YlZvmbxPxNxQ
 
+### Zurich vitaparcours Vétroz (place)
+- Activities: Health Parcours
+- Address: Vétroz
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/62e0f6c7-c497-414d-9194-ede110c8b0b4
+- About: Source: https://www.zurichvitaparcours.ch/de/Finder
+- On Ojou: https://ojou.ch/en/listing/?id=su382ZsBF9AiI6VCvllpgQ
+
 ### Zurich vitaparcours Suen / St-Martin (place)
 - Activities: Health Parcours
 - Address: Suen / St-Martin
@@ -743,10 +757,3 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/7b6b0c65-a84b-4ea6-a0c9-1f33dd25b55b
 - About: Source: https://www.zurichvitaparcours.ch/de/Finder
 - On Ojou: https://ojou.ch/en/listing/?id=z5i7vrS3ZwvjBJBVNmcTXA
-
-### Zurich vitaparcours Vétroz (place)
-- Activities: Health Parcours
-- Address: Vétroz
-- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/62e0f6c7-c497-414d-9194-ede110c8b0b4
-- About: Source: https://www.zurichvitaparcours.ch/de/Finder
-- On Ojou: https://ojou.ch/en/listing/?id=su382ZsBF9AiI6VCvllpgQ

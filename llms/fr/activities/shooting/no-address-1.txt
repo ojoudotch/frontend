@@ -1,6 +1,6 @@
-# Tir sur Ojou : Sans adresse (partie 1 sur 29)
+# Tir sur Ojou : Sans adresse (partie 1 sur 26)
 
-> Fait partie de [Tir sur Ojou](https://ojou.ch/llms/fr/activities/shooting.txt). 175 annonces, triées par code postal.
+> Fait partie de [Tir sur Ojou](https://ojou.ch/llms/fr/activities/shooting.txt). 202 annonces, triées par code postal.
 
 ### 1. Schützenmeister, (club ou organisation)
 - Activités : Tir
@@ -11,13 +11,11 @@
 ### 10 Meter-Schützen Mezzaselva (club ou organisation)
 - Activités : Tir
 - Adresse : Klosters
-- Description : Sources: https://www.localcities.ch/fr/associations/klosters-serneus/4893/132084
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KPLHqF3FV_F5gfvSfBWGZA
 
 ### 10-Meter Schützen Region Oberaargau (club ou organisation)
 - Activités : Tir
 - Adresse : Thunstetten
-- Description : Sources: https://www.localcities.ch/fr/associations/thunstetten/777/67988
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ysK7HO57BWP08_CZjCMwQA
 
 ### 10-Meter-Schiessanlage Luckhausen (club ou organisation)
@@ -29,19 +27,17 @@
 ### 10-Meter-Schützen Mittelhäusern (club ou organisation)
 - Activités : Tir
 - Adresse : Köniz
-- Description : Sources: https://www.localcities.ch/fr/associations/koniz/821/18224
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rsylQ5br4EWLdj-VWpb4rw
 
 ### 10-Meter-Schützen Zollikofen (club ou organisation)
 - Activités : Tir
 - Adresse : Zollikofen
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/13068 https://www.localcities.ch/fr/associations/zollikofen/845/232514
+- Description : Sources: https://www.localcities.ch/fr/associations/zollikofen/845/232514
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V95C8bVNkALV1ExHUJ8ghg
 
 ### 10m Schützen Arlesheim (club ou organisation)
 - Activités : Tir
 - Adresse : Binningen
-- Description : Sources: https://www.localcities.ch/fr/associations/binningen/3733/42848
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tilfJa8qekj5FLgW3d-Eqw
 
 ### 2. Schützenmeister (club ou organisation)
@@ -53,31 +49,29 @@
 ### Aarau Armbrustschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/282559 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=d29I1ItZzzqnr5dnkrNuMw
 
 ### Aarau Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/235618 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=aX5ksYPObM_yUAU_nqiMUg
 
 ### Aarberg Kleinkaliberschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aarberg
-- Description : Sources: https://www.localcities.ch/fr/associations/aarberg/649/229738
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lg7i_UksBzKD_XvauPRfeA
 
 ### Aarberg Pistolenclub (club ou organisation)
 - Activités : Tir
 - Adresse : Aarberg
-- Description : Sources: https://www.localcities.ch/fr/associations/aarberg/649/232546 https://www.aarberg.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.aarberg.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AJZbSXum-WqYMbuLTKfL8w
 
 ### Aarburg Pistolenclub (club ou organisation)
 - Activités : Tir
 - Adresse : Aarburg
-- Description : Sources: https://www.localcities.ch/fr/associations/aarburg/5697/236790
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Gk9zgImVZrDbp5WC0jTjpw
 
 ### Aareschützen Kiesen-Oppligen (club ou organisation)
@@ -96,19 +90,16 @@
 ### Aarwangen Feldschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aarwangen
-- Description : Sources: https://www.localcities.ch/fr/associations/aarwangen/705/233414
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IExq9AdnIcqQcv12s-huiQ
 
 ### Aarwangen Infanterieschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aarwangen
-- Description : Sources: https://www.localcities.ch/fr/associations/aarwangen/705/235566
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=eUvw6qsO6DOYSoQg9GTjMg
 
 ### Aarwangen Pistolensektion (club ou organisation)
 - Activités : Tir
 - Adresse : Aarwangen
-- Description : Sources: https://www.localcities.ch/fr/associations/aarwangen/705/234718
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Pq8TH41X2BSAKY41JhWIHg
 
 ### Aarwangen Sportschützen (club ou organisation)
@@ -132,19 +123,21 @@
 ### Abländschen Feldschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Saanen
-- Description : Sources: https://www.localcities.ch/fr/associations/saanen/1693/230602
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=eJ-Rak47h9i1KJ9XBAT35w
 
 ### Abtwil-Oberrüti, Schiesssportverein (club ou organisation)
 - Activités : Tir
 - Adresse : Abtwil
-- Description : Sources: https://www.localcities.ch/fr/associations/abtwil/5529/231362
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Gmcryq_2nFhvX3kbGgdmog
+
+### Achen Schweizer Schützen (club ou organisation)
+- Activités : Tir
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o1WnrEO8E-Lg5KNOwIILQA
 
 ### Adelboden Strubelschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Adelboden
-- Description : Sources: https://www.localcities.ch/fr/associations/adelboden/1137/234618
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=W5Tr9BrsGZpB1GxgdVS5jQ
 
 ### Aderesse Pistolensektion (club ou organisation)
@@ -156,7 +149,7 @@
 ### Adligenswil Feldschützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Adligenswil
-- Description : Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/235950 https://www.adligenswil.ch/adligenswil.html/18
+- Description : Sources: https://www.adligenswil.ch/adligenswil.html/18
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pjiZb34T2Tc2fzW1qYjOxg
 
 ### Adliswil Schützenverein (club ou organisation)
@@ -180,25 +173,24 @@
 ### Aefligen Kleinkaliberschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aefligen
-- Description : Sources: https://www.localcities.ch/fr/associations/aefligen/889/235418 https://www.aefligen.ch/de/soziales-gesellschaft-freizeit/vereinsverzeichnis/
+- Description : Sources: https://www.aefligen.ch/de/soziales-gesellschaft-freizeit/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=x4g6G_Uqmf4EHEmulpiIWA
 
 ### Aefligen-Rüdtligen Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Aefligen
-- Description : Sources: https://www.localcities.ch/fr/associations/aefligen/889/234754 https://www.aefligen.ch/de/soziales-gesellschaft-freizeit/vereinsverzeichnis/
+- Description : Sources: https://www.aefligen.ch/de/soziales-gesellschaft-freizeit/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=aqrn1-N8mP1LoH6FSocyqQ
 
 ### Aegerten, Sportschützen Biel-Aegerten (club ou organisation)
 - Activités : Tir
 - Adresse : Aegerten
-- Description : Sources: https://www.localcities.ch/fr/associations/aegerten/1537/236814 https://www.aegerten.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.aegerten.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=DGVb0PYoxhgJFvYRKjEWOw
 
 ### Aesch BL Schützenclub (club ou organisation)
 - Activités : Tir
 - Adresse : Pfeffingen
-- Description : Sources: https://www.localcities.ch/fr/associations/pfeffingen/3761/232106
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hjdof2Fcb10ZMH_iPMwL3g
 
 ### Aesch BL Sportschützenclub (club ou organisation)
@@ -210,31 +202,26 @@
 ### Aesch LU Feldschützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Aesch (LU)
-- Description : Sources: https://www.localcities.ch/fr/associations/aesch-lu/2089/235098
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZQx16pX7gSfndRb8pZ6WLw
 
 ### Aeschau, Schützenverein Aeschau-Eggiwil (club ou organisation)
 - Activités : Tir
 - Adresse : Eggiwil
-- Description : Sources: https://www.localcities.ch/fr/associations/eggiwil/1805/236898
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=d8TAIGU6Bfa8CKY2G5omUQ
 
 ### Aeschau/Eggiwil Kleinkaliberschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Eggiwil
-- Description : Sources: https://www.localcities.ch/fr/associations/eggiwil/1805/232302
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tLZA9i012iu3l0SXP37zsg
 
 ### Aeschi b/Spiez Kleinkaliberschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/spiez/1669/231054
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=G0EiCp-hzZRYYBXLeczX9A
 
 ### Aeschi bei Spiez, Suldtal-Schützen (club ou organisation)
 - Activités : Tir
 - Adresse : Aeschi bei Spiez
-- Description : Sources: https://www.localcities.ch/fr/associations/aeschi-bei-spiez/1161/233650
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LBfolMkQ5ZajbBJ94rZsJg
 
 ### Aeschi SO Regionalschützenverein (club ou organisation)
@@ -246,13 +233,11 @@
 ### Aeschlen b. O.Militärschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Oberdiessbach
-- Description : Sources: https://www.localcities.ch/fr/associations/oberdiessbach/1377/233038
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9DIPW6966E6h8C2x63AnTg
 
 ### Aeschlen bei Sigriswil Infanterie-Schützen (club ou organisation)
 - Activités : Tir
 - Adresse : Sigriswil
-- Description : Sources: https://www.localcities.ch/fr/associations/sigriswil/1885/231882
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_cdr-lGAdN7Rhts1W_oeaQ
 
 ### Aetigkofen Schützengesellschaft (club ou organisation)
@@ -267,6 +252,16 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/aeugst-am-albis/25/235802
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=klEEb5FVQYfN39mGvDhohw
 
+### Aeugst a.A., Schützengesellschaft (club ou organisation)
+- Activités : Tir
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KX81_1xx0uUt1JcPpIg7rw
+
+### Affoltern a. A. Sportschützen (club ou organisation)
+- Activités : Tir
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=M4H2Xo53I1Y9MjN01Bxcsg
+
 ### Affoltern a.A. Pistolenschützen-Gesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Affoltern am Albis
@@ -279,6 +274,20 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/235482
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=p4y4c4oOgYpWl6vqr8A1GA
 
+### Affoltern a.A., Pistolenschützengesellschaft (club ou organisation)
+- Activités : Tir
+- Adresse : Affoltern am Albis
+- Site web : https://www.psgaffoltern.com/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=II8n-cDKhakxa13hNN5I3g
+
+### Affoltern a.A., Sportschützen (club ou organisation)
+- Activités : Tir
+- Adresse : Affoltern am Albis
+- Site web : https://sps-affoltern.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pvJa2h1fMDyYgV1y1OTp1w
+
 ### Affoltern Bezirksschützenverein (club ou organisation)
 - Activités : Tir
 - Adresse : Affoltern am Albis
@@ -288,13 +297,11 @@
 ### Affoltern i.E. Sportschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Rüegsau
-- Description : Sources: https://www.localcities.ch/fr/associations/ruegsau/1937/229278
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rD6A4xZcy598gM6wVo4avQ
 
 ### Affoltern im Emmental Feldschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Affoltern im Emmental
-- Description : Sources: https://www.localcities.ch/fr/associations/affoltern-im-emmental/1921/233874
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=YXcOO5YM9adxceb4ec2Lxw
 
 ### Ägerital-Morgarten Schützen (club ou organisation)
@@ -306,7 +313,7 @@
 ### Agriswil-Ried Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Ried bei Kerzers
-- Description : Sources: https://www.localcities.ch/fr/associations/ried-bei-kerzers/3129/233866 https://www.ried.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.ried.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GDsfOKf3T9sLqbwh6jtcfQ
 
 ### Aigle Société de tir Avenir (club ou organisation)
@@ -345,17 +352,23 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/230234
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ggzzdrBURD5jyhkBzAMjTA
 
+### Albisrieden-Urdorf, Sportschützen (club ou organisation)
+- Activités : Tir
+- Adresse : Urdorf
+- Site web : https://www.xn--sportschtzen-albisrieden-2sc.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oNqpYYjBn3iN_mGue92XAQ
+
 ### Albula Sportschützen (club ou organisation)
 - Activités : Tir
 - Adresses : Lantsch/Lenz; Schmitten (GR)
 - Site web : https://www.albula-sportschuetzen.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/lantsch-lenz/4553/128852 https://www.lantsch-lenz.ch/leben/vereine/vereine https://www.localcities.ch/fr/associations/schmitten-gr/4569/135620
+- Description : Sources: https://www.lantsch-lenz.ch/leben/vereine/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=z758bmR_V6DxX1bknsqykw
 
 ### Alchenstorf Feldschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Alchenstorf
-- Description : Sources: https://www.localcities.ch/fr/associations/alchenstorf/905/235090
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-rGFJrdKNi_dx3Fj2lcnMA
 
 ### Allmend-Schützen (club ou organisation)
@@ -379,19 +392,17 @@
 ### Allmendingen bei Bern Feldschützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Allmendingen
-- Description : Sources: https://www.localcities.ch/fr/associations/allmendingen/1361/232070
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CAouSXPRtuW9YjzvjFno8A
 
 ### Allmendingen bei Thun Feldschützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/232398
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZjurtLClcLKsSAtjNYXoyQ
 
 ### Allschwil Militärschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Allschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/allschwil/3709/234610 https://www.allschwil.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZDHnkBubAIxnneHypK9hKg
 
 ### Älplerbruderschaft Wolfenschiessen (club ou organisation)
@@ -449,10 +460,14 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/altendorf/2453/233722
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Dc6zz1uR90Hu4RUfaOA_5w
 
+### Alterswil KKSM (club ou organisation)
+- Activités : Tir
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x47u-KFonAMxpevWOzLS6w
+
 ### Alterswil Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Tafers
-- Description : Sources: https://www.localcities.ch/fr/associations/tafers/3213/231502
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3UMkn0uo4JmGuF9CnCWl3Q
 
 ### Alterswilen Handrohrschützen (club ou organisation)
@@ -470,7 +485,7 @@
 ### Altishofen, Pistolenschützen Wiggertal (club ou organisation)
 - Activités : Tir
 - Adresse : Altishofen
-- Description : Sources: https://www.localcities.ch/fr/associations/altishofen/2293/231782 https://www.altishofen.ch/freizeit-vereine/vereinsverzeichnis.html/45
+- Description : Sources: https://www.altishofen.ch/freizeit-vereine/vereinsverzeichnis.html/45
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=dTwlp92VTcstLmzO5NK2Cw
 
 ### Altnau Pistolenschützen Region (club ou organisation)
@@ -518,13 +533,11 @@
 ### Amicale des Tireurs Vétérans de la Broye (club ou organisation)
 - Activités : Tir
 - Adresse : Fétigny-Ménières
-- Description : Sources: https://www.localcities.ch/fr/associations/fetigny-menieres/2721/300975
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZyKq8Jz9aYXzsI7G71WOFQ
 
 ### Ammerswil Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Ammerswil
-- Description : Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/231506
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8WBiZ8mSosV8oMoB8O1RfQ
 
 ### Amriswil Pistolensektion RSA (club ou organisation)
@@ -542,37 +555,31 @@
 ### Amtschützen Fraubrunnen (club ou organisation)
 - Activités : Tir
 - Adresse : Fraubrunnen
-- Description : Sources: https://www.localcities.ch/fr/associations/fraubrunnen/1117/23720
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=dk1D9guXpGSHQIegaHv-og
 
 ### Amtschützenverband Luzern (club ou organisation)
 - Activités : Tir
 - Adresse : Schwarzenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenberg/2173/98784
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1mJ8XsVBRy880-aBTV9lWA
 
 ### Amtsschützengesellschaft Entlebuch (club ou organisation)
 - Activités : Tir
 - Adresse : Flühli
-- Description : Sources: https://www.localcities.ch/fr/associations/fluhli/2073/234934
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Q7Enys3pRMHP5fwFhOMDkQ
 
 ### Amtsschützengesellschaft Entlebuch Matchschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Entlebuch
-- Description : Sources: https://www.localcities.ch/fr/associations/entlebuch/2033/236134
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UxZqA_PWRs1Rk3Hcf1mjQQ
 
 ### Amtsschützenverband Hochdorf (club ou organisation)
 - Activités : Tir
 - Adresse : Inwil
-- Description : Sources: https://www.localcities.ch/fr/associations/inwil/2097/94720
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=TSINGbqF_iSA66Yc0UaqsA
 
 ### Amtsschützenverband Luzern (club ou organisation)
 - Activités : Tir
 - Adresse : Schwarzenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/schwarzenberg/2173/98788
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AOYdDs3DhIRUkhlMsZc_0w
 
 ### Amtsschützenverband Sursee (club ou organisation)
@@ -584,13 +591,11 @@
 ### Ancien stand de tir (club ou organisation)
 - Activités : Tir
 - Adresse : Eschert
-- Description : Sources: https://www.localcities.ch/fr/associations/eschert/1453/11884
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jDbFrvpqhMgf_RwllhjDKg
 
 ### Andeer Schiessverein (club ou organisation)
 - Activités : Tir
 - Adresse : Andeer
-- Description : Sources: https://www.localcities.ch/fr/associations/andeer/4689/235318
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0Fjwjqb2i9s20qpraZWbIw
 
 ### Andelfingen Schiesssportverein (club ou organisation)
@@ -608,19 +613,21 @@
 ### Andiast Societad da tir (club ou organisation)
 - Activités : Tir
 - Adresse : Breil/Brigels
-- Description : Sources: https://www.localcities.ch/fr/associations/breil-brigels/4941/235734
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=luER5BCN-PZHv4yeSLIBjQ
+
+### Anvers Société Suisse de tir (club ou organisation)
+- Activités : Tir
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NznmflYKWbvUzrbH55g5GA
 
 ### Appenzell, Pistolenschützen (club ou organisation)
 - Activités : Tir
 - Adresse : Appenzell
-- Description : Sources: https://www.localcities.ch/fr/associations/appenzell/4237/231310
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3ahQCWwE8h0GEBhWJllpFQ
 
 ### Appenzell, Schützenverein (club ou organisation)
 - Activités : Tir
 - Adresse : Appenzell
-- Description : Sources: https://www.localcities.ch/fr/associations/appenzell/4237/230994
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=J_GqAmo7jiR9wS__ihzmRQ
 
 ### Apples Société de tir (club ou organisation)
@@ -644,7 +651,6 @@
 ### Arbeiter-Schiessverein Rothrist (club ou organisation)
 - Activités : Tir
 - Adresse : Rothrist
-- Description : Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66568
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xZVHFxqOHvjmjb9uxeemkg
 
 ### Arbeiter-Schützen Romanshorn (club ou organisation)
@@ -656,19 +662,17 @@
 ### Arbeiterschützen Aarau (club ou organisation)
 - Activités : Tir
 - Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/293434
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CYEd5BTgpJgBQZR86fZRvA
 
 ### Arbeiterschützen Burgdorf (club ou organisation)
 - Activités : Tir
 - Adresse : Burgdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25388
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3IH-6X7XywtP8-gXF436YQ
 
 ### Arbeiterschützen Lotzwil (club ou organisation)
 - Activités : Tir
 - Adresse : Lotzwil
-- Description : Sources: https://www.localcities.ch/fr/associations/lotzwil/749/68164 https://www.lotzwil.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.lotzwil.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mgZT3tK2UTGxrLFmU_3sQA
 
 ### Arbeiterschützen Romanshorn (club ou organisation)
@@ -704,7 +708,6 @@
 ### Arboldswil Feldschützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Arboldswil
-- Description : Sources: https://www.localcities.ch/fr/associations/arboldswil/3993/235650
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=v_8KRl3xFHpm_UWFhX6xxg
 
 ### Arbon Pistolenschützen (club ou organisation)
@@ -728,7 +731,6 @@
 ### Arch Schützengesellschaft (club ou organisation)
 - Activités : Tir
 - Adresse : Arch
-- Description : Sources: https://www.localcities.ch/fr/associations/arch/833/230606
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=02dBvpE2bxRU5txU2gDZuw
 
 ### Archery Swiss Gossau Bogenschiessen (club ou organisation)
@@ -740,13 +742,11 @@
 ### Arconciel Société de tir Les Carabiniers (club ou organisation)
 - Activités : Tir
 - Adresse : Bois-d'Amont
-- Description : Sources: https://www.localcities.ch/fr/associations/bois-d-amont/8910/237486
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=q8_LPd5f32ShzFee3QWfaA
 
 ### Aristau Schiessverein (club ou organisation)
 - Activités : Tir
 - Adresse : Aristau
-- Description : Sources: https://www.localcities.ch/fr/associations/aristau/5557/236598
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=yU0O8dkgojyfEJRERu6N8w
 
 ### Arlesheim Sportschützen (club ou organisation)
@@ -758,7 +758,6 @@
 ### Armb Armbrustschützengesellschaft Thunstetten (club ou organisation)
 - Activités : Tir
 - Adresse : Lotzwil
-- Description : Sources: https://www.localcities.ch/fr/associations/lotzwil/749/68160
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CWpB9W9fsVfRdVq9mQO_5A
 
 ### Armbrust- & Bogenschützenverein Uhwiesen (club ou organisation)
@@ -782,14 +781,13 @@
 ### Armbrustschützen Aarau (club ou organisation)
 - Activités : Tir
 - Adresse : Safenwil
-- Description : Sources: https://www.localcities.ch/fr/associations/safenwil/5733/89228
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9fHE6NHCOywdtVP3yoE2jg
 
 ### Armbrustschützen Aegerten (club ou organisation)
 - Activités : Tir
 - Adresse : Aegerten
 - Site web : https://www.asgaegerten.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/aegerten/1537/230970 https://www.aegerten.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/schwadernau/1581/230970 https://www.schwadernau.ch/freizeit/vereine
+- Description : Sources: https://www.aegerten.ch/de/vereinsverzeichnis/ https://www.schwadernau.ch/freizeit/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=y5R-mFnrwX5zJk9aw6fZhQ
 
 ### Armbrustschützen Balsthal (club ou organisation)
@@ -867,7 +865,6 @@
 ### Armbrustschützen Frick (club ou organisation)
 - Activités : Tir
 - Adresse : Frick
-- Description : Sources: https://www.localcities.ch/fr/associations/frick/5397/73316
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pwG6-WmbBtoPKD11X6VnJg
 
 ### Armbrustschützen Frutigen (club ou organisation)
@@ -879,7 +876,6 @@
 ### Armbrustschützen Gontenschwil (club ou organisation)
 - Activités : Tir
 - Adresse : Reinach (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/88476
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uKtL7tX6ZFJhIXZABLaKtg
 
 ### Armbrustschützen Grächen (club ou organisation)
@@ -909,7 +905,6 @@
 ### Armbrustschützen Kiesen-Oppligen (Thun) (club ou organisation)
 - Activités : Tir
 - Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/30680
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1SL0RV570sUBz-j4AQHdpA
 
 ### Armbrustschützen Kriechenwil (club ou organisation)
@@ -921,19 +916,16 @@
 ### Armbrustschützen Kriechenwil (Gurmels) (club ou organisation)
 - Activités : Tir
 - Adresse : Gurmels
-- Description : Sources: https://www.localcities.ch/fr/associations/gurmels/3121/7228
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0Ec2vLl3JOQ_p7-YN627uA
 
 ### Armbrustschützen Langnau i.E. (club ou organisation)
 - Activités : Tir
 - Adresse : Langnau im Emmental
-- Description : Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29644
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=d9Tc2ODnxb2xOsdvKNr7og
 
 ### Armbrustschützen Meggen (club ou organisation)
 - Activités : Tir
 - Adresse : Meggen
-- Description : Sources: https://www.localcities.ch/fr/associations/meggen/2177/95588
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9Mkt9QaAUOsreOvY-7Jj5g
 
 ### Armbrustschützen Neuwilen (club ou organisation)
@@ -957,7 +949,6 @@
 ### Armbrustschützen Oberwynental (club ou organisation)
 - Activités : Tir
 - Adresse : Leimbach (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/leimbach-ag/5373/88452
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7VFEicaYNsb79qtRa79bTQ
 
 ### Armbrustschützen Oppligen-Kiesen (club ou organisation)
@@ -975,7 +966,6 @@
 ### Armbrustschützen Ringgenberg (club ou organisation)
 - Activités : Tir
 - Adresse : Ringgenberg (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/ringgenberg-be/1309/37432
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4jaMbOyhfBOXx_IhjdC5Mw
 
 ### Armbrustschützen Rothenburg (club ou organisation)
@@ -987,7 +977,6 @@
 ### Armbrustschützen Utzenstorf (club ou organisation)
 - Activités : Tir
 - Adresse : Utzenstorf
-- Description : Sources: https://www.localcities.ch/fr/associations/utzenstorf/1129/27016
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sYj7gWA99xfUH0AeLtsjlQ
 
 ### Armbrustschützen Verein (club ou organisation)
@@ -999,7 +988,6 @@
 ### Armbrustschützen Verein Seon (club ou organisation)
 - Activités : Tir
 - Adresse : Seon
-- Description : Sources: https://www.localcities.ch/fr/associations/seon/5513/86860
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=TN2QAsizw2ekIM2GEbDdcw
 
 ### Armbrustschützen Weesen u. Umgebung (club ou organisation)
@@ -1011,13 +999,12 @@
 ### Armbrustschützen Zollbrück (club ou organisation)
 - Activités : Tir
 - Adresses : Lauperswil; Lützelflüh
-- Description : Sources: https://www.lauperswil.ch/freizeit/vereine https://www.localcities.ch/fr/associations/lutzelfluh/1929/27652
+- Description : Sources: https://www.lauperswil.ch/freizeit/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=F7JrSchd57fea4G25SwsTQ
 
 ### Armbrustschützen Zollikofen (club ou organisation)
 - Activités : Tir
 - Adresse : Zollikofen
-- Description : Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13824
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=PRn5doKmbFGRX4ptx_PjpA
 
 ### Armbrustschützen-Bund Dietlikon (club ou organisation)
@@ -1029,7 +1016,6 @@
 ### Armbrustschützen-Gesellschaft Biel (club ou organisation)
 - Activités : Tir
 - Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8888
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kCHPiJWT9h1gsgs07JjIPQ
 
 ### Armbrustschützen-Gesellschaft Hünenberg (club ou organisation)
@@ -1047,7 +1033,6 @@
 ### Armbrustschützen-Gesellschaft Schwellbrunn (club ou organisation)
 - Activités : Tir
 - Adresse : Schwellbrunn
-- Description : Sources: https://www.localcities.ch/fr/associations/schwellbrunn/4181/200248
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ClAOyxYESYQNZaN1_dXrxw
 
 ### Armbrustschützen-Gesellschaft Steinhausen (club ou organisation)
@@ -1055,3 +1040,113 @@
 - Adresse : Steinhausen
 - Description : Sources: https://www.localcities.ch/fr/associations/steinhausen/2669/108500
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-712RMt_oGYCVTU1-B-t7g
+
+### Armbrustschützen-Gesellschaft Zug (club ou organisation)
+- Activités : Tir
+- Adresse : Zug
+- Description : Sources: https://www.localcities.ch/fr/associations/zug/2677/109760
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gqivVvyEsBivzWdTjhyuJA
+
+### Armbrustschützen-Verein (club ou organisation)
+- Activités : Tir
+- Adresse : Herisau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QvFJIhwB9LUz0QGFJ42-dg
+
+### Armbrustschützen-Verein Frauenfeld (club ou organisation)
+- Activités : Tir
+- Adresse : Weinfelden
+- Description : Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167120
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_DorpygW1zwUuwdbxoCctQ
+
+### Armbrustschützen-Verein Gossau SG (club ou organisation)
+- Activités : Tir
+- Adresse : Herisau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HvDJlnIzQIw5hxzUVf7GrA
+
+### Armbrustschützengesellschaft (club ou organisation)
+- Activités : Tir
+- Adresse : Flums
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=T6XRTNcODr84U-0uVTfTwg
+
+### Armbrustschützengesellschaft (Flums) (club ou organisation)
+- Activités : Tir
+- Adresse : Flums
+- Description : Sources: https://www.localcities.ch/fr/associations/flums/4409/242274
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=U780ye9RB1OjoiGkM-7ZuQ
+
+### Armbrustschützengesellschaft (Hünenberg) (club ou organisation)
+- Activités : Tir
+- Adresse : Hünenberg
+- Description : Sources: https://www.localcities.ch/fr/associations/hunenberg/2697/220289
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-YsDijXSblTvwoapfq_iRQ
+
+### Armbrustschützengesellschaft (Steinhausen) (club ou organisation)
+- Activités : Tir
+- Adresse : Steinhausen
+- Description : Sources: https://www.localcities.ch/fr/associations/steinhausen/2669/250682
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G5g53DqUg198rhEmrYLaSQ
+
+### Armbrustschützengesellschaft Flums (club ou organisation)
+- Activités : Tir
+- Adresse : Vilters-Wangs
+- Description : Sources: https://www.localcities.ch/fr/associations/vilters-wangs/4421/134016
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TSWTfZFXirBZ7X49gGNrag
+
+### Armbrustschützengesellschaft Herisau-Waldstatt (club ou organisation)
+- Activités : Tir
+- Adresse : Herisau
+- Description : Sources: https://www.localcities.ch/fr/associations/herisau/4141/199488
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MIiJ-QlyO4929_uEfI6RfQ
+
+### Armbrustschützengesellschaft Neuheim (club ou organisation)
+- Activités : Tir
+- Adresse : Neuheim
+- Description : Sources: https://www.localcities.ch/fr/associations/neuheim/2649/110512
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1TT5Bjs6fdvxDmjLs4DyuA
+
+### Armbrustschützengesellschaft Schwarzenburg (club ou organisation)
+- Activités : Tir
+- Adresse : Schwarzenburg
+- Description : Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cnGdbnO_KCSWsLr37QMNgQ
+
+### Armbrustschützengesellschaft Schwarzenburg (Uetendorf) (club ou organisation)
+- Activités : Tir
+- Adresse : Uetendorf
+- Description : Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/32636
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cB5GnGlPYiZivNin2jVCkA
+
+### Armbrustschützengesellschaft Thun (club ou organisation)
+- Activités : Tir
+- Adresse : Thun
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kiwNJDH-jWMgkUVi6SSz9w
+
+### Armbrustschützengesellschaft Waldstatt (club ou organisation)
+- Activités : Tir
+- Adresse : Herisau
+- Description : Sources: https://www.localcities.ch/fr/associations/herisau/4141/199496
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JiLAvhwdcQzuw3-HOsLsFQ
+
+### Armbrustschützengesellschaft Wil SG (club ou organisation)
+- Activités : Tir
+- Adresse : Jonschwil
+- Description : Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/203872
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jATZNwj8LZNk6A0iJiKRPw
+
+### Armbrustschützengesellschaft Zollbrück (club ou organisation)
+- Activités : Tir
+- Adresse : Rüderswil
+- Description : Sources: https://www.ruederswil.ch/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wq-Y6mySyF_QhnqmfpCDvw
+
+### Armbrustschützenverein (club ou organisation)
+- Activités : Tir
+- Adresse : Frauenfeld
+- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/251190
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Spnt77AiMdaIVQOGCbr1ZQ
+
+### Armbrustschützenverein Aegerital (club ou organisation)
+- Activités : Tir
+- Adresse : Gersau
+- Description : Sources: https://www.localcities.ch/fr/associations/gersau/2473/114152
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nMxAAvMZ1x7zDbyNzjySfg

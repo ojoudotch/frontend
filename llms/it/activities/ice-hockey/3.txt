@@ -1,6 +1,6 @@
 # Hockey su ghiaccio su Ojou: Codici postali 3000-3999: Berna e Alto Vallese
 
-> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 31 annunci, ordinati per codice postale.
+> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 41 annunci, ordinati per codice postale.
 
 ### Kunsteisbahn Ka-We-De (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -8,6 +8,12 @@
 - Sito web: https://www.sportamt-bern.ch/sportanlage/ka-we-de/
 - Descrizione: Outdoor rink. Home rink of EHC Bern 96. Sources: https://www.sihf.ch/de/game-center/club/teams/102011 https://www.openstreetmap.org/way/252835624 https://www.openstreetmap.org/relation/13006622 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=aWKD-DmWqaxWrY3oPhCB6A
+
+### Die Krankenkasse mit dem Plus (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Bern
+- Sito web: https://www.kpt.ch/de
+- Su Ojou: https://ojou.ch/it/scheda/?id=rbvkJUo-lsqp7W2vpi6RBg
 
 ### PostFinance Arena (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -35,11 +41,23 @@
 - Descrizione: Home rink of EHC Belp, EHC Mirchel, EHC Worb, HC Wisle, SC Ursellen. Sources: https://www.sihf.ch/de/game-center/club/teams/102042 https://www.openstreetmap.org/way/54606377
 - Su Ojou: https://ojou.ch/it/scheda/?id=oLxjgVrrCwIxnassKnJdgg
 
+### Dragon Queens (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Sportzentrum Sagibach, Sägebachweg 30, 3114 Wichtrach
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102154
+- Su Ojou: https://ojou.ch/it/scheda/?id=PWv3hLlCxQDm7uXkRcfh6A
+
 ### Eissporthalle Sagibach (luogo)
 - Attività: Pista di ghiaccio, Hockey su ghiaccio
 - Indirizzo: Sägebachweg 30, 3114 Wichtrach
 - Descrizione: Home rink of Dragon Queens, EHC Wiki-Münsingen, HC Mühlethurnen, SC Freimettigen. Sources: https://www.sihf.ch/de/game-center/club/teams/102088 https://www.openstreetmap.org/node/1080829428
 - Su Ojou: https://ojou.ch/it/scheda/?id=5GayOnRcMCw8Dg_2vZr08Q
+
+### EHC Schwarzenburg-Köniz (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Kunsteisbahn Schwarzwasserbrücke, Bernstrasse 393, 3148 Schwarzenburg
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102075 https://www.schwarzenburg.ch/freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=JjXL0EAFvvtgUQA1dVIrew
 
 ### Kunsteisbahn Schwarzwasserbrücke (luogo)
 - Attività: Pista di ghiaccio, Hockey su ghiaccio
@@ -54,6 +72,12 @@
 - Descrizione: Indoor rink. Home rink of EHC Bösingen-SenSee, EHC SenSee Future, HC Düdingen Bulls, HC Gurmels, HC Salvenach-Jeuss, HC St. Ursen, Seisler Vikings. Sources: https://www.sihf.ch/de/game-center/club/teams/103127 https://www.openstreetmap.org/way/48549851 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=uHv25UT0cbOZoSFiQoKnDA
 
+### DHC Lyss (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Seelandhalle Lyss, Sägeweg 10, 3250 Lyss
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102118
+- Su Ojou: https://ojou.ch/it/scheda/?id=zdQac2JP2RfoPNO_5ARfCg
+
 ### Seelandhalle Lyss (luogo)
 - Attività: Pista di ghiaccio, Hockey su ghiaccio
 - Indirizzo: Sägeweg 10, 3250 Lyss
@@ -65,6 +89,12 @@
 - Indirizzo: Fabrikweg 15, 3400 Burgdorf
 - Descrizione: Indoor rink. Home rink of EHC Burgdorf, EHC Emme Pikes, EHC Ice Eagles Burgdorf, EHC Koppigen, HC Bätterkinden, HC Ice Wolves, SC Libellen, SV Lyssach. Sources: https://www.sihf.ch/de/game-center/club/teams/102024 https://www.baerner-cup.ch/gruppe-a/tabelle-gruppe-a/team/41-gruppe-a-hockey-saison...
 - Su Ojou: https://ojou.ch/it/scheda/?id=ykKj5FmdCsiMHYjzwwkTdw
+
+### Brandis Juniors (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Sportbetriebe Brünnli AG, Eisbahnweg 3, 3415 Hasle bei Burgdorf
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102151
+- Su Ojou: https://ojou.ch/it/scheda/?id=Zrvv7-ObChSdldNtwkK40w
 
 ### Eisbahn Hasle (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -78,11 +108,36 @@
 - Descrizione: Indoor rink. Home rink of Capital Grizzlys, Ilfis Flyers, SC Konolfingen, SCL Tigers, SCL Young Tigers. Sources: https://www.sihf.ch/de/game-center/club/teams/102047 https://www.sihf.ch/de/game-center/club/teams/102041 https://www.baerner-cup.ch/gruppe-c/tabelle-gruppe-c/team/43-gruppe-c-hockey-s...
 - Su Ojou: https://ojou.ch/it/scheda/?id=ssi2Djm0TTYQ_VBfXmiY7w
 
+### SCL Young Tigers (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: emmental versicherung arena, Güterstrasse 14, 3550 Langnau i. E.
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102047
+- Su Ojou: https://ojou.ch/it/scheda/?id=ESuwyRp7tnj_cXrDi3QAQA
+
 ### Eishalle Grabengut (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Grabenstrasse 8, 3600 Thun
 - Descrizione: Indoor rink. Home rink of EHC Thun, HC Dragon Thun. Sources: https://www.sihf.ch/de/game-center/club/teams/102143 https://www.openstreetmap.org/way/48197824 https://www.openstreetmap.org/way/48197825 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisb...
 - Su Ojou: https://ojou.ch/it/scheda/?id=S-g-sCpRXJUarwQFben0Vg
+
+### Rasenhockey par excellence! (società o organizzazione)
+- Attività: Hockey su prato, Hockey su ghiaccio
+- Indirizzi: Sportplatz Schönau, Schönauweg 46, 3612 Steffisburg; Musterplatz Halle, Zulgstrasse 32, 3612 Steffisburg
+- Sito web: https://www.hcsteffisburg.ch/wordpress/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bern/801/13084 https://www.hcsteffisburg.ch/wordpress/infos/spielorte/
+- Su Ojou: https://ojou.ch/it/scheda/?id=0PBgbIBI53NNKvMbOgvLNg
+
+### EHC Oberlangenegg (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Hot Shot Arena, Oberlangenegg, Kreuzweg, 3616 Schwarzenegg
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102064
+- Su Ojou: https://ojou.ch/it/scheda/?id=VCq0FqhZAL7a6qSzPdY2vw
+
+### HC Huskys Region Schallenberg (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Hot Shot Arena, Oberlangenegg, Kreuzweg, 3616 Schwarzenegg
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102144
+- Su Ojou: https://ojou.ch/it/scheda/?id=uEbyLudme1vukZGXl8dgxQ
 
 ### Hot Shot Arena, Oberlangenegg (luogo)
 - Attività: Pista di ghiaccio, Hockey su ghiaccio
@@ -181,6 +236,12 @@
 - Indirizzo: Route des Lacs, 3960 Sierre
 - Descrizione: Indoor rink. Home rink of HC Sierre. Sources: https://www.sihf.ch/de/game-center/club/teams/103075 https://www.openstreetmap.org/way/236299999 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=yWgtsWeO7lCCaFOqfHOIWw
+
+### HC Anniviers (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire Artificielle de Vissoie, 3961 Vissoie
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103308
+- Su Ojou: https://ojou.ch/it/scheda/?id=zMkVG9NnGP7CCbfxEb_RJQ
 
 ### Patinoire Artificielle de Vissoie (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio

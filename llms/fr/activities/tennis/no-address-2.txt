@@ -1,173 +1,10 @@
 # Tennis sur Ojou : Sans adresse (partie 2 sur 6)
 
-> Fait partie de [Tennis sur Ojou](https://ojou.ch/llms/fr/activities/tennis.txt). 186 annonces, triées par code postal.
-
-### TC Leuk-Susten (club ou organisation)
-- Activités : Tennis
-- Adresse : Leuk
-- Description : Sources: https://www.localcities.ch/fr/associations/leuk/8053/270905
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=d2m3Ebs7Mhu5h3Td2j9A-A
-
-### Tc Lutry (club ou organisation)
-- Activités : Tennis
-- Adresse : Lutry
-- Description : Sources: https://www.localcities.ch/fr/associations/lutry/7093/290386
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=56h37unPXBjGar15NVLeaw
-
-### Tc Maccabi (club ou organisation)
-- Activités : Tennis
-- Adresse : Genève
-- Description : Sources: https://www.localcities.ch/fr/associations/geneve/8561/290390
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2e1-NxjdgYvYqGlU1QZ5gw
-
-### TC Mail Neuchâtel (club ou organisation)
-- Activités : Tennis
-- Adresse : Neuchâtel
-- Description : Sources: https://www.localcities.ch/fr/associations/neuchatel/8441/290394
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Jdm5syObGV-NLxXQATPnJQ
-
-### Tc Malleray-Bévilard (club ou organisation)
-- Activités : Tennis
-- Adresse : Valbirse
-- Description : Sources: https://www.localcities.ch/fr/associations/valbirse/1485/290398
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NExGHDrzeWmlefHbyTr0pQ
-
-### TC Mamassis Bossonnens (club ou organisation)
-- Activités : Tennis
-- Adresse : Bossonnens
-- Description : Sources: https://www.localcities.ch/fr/associations/bossonnens/3245/288842
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zvfwc1K2rT-qzflU2PUvnQ
-
-### TC Manor (club ou organisation)
-- Activités : Tennis
-- Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42488
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_zvqawvDk-wfi7tPbqAvxA
-
-### TC Martigny (club ou organisation)
-- Activités : Tennis
-- Adresse : Martigny
-- Description : Sources: https://www.localcities.ch/fr/associations/martigny/8061/290706
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=no7FzZS6NGEGlE4ZgmS5VQ
-
-### TC Meinier (club ou organisation)
-- Activités : Tennis
-- Adresse : Meinier
-- Description : Sources: https://www.localcities.ch/fr/associations/meinier/8581/290710
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dHlfJfqSpjlu5SeAy_YKyA
-
-### TC Mellingen (club ou organisation)
-- Activités : Tennis
-- Adresse : Mellingen
-- Description : Sources: https://www.mellingen.ch/freizeit/vereine-institutionen.html/173
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=29BEbhV4StsBeB-RwNr-fA
-
-### TC Meyrin (club ou organisation)
-- Activités : Tennis
-- Adresse : Meyrin
-- Description : Sources: https://www.localcities.ch/fr/associations/meyrin/8617/290714
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ma0gCOVJtux4kjhQecmkYw
-
-### TC Mola Zug (club ou organisation)
-- Activités : Tennis
-- Adresse : Menzingen
-- Description : Sources: https://www.localcities.ch/fr/associations/menzingen/2657/227986
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZJWJ0T1jXPyLjpb2f6bufw
-
-### TC Mont-soleil (club ou organisation)
-- Activités : Tennis
-- Adresse : Saint-Imier
-- Description : Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/290722
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=L2oG2eFNDct0EeULBe315w
-
-### TC Montchoisi (club ou organisation)
-- Activités : Tennis
-- Adresse : Lausanne
-- Description : Sources: https://www.localcities.ch/fr/associations/lausanne/7057/292078
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3tviPJFseRUSm5KpYCypWQ
-
-### TC Monthey (club ou organisation)
-- Activités : Tennis
-- Adresse : Monthey
-- Description : Sources: https://www.localcities.ch/fr/associations/monthey/8085/290730
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=N9aqYjw-m7hZy5igXoh6nA
-
-### TC Morges (club ou organisation)
-- Activités : Tennis
-- Adresse : Morges
-- Description : Sources: https://www.localcities.ch/fr/associations/morges/7285/290810
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=TQcX5J-zK7k9-wW7pI3kMw
-
-### TC Morgins (club ou organisation)
-- Activités : Tennis
-- Adresse : Troistorrents
-- Description : Sources: https://www.localcities.ch/fr/associations/troistorrents/8125/290814
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0e3nvTo7RSp1baOWHOxqig
-
-### TC Müllheim (club ou organisation)
-- Activités : Tennis
-- Adresse : Wigoltingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wigoltingen/6153/166724
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=n6rD8kMlwZXxUzcVkODjog
-
-### TC Münsterlingen (club ou organisation)
-- Activités : Tennis
-- Adresse : Münsterlingen
-- Description : Sources: https://www.localcities.ch/fr/associations/munsterlingen/5993/295718
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PVordcPAwT87xkFpx21PLA
-
-### TC Murten (club ou organisation)
-- Activités : Tennis
-- Adresse : Murten
-- Description : Sources: https://www.localcities.ch/fr/associations/murten/3125/228442
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Dl-UJIfTdEMzyszLPkmHwg
-
-### TC Nax (club ou organisation)
-- Activités : Tennis
-- Adresse : Mont-Noble
-- Description : Sources: https://www.localcities.ch/fr/associations/mont-noble/7981/290822
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vbmLIPjMoNDuHKgtyUJtEQ
-
-### TC Nestlé (club ou organisation)
-- Activités : Tennis
-- Adresse : Chardonne
-- Description : Sources: https://www.localcities.ch/fr/associations/chardonne/7709/290830
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=J_BBCRg_uTnRS46lnc857Q
-
-### TC Neubüel Wädenswil (club ou organisation)
-- Activités : Tennis
-- Adresse : Wädenswil
-- Description : Sources: https://www.localcities.ch/fr/associations/wadenswil/389/185932
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0KsB4_6iBjAz6ZimRRyM9A
-
-### TC Neufeld (club ou organisation)
-- Activités : Tennis
-- Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/295722
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ScFYjiE3vhbB7xw-xFrw_Q
-
-### TC Nexans-Cortaillod (club ou organisation)
-- Activités : Tennis
-- Adresse : Cortaillod
-- Description : Sources: https://www.localcities.ch/fr/associations/cortaillod/8409/290838
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9kHtHcZvAUASPR0iJXK_3g
-
-### TC Neyruz (club ou organisation)
-- Activités : Tennis
-- Adresse : Neyruz (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/neyruz-fr/3037/290842 https://www.neyruz.ch/vivre-a-neyruz/societes-sportives
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=jlvCN10XKtFHHLa-OMRGOw
-
-### TC Niklausen (club ou organisation)
-- Activités : Tennis
-- Adresse : Neuhausen am Rheinfall
-- Description : Sources: https://www.localcities.ch/fr/associations/neuhausen-am-rheinfall/4101/240862
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5cz0r-h0cen8XzlmoGbn0Q
+> Fait partie de [Tennis sur Ojou](https://ojou.ch/llms/fr/activities/tennis.txt). 202 annonces, triées par code postal.
 
 ### TC Novartis Basel (club ou organisation)
 - Activités : Tennis
 - Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/268621
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7zZGTWi2ktnoqZtEz4lSwg
 
 ### TC Novartis St. Johann (club ou organisation)
@@ -209,13 +46,11 @@
 ### TC Old Boys (club ou organisation)
 - Activités : Tennis
 - Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/270017
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=yWXx1L6B-6INequsiVKJ5A
 
 ### TC Onex (club ou organisation)
 - Activités : Tennis
 - Adresse : Onex
-- Description : Sources: https://www.localcities.ch/fr/associations/onex/8665/290870
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hIBWrX9jfSAe_GAPe4x9Ug
 
 ### TC Orbe (club ou organisation)
@@ -227,7 +62,6 @@
 ### TC Orca (club ou organisation)
 - Activités : Tennis
 - Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/228218
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HcERk_MrnV5zEIFTLvH3Hg
 
 ### TC Orsières (club ou organisation)
@@ -239,7 +73,6 @@
 ### TC PanGas (club ou organisation)
 - Activités : Tennis
 - Adresse : Kriens
-- Description : Sources: https://www.localcities.ch/fr/associations/kriens/2189/91776
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=j8uJGsMqFZFNkRQPJ8oeXQ
 
 ### TC Payerne (club ou organisation)
@@ -257,7 +90,6 @@
 ### TC Perly-Certoux (club ou organisation)
 - Activités : Tennis
 - Adresse : Perly-Certoux
-- Description : Sources: https://www.localcities.ch/fr/associations/perly-certoux/8601/290890
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=2QnnyWtdy3w5T_Jrf-1row
 
 ### TC Peseux (club ou organisation)
@@ -269,7 +101,6 @@
 ### TC Pilatus Kriens (club ou organisation)
 - Activités : Tennis
 - Adresse : Kriens
-- Description : Sources: https://www.localcities.ch/fr/associations/kriens/2189/270173
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Ads962B0lXYh61DwkcWqMQ
 
 ### TC Pilatus Kriens (Alpnach) (club ou organisation)
@@ -281,13 +112,11 @@
 ### TC Plan-les-Ouates (club ou organisation)
 - Activités : Tennis
 - Adresse : Plan-les-Ouates
-- Description : Sources: https://www.localcities.ch/fr/associations/plan-les-ouates/8613/290898
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=evNUwbId_kv-MjLu5H3gTQ
 
 ### TC Porrentruy (club ou organisation)
 - Activités : Tennis
 - Adresse : Porrentruy
-- Description : Sources: https://www.localcities.ch/fr/associations/porrentruy/8869/290902
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=S5AF1qxqNDUBn0x_SJWCQA
 
 ### TC Port-Valais (club ou organisation)
@@ -299,7 +128,6 @@
 ### TC Pratteln (club ou organisation)
 - Activités : Tennis
 - Adresse : Pratteln
-- Description : Sources: https://www.localcities.ch/fr/associations/pratteln/3857/270021
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=E5zsimGwsbiu9TJVRlmNwA
 
 ### TC Prilly (club ou organisation)
@@ -311,13 +139,11 @@
 ### TC Racchetta d Oro (club ou organisation)
 - Activités : Tennis
 - Adresse : Neuenhof
-- Description : Sources: https://www.localcities.ch/fr/associations/neuenhof/5089/268553
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Zy-e309ts1wwOY_qQ8THUw
 
 ### TC Rankhof (club ou organisation)
 - Activités : Tennis
 - Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42768
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BsoQXgsFSIQDecYfUX03oQ
 
 ### TC Raron (club ou organisation)
@@ -329,13 +155,11 @@
 ### TC Reconvilier (club ou organisation)
 - Activités : Tennis
 - Adresse : Reconvilier
-- Description : Sources: https://www.localcities.ch/fr/associations/reconvilier/1473/290926
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6csUNYKul604FYueE_LNAw
 
 ### TC Reichenstein (club ou organisation)
 - Activités : Tennis
 - Adresse : Arlesheim
-- Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/268625
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7zAhQegTaB8NcxqCY0NGFw
 
 ### TC Renens (club ou organisation)
@@ -347,7 +171,6 @@
 ### TC Riehen (club ou organisation)
 - Activités : Tennis
 - Adresse : Riehen
-- Description : Sources: https://www.localcities.ch/fr/associations/riehen/3705/44988
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hD01TV06TyUcQyUdemo2xw
 
 ### TC Riesbach (club ou organisation)
@@ -365,7 +188,6 @@
 ### TC Roggwil (club ou organisation)
 - Activités : Tennis
 - Adresse : Roggwil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/roggwil-be/745/269893
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qMUMsnKhr4tgXlSVKD35qw
 
 ### TC Rolle (club ou organisation)
@@ -377,7 +199,6 @@
 ### TC Romont (club ou organisation)
 - Activités : Tennis
 - Adresse : Romont (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/290938
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V59FqSJOACLjj46ubOQ34Q
 
 ### TC Saastal (club ou organisation)
@@ -389,7 +210,6 @@
 ### TC Saignelégier (club ou organisation)
 - Activités : Tennis
 - Adresse : Saignelégier
-- Description : Sources: https://www.localcities.ch/fr/associations/saignelegier/8789/290942
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=q4Zi_MaF38hwu1B2K5Hxow
 
 ### TC Saint-Sulpice (club ou organisation)
@@ -401,7 +221,6 @@
 ### TC Satigny (club ou organisation)
 - Activités : Tennis
 - Adresse : Satigny
-- Description : Sources: https://www.localcities.ch/fr/associations/satigny/8641/290954
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=RPleNdwVXGJhdos2X5TwfA
 
 ### TC Savièse (club ou organisation)
@@ -419,7 +238,6 @@
 ### TC Schaffhauserrheinweg (club ou organisation)
 - Activités : Tennis
 - Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/42804
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=e_RNR8GVzVXk4-RaJIBAjQ
 
 ### TC Schweizersbild (club ou organisation)
@@ -443,13 +261,11 @@
 ### TC Services Industriels Genève (club ou organisation)
 - Activités : Tennis
 - Adresse : Genève
-- Description : Sources: https://www.localcities.ch/fr/associations/geneve/8561/291002
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=d2N3SkZ8EHDOBlngQ9GRhQ
 
 ### TC Seymaz (club ou organisation)
 - Activités : Tennis
 - Adresse : Chêne-Bourg
-- Description : Sources: https://www.localcities.ch/fr/associations/chene-bourg/8549/290862
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HchY2eF6xj-oL07mRsu0qg
 
 ### TC SFT (club ou organisation)
@@ -461,7 +277,6 @@
 ### TC Sissach (club ou organisation)
 - Activités : Tennis
 - Adresse : Sissach
-- Description : Sources: https://www.localcities.ch/fr/associations/sissach/3957/270025
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GjERigsE6KrrERTFhTSJRA
 
 ### TC Solothurn (club ou organisation)
@@ -540,13 +355,11 @@
 ### TC Tennisclub Grauholz (club ou organisation)
 - Activités : Tennis
 - Adresse : Urtenen-Schönbühl
-- Description : Sources: https://www.localcities.ch/fr/associations/urtenen-schonbuhl/1153/24208
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_GTTMRiHC19Xb9JgApMe1A
 
 ### TC Teufenthal (club ou organisation)
 - Activités : Tennis
 - Adresse : Teufenthal (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/teufenthal-ag/5401/270161
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZmuA05iUvoCojmkAml409g
 
 ### TC Tiefenstein UnterwasserWelten (club ou organisation)
@@ -558,13 +371,11 @@
 ### TC Tramelan (club ou organisation)
 - Activités : Tennis
 - Adresse : Tramelan
-- Description : Sources: https://www.localcities.ch/fr/associations/tramelan/1045/290854
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=cEqoO3nPL95BLxCK1_ip1A
 
 ### TC Trois-Chêne (club ou organisation)
 - Activités : Tennis
 - Adresse : Thônex
-- Description : Sources: https://www.localcities.ch/fr/associations/thonex/8653/290846
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=NUegYrKo5pRIKyAXnhN8OA
 
 ### TC Tübach (club ou organisation)
@@ -594,7 +405,6 @@
 ### TC Uni Bern (club ou organisation)
 - Activités : Tennis
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/291174
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=v5ntwWg7j3qjGz5Vz0OinA
 
 ### TC Unterägeri (club ou organisation)
@@ -624,13 +434,11 @@
 ### TC Valeyres sous Montagny (club ou organisation)
 - Activités : Tennis
 - Adresse : Montagny (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/montagny-fr/2837/290806
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XeJFLqLL25VXVIkvVkmCtA
 
 ### TC Valposchiavo (club ou organisation)
 - Activités : Tennis
 - Adresse : Poschiavo
-- Description : Sources: https://www.localcities.ch/fr/associations/poschiavo/4589/295646
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=p5hoh0QpkCjBloFcqAM9Qw
 
 ### tc Valsana (club ou organisation)
@@ -660,7 +468,6 @@
 ### TC Versoix (club ou organisation)
 - Activités : Tennis
 - Adresse : Versoix
-- Description : Sources: https://www.localcities.ch/fr/associations/versoix/8645/290786
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fVqB1ZWU9YyW5Hle52yM4Q
 
 ### TC Veyras (club ou organisation)
@@ -672,7 +479,6 @@
 ### TC Veyrier Grand-Donzel (club ou organisation)
 - Activités : Tennis
 - Adresse : Veyrier
-- Description : Sources: https://www.localcities.ch/fr/associations/veyrier/8633/290778
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IlfXUDKxeWy_AUtMOBdIrg
 
 ### TC Villars-Gryon (club ou organisation)
@@ -690,13 +496,11 @@
 ### TC Villeret (club ou organisation)
 - Activités : Tennis
 - Adresse : Villeret
-- Description : Sources: https://www.localcities.ch/fr/associations/villeret/1113/290766
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=N9JGN3YZ1rTEFL5_cFc4Gg
 
 ### TC Viscosuisse-Emmen (club ou organisation)
 - Activités : Tennis
 - Adresse : Luzern
-- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/92208
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=n84I7N_H1CBxQbKPtjk0og
 
 ### TC Visp (club ou organisation)
@@ -774,7 +578,6 @@
 ### TC Zoll (club ou organisation)
 - Activités : Tennis
 - Adresse : Therwil
-- Description : Sources: https://www.localcities.ch/fr/associations/therwil/3757/43880
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=scb7i8LfWfI4yh65E9sOHw
 
 ### TC Zug (club ou organisation)
@@ -804,7 +607,6 @@
 ### TCM Tennisclub Münchenbuchsee (club ou organisation)
 - Activités : Tennis
 - Adresse : Rapperswil (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14240
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nI5twkT6WeZoIj0HcdHddw
 
 ### TCW Tennis-Club Weinfelden (club ou organisation)
@@ -824,13 +626,12 @@
 - Activités : Tennis, Squash and padel
 - Adresse : Lyss
 - Site web : http://www.tpc-lyss.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/lyss/717/285498 https://www.lyss.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.lyss.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=D9GJeX5Lnw2FJ50lU1x4_g
 
 ### Tennis & Squash Arena Düdingen (club ou organisation)
 - Activités : Tennis, Squash and padel
 - Adresse : Düdingen
-- Description : Sources: https://www.localcities.ch/fr/associations/dudingen/3177/289834
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7vH8W2ohwQal4GUYHQCgUA
 
 ### Tennis Academy Seetal (club ou organisation)
@@ -848,8 +649,13 @@
 ### Tennis Aumont et Granges-de-Vesin (club ou organisation)
 - Activités : Tennis
 - Adresse : Les Montets
-- Description : Sources: https://www.localcities.ch/fr/associations/les-montets/2909/2836
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=S9Vl9D8r2Q1ihaUAddoOxA
+
+### Tennis Club (club ou organisation)
+- Activités : Tennis
+- Adresse : Grandson
+- Site web : https://www.tcgrandson.ch/index.htm
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KZH71cnEeUUsgIbz08BLTA
 
 ### Tennis Club (Dorénaz) (club ou organisation)
 - Activités : Tennis
@@ -866,13 +672,12 @@
 ### Tennis Club (Mesocco) (club ou organisation)
 - Activités : Tennis
 - Adresse : Mesocco
-- Description : Sources: https://www.localcities.ch/fr/associations/mesocco/4869/219609
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=YgEbOjZ0jUXtTIGoUUVcuQ
 
 ### Tennis Club Aarau TCA (club ou organisation)
 - Activités : Tennis
 - Adresse : Aarau
-- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/69768 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Description : Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=44lXgdmsBNOZFuWPR_Q4cw
 
 ### Tennis Club Agno (club ou organisation)
@@ -896,7 +701,6 @@
 ### Tennis Club Appenzell (club ou organisation)
 - Activités : Tennis
 - Adresse : Schwende-Rüte
-- Description : Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198592
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0H5isUsfECZKIHvnG8dKhg
 
 ### Tennis Club Arbaz (club ou organisation)
@@ -914,13 +718,12 @@
 ### Tennis Club Bernex (club ou organisation)
 - Activités : Tennis
 - Adresse : Bernex
-- Description : Sources: https://www.localcities.ch/fr/associations/bernex/8509/289282 https://www.bernex.ch/culture-sport-et-loisirs/associations-a-bernex-1916
+- Description : Sources: https://www.bernex.ch/culture-sport-et-loisirs/associations-a-bernex-1916
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fxps62Map94G1C6Xcpmx-w
 
 ### Tennis Club Boncourt (club ou organisation)
 - Activités : Tennis
 - Adresse : Boncourt
-- Description : Sources: https://www.localcities.ch/fr/associations/boncourt/8797/225350
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1AHZ5SAp39rqIELg3P_YLw
 
 ### Tennis Club Boussens (club ou organisation)
@@ -939,7 +742,6 @@
 ### Tennis Club Bregaglia (club ou organisation)
 - Activités : Tennis
 - Adresse : Bregaglia
-- Description : Sources: https://www.localcities.ch/fr/associations/bregaglia/4821/137516
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=h1rerIyi_dZGDkKG91xXyA
 
 ### Tennis Club Brissago (club ou organisation)
@@ -1030,7 +832,6 @@
 ### Tennis Club Chamey (club ou organisation)
 - Activités : Tennis
 - Adresse : Val-de-Charmey
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-charmey/2937/4008
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fAgtgC0CYBdi5NdnENWSqw
 
 ### Tennis club Champéry (club ou organisation)
@@ -1124,5 +925,249 @@
 ### Tennis Club de Carouge (Pinchat) (club ou organisation)
 - Activités : Tennis
 - Adresse : Carouge (GE)
-- Description : Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/1672
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4XOYWqB4ZaC-w0BkmyDowg
+
+### Tennis Club de Champagne (club ou organisation)
+- Activités : Tennis
+- Adresse : Champagne
+- Site web : https://www.tc-champagne.ch/
+- Description : Sources: https://champagne.ch/evenement/tournoi-de-cloture-du-tennis-club-3/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o21WvHYvBzb8Kt06aac63w
+
+### Tennis Club de Founex (club ou organisation)
+- Activités : Tennis
+- Adresse : Founex
+- Site web : http://www.tcfounex.ch/
+- Description : Sources: https://www.founex.ch/associations
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o5KYP-_9XSStx9QLVulvTA
+
+### Tennis Club de Meiniernnis (club ou organisation)
+- Activités : Tennis
+- Adresse : Meinier
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hMnPfvbUbg7wze1Ft7xYcw
+
+### Tennis Club de St-Sulpice (TCSS) (club ou organisation)
+- Activités : Tennis
+- Adresse : Saint-Sulpice (VD)
+- Site web : http://tcss.ch/new/
+- Description : Sources: https://www.st-sulpice.ch/vivre-a-saint-sulpice/societes-locales/liste-des-societes-locales
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=I6PXYp_cfgzbAEL-UGLEtA
+
+### Tennis Club de Troinex (club ou organisation)
+- Activités : Tennis
+- Adresse : Troinex
+- Description : Sources: https://troinex.ch/vivre-ici/vie-sociale/liste-des-societes/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gaGweOEExZ00dDPbSwOKQw
+
+### Tennis Club de Veyras (club ou organisation)
+- Activités : Tennis
+- Adresse : Noble-Contrée
+- Description : Sources: https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscles%5D=Mots+cl%C3%A9s&aAnnuaireSearch%5Bidcategorie%5D=3&=0&aAnnuaireSearch%5Bidsubcategorie%5D=0&=0&dosearch=Rechercher https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscl...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uDZ7QdCCSXhIfK0mSp739g
+
+### TENNIS CLUB DERENDINGEN (club ou organisation)
+- Activités : Tennis
+- Adresse : Subingen
+- Description : Sources: https://www.localcities.ch/fr/associations/subingen/3545/59424
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vh2rHpwzXpf1o7fMwv950w
+
+### Tennis Club Dottikon (club ou organisation)
+- Activités : Tennis
+- Adresse : Dottikon
+- Description : Sources: https://www.dottikon.ch/kultur-freizeit/vereine/ https://www.localcities.ch/fr/associations/hagglingen/5181/83928
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ae3cK9eMqyCkEEflMOOjhw
+
+### Tennis Club Dully (club ou organisation)
+- Activités : Tennis
+- Adresse : Dully
+- Description : Sources: https://www.localcities.ch/fr/associations/dully/7677/303051
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9315623FQURX0p7BrE6cWw
+
+### Tennis club Eaux-vives (club ou organisation)
+- Activités : Tennis
+- Adresse : Genève
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PK6C89KczBH70pJWCCo-ZA
+
+### Tennis Club Erlen Dielsdorf (club ou organisation)
+- Activités : Tennis
+- Adresse : Dielsdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/dielsdorf/281/142996
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WiOoBa6BMdLW53oxekQvkQ
+
+### Tennis Club Estavayer-le-lac (club ou organisation)
+- Activités : Tennis
+- Adresse : Estavayer
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=f97bFjxeijQl3Lqvmiv5nw
+
+### Tennis club Etoy (club ou organisation)
+- Activités : Tennis
+- Adresse : Etoy
+- Description : Sources: https://www.localcities.ch/fr/associations/etoy/7197/289914 https://www.etoy.ch/N1460/societes-locales.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ETAz5c5hPq0Wd6989xIbTg
+
+### Tennis club Fair-play Puidoux (club ou organisation)
+- Activités : Tennis
+- Adresse : Puidoux
+- Description : Sources: https://www.localcities.ch/fr/associations/puidoux/7109/289922
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ImtE9UqqJ9CHz98HyDGOzA
+
+### Tennis Club Fehraltorf (club ou organisation)
+- Activités : Tennis
+- Adresse : Fehraltorf
+- Description : Sources: https://www.localcities.ch/fr/associations/fehraltorf/449/270681 https://www.localcities.ch/fr/associations/hittnau/437/270681 https://www.localcities.ch/fr/associations/pfaffikon/489/270681 https://www.localcities.ch/fr/associations/russikon/465/270681 https://www.localcities.ch/fr/asso...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=D9R0i_i-Ne6LApibU7BtGA
+
+### Tennis Club Fehraltorf (Volketswil) (club ou organisation)
+- Activités : Tennis
+- Adresse : Volketswil
+- Description : Sources: https://www.localcities.ch/fr/associations/volketswil/529/270681
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=o4KlKXNraWH507MNkGZmSA
+
+### Tennis club Fleurier (club ou organisation)
+- Activités : Tennis
+- Adresse : Val-de-Travers
+- Description : Sources: https://www.localcities.ch/fr/associations/val-de-travers/8489/289930
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zjfFJlvCES2dAvI3mx5WAw
+
+### Tennis Club Flims (club ou organisation)
+- Activités : Tennis
+- Adresse : Sagogn
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RXxrk8vU-EXJhGA5ELU58A
+
+### Tennis club Forel-Savigny (club ou organisation)
+- Activités : Tennis
+- Adresse : Savigny
+- Site web : https://www.tcforel.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/forel-lavaux/7077/289934 https://www.forel.ch/vivre/societes-locales/liste-des-societes https://www.localcities.ch/fr/associations/savigny/7141/289934 https://savigny.ch/vivre-a-savigny/culture-et-loisirs/associations-clubs-et-societes-locales/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q_j3XVAE-F5xsMwdVnb21g
+
+### Tennis club Fully (club ou organisation)
+- Activités : Tennis
+- Adresse : Fully
+- Description : Sources: https://www.localcities.ch/fr/associations/fully/8069/289946
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pozGbgRnNOVDGq7MVwxQkw
+
+### Tennis Club Gähwil (club ou organisation)
+- Activités : Tennis
+- Adresse : Kirchberg (SG)
+- Description : Sources: https://www.kirchberg.ch/freizeit/vereine.html/40
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aWiqmkFH8markqXkX4NgIg
+
+### Tennis Club Genève-Champel (club ou organisation)
+- Activités : Tennis
+- Adresse : Veyrier
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Hj58gm__WTzSY8OadgqkLw
+
+### Tennis club Genthod (club ou organisation)
+- Activités : Tennis
+- Adresse : Genthod
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WqmqkSZryvShhdC22HRbhw
+
+### Tennis Club Giswil (club ou organisation)
+- Activités : Tennis
+- Adresse : Sachseln
+- Description : Sources: https://www.localcities.ch/fr/associations/sachseln/2609/97960
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7jMN0bGEOsSpFCkK1x6zFw
+
+### Tennis Club Giubiasco (club ou organisation)
+- Activités : Tennis
+- Adresse : Bellinzona
+- Description : Sources: https://www.localcities.ch/fr/associations/bellinzona/6193/119664
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wgMzDRNkkBVbHWfbwfGYeQ
+
+### Tennis club Givisiez (club ou organisation)
+- Activités : Tennis
+- Adresse : Givisiez
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0IT9IrGwhuR-Ks9eKdAN_w
+
+### Tennis club Gland (club ou organisation)
+- Activités : Tennis
+- Adresse : Gland
+- Description : Sources: https://www.localcities.ch/fr/associations/gland/7393/289966
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wYVl1QogrvjQHlg-6VNiPg
+
+### Tennis Club Glâne Sud (club ou organisation)
+- Activités : Tennis
+- Adresse : Ursy
+- Site web : http://www.tcglanesud.ch/
+- Description : Sources: https://www.localcities.ch/fr/associations/ursy/2821/289970 https://www.ursy.ch/vie-locale/societes-locales
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1et_uW-5VJ6ixNsbjeP-Tw
+
+### Tennis club Gletterens (club ou organisation)
+- Activités : Tennis
+- Adresse : Gletterens
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XM0tMHheNX9vtOREsW4y_Q
+
+### Tennis club Grand-Saconnex (club ou organisation)
+- Activités : Tennis
+- Adresse : Le Grand-Saconnex
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d3PSanDavjdAxeB1CaDItQ
+
+### Tennis club Grandson (club ou organisation)
+- Activités : Tennis
+- Adresse : Grandson
+- Description : Sources: https://www.localcities.ch/fr/associations/grandson/7001/290382 https://www.grandson.ch/vie-locale/societes-locales/liste-des-societes-locales/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=K0JtwYzQTvFLzL71thJDtg
+
+### Tennis Club Granges (club ou organisation)
+- Activités : Tennis
+- Adresse : Sierre
+- Description : Sources: https://www.localcities.ch/fr/associations/sierre/8249/277905
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d2wd_NW7jnbFuX9pY3c9DA
+
+### Tennis club Granges-près-Marnand (club ou organisation)
+- Activités : Tennis
+- Adresse : Valbroye
+- Description : Sources: https://www.localcities.ch/fr/associations/valbroye/7633/290002
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y2U7xw-0f8eqgbz51l3vdQ
+
+### Tennis Club Gravelone Sion (club ou organisation)
+- Activités : Tennis
+- Adresse : Sion
+- Description : Sources: https://www.localcities.ch/fr/associations/sion/8261/290006
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tsVQ7_VdgqedKSqwOhkTgA
+
+### Tennis Club Grolley (club ou organisation)
+- Activités : Tennis
+- Adresse : Grolley-Ponthaux
+- Description : Sources: https://www.localcities.ch/fr/associations/grolley-ponthaux/8973/224162
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z3664Fv6n4YOnOQ35QDsOg
+
+### Tennis club Groupe E (club ou organisation)
+- Activités : Tennis
+- Adresse : Fribourg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qgm59Ys7gXpv2IXRo2ZbUQ
+
+### Tennis Club Hüttwilen (club ou organisation)
+- Activités : Tennis
+- Adresse : Hüttwilen
+- Description : Sources: https://www.localcities.ch/fr/associations/huttwilen/6085/165612
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dOU4HZP0zl8KxCGgyhmrqA
+
+### Tennis club International (club ou organisation)
+- Activités : Tennis
+- Adresse : Pregny-Chambésy
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UqLSIztRk4cDNaqfPhu7Kg
+
+### Tennis Club Kloten (club ou organisation)
+- Activités : Tennis
+- Adresse : Kloten
+- Description : Sources: https://www.localcities.ch/fr/associations/kloten/189/151532
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZtBy0c_sjuDJZLZ9F4dmvg
+
+### Tennis Club Kraftwerk Laufenburg (club ou organisation)
+- Activités : Tennis
+- Adresse : Laufenburg
+- Description : Sources: https://www.localcities.ch/fr/associations/laufenburg/5413/268737
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eqPXiyyckzRWEpSFzqWz2g
+
+### Tennis club la Chaux-de-fonds (club ou organisation)
+- Activités : Tennis
+- Adresse : La Chaux-de-Fonds
+- Description : Sources: https://www.localcities.ch/fr/associations/la-chaux-de-fonds/8401/290034
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ucukFa8sZulCOIu548M_0w
+
+### Tennis club la Neuveville (club ou organisation)
+- Activités : Tennis
+- Adresse : La Neuveville
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5QtEfykuVOsm-fDcakKF9Q

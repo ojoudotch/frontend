@@ -1,6 +1,6 @@
 # Hockey su ghiaccio su Ojou: Codici postali 6000-6999: Svizzera centrale e Ticino
 
-> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 14 annunci, ordinati per codice postale.
+> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 24 annunci, ordinati per codice postale.
 
 ### Eiszentrum Luzern (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -15,17 +15,35 @@
 - Descrizione: Indoor rink. Home rink of EHC Indianas, EHC Penguins Sursee, EHC Sursee, HC Reidermoos. Sources: https://www.sihf.ch/de/game-center/club/teams/101147 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eishalle-sursee/
 - Su Ojou: https://ojou.ch/it/scheda/?id=cXEFfxWgteFSyXVMQSk3Lg
 
+### LUNOXX Hockey (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Sportzentrum Iceline Seetal, Industriestrasse 12, 6281 Hochdorf
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101136
+- Su Ojou: https://ojou.ch/it/scheda/?id=T4j_jCTQJQptDIv4_W-dLg
+
 ### Sportzentrum Iceline Seetal (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Industriestrasse 12, 6281 Hochdorf
 - Descrizione: Indoor rink. Home rink of HC Seetal, LUNOXX Hockey. Sources: https://www.sihf.ch/de/game-center/club/teams/101136 https://www.openstreetmap.org/way/147024596 https://www.myswitzerland.com/en-ch/experiences/iceline-seetal-hochdorf-1/
 - Su Ojou: https://ojou.ch/it/scheda/?id=jCjxMPPun8Znd0_k0xeuBA
 
+### EVZ Nachwuchs AG (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: OYM hall, General-Guisan-Strasse 4, 6303 Zug
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101090
+- Su Ojou: https://ojou.ch/it/scheda/?id=UQ5c2DRvFXLFAZotJo83VA
+
 ### Eishalle Engelberg (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Engelbergerstrasse 11, 6390 Engelberg
 - Descrizione: Indoor rink. Home rink of EHC Engelberg-Titlis. Sources: https://www.sihf.ch/de/game-center/club/teams/101026 https://www.openstreetmap.org/way/281111189 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/natureisfeld-eishalle-sporting-park-engelberg/
 - Su Ojou: https://ojou.ch/it/scheda/?id=vWxNFgGqkOstB1gFmjCe7w
+
+### KSC Küssnacht am Rigi (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: KEG Küssnachter Eisbahn-Genossenschaft, Oberdorf 71, 6403 Küssnacht am Rigi
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101046
+- Su Ojou: https://ojou.ch/it/scheda/?id=AryrkRzdpGJpexMqf7uzvA
 
 ### Kunsteisbahn Küssnacht a/Rigi (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -39,11 +57,35 @@
 - Descrizione: Indoor rink. Home rink of EHC Seewen. Sources: https://www.sihf.ch/de/game-center/team/heimarena/100-1-103216 https://www.openstreetmap.org/way/32389502 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-zingel-seewen-schwyz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=CTrTOew7l7QdEOFGAtkFDA
 
+### EHC Uri (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: UKB Arena Holzboden, Dorf 10, 6464 Spiringen
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101003
+- Su Ojou: https://ojou.ch/it/scheda/?id=lBB0MCvKfoh6F5N3EohQFg
+
+### GDT Bellinzona (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Centro Sportivo, Via Brunari 2, 6500 Bellinzona
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101007
+- Su Ojou: https://ojou.ch/it/scheda/?id=YpAf232vUgdmgCCUcvm4DQ
+
 ### Palaghiaccio (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Via Brunari 2, 6500 Bellinzona
 - Descrizione: Indoor rink. Home rink of Black Goat Rebels, GDT Bellinzona, GDT Bellinzona Snakes, HC Cardada Avalanche, HC Maggia, HC Monte Carasso Avalanche, Hockey Donkeys, Hornets, STDEF Dogs, Vikings Hockey Team. Sources: https://www.sihf.ch/de/game-center/club/teams/101007 https://sport.bellinzona.ch/LHAB...
 - Su Ojou: https://ojou.ch/it/scheda/?id=yXyReLT-wd5mzeb3y4Jvrw
+
+### HC Rivers (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Pista Ghiaccio Siberia, Via Losone 14, 6612 Ascona
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101183
+- Su Ojou: https://ojou.ch/it/scheda/?id=jGkORn9rTAeMyKp_TYa7bg
+
+### Hockey Club Vallemaggia (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Pista Ghiaccio Siberia, Via Losone 14, 6612 Ascona
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101103
+- Su Ojou: https://ojou.ch/it/scheda/?id=PqQVkBhyIp4wI-pmWKCFog
 
 ### Pista Ghiaccio Siberia (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -76,6 +118,18 @@
 - Descrizione: Indoor rink. Home rink of HC Ambrì-Piotta. Sources: https://www.sihf.ch/de/game-center/club/teams/102145 https://www.openstreetmap.org/way/254349114 https://www.openstreetmap.org/way/1031692790 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=yVNFzsHPabRvUcSFQA2ZLQ
 
+### HC Ambrì-Piotta (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Gottardo Arena, 6775 Ambri
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101152
+- Su Ojou: https://ojou.ch/it/scheda/?id=lUEBHC_SI8ETVPX8FxDczQ
+
+### HC Ambri-Piotta Giovani (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Gottardo Arena, 6775 Ambri
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102145
+- Su Ojou: https://ojou.ch/it/scheda/?id=Qr5Bjc6Kv6OC3BTNG4iD7Q
+
 ### Stadio del ghiaccio Chiasso (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Via 1. Agosto, 6830 Chiasso
@@ -88,3 +142,9 @@
 - Sito web: https://www.contesports.ch/
 - Descrizione: Indoor rink. Home rink of HC Lugano (SEAF), HC Pregassona Ceresio Red Fox. Sources: https://www.sihf.ch/de/game-center/club/teams/101050 https://www.openstreetmap.org/node/389504429 https://www.openstreetmap.org/node/9767014110 https://www.openstreetmap.org/way/38250650 https://www.openstreetmap....
 - Su Ojou: https://ojou.ch/it/scheda/?id=yUFwFZGKtIHlEpRyKvmJZg
+
+### HC Lugano (SEAF) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Cornèr Arena, Via Chiosso, 6948 Porza Ti
+- Descrizione: Sources: https://www.sihf.ch/de/game-center/club/101050
+- Su Ojou: https://ojou.ch/it/scheda/?id=X9dYECzkePKoTI3-IOzZ4w

@@ -1,10 +1,10 @@
 # Wasserspringen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Wasserspringen (Diving (en), Plongeon (fr), Tuffi (it)). 168 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Wasserspringen (Diving (en), Plongeon (fr), Tuffi (it)). 171 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
 
 Springen vom Brett und vom Turm.
 
-Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
+Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt), [Synchronschwimmen](https://ojou.ch/llms/de/activities/artistic-swimming.txt).
 
 ### Abfalltaucher Schweiz (Verein oder Organisation)
 - Aktivitäten: Wasserspringen
@@ -225,6 +225,13 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Beschreibung: Sources: https://rhaezuens.ch/freizeit-kultur/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ljQ0gQeJXAj96FYIF8gFGQ
 
+### Genève Natation 1885 (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Synchronschwimmen, Wasserspringen, Wasserball
+- Adresse: Genève
+- Website: https://www.gn1885.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zl4XrojNDgNqWc_P9OHXpQ
+
 ### L' OURS SAINT Club de Plongée (Verein oder Organisation)
 - Aktivitäten: Wasserspringen
 - Adresse: Plan-les-Ouates
@@ -327,6 +334,13 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/208660
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eLY3Z6J8xOdB6h8lJ6OT_Q
 
+### Schwimmclub Aarefisch (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserspringen
+- Adresse: Aarau
+- Website: https://aarefisch.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=14HO9Rx0JLQ-GUYy5SRzTg
+
 ### SE ORCA - Polizeitaucher Polizei BL (Verein oder Organisation)
 - Aktivitäten: Wasserspringen
 - Adresse: Liestal
@@ -336,7 +350,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 ### SLRG Sektion Hallwilersee - Tauchgruppe (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Wasserspringen
 - Adresse: Windisch
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/windisch/5317/75700
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=A5BoLfYTBYhD9kJgGYyXMg
 
 ### Sporttauchclub Delphin (Verein oder Organisation)
@@ -896,7 +909,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 ### Tauchgruppe SLRG Chur (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Wasserspringen
 - Adresse: Chur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chur/4865/228010
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=F6nZtreMEvV4CRny4_nvdQ
 
 ### Tauchgruppe Sunshine Divers, St. Gallen (Verein oder Organisation)
@@ -1016,7 +1028,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 ### Verbandstaucher Thunersee VTT (Verein oder Organisation)
 - Aktivitäten: Wasserspringen, Mountainbike
 - Adresse: Wichtrach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/228202
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5A1uZ8CXViAPHJhz2Y9tUQ
 
 ### Zürich-Obersee-Taucherli (Verein oder Organisation)
@@ -1024,3 +1035,10 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Adresse: Benken (SG)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/benken-sg/4425/180176
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t1tqvM7BGdM5DeqpQHTceA
+
+### Lausanne Aquatique (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Synchronschwimmen, Wasserspringen, Wasserball
+- Adressen: Chemin du Viaduc 14, 1008 Prilly; Piscine de Grand-Vennes, Chemin des Abeilles 11, 1010 Lausanne; Piscine de Rovéréaz, Chemin de Rovéréaz 25, 1012 Lausanne
+- Website: https://www.lausanneaquatique.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lFey9KwN_zkt97uVYik22g

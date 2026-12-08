@@ -1,6 +1,6 @@
 # Tennis su Ojou
 
-> Gli annunci su Ojou con l'attività Tennis (Tennis (en), Tennis (fr), Tennis (de)). 1067 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Tennis (Tennis (en), Tennis (fr), Tennis (de)). 1651 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
 
 Circoli, campi e lezioni di tennis.
 
@@ -8,9 +8,19 @@ Vedi anche: [Badminton](https://ojou.ch/llms/it/activities/badminton.txt), [Tenn
 
 ## Per regione
 
-- [Senza indirizzo (parte 1 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-1.txt): 189 annunci
-- [Senza indirizzo (parte 2 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-2.txt): 185 annunci
-- [Senza indirizzo (parte 3 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-3.txt): 173 annunci
-- [Senza indirizzo (parte 4 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-4.txt): 176 annunci
-- [Senza indirizzo (parte 5 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-5.txt): 173 annunci
-- [Senza indirizzo (parte 6 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-6.txt): 171 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/tennis/1.txt): 79 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/tennis/2.txt): 22 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/tennis/3.txt): 74 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/tennis/4.txt): 43 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/tennis/5.txt): 31 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/tennis/6.txt): 90 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/tennis/7.txt): 29 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 1 di 2)](https://ojou.ch/llms/it/activities/tennis/8-1.txt): 123 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 2)](https://ojou.ch/llms/it/activities/tennis/8-2.txt): 42 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/tennis/9.txt): 46 annunci
+- [Senza indirizzo (parte 1 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-1.txt): 218 annunci
+- [Senza indirizzo (parte 2 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-2.txt): 200 annunci
+- [Senza indirizzo (parte 3 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-3.txt): 188 annunci
+- [Senza indirizzo (parte 4 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-4.txt): 190 annunci
+- [Senza indirizzo (parte 5 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-5.txt): 192 annunci
+- [Senza indirizzo (parte 6 di 6)](https://ojou.ch/llms/it/activities/tennis/no-address-6.txt): 84 annunci

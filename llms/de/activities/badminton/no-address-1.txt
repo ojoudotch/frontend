@@ -1,29 +1,25 @@
-# Badminton auf Ojou: Ohne Adresse (Teil 1 von 3)
+# Badminton auf Ojou: Ohne Adresse (Teil 1 von 2)
 
-> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 168 Einträge, nach Postleitzahl sortiert.
+> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 203 Einträge, nach Postleitzahl sortiert.
 
 ### Abcde Amicale de Badminton (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Genève
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/1312
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Y-dICdk9gsHHdSawHLHtAg
 
 ### ABV - Akademischer Badmintonverein Zürich (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Zürich
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/220471
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rN3NM2vO6rJj6nn1Pgkg4A
 
 ### Ajoie Badminton Club (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adressen: Porrentruy; Haute-Ajoie
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/porrentruy/8869/220475 https://www.localcities.ch/fr/associations/haute-ajoie/8853/281439
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BuHTeBu-V7yru7mw73bo8A
 
 ### Akademischer Badmintonverein Zürich (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Zürich
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/279285
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0OpBIlFXfDx0808KAO8ytw
 
 ### Allschwiler Badminton Club Smash (Verein oder Organisation)
@@ -32,10 +28,15 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/277093
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vyR0Xg0eBRPv6t76V1xGFw
 
+### Amici Badminton Cadro-Lugano (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.localcities.ch/fr/associations/lugano/6413/221207
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y2OhT1GDIcVnhjF_wV0vbw
+
 ### Badminton (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gollion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gollion/6801/301767
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0GcIgLYQ3Xz9Wt09BE11lA
 
 ### Badminton - Club St. Margrethen (Verein oder Organisation)
@@ -47,13 +48,11 @@
 ### Badminton / Fläudeligruppe AppenzellL (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Schwende-Rüte
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198200
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BCpdXqCVy9RLH-g0O1ve-A
 
 ### Badminton Bas-Vallon (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Sonceboz-Sombeval
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sonceboz-sombeval/1029/11388
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7k0oR-SPhRLg_Lkhq092Ng
 
 ### Badminton Bassersdorf (Verein oder Organisation)
@@ -71,25 +70,21 @@
 ### Badminton Club (Saillon) (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Saillon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saillon/8073/300719
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Guw-BbP_DuvJWNJ0bJdzqA
 
 ### Badminton Club (Saint-Prex) (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Saint-Prex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-prex/7185/302467
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cCjqhrLYsD2GLPRMsRP2yA
 
 ### Badminton Club (Sainte-Croix) (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Sainte-Croix
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sainte-croix/7045/225186
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Vi3N4fI3t920ueydi4Iw_g
 
 ### Badminton Club 4 fun (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Chavornay
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chavornay/7481/220479
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=g22m0JSqN5iHk08XK7RrGQ
 
 ### Badminton Club Adliswil (Verein oder Organisation)
@@ -137,31 +132,26 @@
 ### Badminton Club Baden (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Baden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baden/5057/78856
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yCULt3JX9zqz-y6EnupMPA
 
 ### Badminton Club Baregg Baden (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Baden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baden/5057/79256
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KgtesfE5kiN5AeTKZJ6X3g
 
 ### Badminton Club Bäretswil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bäretswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baretswil/337/284076
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IqeUfMT3b3G1sx9f2v5AHA
 
 ### Badminton Club BCBB Chavannes (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Chavannes-de-Bogis
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chavannes-de-bogis/7373/298907
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=31qgLIOyCjWRMRqMviaF-Q
 
 ### Badminton Club Belmont (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Pully
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pully/7089/220483
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dHEt1G1DH6k3PaGwSNzYYw
 
 ### Badminton Club Belp (Verein oder Organisation)
@@ -191,37 +181,33 @@
 ### Badminton Club Birr (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Lupfig
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lupfig/5261/76424
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bPFE8dLTmuudmFV2bUnFfw
 
 ### Badminton Club Bödeli (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Beatenberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/35872
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=l8e4LYscOuOeVuQkvRklEQ
 
 ### Badminton Club Bubendorf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bubendorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bubendorf/3813/52932
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Z7lEIzIL44tji8TCB6JCCA
 
 ### Badminton Club Buchrain (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Buchrain
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchrain/2133/94484 https://www.buchrain.ch/freizeit-und-kultur/vereine
+- Beschreibung: Sources: https://www.buchrain.ch/freizeit-und-kultur/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oM2N0R2VfgbomfPMcVT-Lg
 
 ### Badminton Club Bülach (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bülach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bachenbulach/165/276897 https://www.localcities.ch/fr/associations/bulach/149/137832
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulach/149/137832
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tWHVGhQVJE1wyX7ExMj8zA
 
 ### Badminton Club Bulle (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bulle
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulle/2897/3632
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1E11dkLjqQuJAEhj6fSKBg
 
 ### Badminton Club Buochs (Verein oder Organisation)
@@ -236,10 +222,15 @@
 - Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pI723GNY1WdEMPp1746cPg
 
+### Badminton Club CBA (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Solothurn
+- Beschreibung: Sources: https://sb.tournamentsoftware.com/find/club?q=bad
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aZQa1HIlLXiaU_2GZ_1l7w
+
 ### Badminton Club Chailly (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Hautemorges
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hautemorges/8934/1232
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=g1ybHMGg_YN0FFix1OYuLg
 
 ### Badminton Club Chasseral (Verein oder Organisation)
@@ -253,14 +244,14 @@
 - Aktivitäten: Badminton
 - Adresse: Thônex
 - Website: http://bcc.geckco.ch/spip.php?rubrique71
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thonex/8653/1644 https://www.thonex.ch/vivre-a-thonex/mes-associations/sportives/
+- Beschreibung: Sources: https://www.thonex.ch/vivre-a-thonex/mes-associations/sportives/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TgxhzxJhHNFk7FEekPNXjA
 
 ### Badminton Club Chéserex (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Chéserex
 - Website: https://badmintonclubcheserex.ch/index.html
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cheserex/7349/298943 https://cheserex.ch/societes-locales https://www.localcities.ch/fr/associations/gingins/7385/298943
+- Beschreibung: Sources: https://cheserex.ch/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=d65p8oKtr8rZc-NaSb5Sjw
 
 ### Badminton Club Chur (Verein oder Organisation)
@@ -278,7 +269,6 @@
 ### Badminton Club Compesières (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bardonnex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bardonnex/8569/1976
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7oq7vFRdu7StUqmyjnrajg
 
 ### Badminton Club Conthey (Verein oder Organisation)
@@ -291,61 +281,53 @@
 - Aktivitäten: Badminton
 - Adresse: Crassier
 - Website: https://www.bccrassier.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/borex/7333/298823 http://www.borex.ch/Vivre-a-Borex https://www.localcities.ch/fr/associations/crassier/7365/298823 https://www.crassier.ch/N1450/societes-locales.html
+- Beschreibung: Sources: http://www.borex.ch/Vivre-a-Borex https://www.crassier.ch/N1450/societes-locales.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kgGgfJUFqSebyX8RloydSw
 
 ### Badminton Club Cressier (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Cressier (NE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cressier-ne/8481/7164
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K3OqTVYdcLpEP-squzsttQ
 
 ### Badminton Club Däniken (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Eppenberg-Wöschnau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/eppenberg-woschnau/3577/70172
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iqiSHK3VJiremosAFFT2_A
 
 ### Badminton Club Davos (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Davos
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/davos/4861/132320
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=axJkYlc3MLikUTzNsseEJg
 
 ### BADMINTON CLUB DE BAGNES (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Val de Bagnes
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/val-de-bagnes/8922/7476
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zOi7or6dt9B5oON76vhYuQ
 
 ### Badminton Club de Dully (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Dully
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dully/7677/303047
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cTyCkg4VosNkBxMt_pUvkA
 
 ### Badminton Club de Granges (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Sierre
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sierre/8249/270929
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bNkiFKMGv8Y1akGM1Q-cww
 
 ### Badminton Club de Lavigny (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Lavigny
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lavigny/7153/305507 https://lavigny.ch/societes-locales/
+- Beschreibung: Sources: https://lavigny.ch/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BaTEfrgd38Aag5DYBmXLJw
 
 ### Badminton Club de Sâles (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Sâles
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sales/2917/3460
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WgTifMJ8Oz_ITT2oZunUeQ
 
 ### Badminton Club de Staël (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Carouge (GE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/carouge-ge/8513/220487
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BZmIm_w78F3PXbaPeqCdUQ
 
 ### Badminton Club Dropsy (Verein oder Organisation)
@@ -357,7 +339,6 @@
 ### Badminton Club Dropsy Büren a.A. (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bettlach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bettlach/3549/9904
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PJm2GzuDzBmqtEim6bC3pA
 
 ### Badminton Club du Gros-de-Vaud (Verein oder Organisation)
@@ -383,55 +364,53 @@
 ### Badminton Club Düdingen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Düdingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dudingen/3177/281107
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5U6dBuFHmrHyhPJXTn2HkA
 
 ### Badminton Club Elysée Lausanne (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/1240
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AGai7kehxgaK7mRVvrnxMQ
 
 ### Badminton Club Engelberg (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Engelberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/engelberg/2557/113284
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q3Z_-6iGZOuQayCwdSiroQ
 
 ### Badminton Club Engiadina (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Pontresina
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pontresina/4793/136196
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yq3ft8_vFolGY83Yg-BMfA
 
 ### Badminton Club Eschlikon (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Eschlikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/eschlikon/6045/155448
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=sctvvEc-55Y544vaD7yndg
 
 ### Badminton Club Fislisbach (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Fislisbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fislisbach/5061/81596
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q1gRSYLrc2rIFvljoLQS-A
 
 ### Badminton Club Gebenstorf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gebenstorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gebenstorf/5069/83960
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rCD5SP32t3w3lAeJyx6Xjg
+
+### Badminton Club Gipf-Oberfrick (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Gipf-Oberfrick
+- Website: https://www.bcgo.ch/
+- Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.localcities.ch/fr/associations/gipf-oberfrick/5393/73672
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f7MetLADEmcSk4wK2zzrgw
 
 ### Badminton Club Gland (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gland
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gland/7393/220491
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=T-NgxeOsG6uaIRZV30dulw
 
 ### Badminton Club Gland (Nendaz) (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Nendaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nendaz/7897/281447
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tEIMv9IcM9vrm1kKHapT_w
 
 ### Badminton Club Glâne - BCG (membre USR) (Verein oder Organisation)
@@ -443,7 +422,6 @@
 ### Badminton Club Glarus Ennenda (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Glarus
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus/2661/182496
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mLlKBy1oH41q0aVyniiBDw
 
 ### Badminton Club Granges-Paccot (Verein oder Organisation)
@@ -473,13 +451,11 @@
 ### Badminton Club Gunzgen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gunzgen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gunzgen/3633/61844
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oPnVbuSHgM97Ci1SI1DuQg
 
 ### Badminton Club Gurmels (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gurmels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gurmels/3121/20380
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Rbo-zaDQDHQAVrl2ncZNhA
 
 ### Badminton Club Gurmels (Neuenegg) (Verein oder Organisation)
@@ -492,19 +468,18 @@
 ### Badminton Club Hauterive (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Hauterive (FR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hauterive-fr/3065/242254 https://hauterivefr.ch/economie/societes-locales
+- Beschreibung: Sources: https://hauterivefr.ch/economie/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lxqCBHgMY3_ABzjTuyhsqA
 
 ### Badminton Club Hefenhofen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Hefenhofen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168524 https://www.hefenhofen.ch/leben-arbeiten-und-wohnen/vereine
+- Beschreibung: Sources: https://www.hefenhofen.ch/leben-arbeiten-und-wohnen/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U1cFgSTUyGbR_l4kv60qWw
 
 ### Badminton Club Hergiswil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Horw
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/horw/2197/90464
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DXXHfWaOumQ6iV4srkzSDw
 
 ### Badminton Club Herzogenbuchsee BCHB (Verein oder Organisation)
@@ -522,19 +497,16 @@
 ### Badminton Club Ilanz (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Ilanz/Glion
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129064
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=e4ZKXgu1hHAlEtb4yCfPdQ
 
 ### Badminton Club Ittigen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Zollikofen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13836
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t4pMpScOs0nAJLKD7Pkxpg
 
 ### Badminton Club Jegenstorf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Gerlafingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gerlafingen/3497/60008
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DRB-2Hjsv-WsFxfjUrHaFQ
 
 ### Badminton Club Kerzers (Verein oder Organisation)
@@ -558,7 +530,7 @@
 ### BADMINTON CLUB Laubfrosch (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bättwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/battwil/3325/44124 https://www.baettwil.ch/wohnen-arbeiten/vereine.html/3
+- Beschreibung: Sources: https://www.baettwil.ch/wohnen-arbeiten/vereine.html/3
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AuDPsoO7R7MxXZguRzy2Xw
 
 ### Badminton Club Laufen (Verein oder Organisation)
@@ -570,7 +542,7 @@
 ### Badminton Club Lavey (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Lavey-Morcles
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lavey-morcles/6637/305207 https://lavey.ch/lieux/44/societes-locales
+- Beschreibung: Sources: https://lavey.ch/lieux/44/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OnGQG1bvSlGBsbYjed-_3g
 
 ### Badminton Club Lenzburg (Verein oder Organisation)
@@ -588,7 +560,6 @@
 ### Badminton Club Leytron (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Leytron
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/leytron/8009/300583
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=sRwhORAu5DpmPD0k-Q-PUg
 
 ### Badminton Club Linth Näfels (Verein oder Organisation)
@@ -644,7 +615,6 @@
 ### Badminton Club Mumpf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Mumpf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mumpf/5701/51076
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=abGVzKSSKkIcFYd-cDLMVQ
 
 ### Badminton Club Murten (Verein oder Organisation)
@@ -656,19 +626,18 @@
 ### Badminton Club Neirivue (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Haut-Intyamon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/haut-intyamon/2841/4452
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mZ9SE4nGwBHbFdb_cRFLCg
 
 ### Badminton Club Nendaz (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Nendaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nendaz/7897/8216 https://www.nendaz.org/fr/vie-locale/clubs-sportifs-78/
+- Beschreibung: Sources: https://www.nendaz.org/fr/vie-locale/clubs-sportifs-78/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=B4_eh5HviikpX0QYz4bbGw
 
 ### Badminton Club Nürensdorf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Nürensdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nurensdorf/213/159932 https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
+- Beschreibung: Sources: https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0KyqEBApHoLd-6GeJLQK6w
 
 ### Badminton Club Nyon (Verein oder Organisation)
@@ -693,13 +662,12 @@
 - Aktivitäten: Badminton
 - Adresse: Olten
 - Website: http://www.bcolten.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/olten/3617/281623 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-SJ1OEz2HljfwKCDhLzPlQ
 
 ### BADMINTON CLUB ONEX (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Onex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/onex/8665/227038
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qmYvnNUVSlpwteMHT6VVtA
 
 ### Badminton Club Perly-Certoux (Verein oder Organisation)
@@ -718,37 +686,31 @@
 ### Badminton Club Prangins (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Prangins
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/prangins/7445/299455
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wt8pLQaekVBgFIgpXbgEnA
 
 ### Badminton Club Préverenges (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Préverenges
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/preverenges/7241/220783
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IZM-_ubjdWHeXRez4k1XAw
 
 ### Badminton Club Reussbühl (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Luzern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luzern/2181/92108
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=McMByIYxwH4fm4RdZlx7Gg
 
 ### Badminton Club Rorbas-Freienstein (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Freienstein-Teufen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienstein-teufen/177/160036
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_EEWroKdJ26ZAEwhUHJPmw
 
 ### Badminton Club Rothenthurm (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Rothenthurm
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rothenthurm/2593/114788
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XWElt0EpaIzBjdYHsxFmpA
 
 ### Badminton Club Rudolfstetten (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Berikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/berikon/5161/195272
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Otkkvg77iJN_zsTXGtuvPw
 
 ### Badminton club Salvan (Verein oder Organisation)
@@ -778,13 +740,12 @@
 ### Badminton Club Sitterdorf (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adressen: Sulgen; Zihlschlacht-Sitterdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sulgen/5909/169172 https://www.zihlschlacht-sitterdorf.ch/freizeit-kultur/vereine.html/140
+- Beschreibung: Sources: https://www.zihlschlacht-sitterdorf.ch/freizeit-kultur/vereine.html/140
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XxPkwHRAc_NBe-1nYW0dHw
 
 ### Badminton Club Solothurn (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Bellach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellach/3513/57372
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E0BtUZcgTyjoZ2EC40_L0g
 
 ### Badminton Club Speuz Erlinsbach SO (Verein oder Organisation)
@@ -796,7 +757,6 @@
 ### Badminton Club Sportpark Thalwil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Thalwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/183328
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Dtx4fTwur7OqBN3Kj6PNDw
 
 ### Badminton Club Stäfa (Verein oder Organisation)
@@ -808,7 +768,6 @@
 ### Badminton Club Steinhausen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Steinhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steinhausen/2669/108492
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t0MlnuS1QTlZU8aRiiubCw
 
 ### Badminton Club Sulgen (BCS) (Verein oder Organisation)
@@ -820,31 +779,27 @@
 ### Badminton Club T.U.S. (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Thun
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/282947
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QLZzJW3WlIZPNLbd-qBo1A
 
 ### Badminton Club Tafers (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Tafers
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tafers/3213/285654
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fQYet1014xKjOmnn9oaGrg
 
 ### Badminton Club Teufen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Teufen (AR)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/teufen-ar/4217/198616
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=02rzJQ1C3HHsNnLeWQ8S9A
 
 ### Badminton Club Thalwil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Dübendorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/171136
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Hoia4pkrTXfX7us-duqzaw
 
 ### Badminton Club Therwil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Therwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/therwil/3757/43708 https://www.therwil.ch/de/vereinsverzeichnis/?navid=842704842704
+- Beschreibung: Sources: https://www.therwil.ch/de/vereinsverzeichnis/?navid=842704842704
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mK4FonW_xvnCKY4W-T6idg
 
 ### Badminton Club Thônex (Verein oder Organisation)
@@ -856,7 +811,6 @@
 ### Badminton Club TL (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Renens (VD)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/220495
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OtWzPLickr1TZ6V1QzdgVw
 
 ### Badminton Club Toffen (Verein oder Organisation)
@@ -874,13 +828,12 @@
 ### Badminton Club Trimbach (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Trimbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trimbach/3401/61980
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bctIIuDKdhlPL5Wenr-2_Q
 
 ### Badminton Club Troinex (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Troinex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/troinex/8689/1936 https://troinex.ch/vivre-ici/vie-sociale/liste-des-societes/
+- Beschreibung: Sources: https://troinex.ch/vivre-ici/vie-sociale/liste-des-societes/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IL8ufyuMnKMh1V33fe5LeQ
 
 ### Badminton Club Umiken (Verein oder Organisation)
@@ -892,7 +845,6 @@
 ### Badminton Club Uznach-Schmerikon (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Uznach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uznach/4453/180668
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tQbLUZ1ngycJS8uS9s5K5Q
 
 ### Badminton Club Uzwil (Verein oder Organisation)
@@ -911,13 +863,11 @@
 ### Badminton Club Villmergen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Villmergen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villmergen/5217/84444
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GE0TiFL7mvsF1XXwVQKYOQ
 
 ### Badminton Club Vollèges (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Val de Bagnes
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/val-de-bagnes/8922/7592
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NCC_Ncjw0YA3Ln87k-i5kg
 
 ### Badminton Club Weinfelden (Verein oder Organisation)
@@ -947,7 +897,6 @@
 ### Badminton Club Winterthur (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Winterthur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pfungen/557/159480 https://www.localcities.ch/fr/associations/winterthur/585/157744
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=N0_ltj8aEuOj4H578bx0rQ
 
 ### Badminton Club Wittenbach (Verein oder Organisation)
@@ -978,13 +927,11 @@
 ### Badminton Club Zollikofen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Zollikofen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/13820
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tZCLfLlU6iiX6LFAhqFlkQ
 
 ### Badminton Club Zumikon (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Zumikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zumikon/441/141036
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lBG3RNnVHRCFuM0CBbDmSg
 
 ### Badminton Club Zürich-Affoltern (Verein oder Organisation)
@@ -1002,23 +949,199 @@
 ### Badminton für alle-Bfa Allschwil (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Allschwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/277105 https://www.allschwil.ch/de/vereinsverzeichnis/
+- Beschreibung: Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_V8sRAtf5KCa3rk5PVDKbg
 
 ### Badminton Gachnang (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Wiesendangen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wiesendangen/661/166076
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ycv-Pcj924jpgNpn25bWbQ
 
 ### Badminton Klub Dierikon (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Dierikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dierikon/2137/94800
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=75hTJFEUhM7DAenJgdyRAw
 
 ### Badminton Lausanne les Piolets (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/281511
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eZLRK8QEEro0iculuFSp_A
+
+### Badminton Malcantone (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lema
+- Beschreibung: Sources: https://www.lema.ch/Associazioni
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jlqJ16gD4yVQLIvsNu35YA
+
+### Badminton mixte Collex-Bossy (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Chavannes-des-Bois
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TlamPd8JIAS17y6ilWTZyA
+
+### Badminton Münsingen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nm7uBpJRQbZ_YCMQE8jiGw
+
+### Badminton Mutschellen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adressen: Widen; Berikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/widen/5209/220499 https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=q6WVHV3QdXZ4Hz2RFWG_Sw
+
+### Badminton Ouchy Club (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lausanne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p8H2cmsG_Tl63r0BnHyClw
+
+### Badminton Rudi Team (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lausanne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rJ3s_JHqBHyTtm_AofXs0A
+
+### Badminton Sutz-Lattrigen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Mörigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tSBCtQ1lnMOpuUET2JQ32g
+
+### Badminton Team Monthey (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Monthey
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=30ofoV5gO9AEdbT3jmePeg
+
+### Badminton Team Monthey (Lausanne) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lausanne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mrQC3SfKFu9hqb-NDazSpQ
+
+### Badminton TV Grenchen (Verein oder Organisation)
+- Aktivitäten: Turnen, Badminton
+- Adresse: Luterbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luterbach/3521/58792
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9SQzb2Zennmi2D-tFsVctQ
+
+### Badminton Val-de-Travers (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Val-de-Travers
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/val-de-travers/8489/220507 https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fCMwbGcI8SNH9NFe3D1h9Q
+
+### Badminton Val-de-Travers (Lausanne) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Lausanne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hr-rRFc73Scr2o9mySuEjA
+
+### Badminton Verein Oberrieden (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Oberrieden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=05M0mQZGhncs7dNPfVDwIw
+
+### Badminton Verein Schenkon (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Schenkon
+- Beschreibung: Sources: https://www.schenkon.ch/freizeit/vereine.html/62
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0UT0wDJvHvwevKZ_n4vSqA
+
+### Badminton Vereinigung Rheintal (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Au (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/248258
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8NRe2FkELovSKBzpGdqNdQ
+
+### Badminton Villars-sur-Glâne (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Villars-sur-Glâne
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villars-sur-glane/3057/6688
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AbQ0d25BvlPj1tj1BblEbg
+
+### Badminton Witterswil (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Witterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_B-sgSnQFXU6B9oyIhMUNA
+
+### Badminton-amateur Cartigny (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Cartigny
+- Beschreibung: Sources: https://cartigny.ch/vie-sportive/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2UolG8I9wqSEq9gIUReRMg
+
+### Badminton-Club (Landquart) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Landquart
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xJY0CPK5YZZrJvEebTzEGw
+
+### Badminton-Club (Neuheim) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Neuheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/neuheim/2649/219689
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EWqtJ3ZQ_BEScPSBTDLJTw
+
+### Badminton-Club (Sargans) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Sargans
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UN406ajMXGg9xDzNcI-QSg
+
+### Badminton-Club Aadorf (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Aadorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155388
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5xhIULraoSEKa3bmMux0ag
+
+### Badminton-Club Altdorf (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Altdorf (UR)
+- Website: https://badminton-altdorf.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117252 https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OKztZAcaPkQjOIOvK4B4mw
+
+### Badminton-Club Arbon (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Winterthur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nMCL3HOcjMq_F7V2FMfu-w
+
+### Badminton-Club Arth-Goldau (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Gersau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gersau/2473/114148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mNde5cZO2WzX6FAI_LA0AQ
+
+### Badminton-Club Bäretswil (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Bäretswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yHPcjlXNM92S10SacWqkQQ
+
+### Badminton-Club Bazenheid (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Kirchberg (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iSQ_fMyyv0ZGMsJDBXpQjQ
+
+### Badminton-Club Bellikon (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Bellikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IQnJpHdEqhAw_tTAKV3t2w
+
+### Badminton-Club Binningen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Binningen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/binningen/3733/42856
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yQdXiUyeKtIeJe2x5hal8A
+
+### Badminton-Club Brunegg (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Brunegg
+- Website: http://www.bc-brunegg.ch/
+- Beschreibung: Sources: https://www.brunegg.ch/leben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aR5lSzeZDsP8AkpQ38aaAQ
+
+### Badminton-Club Brunegg (Oberentfelden) (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Oberentfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberentfelden/5045/72100
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PnRtj3v3KnqG-5YvPE5ikQ
+
+### Badminton-Club Brunnen-Morschach (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Steinen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/steinen/2597/115024
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I5wPOOpObEmvce9tZVpO2w

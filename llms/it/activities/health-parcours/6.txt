@@ -1,6 +1,6 @@
 # Percorso fitness su Ojou: Codici postali 6000-6999: Svizzera centrale e Ticino
 
-> Parte di [Percorso fitness su Ojou](https://ojou.ch/llms/it/activities/health-parcours.txt). 95 annunci, ordinati per codice postale.
+> Parte di [Percorso fitness su Ojou](https://ojou.ch/llms/it/activities/health-parcours.txt). 97 annunci, ordinati per codice postale.
 
 ### Zurich vitaparcours Luzern - Bireggwald (luogo)
 - Attività: Percorso fitness
@@ -72,26 +72,12 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=w6H7aKhPPdIplIX1f4fF2g
 
-### Zurich vitaparcours Willisau (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Willisau
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/3eaac059-4752-4dfb-805f-9b85dd4d8ea1
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=VzA5TqqM_YyqK0i9ZTU2AA
-
 ### Zurich vitaparcours Perlen (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Perlen
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/f7a4a705-8e2f-4b23-991e-19416eac1979
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=UBpl1q5MPd6pOCl8_wo7NA
-
-### Zurich vitaparcours Eschenbach (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Eschenbach
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/9313caff-2fd8-4b4f-a87b-5c7b12ba88f4
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=P69r1hZT7b3zIdGlS1z2vw
 
 ### Zurich vitaparcours Udligenswil (luogo)
 - Attività: Percorso fitness
@@ -114,19 +100,19 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=hoPvrf2cIIPMh-3V4cDkvw
 
-### Helsana-Trails Sarnen OW (luogo)
-- Attività: Percorso fitness
-- Indirizzo: 6060 Sarnen OW
-- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
-- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
-- Su Ojou: https://ojou.ch/it/scheda/?id=V6m5o-QK455vz_ommjnkSw
-
 ### Zurich vitaparcours Alpnach (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Alpnach
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/b11b9762-e7f6-4310-a5f6-879a8d2dd168
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=VVb03SD2aNu7U711VMT_0w
+
+### Helsana-Trails Sarnen OW (luogo)
+- Attività: Percorso fitness
+- Indirizzo: 6060 Sarnen OW
+- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
+- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=V6m5o-QK455vz_ommjnkSw
 
 ### Zurich vitaparcours Sarnen (luogo)
 - Attività: Percorso fitness
@@ -156,6 +142,13 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=8j62VUc-4tB0xP3oKghZMw
 
+### Zurich vitaparcours Hasliberg-Reuti (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Hasliberg-Reuti
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/ef771f8c-e46e-453e-a10d-10b71f265034
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=1AXAlJLokTgfOJXp7HEIYw
+
 ### Zurich vitaparcours Schwarzenberg (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Schwarzenberg
@@ -163,12 +156,12 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=se2yZixrWQoAqFevB5mrmg
 
-### Zurich vitaparcours Schötz (luogo)
+### Zurich vitaparcours Willisau (luogo)
 - Attività: Percorso fitness
-- Indirizzo: Schötz
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/7e1e988f-3dbf-4d6d-8d49-b78f3aa8e217
+- Indirizzo: Willisau
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/3eaac059-4752-4dfb-805f-9b85dd4d8ea1
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=G3UKLwdenCC_nygkv-1hFQ
+- Su Ojou: https://ojou.ch/it/scheda/?id=VzA5TqqM_YyqK0i9ZTU2AA
 
 ### Zurich vitaparcours Zell LU (luogo)
 - Attività: Percorso fitness
@@ -176,6 +169,13 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/aa89b44f-7b39-46a6-afab-ef93332ec824
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=P9zZsHcfTvvDJBGcWiHMgg
+
+### Zurich vitaparcours Grossdietwil (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Grossdietwil
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/c1f00bb7-cf2b-4297-82fa-7be4fc4255d1
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=3RfazPPg2dQsJjwYKF8pCQ
 
 ### Zurich vitaparcours Schüpfheim (luogo)
 - Attività: Percorso fitness
@@ -233,6 +233,20 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=xb3NDvOcWDoJo6G9sQmsSw
 
+### Zurich vitaparcours Schötz (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Schötz
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/7e1e988f-3dbf-4d6d-8d49-b78f3aa8e217
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=G3UKLwdenCC_nygkv-1hFQ
+
+### Zurich vitaparcours Eschenbach (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Eschenbach
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/9313caff-2fd8-4b4f-a87b-5c7b12ba88f4
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=P69r1hZT7b3zIdGlS1z2vw
+
 ### Zurich vitaparcours Hochdorf (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Hochdorf
@@ -254,12 +268,26 @@
 - Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=G8dK5HClp3eCLrDr3XygSw
 
+### Zurich vitaparcours Steinhausen (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Steinhausen
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/9890d8ac-6fa5-4ecc-b25d-947ddb80cf4e
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=wNYRcDw4zEoigpK3h33EaA
+
 ### Zurich vitaparcours Unterägeri (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Unterägeri
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/88367384-ff00-4a32-8cad-66384ddc6ebb
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=nlT-iwkqNpTknxWt58zvpg
+
+### Zurich vitaparcours Walchwil (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Walchwil
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/fa5f235b-8f79-4446-bd98-6134fd606277
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=7DJYOJ59xzbeA0Mm9WgteQ
 
 ### Zurich vitaparcours Cham (luogo)
 - Attività: Percorso fitness
@@ -274,13 +302,6 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/b4740f51-30b0-45b7-83e1-24dee864dd8c
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=VJvlWmueRpZWtqHGLEFdJg
-
-### Zurich vitaparcours Steinhausen (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Steinhausen
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/9890d8ac-6fa5-4ecc-b25d-947ddb80cf4e
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=wNYRcDw4zEoigpK3h33EaA
 
 ### Zurich vitaparcours Rotkreuz (luogo)
 - Attività: Percorso fitness
@@ -337,13 +358,6 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/e17690b8-14ae-4f6c-8447-e78757effe78
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=6Z3jGe5Ea6Rs0Ix0DAXrcg
-
-### Zurich vitaparcours Walchwil (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Walchwil
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/fa5f235b-8f79-4446-bd98-6134fd606277
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=7DJYOJ59xzbeA0Mm9WgteQ
 
 ### Zurich vitaparcours Goldau (Gemeinde Arth) (luogo)
 - Attività: Percorso fitness
@@ -450,6 +464,13 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=2xmnKhleL0ewuzLCYQ4l3g
 
+### Zurich vitaparcours Lodrino (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Lodrino
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/18936910-5b9b-4218-bc2c-eea56b7abe93
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=ke9O95bQGXfVFfF4aXwynw
+
 ### Zurich vitaparcours Roveredo (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Roveredo
@@ -464,13 +485,6 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=FNd3OxOGW5hBBlgtQfObFA
 
-### Helsana-Trails Tenero TI (luogo)
-- Attività: Percorso fitness
-- Indirizzo: 6598 Tenero TI
-- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
-- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
-- Su Ojou: https://ojou.ch/it/scheda/?id=HjKV_ZYFofaMegt9lVNFEA
-
 ### Zurich vitaparcours Gambarogno (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Gambarogno
@@ -484,6 +498,13 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/156f6de4-6a74-4849-9e5a-20fb2619aa01
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=bLKuoH650IzawCmM0q0QDA
+
+### Helsana-Trails Tenero TI (luogo)
+- Attività: Percorso fitness
+- Indirizzo: 6598 Tenero TI
+- Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
+- Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=HjKV_ZYFofaMegt9lVNFEA
 
 ### Helsana-Trails Locarno - Cardada TI (luogo)
 - Attività: Percorso fitness
@@ -527,13 +548,6 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=xLgtGsmKqqnu0L7ZrDasMQ
 
-### Zurich vitaparcours Lodrino (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Lodrino
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/18936910-5b9b-4218-bc2c-eea56b7abe93
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=ke9O95bQGXfVFfF4aXwynw
-
 ### Zurich vitaparcours Olivone (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Olivone
@@ -548,12 +562,12 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=x8UNBGqoB9c0Xpz3yS8vbA
 
-### Zurich vitaparcours Rovio (luogo)
+### Zurich vitaparcours Bosco Luganese (luogo)
 - Attività: Percorso fitness
-- Indirizzo: Rovio
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/20df1107-eda8-497d-8f22-726af99763bc
+- Indirizzo: Bosco Luganese
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/a0d4ca02-8f5d-4357-8de8-8d65ba0a3d00
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=9x3Kl4AAWSPP9mU7QdljGg
+- Su Ojou: https://ojou.ch/it/scheda/?id=M326Bb3MwNGEkYXEcmjt6A
 
 ### Zurich vitaparcours Chiasso (luogo)
 - Attività: Percorso fitness
@@ -561,6 +575,13 @@
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/0faddfce-5c9f-47cd-9acb-3d95d15ae86d
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=ssZXSc1IBw5SeZ-SgMLQVw
+
+### Zurich vitaparcours Rovio (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Rovio
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/20df1107-eda8-497d-8f22-726af99763bc
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=9x3Kl4AAWSPP9mU7QdljGg
 
 ### Helsana-Trails Genestrerio TI (luogo)
 - Attività: Percorso fitness
@@ -583,13 +604,6 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=sor2piEjLtJlkzezbOz1bA
 
-### Zurich vitaparcours Breganzona (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Breganzona
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/587a9963-b498-4ae8-81f2-82cfcc9d55ac
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=MrsVAVAMJGXayAz_6tUEEA
-
 ### Zurich vitaparcours Lugano (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Lugano
@@ -611,19 +625,19 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=4eWO4TBExQ-Vbb_RZok_YA
 
+### Zurich vitaparcours Breganzona (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Breganzona
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/587a9963-b498-4ae8-81f2-82cfcc9d55ac
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=MrsVAVAMJGXayAz_6tUEEA
+
 ### Helsana-Trails Cademario TI (luogo)
 - Attività: Percorso fitness
 - Indirizzo: 6936 Cademario TI
 - Sito web: https://www.helsana.ch/it/privati/servizi/trails.html
 - Descrizione: Source: https://www.helsana.ch/it/privati/servizi/trails.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ncvwl36hgxm9aVAlVVWpKg
-
-### Zurich vitaparcours Bosco Luganese (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Bosco Luganese
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/a0d4ca02-8f5d-4357-8de8-8d65ba0a3d00
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=M326Bb3MwNGEkYXEcmjt6A
 
 ### Zurich vitaparcours Lamone (luogo)
 - Attività: Percorso fitness
@@ -646,19 +660,19 @@
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=31sI3raTuK3jkJRENRe9RQ
 
-### Zurich vitaparcours Cassina d'Agno (luogo)
-- Attività: Percorso fitness
-- Indirizzo: Cassina d'Agno
-- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/bd6b116c-53ff-4238-b37e-2fdd276daff5
-- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
-- Su Ojou: https://ojou.ch/it/scheda/?id=R7Zf8bNKN_4zdh7BqQf7BQ
-
 ### Zurich vitaparcours Pura (luogo)
 - Attività: Percorso fitness
 - Indirizzo: Pura
 - Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/09c6d681-20b1-4e96-a421-b5dcac408510
 - Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
 - Su Ojou: https://ojou.ch/it/scheda/?id=E5VpNXDCAvzfTnI3PJySGw
+
+### Zurich vitaparcours Cassina d'Agno (luogo)
+- Attività: Percorso fitness
+- Indirizzo: Cassina d'Agno
+- Sito web: https://www.zurichvitaparcours.ch/it/Finder/Details/bd6b116c-53ff-4238-b37e-2fdd276daff5
+- Descrizione: Source: https://www.zurichvitaparcours.ch/it/Finder
+- Su Ojou: https://ojou.ch/it/scheda/?id=R7Zf8bNKN_4zdh7BqQf7BQ
 
 ### Zurich vitaparcours Monteggio (luogo)
 - Attività: Percorso fitness

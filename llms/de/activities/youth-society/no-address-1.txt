@@ -1,6 +1,6 @@
 # Jugendverein auf Ojou: Ohne Adresse (Teil 1 von 3)
 
-> Teil von [Jugendverein auf Ojou](https://ojou.ch/llms/de/activities/youth-society.txt). 166 Einträge, nach Postleitzahl sortiert.
+> Teil von [Jugendverein auf Ojou](https://ojou.ch/llms/de/activities/youth-society.txt). 167 Einträge, nach Postleitzahl sortiert.
 
 ### Action Jeunesse Régionale (Verein oder Organisation)
 - Aktivitäten: Jugendverein
@@ -69,6 +69,11 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/geneve/8561/251374
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BZxeKl5XzOqqmm-K9eX3ew
 
+### Association Jeunesse & Camps (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Gimel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lVhMdf3XjqBx2UbYz5484Q
+
 ### Association Jeunesse & Camps (Gimel) (Verein oder Organisation)
 - Aktivitäten: Jugendverein
 - Adresse: Gimel
@@ -133,7 +138,6 @@
 ### Chambésy-Jeunesse FSG (Verein oder Organisation)
 - Aktivitäten: Jugendverein, Turnen
 - Adresse: Pregny-Chambésy
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pregny-chambesy/8625/259153
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=33pncX8uPrN6TwmF_Hz_7Q
 
 ### Cohésion sociale, jeunesse, logement (Verein oder Organisation)
@@ -162,6 +166,13 @@
 - Beschreibung: Sources: https://www.monthey.ch/N13653/malevoz-quartier-culturel.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4-6t-IjUaTlNWmxwUdlMbw
 
+### Cugy Gym Jeunesse (Verein oder Organisation)
+- Aktivitäten: Turnen, Jugendverein
+- Adresse: Cugy (VD)
+- Website: https://gymjeunessecugy.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=22&cHash=7ce99c77b4be3cd7ee37d4c87bad1a7a
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=e2F8NyZMjrKiNwWgSd2Cpg
+
 ### Diablerets Jeunesse (Verein oder Organisation)
 - Aktivitäten: Jugendverein
 - Adresse: Ormont-Dessus
@@ -173,6 +184,12 @@
 - Adresse: Crans-Montana
 - Beschreibung: Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685 https://www.commune-cransmontana.ch/pages/association-des-communes-de-crans-montana-1041
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IwuqvHCciVNEI0rOqdLojA
+
+### Ecoles / Jeunesse (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Orbe
+- Beschreibung: Sources: https://www.orbe.ch/officiel/services-communaux/vie-local/societes-locales/societes.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=886V_cq1yZM5pDyY16Y9Ww
 
 ### Ecoles / Jeunesse (Orbe) (Verein oder Organisation)
 - Aktivitäten: Jugendverein
@@ -219,7 +236,6 @@
 ### GONG, Jeunesses Musicales Aargau (Verein oder Organisation)
 - Aktivitäten: Jugendverein, Musik
 - Adresse: Aarau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69532
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JUJmS5JzmVlBB9LdK-Hhow
 
 ### Groupe Jeunesse (Verein oder Organisation)
@@ -249,7 +265,6 @@
 ### Gym jeunesse (Basse-Vendline) (Verein oder Organisation)
 - Aktivitäten: Jugendverein, Turnen
 - Adresse: Basse-Vendline
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basse-vendline/8970/304411
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PowEdT6qXmZutJtzp1E0BQ
 
 ### Gym Jeunesse (Cugy (VD)) (Verein oder Organisation)
@@ -337,11 +352,23 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/21156
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SL8z8_LenBgXJ7v-e976ig
 
+### Jeunesse d'Ardon (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Ardon
+- Beschreibung: Sources: https://www.ardon.ch/fr/vie-locale/societes-locales-501/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tOL9IDn156rDQ-Q4tcm26A
+
 ### Jeunesse d’Ardon (Verein oder Organisation)
 - Aktivitäten: Jugendverein
 - Adresse: Ardon
 - Beschreibung: Sources: https://www.ardon.ch/fr/vie-locale/societes-locales-501/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DtSDauaodDE-m88L2bkr4Q
+
+### JEUNESSE D'ÉPALINGES (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Epalinges
+- Beschreibung: Sources: https://www.epalinges.ch/vivre-a-epalinges/societes-locales-et-benevolat/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cNT124nqcbfgEBn9jjB7ig
 
 ### JEUNESSE D’ÉPALINGES (Verein oder Organisation)
 - Aktivitäten: Jugendverein
@@ -360,6 +387,12 @@
 - Adresse: Bois-d'Amont
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bois-d-amont/8910/6164
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S8gzL8Yf6MYn1cjlVMD7mQ
+
+### Jeunesse d'Essertines (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Essertines-sur-Yverdon
+- Beschreibung: Sources: https://essertines-sur-yverdon.ch/vie-locale/societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HvP9cWynLlsiTECuRnkHdg
 
 ### Jeunesse d’Essertines (Verein oder Organisation)
 - Aktivitäten: Jugendverein
@@ -390,6 +423,11 @@
 - Adresse: Eysins
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/eysins/7357/299079
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6wR9xOfpf_v57U3Q1U7ynA
+
+### Jeunesse d'Orny (Verein oder Organisation)
+- Aktivitäten: Jugendverein
+- Adresse: Orny
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9pf7w-CZCQPt3JqhR-Monw
 
 ### Jeunesse d’Orny (Verein oder Organisation)
 - Aktivitäten: Jugendverein
@@ -967,40 +1005,3 @@
 - Adresse: Corbières
 - Beschreibung: Sources: https://corbieres.ch/intersocietes/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=X0mVRoUuJJn7Bu5yi8SYmw
-
-### Jeunesse de Villarzel (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Villarzel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/villarzel/7617/294710
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5P806SYL1CHKeHiFn8aTdQ
-
-### Jeunesse de Villeneuve (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Surpierre
-- Beschreibung: Sources: https://surpierre-fr.ch/culture-sport-loisirs/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WhvMHgvbD_Gsig4IB3MAMg
-
-### Jeunesse de Vucherens (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Vucherens
-- Beschreibung: Sources: https://vucherens.ch/vie-locale/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cFsLytInsMgougRf4eIMLg
-
-### Jeunesse de Vuippens (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Marsens
-- Website: http://www.fdjg.ch/jeunesses/vuippens/
-- Beschreibung: Sources: https://www.marsens.ch/fr/culture-loisir-et-sports/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kE05OFA_1JIoeANliGzVLw
-
-### Jeunesse de Vullierens (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Vullierens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vullierens/7221/303427
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=OoIyoiNQuYACIjBgtw1KCA
-
-### Jeunesse de Yens (Verein oder Organisation)
-- Aktivitäten: Jugendverein
-- Adresse: Yens
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/yens/7265/299427 https://www.yens.ch/culture-sport-loisirs/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RKEKT74wemQryy9yA3ymwg

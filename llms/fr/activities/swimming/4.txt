@@ -1,6 +1,6 @@
 # Natation sur Ojou : Codes postaux 4000-4999 : Bâle et Soleure
 
-> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 64 annonces, triées par code postal.
+> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 72 annonces, triées par code postal.
 
 ### Gartenbad & Sportbad St. Jakob Basel - das «Joggeli» (lieu)
 - Activités : Natation
@@ -8,6 +8,13 @@
 - Site web : https://www.bs.ch/themen/kultur-sport-und-freizeit/baeder-kunsteisbahnen-sportanlagen-und-raeume/gartenbaeder/gartenbad-st-jakob
 - Description : Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Outdoor: 50 m teaching pool Sources: https://www.badi-info.ch/bs/st-jakob.html https://www.openstreetmap.org/way/25198994
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=my9S_C-bvjpHD0wpkN_4kg
+
+### Basel Open Water (club ou organisation)
+- Activités : Natation
+- Adresse : Basel
+- Site web : https://www.baselopenwater.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uKJTnq5gszBNA8mcs-OXaw
 
 ### Hallenbad Rialto, Basel (lieu)
 - Activités : Natation
@@ -37,6 +44,13 @@
 - Description : Indoor pool. Source: https://www.openstreetmap.org/way/333325039
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3tV0GBxO0NRWn19L0dPVOQ
 
+### Schwimmschule Knechtli GmbH (club ou organisation)
+- Activités : Natation
+- Adresse : Gundeldingerrain 29, 4059 Basel
+- Site web : https://www.knechtli.com/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.knechtli.com/kurse/eltern-kind/babybaden-ab-4-monaten/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vDzGNT_cCyjkO96G6KAeZQ
+
 ### Hallenbad Spiegelfeld, Binningen (lieu)
 - Activités : Natation
 - Adresse : Wassergrabenstrasse 21, 4102 Binningen BL
@@ -50,6 +64,13 @@
 - Site web : https://www.sonnenbad.ch/
 - Description : Outdoor pool. 3 pools: 12 m swimming pool 11 m paddling pool Paddling pool Sources: https://www.badi-info.ch/bs/binningen.html https://www.openstreetmap.org/way/25358747
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ih21yRwYErEORtJZiWoEaw
+
+### Wassersportverein Basel (club ou organisation)
+- Activités : Natation, Water-polo
+- Adresses : Hallenbad Binningen, Wassergrabenstrasse 21, 4102 Binningen; Gartenbad St. Jakob, St. Jakobsstrasse 400, 4142 Münchenstein; Gartenbad Aesch-Pfeffingen, Aesch (BL)
+- Site web : https://wsvbasel.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://wsvbasel.ch/wordpress/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x8lC64vlXHRcU0nGMSYwbw
 
 ### Gartenbad beim Schloss Bottmingen (lieu)
 - Activités : Natation, Plongée
@@ -106,12 +127,33 @@
 - Description : Outdoor pool. 2 pools: Outdoor: non-swimmer pool Outdoor: paddling pool Source: https://www.badi-info.ch/bs/bettingen.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_rggWiz8V4u03Znezk_qUw
 
+### Aqualetics (Sundrbi GmbH) (club ou organisation)
+- Activités : Natation
+- Adresse : Schulstrasse 39, 4127 Birsfelden
+- Site web : https://aqualetics.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://aqualetics.ch/pages/triathlon-zielgerichtetes-schwimmtraining-top-coaches
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kqquoT-__VZkkeMar2j3lA
+
 ### Schwimmhalle Birsfelden (lieu)
 - Activités : Natation, Aquagym
 - Adresse : Schulstrasse 39, 4127 Birsfelden BL
 - Site web : https://www.birsfelden.ch/de/birsfelden/kultur-sport/sport/#anchor_269477bc_Accordion-Schwimmhalle-Birsfelden
 - Description : Indoor pool. 1 pool: Indoor: 25 m swimming pool, 28°C Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/bs/birsfelden-hallenbad.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AgFnwRZgF0xud606ERpqGw
+
+### Wassersportclub Delfin Birsfelden (club ou organisation)
+- Activités : Natation
+- Adresse : Birsfelden
+- Site web : https://www.wassersportclub.ch/index.html
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CLcembkNpSVsR095BfwfGA
+
+### Basel Aquatics (club ou organisation)
+- Activités : Natation, Natation artistique, Water-polo
+- Adresse : Basel Aquatics, St. Jakob-Strasse 110, 4132 Muttenz
+- Site web : https://www.baselaquatics.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.localcities.ch/fr/associations/basel/3681/41940 https://www.baselaquatics.ch/schwimmen/teams-trainingszeiten/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3yA2FwSiE-aQwSfW-2VANQ
 
 ### Hallenbad Muttenz (lieu)
 - Activités : Natation
@@ -398,12 +440,25 @@
 - Description : Indoor and outdoor pools. Has water slides. 7 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool, 28°C Indoor: non-swimmer pool, 30°C Indoor: paddling pool, 30°C Indoor: leisure pool, 34°C Classes mentioned: swimming lessons and aqua fit...
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HNuL4SgiCipo-UWXje8AVQ
 
+### Schwimmbad Stampfi (club ou organisation)
+- Activités : Natation
+- Adresse : Freibad Stampfi, Rothrist
+- Site web : https://www.badi-rothrist.ch/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=k6rBNTij46FANFS9Lacecw
+
 ### Schwimmbad Langenthal (lieu)
 - Activités : Natation
 - Adresse : Rumiweg 63, 4900 Langenthal BE
 - Site web : https://www.langenthal.ch/schwimmbad/4769
 - Description : Outdoor pool. Has water slides. 6 pools: 50 m swimming pool 25 m swimming pool Non-swimmer pool Teaching pool Paddling pool Diving pool Sources: https://www.badi-info.ch/be/langenthal.html https://www.openstreetmap.org/way/123695455
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=M57kmth3Y44Am_bbeVR5Zw
+
+### Schwimmklub Langenthal (club ou organisation)
+- Activités : Natation
+- Adresse : Schwimmbecken, Lotzwil
+- Site web : https://www.skla.ch/
+- Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.localcities.ch/fr/associations/aarwangen/705/67236 https://www.localcities.ch/fr/associations/langenthal/733/67236 https://www.localcities.ch/fr/associations/lotzwil/749/67236 https://www.localcities.ch/...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lUIcdd-Mj5YvBbDCmHyD8g
 
 ### Hallenbad Sonnhalde, Aarwangen (lieu)
 - Activités : Natation

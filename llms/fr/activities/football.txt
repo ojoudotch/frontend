@@ -1,6 +1,6 @@
 # Football sur Ojou
 
-> Les annonces sur Ojou avec l'activité Football (Football (en), Fussball (de), Calcio (it)). 1506 annonces, triées par code postal. Annonces publiées au 2026-12-08.
+> Les annonces sur Ojou avec l'activité Football (Football (en), Fussball (de), Calcio (it)). 1559 annonces, triées par code postal. Annonces publiées au 2026-12-08.
 
 Clubs, équipes et terrains de football.
 
@@ -8,12 +8,19 @@ Clubs, équipes et terrains de football.
 
 ## Par région
 
-- [Sans adresse (partie 1 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-1.txt) : 176 annonces
-- [Sans adresse (partie 2 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-2.txt) : 177 annonces
-- [Sans adresse (partie 3 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-3.txt) : 178 annonces
-- [Sans adresse (partie 4 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-4.txt) : 177 annonces
-- [Sans adresse (partie 5 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-5.txt) : 176 annonces
-- [Sans adresse (partie 6 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-6.txt) : 169 annonces
-- [Sans adresse (partie 7 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-7.txt) : 174 annonces
-- [Sans adresse (partie 8 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-8.txt) : 173 annonces
-- [Sans adresse (partie 9 sur 9)](https://ojou.ch/llms/fr/activities/football/no-address-9.txt) : 106 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/football/1.txt) : 17 annonces
+- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne](https://ojou.ch/llms/fr/activities/football/2.txt) : 4 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais](https://ojou.ch/llms/fr/activities/football/3.txt) : 2 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure](https://ojou.ch/llms/fr/activities/football/4.txt) : 1 annonce
+- [Codes postaux 5000-5999 : Argovie](https://ojou.ch/llms/fr/activities/football/5.txt) : 2 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/football/6.txt) : 4 annonces
+- [Codes postaux 7000-7999 : Grisons](https://ojou.ch/llms/fr/activities/football/7.txt) : 1 annonce
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/football/8.txt) : 3 annonces
+- [Sans adresse (partie 1 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-1.txt) : 201 annonces
+- [Sans adresse (partie 2 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-2.txt) : 194 annonces
+- [Sans adresse (partie 3 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-3.txt) : 198 annonces
+- [Sans adresse (partie 4 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-4.txt) : 190 annonces
+- [Sans adresse (partie 5 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-5.txt) : 184 annonces
+- [Sans adresse (partie 6 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-6.txt) : 191 annonces
+- [Sans adresse (partie 7 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-7.txt) : 191 annonces
+- [Sans adresse (partie 8 sur 8)](https://ojou.ch/llms/fr/activities/football/no-address-8.txt) : 176 annonces

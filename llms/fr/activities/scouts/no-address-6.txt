@@ -1,102 +1,6 @@
 # Scouts sur Ojou : Sans adresse (partie 6 sur 10)
 
-> Fait partie de [Scouts sur Ojou](https://ojou.ch/llms/fr/activities/scouts.txt). 173 annonces, triées par code postal.
-
-### Jungwacht Thun (club ou organisation)
-- Activités : Scouts
-- Adresse : Thun
-- Description : Sources: https://www.localcities.ch/fr/associations/thun/1933/30340
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=8o3d6N3eDyQxcGtddb92ZQ
-
-### Jungwacht Tobel (club ou organisation)
-- Activités : Scouts
-- Adresse : Tobel-Tägerschen
-- Description : Sources: https://www.localcities.ch/fr/associations/tobel-tagerschen/6057/216060 https://www.tobel-taegerschen.ch/gemeinde/kultur-und-freizeit/vereine/verzeichnis-und-kontaktdaten-vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ld4rqcC7hEEC6S4I6nYX9g
-
-### Jungwacht Trimbach (club ou organisation)
-- Activités : Scouts
-- Adresse : Trimbach
-- Description : Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62776
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=rvH_DE82FdBk3jm9WQZGeQ
-
-### Jungwacht und Blauring (club ou organisation)
-- Activités : Scouts
-- Adresse : Mosnang
-- Description : Sources: https://www.localcities.ch/fr/associations/mosnang/4493/243646
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7QwL2VCmXbjE4B5cwExCDg
-
-### Jungwacht und Blauring (JuBla) (club ou organisation)
-- Activités : Scouts
-- Adresse : Bad Ragaz
-- Description : Sources: https://www.localcities.ch/fr/associations/bad-ragaz/4397/133320
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=STZK4T1yzK8fh_GlyDaBIw
-
-### Jungwacht und Blauring Adliswil (club ou organisation)
-- Activités : Scouts
-- Adresse : Adliswil
-- Description : Sources: https://www.localcities.ch/fr/associations/adliswil/361/267641
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=E9EAM2WVNOliv6w_hmq25w
-
-### Jungwacht und Blauring Arlesheim (club ou organisation)
-- Activités : Scouts
-- Adresse : Arlesheim
-- Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46680
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dyh55GPWsj0eN4ac59XkdA
-
-### Jungwacht und Blauring Ennetbürgen (club ou organisation)
-- Activités : Scouts
-- Adresse : Ennetbürgen
-- Description : Sources: https://www.localcities.ch/fr/associations/ennetburgen/2617/112188
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Weg_7LNapRmXl_esvg5wBA
-
-### Jungwacht und Blauring Klingnau (club ou organisation)
-- Activités : Scouts
-- Adresse : Klingnau
-- Description : Sources: https://www.localcities.ch/fr/associations/klingnau/5805/77720
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QX0sqUkhznh8Z_-6xVRSzA
-
-### Jungwacht und Blauring Oberentfelden (club ou organisation)
-- Activités : Scouts
-- Adresse : Oberentfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/oberentfelden/5045/72152
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=TaM8N1oet2FYTWHmrP3Gzg
-
-### Jungwacht und Blauring Seebach (club ou organisation)
-- Activités : Scouts
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/267645
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hvEElC_XhuGDt02gsatG4g
-
-### Jungwacht und Blauring Spiringen (club ou organisation)
-- Activités : Scouts
-- Adresse : Unterschächen
-- Description : Sources: https://www.localcities.ch/fr/associations/unterschachen/2469/118096
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=v6KmqmVToOJHNudEumYHbA
-
-### Jungwacht und Blauring St. Urban (JuBla) (club ou organisation)
-- Activités : Scouts
-- Adresse : Altbüron
-- Description : Sources: https://www.localcities.ch/fr/associations/altburon/2297/100668
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=E2NeJK5vkSlLItJb9WYwLQ
-
-### Jungwacht und Blauring Würenlos (club ou organisation)
-- Activités : Scouts
-- Adresse : Würenlos
-- Description : Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81416
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wBLhHKzkphSa8RZ9kUugMg
-
-### Jungwacht Wädenswil-Au (club ou organisation)
-- Activités : Scouts
-- Adresse : Freienbach
-- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186348
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tAMOLJB-mpDdqOkyA40JpA
-
-### Jungwacht Wängi (club ou organisation)
-- Activités : Scouts
-- Adresse : Wängi
-- Description : Sources: https://www.localcities.ch/fr/associations/wangi/6077/215584 https://www.waengi.ch/leben/freizeit/vereine.html/64
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WZCVlYVZtwQIr-V0UEluEA
+> Fait partie de [Scouts sur Ojou](https://ojou.ch/llms/fr/activities/scouts.txt). 183 annonces, triées par code postal.
 
 ### Jungwacht Wattwil (club ou organisation)
 - Activités : Scouts
@@ -137,7 +41,6 @@
 ### Jungwacht Wohlen (club ou organisation)
 - Activités : Scouts
 - Adresse : Wohlen (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/267261
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=j-1NvJW-X3tnxKfy0KT1ZA
 
 ### Jungwacht Wolhusen (club ou organisation)
@@ -150,7 +53,6 @@
 ### Jungwacht- Blauring Muttenz (Jubla Muttenz) (club ou organisation)
 - Activités : Scouts
 - Adresse : Muttenz
-- Description : Sources: https://www.localcities.ch/fr/associations/muttenz/3693/45416
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uZwtQZfE0yeTJWumF8gzYA
 
 ### Jungwacht-Blauring (Jubla) Mutschellen (club ou organisation)
@@ -213,11 +115,72 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/lostorf/3409/63096
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Rf2hB9ktRXy0Xk7-C8K8vg
 
+### Kantonale Biberstufe (club ou organisation)
+- Activités : Scouts
+- Site web : https://pfadiglarus.ch/das-ist-pfadi/biberstufe/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1103/kantonale-biberstufe/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6bQ9-FXIxy3W6690MEvLqA
+
 ### Kinder & Jugendliche Cevi Burgdorf (club ou organisation)
 - Activités : Scouts
 - Adresse : Burgdorf
 - Description : Sources: https://www.localcities.ch/fr/associations/burgdorf/897/307202 https://www.burgdorf.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fudpvo2uqDQx2cXspuv71Q
+
+### Kleinbasel - St. Heinrich (club ou organisation)
+- Activités : Scouts
+- Site web : https://www.pfadi-kleinbasel.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/9024/kleinbasel-st-heinrich/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_IGxtJEq8UtF6jIH2GwuIQ
+
+### La Colombe (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1357/la-colombe/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rLK5Whma1axS2vv6bpmr9Q
+
+### La Grande Ourse (club ou organisation)
+- Activités : Scouts
+- Adresse : Bussigny
+- Site web : https://www.grandeourse.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/518/la-grande-ourse/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=b_5yhiDignIOv-Quhx8a_Q
+
+### La Nébuleuse (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/11242/la-nebuleuse/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3J_z9SD_-9H2ZAx1-tDUwg
+
+### La Roselière (club ou organisation)
+- Activités : Scouts
+- Site web : https://scout.roseliere.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/543/la-roseliere/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2-2p0KQ5H2y9_nUI9LOsJw
+
+### Laufen (club ou organisation)
+- Activités : Scouts
+- Adresse : Laufen
+- Site web : https://pfadilaufenzh.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1057/laufen/ https://www.localcities.ch/fr/associations/laufen/3785/138436
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WNiRqqIBUXk5nlv1xCt7mQ
+
+### Laupen (club ou organisation)
+- Activités : Scouts
+- Adresse : Oberengstringen
+- Site web : https://pfadilaupen.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1959/laupen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RtOr7f-2BgRorVRmZl0icg
+
+### Le Roc Saint-Georges (club ou organisation)
+- Activités : Scouts
+- Site web : https://www.leroc-stgeorges.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/7217/le-roc-saint-georges/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4gXGvLDB1RgaLbSRKZcg7Q
+
+### Les Perchettes (club ou organisation)
+- Activités : Scouts
+- Site web : https://perchettes.org/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1358/les-perchettes/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6apER5MKtpcPax-gpFef2g
 
 ### Les Scouts Suchy-3 rivières Flambeaux de l’Evangile (club ou organisation)
 - Activités : Scouts
@@ -225,6 +188,26 @@
 - Site web : http://suchy-3rivieres.flambeaux.ch/
 - Description : Sources: https://www.localcities.ch/fr/associations/suchy/7813/303739 https://suchy.ch/la-vie-locale/societes-locales/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sE5EXaddXW8tPx1-HNdWqg
+
+### Les Troubadours (club ou organisation)
+- Activités : Scouts
+- Adresse : Grolley-Ponthaux
+- Site web : https://www.scoutstroubadours.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/2399/les-troubadours/ https://www.localcities.ch/fr/associations/grolley-ponthaux/8973/6944
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Cj_cphutylFJUn3yCp7hTQ
+
+### Liestal (club ou organisation)
+- Activités : Scouts
+- Adresse : Liestal
+- Site web : https://pfadi-liestal.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/813/liestal/ https://www.localcities.ch/fr/associations/liestal/3833/52124
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2Hdu3rMfUHqDHRLFCGEfxg
+
+### Lindegar (club ou organisation)
+- Activités : Scouts
+- Site web : https://www.lindegar.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/6261/lindegar/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qsN6sfMZHvZuKFx9_b_OXg
 
 ### Lukas Kronig Pfadfinder St. Sebastian (club ou organisation)
 - Activités : Scouts
@@ -235,7 +218,6 @@
 ### Mädchen-Pfadi Bergtrupp (club ou organisation)
 - Activités : Scouts
 - Adresse : Ebikon
-- Description : Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94180
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=z_SzWlhC4B6jCum3LDIExw
 
 ### Mädchenpfadi St. Anna (club ou organisation)
@@ -247,20 +229,29 @@
 ### Mädchenpfadi St. Hedwig, Sursee (club ou organisation)
 - Activités : Scouts
 - Adresse : Schenkon
-- Description : Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104168
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bvTh_U_7DlZ8CPOuOF9dKQ
 
 ### Maitlapfadi Chur (club ou organisation)
 - Activités : Scouts
 - Adresse : Chur
-- Description : Sources: https://www.localcities.ch/fr/associations/chur/4865/126812
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KZuC4_8Tz3e-oBX-sh2mpQ
 
 ### Mäitli Pfadi Rieche (club ou organisation)
 - Activités : Scouts
 - Adresse : Riehen
-- Description : Sources: https://www.localcities.ch/fr/associations/riehen/3705/266525
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iQV1Eoi53AjBkdi5Va2qLg
+
+### Manegg (club ou organisation)
+- Activités : Scouts
+- Site web : https://manegg.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1583/manegg/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BkEmaarHfWRlqpF2M5224Q
+
+### Marfaux (club ou organisation)
+- Activités : Scouts
+- Site web : https://marfaux.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1359/marfaux/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vUSAiNLzIwyqchNqiPs5IA
 
 ### Meitlipfadi Altburg Buchs ZH (club ou organisation)
 - Activités : Scouts
@@ -287,11 +278,22 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/kloten/189/151472 https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XPgCxgfJgc3DoSxcuMrZaQ
 
+### Michel Roset (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/3148/michel-roset/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vt-U76bhSL7BWsVHQ_0KCA
+
 ### Mingos - JuBla Jonschwil (club ou organisation)
 - Activités : Scouts
 - Adresse : Jonschwil
 - Description : Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/203928
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JIyRH-ev7eNujFK269rHpg
+
+### Mountainscouts (club ou organisation)
+- Activités : Scouts
+- Site web : https://mountainscouts.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/7025/mountainscouts/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Fq6kWtbd-yJN5P8kvkN4SA
 
 ### Mouvement Scout Domdidier (club ou organisation)
 - Activités : Scouts
@@ -299,11 +301,89 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/misery-courtion/3117/5960
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sMoZC12T-uv4oS71L7ei1g
 
+### Murten (club ou organisation)
+- Activités : Scouts
+- Site web : https://pfadi-murten.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1962/murten/ https://www.pfadi-murten.ch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=C3dki3p_E9b-ck_XY9K9Iw
+
+### Neuburg/Wartensee (club ou organisation)
+- Activités : Scouts
+- Site web : https://www.pfadinewa.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1184/neuburgwartensee/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jR2AfKhhglEWUq2CQdqpKw
+
+### Neuhausen (club ou organisation)
+- Activités : Scouts
+- Site web : https://www.pfadineuhausen.ch/news/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/995/neuhausen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vBXzh8Ew8fKfYdqeRZUS8g
+
+### Neunkirch (club ou organisation)
+- Activités : Scouts
+- Adresse : Neunkirch
+- Site web : https://www.pfadineunkirch.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1060/neunkirch/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ojDbVvVOFF16aOh26n-Uqg
+
 ### Noah Albrecht Jungwacht Don Bosco Glis Gamsen Brigerbad (club ou organisation)
 - Activités : Scouts
 - Adresse : Brig-Glis
 - Description : Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EXUacP_xORG3ShBLIYQ-Ag
+
+### Nölliturm (club ou organisation)
+- Activités : Scouts
+- Site web : https://noelliturm.com/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/323/nolliturm/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fisB0DNFmcAzqWHiyRI7Gg
+
+### Notre-Dame de la Route (club ou organisation)
+- Activités : Scouts
+- Site web : http://www.scout-notredame.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/914/notre-dame-de-la-route/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DL2AxHIFmKmovHKf3kgVHA
+
+### Nour (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/8468/nour/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EWfp-nRg2LAWnhfjuz3WbQ
+
+### Nouveau Monde (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/2857/nouveau-monde/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7cGqg8FuTF-HNXCn6uqwNQ
+
+### Octodure (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/7106/octodure-martigny/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dwpnCa4O7QjwrTs7Lz1-eQ
+
+### Olymp Romanshorn (club ou organisation)
+- Activités : Scouts
+- Adresse : Romanshorn
+- Site web : https://pfadi-romanshorn.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1196/olymp-romanshorn/ https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ii8YDjJ7pImeWxxqzFiNdA
+
+### Orbe-Union (club ou organisation)
+- Activités : Scouts
+- Adresse : Orbe
+- Site web : https://orbeunion.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/533/orbe-union/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r2mott66yD0ZHKP3JknlEg
+
+### Orion Aadorf (club ou organisation)
+- Activités : Scouts
+- Adresse : Aadorf
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1233/orion-aadorf/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xjCKM8esiWDvxBE5zdbPUg
+
+### Orion Biel (club ou organisation)
+- Activités : Scouts
+- Adresse : Goms
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/465/orion-biel/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=J2jraHyDN9prtF9DETCxhg
 
 ### OST Jungwacht Gams (club ou organisation)
 - Activités : Scouts
@@ -314,8 +394,24 @@
 ### PABLA, Pfadfinderabteilung Biberist/Lohn-Ammannsegg (club ou organisation)
 - Activités : Scouts
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12888
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lAq95EvMF2Y9tW0A3wd2mw
+
+### Panthera Leo Frauenfeld (club ou organisation)
+- Activités : Scouts
+- Adresse : Frauenfeld
+- Site web : https://pfadi.pl/pl16/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1238/panthera-leo-frauenfeld/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Wv9C0YTlMeON9sl9swoj3Q
+
+### patrouille du Trèfle de l'amitié (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/4485/patrouille-du-trefle-de-lamitie/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=50BeRcoQ4GBSC3gxkRoBFg
+
+### Perceval (club ou organisation)
+- Activités : Scouts
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/2858/perceval/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NmB-JQpktG52I-AqfbZC-g
 
 ### Pfadfinder (club ou organisation)
 - Activités : Scouts
@@ -338,7 +434,6 @@
 ### Pfadfinder Barracuda (club ou organisation)
 - Activités : Scouts
 - Adresse : Auenstein
-- Description : Sources: https://www.localcities.ch/fr/associations/auenstein/5229/75012
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EhH9Ei5SUuKhg5sJ4VyHsw
 
 ### Pfadfinder Battasendas Engiadin''Ota (club ou organisation)
@@ -380,7 +475,6 @@
 ### Pfadfinder Elternrat Zofingen (club ou organisation)
 - Activités : Scouts
 - Adresse : Zofingen
-- Description : Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65744
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SzlMF0XdugXxZ7E04aGTew
 
 ### Pfadfinder Erdmännli Wallbach (club ou organisation)
@@ -392,7 +486,6 @@
 ### Pfadfinder Farnsburg (club ou organisation)
 - Activités : Scouts
 - Adresse : Gelterkinden
-- Description : Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55872
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=D1taDFjh0baOBmEQe8woAw
 
 ### Pfadfinder Frisco (club ou organisation)
@@ -446,7 +539,6 @@
 ### Pfadfinder Schwyzerstärn - Abteilung Wiking Kehrsatz (club ou organisation)
 - Activités : Scouts
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12908
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wR-LXLyp2kVc-6EdNY0XaA
 
 ### Pfadfinder St. Eugen (club ou organisation)
@@ -460,6 +552,12 @@
 - Adresse : Flums
 - Description : Sources: https://www.localcities.ch/fr/associations/flums/4409/191060
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=a0ipcZ9zPrjGF3R1YfBsaQ
+
+### Pfadfinder St. Mauritius (club ou organisation)
+- Activités : Scouts
+- Adresse : Visp
+- Description : Sources: https://www.visp.ch/de/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VtSl0KCqvuJvrtf0f26KWQ
 
 ### Pfadfinder St. Mauritius (Dornach) (club ou organisation)
 - Activités : Scouts
@@ -488,19 +586,16 @@
 ### Pfadfinder St.Christophorus (club ou organisation)
 - Activités : Scouts
 - Adresse : Brienz (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/brienz-be/1209/277837
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CZzolROUT0wjnOCp5g0Y4A
 
 ### Pfadfinder Uetendorf (club ou organisation)
 - Activités : Scouts
 - Adresse : Uetendorf
-- Description : Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/32748
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=87zHKn8a4yu_MvsEzQo0cQ
 
 ### Pfadfinder Wolfhalden (club ou organisation)
 - Activités : Scouts
 - Adresse : Wolfhalden
-- Description : Sources: https://www.localcities.ch/fr/associations/wolfhalden/4225/208228
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=zWKSOg4BCaGOMZ6SxZhbNw
 
 ### Pfadfinder Wyfelde Weinfelden (club ou organisation)
@@ -554,7 +649,7 @@
 ### Pfadfinderabteilung Bruder Klaus (club ou organisation)
 - Activités : Aviron, Scouts
 - Adresses : Gisikon; Root
-- Description : Sources: https://www.gisikon.ch/freizeit/vereine.html/19 https://www.localcities.ch/fr/associations/root/2157/94944
+- Description : Sources: https://www.gisikon.ch/freizeit/vereine.html/19
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7i0GgdnqqLVtPDWBJ5CWAw
 
 ### Pfadfinderabteilung Bruder Klaus (Pfadi Sarnen) (club ou organisation)
@@ -662,7 +757,6 @@
 ### Pfadfinderabteilung Rinau, Kaiseraugst (club ou organisation)
 - Activités : Scouts
 - Adresse : Kaiseraugst
-- Description : Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49684
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hvvqEFQpav5jxRe_-i6rLg
 
 ### Pfadfinderabteilung Seuzach (club ou organisation)
@@ -680,7 +774,6 @@
 ### Pfadfinderabteilung St. Christophorus Meiringen-Brienz (club ou organisation)
 - Activités : Scouts
 - Adresse : Brienz (BE)
-- Description : Sources: https://www.localcities.ch/fr/associations/brienz-be/1209/37672
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UNpBVaxW35B-OEVKLZSW0A
 
 ### Pfadfinderabteilung St. Jakob, Dübendorf (club ou organisation)
@@ -716,7 +809,6 @@
 ### Pfadfinderabteilung St. Raphael Horw (club ou organisation)
 - Activités : Scouts
 - Adresse : Horw
-- Description : Sources: https://www.localcities.ch/fr/associations/horw/2197/96156
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GH9iNIZjUUNUR2pHx7NNxQ
 
 ### Pfadfinderabteilung Stadt Olten PASO (club ou organisation)
@@ -728,13 +820,11 @@
 ### Pfadfinderabteilung Trogen (club ou organisation)
 - Activités : Scouts
 - Adresse : Trogen
-- Description : Sources: https://www.localcities.ch/fr/associations/trogen/4193/198016
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=VhjtanaUftwXmUKh4f_byg
 
 ### Pfadfinderabteilung Turmfalken Kirchberg (club ou organisation)
 - Activités : Scouts
 - Adresse : Ersigen
-- Description : Sources: https://www.localcities.ch/fr/associations/ersigen/901/26828
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mmukIPnApiodFEbsKPKDfw
 
 ### Pfadfinderabteilung Unspunnen Interlaken (club ou organisation)
@@ -783,7 +873,6 @@
 ### Pfadfinderinnen Rakataiana Biel (club ou organisation)
 - Activités : Scouts
 - Adresse : Biel/Bienne
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8680
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LFrPmrwkd4ptf2MARLlkrg
 
 ### Pfadfinderinnen Weinfelden Elternpräsidium (club ou organisation)
@@ -845,13 +934,11 @@
 ### Pfadi 9.Stamm Ebikon-Buchrain (club ou organisation)
 - Activités : Scouts
 - Adresse : Buchrain
-- Description : Sources: https://www.localcities.ch/fr/associations/buchrain/2133/94604
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6siTVui_fd-9l6CbtIXM4A
 
 ### Pfadi Aaredrache Bern (club ou organisation)
 - Activités : Scouts
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12588
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=O3V14MHwO3T6697yG-hSgQ
 
 ### Pfadi Aarewacht Lyss (club ou organisation)
@@ -894,13 +981,11 @@
 ### Pfadi Abteilung Nünenen (club ou organisation)
 - Activités : Scouts
 - Adresse : Uetendorf
-- Description : Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/266413
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IAtF3CGG9zJDCYdbPZ3qug
 
 ### Pfadi Abteilung Nünenen (uetendorf) (club ou organisation)
 - Activités : Scouts
 - Adresse : Uetendorf
-- Description : Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/266549
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=NTTRrTMADhc77h6tPwm5gA
 
 ### Pfadi Adler Aarau (club ou organisation)
@@ -912,14 +997,18 @@
 ### Pfadi Adler Pratteln (club ou organisation)
 - Activités : Scouts
 - Adresse : Pratteln
-- Description : Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45888
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xahFM6I5Xd0HJYDa6aE1PQ
 
 ### Pfadi Adler Pratteln und Muttenz (club ou organisation)
 - Activités : Scouts
 - Adresse : Muttenz
-- Description : Sources: https://www.localcities.ch/fr/associations/muttenz/3693/266545
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sa9yKDKqdzm_e8QzgDxPXQ
+
+### Pfadi Agua (club ou organisation)
+- Activités : Scouts
+- Site web : https://pfadiagua.ch/
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/1153/pfadi-agua/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ItBqhAECVF_jLH1wiS_Nxg
 
 ### Pfadi Albis & Felsenegg (club ou organisation)
 - Activités : Scouts
@@ -927,10 +1016,16 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/bonstetten/9/191972 https://www.stallikon.ch/dorfleben/vereine.html/207
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wytGTL6iPLjxtH48fVZf8g
 
+### Pfadi Allenwinden (club ou organisation)
+- Activités : Scouts
+- Adresse : Baar
+- Description : Sources: https://pfadi.swiss/de/go/mitmachen/detail/273/pfadi-allenwinden/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=q6q5Yiwlu9gaolGhSKDYBg
+
 ### Pfadi Allschwil Abteilung St. Fridolin (club ou organisation)
 - Activités : Scouts
 - Adresse : Allschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44596 https://www.allschwil.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.allschwil.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JPff-Rd8BuRV2QsK_Zly_Q
 
 ### Pfadi Alpha Centauri (club ou organisation)
@@ -943,7 +1038,7 @@
 ### Pfadi Alpha Centauri Mutschellen & Jonen (club ou organisation)
 - Activités : Scouts
 - Adresse : Widen
-- Description : Sources: https://www.localcities.ch/fr/associations/widen/5209/195536 https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
+- Description : Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wDcYimiGe1OCagNinwjIIg
 
 ### Pfadi Alt-Regensberg (club ou organisation)
@@ -987,65 +1082,3 @@
 - Adresse : Heiden
 - Description : Sources: https://www.localcities.ch/fr/associations/heiden/4209/207416
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iWOJhZt1MZDdrpPP0rHzMA
-
-### Pfadi Amedes (club ou organisation)
-- Activités : Scouts
-- Adresse : Rhäzüns
-- Description : Sources: https://www.localcities.ch/fr/associations/rhazuns/4721/134500
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hqLXNIVj92ZLkVXD2J87RA
-
-### Pfadi Amedes Ems (club ou organisation)
-- Activités : Scouts
-- Adresse : Domat/Ems
-- Description : Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/266681
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6ioVyKYkxcVHTVww06-03w
-
-### Pfadi Amriswil (club ou organisation)
-- Activités : Scouts
-- Adresse : Hefenhofen
-- Description : Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168880
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nfqbm4SdthEVvMmCTotiLg
-
-### Pfadi Andelfingen (club ou organisation)
-- Activités : Scouts
-- Adresse : Andelfingen
-- Site web : https://pfadiafi.ch/
-- Description : Sources: https://www.dorf.ch/dorfleben/vereine.html/19 https://www.ossingen.ch/leben/vereine https://www.localcities.ch/fr/associations/andelfingen/93/160696
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JWTH1BA_7slLret_J7xhfA
-
-### Pfadi Andromeda Murten (club ou organisation)
-- Activités : Scouts
-- Adresse : Murten
-- Description : Sources: https://www.localcities.ch/fr/associations/murten/3125/22476
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7ee2Tv1oBb4NZVolzP0cSg
-
-### Pfadi Angenstein (club ou organisation)
-- Activités : Scouts
-- Adresse : Reinach (BL)
-- Site web : http://www.pfadiangenstein.ch/
-- Description : Sources: https://www.reinach-bl.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GIy7dGFl4582-3qiSRGAOg
-
-### Pfadi Aquila Aarberg (club ou organisation)
-- Activités : Scouts
-- Adresse : Aarberg
-- Description : Sources: https://www.localcities.ch/fr/associations/aarberg/649/22152 https://www.aarberg.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=-ywHc4EYZ5b5pNVVXJgIkA
-
-### Pfadi Arbor Felix (club ou organisation)
-- Activités : Scouts
-- Adresse : Arbon
-- Description : Sources: https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mJ-Q9UJiXNOQnFFK9QdDbw
-
-### Pfadi Arth Goldau (club ou organisation)
-- Activités : Scouts
-- Adresse : Arth
-- Description : Sources: https://www.localcities.ch/fr/associations/arth/2521/266489
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=D19PWfkh2jwSq8PdcSceig
-
-### Pfadi Arth-Goldau (club ou organisation)
-- Activités : Scouts
-- Adresse : Gersau
-- Description : Sources: https://www.localcities.ch/fr/associations/gersau/2473/114296
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0EC7rc-CWZkbI29zjzePlA

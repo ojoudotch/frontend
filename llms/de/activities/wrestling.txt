@@ -1,6 +1,6 @@
 # Ringen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Ringen (Wrestling (en), Lutte (fr), Lotta (it)). 304 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Ringen (Wrestling (en), Lutte (fr), Lotta (it)). 316 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
 
 Ringen, auch Schwingen.
 
@@ -8,5 +8,8 @@ Siehe auch: [Judo](https://ojou.ch/llms/de/activities/judo.txt), [Boxen](https:/
 
 ## Nach Region
 
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-1.txt): 168 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-2.txt): 136 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/wrestling/1.txt): 1 Eintrag
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/wrestling/4.txt): 1 Eintrag
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/wrestling/6.txt): 2 Einträge
+- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-1.txt): 183 Einträge
+- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-2.txt): 129 Einträge

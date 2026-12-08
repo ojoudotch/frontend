@@ -1,97 +1,6 @@
 # Ciclismo su Ojou: Senza indirizzo (parte 3 di 4)
 
-> Parte di [Ciclismo su Ojou](https://ojou.ch/llms/it/activities/cycling.txt). 180 annunci, ordinati per codice postale.
-
-### Velo Club Lonza (Gampel-Bratsch) (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Gampel-Bratsch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/291778
-- Su Ojou: https://ojou.ch/it/scheda/?id=gWEjGR-5vqOlLiW75qIeVg
-
-### Velo Club Lonza (Steg-Hohtenn) (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Steg-Hohtenn
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/291778
-- Su Ojou: https://ojou.ch/it/scheda/?id=kPHBh43fY5a4YpnHJKjmvA
-
-### Velo Club Lugano (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Lugano
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124112 https://www.localcities.ch/fr/associations/capriasca/6477/125356
-- Su Ojou: https://ojou.ch/it/scheda/?id=aP0GzO-kYlVuciY6rn7-cw
-
-### Velo Club Lyss (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Lyss
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lyss/717/21396 https://www.lyss.ch/de/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=VB-arYjPgNlH5FDR6bWFHQ
-
-### Velo Club Magglingen-Evilard (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Evilard
-- Descrizione: Sources: https://www.evilard.ch/de/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=i7oslyuS9vfl5DwmrpcJXw
-
-### Velo Club Mendrisio (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Mendrisio
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/mendrisio/6553/122512
-- Su Ojou: https://ojou.ch/it/scheda/?id=NGQ4VP79Q5WZ9RbmORJDkg
-
-### Vélo Club Nendaz (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Nendaz
-- Descrizione: Sources: https://www.nendaz.org/fr/vie-locale/clubs-sportifs-78/
-- Su Ojou: https://ojou.ch/it/scheda/?id=anwVBKRT0EGeDWgIkzwcLA
-
-### Vélo Club Nyon (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Nyon
-- Sito web: https://www.vcnyon.ch/drupal/
-- Descrizione: Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
-- Su Ojou: https://ojou.ch/it/scheda/?id=QyBmCrCmL_2KBR1mXDC2Sw
-
-### Velo Club Oberhofen (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Wichtrach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/17360
-- Su Ojou: https://ojou.ch/it/scheda/?id=9FGB6ebHhpVeviv7hoyV-Q
-
-### Velo Club Paloma Kleinbasel (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/41664
-- Su Ojou: https://ojou.ch/it/scheda/?id=2esucer3lhup3djXjBd9sg
-
-### Vélo Club Perrefitte (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Perrefitte
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/perrefitte/1461/302563
-- Su Ojou: https://ojou.ch/it/scheda/?id=NSeF44VpkBmgXfp_M0fUEA
-
-### Velo Club Pfäffikon (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Freienbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/276321
-- Su Ojou: https://ojou.ch/it/scheda/?id=vLcvAT-HpRPzzL5RvVspwg
-
-### Velo Club Racing 93 Dübendorf (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Dübendorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/171556
-- Su Ojou: https://ojou.ch/it/scheda/?id=Ee16BxMFINwto_9acxL-yg
-
-### Velo Club Rheineck (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Rheineck
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rheineck/4313/207912
-- Su Ojou: https://ojou.ch/it/scheda/?id=4o-zAb-ExTPueKrYeJwjlA
-
-### Velo Club Riehen (società o organizzazione)
-- Attività: Ciclismo
-- Indirizzo: Riehen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/riehen/3705/45052 https://www.riehen.ch/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=Ac33fEHX1X-KEhxD7uDx_Q
+> Parte di [Ciclismo su Ojou](https://ojou.ch/llms/it/activities/cycling.txt). 201 annunci, ordinati per codice postale.
 
 ### Velo Club Seebach ‘Racing’ (società o organizzazione)
 - Attività: Ciclismo
@@ -102,13 +11,12 @@
 ### Velo Club Surselva (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Vals
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/vals/4593/129272
 - Su Ojou: https://ojou.ch/it/scheda/?id=PdpX6mcceOD-wJxea_5PYA
 
 ### Velo Club Vindonissa, Windisch (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Windisch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/windisch/5317/75724 https://www.windisch.ch/freizeit-mobilitaet/freizeit/vereine.html/57
+- Descrizione: Sources: https://www.windisch.ch/freizeit-mobilitaet/freizeit/vereine.html/57
 - Su Ojou: https://ojou.ch/it/scheda/?id=YBbdFCMd1i9z1J6_7u0sbw
 
 ### Velo Club Wädenswil (società o organizzazione)
@@ -172,6 +80,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/gams/4373/243854
 - Su Ojou: https://ojou.ch/it/scheda/?id=xV3la46pXC-T3LQ6U2Jfdw
 
+### Velo-Club (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Buchs
+- Sito web: https://www.vcbuchs.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=7uEHLDZ8jwUPFVyRvhdVjw
+
 ### Velo-Club "Glückauf" Kaisten (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Kaisten
@@ -187,7 +101,6 @@
 ### Velo-Club Allschwil (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Allschwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/277161
 - Su Ojou: https://ojou.ch/it/scheda/?id=OiOX2H6xivitaJS62os-_g
 
 ### Velo-Club Altendorf (società o organizzazione)
@@ -205,13 +118,11 @@
 ### Velo-Club Biberstein (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Gränichen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/granichen/5013/87720
 - Su Ojou: https://ojou.ch/it/scheda/?id=u2OAHzIt7gSSsp19gpGXnA
 
 ### Velo-Club Binningen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Binningen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/binningen/3733/43208
 - Su Ojou: https://ojou.ch/it/scheda/?id=eIBjJdzpbij9___q1mlh3g
 
 ### Velo-Club Born Boningen (società o organizzazione)
@@ -236,13 +147,11 @@
 ### Velo-Club Buchs AG (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Muhen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/muhen/5025/72412
 - Su Ojou: https://ojou.ch/it/scheda/?id=ABJg88OAWpLiD38mR36zQQ
 
 ### Velo-Club Bützberg (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Madiswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/madiswil/729/68456
 - Su Ojou: https://ojou.ch/it/scheda/?id=0dbd-aRhI66nnWsFzRdAsw
 
 ### Vélo-Club Chailly (società o organizzazione)
@@ -258,10 +167,16 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/champvent/7765/303867 https://champvent.ch/societes-locales
 - Su Ojou: https://ojou.ch/it/scheda/?id=Aq2ZDidSETilm8t1OioJSA
 
+### Velo-Club Concordia Luzern (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Kriens
+- Sito web: https://www.vcc-luzern.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91820
+- Su Ojou: https://ojou.ch/it/scheda/?id=SZenUBr3iYXU9NK5NYo3rQ
+
 ### Velo-Club Concordia Luzern (Kriens) (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Kriens
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91828
 - Su Ojou: https://ojou.ch/it/scheda/?id=WvrIKKGuN792NzVctvTrmg
 
 ### Velo-Club Concordia Luzern (Oberdorf (NW)) (società o organizzazione)
@@ -279,7 +194,6 @@
 ### Velo-Club Dagmersellen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Dagmersellen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dagmersellen/2313/105448
 - Su Ojou: https://ojou.ch/it/scheda/?id=z_d8nTkNvVijg_Fv_e_Gaw
 
 ### Vélo-Club des F.M. (società o organizzazione)
@@ -298,7 +212,6 @@
 ### Velo-Club Döttingen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Döttingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dottingen/5761/77676
 - Su Ojou: https://ojou.ch/it/scheda/?id=Qtv4iIw_VNQzCflM-S6Qtg
 
 ### Vélo-Club Echallens (società o organizzazione)
@@ -324,7 +237,6 @@
 ### Velo-Club Freie Radler Oberhofen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Mettauertal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/mettauertal/5437/76876
 - Su Ojou: https://ojou.ch/it/scheda/?id=KyJmnb2jKoeCvtYvNm9WYQ
 
 ### Vélo-Club Fribourg (società o organizzazione)
@@ -343,7 +255,6 @@
 ### Velo-Club Hägglingen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Hägglingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hagglingen/5181/83952
 - Su Ojou: https://ojou.ch/it/scheda/?id=M9LLPGsW2hdJb-BqPhWcBw
 
 ### Velo-Club Hirslanden-Zürich (società o organizzazione)
@@ -373,13 +284,11 @@
 ### Velo-Club Küttigen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Küttigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kuttigen/5029/71204
 - Su Ojou: https://ojou.ch/it/scheda/?id=ykpW-ZNC5uNcTCup2-X2-g
 
 ### Velo-Club Leuggern (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Baden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/79328
 - Su Ojou: https://ojou.ch/it/scheda/?id=hjF_xapB-Xbwm3lzfoaskg
 
 ### Velo-Club Luterbach (società o organizzazione)
@@ -391,7 +300,6 @@
 ### Velo-Club Menziken-Burg (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Leimbach (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/leimbach-ag/5373/88480
 - Su Ojou: https://ojou.ch/it/scheda/?id=BXr8dmHM7CwJ-Wo8Y5qpvQ
 
 ### Velo-Club Mollis (società o organizzazione)
@@ -403,19 +311,18 @@
 ### Velo-Club Möriken-Wildegg (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Möriken-Wildegg
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/moriken-wildegg/5593/74892
 - Su Ojou: https://ojou.ch/it/scheda/?id=nsKrNn4IeEfVbJ71itO5Hg
 
 ### Velo-Club Murgenthal (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Murgenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/murgenthal/5681/66900 https://www.murgenthal.ch/leben/freizeit-sport/vereine.html/241
+- Descrizione: Sources: https://www.murgenthal.ch/leben/freizeit-sport/vereine.html/241
 - Su Ojou: https://ojou.ch/it/scheda/?id=THzvKe58Nh431iShy4q_fQ
 
 ### Velo-Club Obersiggenthal (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Obersiggenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/neuenhof/5089/81312 https://www.obersiggenthal.ch/freizeit/vereine/
+- Descrizione: Sources: https://www.obersiggenthal.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=N3QMkt_sktuuQ2yx2tpCDg
 
 ### Velo-Club Richterswil (società o organizzazione)
@@ -427,13 +334,11 @@
 ### Velo-Club Riehen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Riehen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/riehen/3705/45040
 - Su Ojou: https://ojou.ch/it/scheda/?id=znrHKcKrP0E1ZoBYCotrpQ
 
 ### Velo-Club Schönenbuch (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Schönenbuch
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schonenbuch/3721/277165
 - Su Ojou: https://ojou.ch/it/scheda/?id=ApGR5hXBf_BWlT7QLF1C5Q
 
 ### Velo-Club Spreitenbach (società o organizzazione)
@@ -457,13 +362,11 @@
 ### Velo-Club Vitesse Madiswil (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Strengelbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/strengelbach/5725/66072
 - Su Ojou: https://ojou.ch/it/scheda/?id=4eWq1p1c2J6fX0brfIwINQ
 
 ### Velo-Club Wiedlisbach (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Wiedlisbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wiedlisbach/2113/58624
 - Su Ojou: https://ojou.ch/it/scheda/?id=YYPlqp5KJuRZKw_TaYMj2Q
 
 ### Velo-Club Wohlen (società o organizzazione)
@@ -475,7 +378,6 @@
 ### Velo-Club Zofingen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90884
 - Su Ojou: https://ojou.ch/it/scheda/?id=5Ou5p5RP7Efy7Xx_m8VjIg
 
 ### Velo-Club-Rhein (società o organizzazione)
@@ -505,7 +407,6 @@
 ### Velo-Moto Club Linthal (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Glarus Süd
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182952
 - Su Ojou: https://ojou.ch/it/scheda/?id=OLkySJgKO6fkixpb_mWqAg
 
 ### Velo-Moto Club Rothenthurm (società o organizzazione)
@@ -517,7 +418,6 @@
 ### Velo-Moto Club Rothrist (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Rothrist
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66768
 - Su Ojou: https://ojou.ch/it/scheda/?id=pDAXKCMj1YQxbML40nhsog
 
 ### Velo-Moto Club Schwyz (società o organizzazione)
@@ -565,13 +465,11 @@
 ### Velo-Moto-Club Aristau (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Reinach (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/88712
 - Su Ojou: https://ojou.ch/it/scheda/?id=2Q0_jtqc8a20yWLPCkKJ_g
 
 ### Velo-Moto-Club Berikon (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Widen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/widen/5209/195576
 - Su Ojou: https://ojou.ch/it/scheda/?id=fe-hWEUDYXNW3LCoEaeaCA
 
 ### Velo-Moto-Club Birsfelden (società o organizzazione)
@@ -595,7 +493,6 @@
 ### Velo-Moto-Club Endingen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Baden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/79320
 - Su Ojou: https://ojou.ch/it/scheda/?id=mPSGSWkdCciwMhwDsniT0Q
 
 ### Velo-Moto-Club Erstfeld (società o organizzazione)
@@ -608,13 +505,11 @@
 ### Velo-Moto-Club Hausen AG (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Hausen (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/hausen-ag/5253/75920
 - Su Ojou: https://ojou.ch/it/scheda/?id=M-IhA9IEfF1uc2hHRmF4jg
 
 ### Velo-Moto-Club Helvetia Niedermuhren (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Heitenried
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/heitenried/3153/5664
 - Su Ojou: https://ojou.ch/it/scheda/?id=QZ5nJmDnUj9S9Ht-xn5JCg
 
 ### Velo-Moto-Club Lachen (società o organizzazione)
@@ -632,7 +527,6 @@
 ### Velo-Moto-Club Maisprach (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Maisprach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/maisprach/3913/56256
 - Su Ojou: https://ojou.ch/it/scheda/?id=oewq8kzc6gP_kpHAxKVkFA
 
 ### Velo-Moto-Club Männedorf (società o organizzazione)
@@ -644,13 +538,11 @@
 ### Velo-Moto-Club Melchnau (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Roggwil (BE)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/roggwil-be/745/67760
 - Su Ojou: https://ojou.ch/it/scheda/?id=u5krkL_9OK_jAkZb68j04w
 
 ### Velo-Moto-Club Muri-Dorf (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Muri (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/muri-ag/5585/86080
 - Su Ojou: https://ojou.ch/it/scheda/?id=JAdNfCO50CQlIguhVc6uXw
 
 ### Velo-Moto-Club Niederglatt (società o organizzazione)
@@ -668,7 +560,7 @@
 ### Velo-Moto-Club Obermumpf (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Obermumpf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/obermumpf/5637/51352 https://www.obermumpf.ch/portrait/vereine.html/21
+- Descrizione: Sources: https://www.obermumpf.ch/portrait/vereine.html/21
 - Su Ojou: https://ojou.ch/it/scheda/?id=aLNGCiUZGsm35uT1l7L6TQ
 
 ### Velo-Moto-Club Räterschen (società o organizzazione)
@@ -680,19 +572,17 @@
 ### Velo-Moto-Club Refental (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Gränichen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/granichen/5013/87716
 - Su Ojou: https://ojou.ch/it/scheda/?id=jZmjLzqkoDKTfG_PMo7lGw
 
 ### Velo-Moto-Club Reisiswil (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Reisiswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/reisiswil/765/67944 https://www.reisiswil.ch/freizeit/vereine/
+- Descrizione: Sources: https://www.reisiswil.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=8QovQ7ozms2e0Mvw7E4fGg
 
 ### Velo-Moto-Club Remigen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Remigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/remigen/5305/76380
 - Su Ojou: https://ojou.ch/it/scheda/?id=e3_88Uqd63q1SK0pxxeC-g
 
 ### Velo-Moto-Club Rigifründ Arth (società o organizzazione)
@@ -704,13 +594,11 @@
 ### Velo-Moto-Club Rottenschwil (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Rottenschwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rottenschwil/5597/193348
 - Su Ojou: https://ojou.ch/it/scheda/?id=2tP5_2Iyrn_QCM-UoNj0OQ
 
 ### Velo-Moto-Club Safenwil (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Safenwil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/safenwil/5733/89280
 - Su Ojou: https://ojou.ch/it/scheda/?id=zblWMVp-Xjk-m_3SooEE-g
 
 ### Velo-Moto-Club Schupfart (società o organizzazione)
@@ -734,7 +622,6 @@
 ### Velo-Moto-Club VAMC Edelweiss Münchwilen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Münchwilen (AG)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/munchwilen-ag/5457/51584
 - Su Ojou: https://ojou.ch/it/scheda/?id=mY3PP21WxRwAU-BztA-Nuw
 
 ### Velo-Moto-Club VMC Rafz (società o organizzazione)
@@ -758,19 +645,16 @@
 ### Velo-Moto-Club Wegenstetten (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Wegenstetten
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wegenstetten/5645/51088
 - Su Ojou: https://ojou.ch/it/scheda/?id=5uTEkX8Oj0ppjcXlYWbyCw
 
 ### Velo-Moto-Club Worblental (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Ittigen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ittigen/857/14612
 - Su Ojou: https://ojou.ch/it/scheda/?id=s-Y9rm01YXnor-K7QCvI9Q
 
 ### Velo-Moto-Club Zeihen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Schongau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schongau/2153/107560
 - Su Ojou: https://ojou.ch/it/scheda/?id=llfvdPEgtgrNh4xGpAR26A
 
 ### Velo-Moto-Club Zeiningen (società o organizzazione)
@@ -782,7 +666,6 @@
 ### Velo-Moto-Club Zollbrück (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Rüderswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ruderswil/1777/27564
 - Su Ojou: https://ojou.ch/it/scheda/?id=qkjgK8Ucjgty55JYsYMSIA
 
 ### Velo-Moto-Klub Schattdorf (società o organizzazione)
@@ -813,19 +696,16 @@
 ### Velobude Luzern (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Luzern
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/luzern/2181/91168
 - Su Ojou: https://ojou.ch/it/scheda/?id=C-UZue6jk0NJE5tgO9rMWQ
 
 ### Velobude Luzern (Horw) (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90892
 - Su Ojou: https://ojou.ch/it/scheda/?id=6q2YoDhBvNa69tVpM3Z9uQ
 
 ### Veloclub "Raurica" Kaiseraugst (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Kaiseraugst
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49736
 - Su Ojou: https://ojou.ch/it/scheda/?id=o91-s8YQjsdTSZt0EmiczA
 
 ### Veloclub "Schwalbe" Brüttisellen (società o organizzazione)
@@ -867,7 +747,6 @@
 ### Veloclub Alperose Schneisingen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Schneisingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/schneisingen/5809/80308
 - Su Ojou: https://ojou.ch/it/scheda/?id=LoJ5CxY-Q6aG6OkIq8Sgrw
 
 ### Veloclub Bärau (Freimettigen) (società o organizzazione)
@@ -885,7 +764,6 @@
 ### Veloclub Basilisk (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/41948
 - Su Ojou: https://ojou.ch/it/scheda/?id=i2i5MCHh5UTXS0lNpD3xEA
 
 ### Veloclub Bassersdorf-Nürensdorf (società o organizzazione)
@@ -909,7 +787,6 @@
 ### Veloclub Berg (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Düdingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/dudingen/3177/19992
 - Su Ojou: https://ojou.ch/it/scheda/?id=9NX2lmaZlBys6ZnJZv9AVg
 
 ### Veloclub BIKE Gams (società o organizzazione)
@@ -921,7 +798,6 @@
 ### Veloclub Birr (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Lupfig
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lupfig/5261/76588
 - Su Ojou: https://ojou.ch/it/scheda/?id=HzrumWTHG_rkEyLKQfHNYw
 
 ### Veloclub Concordia Luzern (società o organizzazione)
@@ -939,7 +815,6 @@
 ### Veloclub Diegtertal Zunzgen (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Basel
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/42252
 - Su Ojou: https://ojou.ch/it/scheda/?id=vegQjjYq2CGcbxG_Jjg8Hg
 
 ### Veloclub Doppleschwand (società o organizzazione)
@@ -951,7 +826,6 @@
 ### Veloclub Eiken (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Frick
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/frick/5397/73560
 - Su Ojou: https://ojou.ch/it/scheda/?id=6W5ofqsxPQQeEM3ucufaMg
 
 ### Veloclub Erlinsbach (società o organizzazione)
@@ -999,19 +873,16 @@
 ### Veloclub Grindelwald (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Grindelwald
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/grindelwald/1241/37240
 - Su Ojou: https://ojou.ch/it/scheda/?id=9CKwt_9uZijxqozyErfIiQ
 
 ### Veloclub Habsburg Root (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90872
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ug1YHNwTd9U7YgGeCVCm6w
 
 ### Veloclub Helvetia, Niedermuhren (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Heitenried
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/heitenried/3153/5644
 - Su Ojou: https://ojou.ch/it/scheda/?id=zRQqr3sKiwDg_QYU7xkPHQ
 
 ### Veloclub Hittnau (società o organizzazione)
@@ -1059,13 +930,11 @@
 ### Veloclub Leibstadt (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Leibstadt
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/leibstadt/5777/78376
 - Su Ojou: https://ojou.ch/it/scheda/?id=T0jjIn4p84nkDcUwc8ZQfQ
 
 ### Veloclub Magden (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Magden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/magden/5625/50336
 - Su Ojou: https://ojou.ch/it/scheda/?id=DM4AcEQtURc754VcTD75zg
 
 ### Veloclub Maschwanden (società o organizzazione)
@@ -1089,5 +958,204 @@
 ### Veloclub Mauss (società o organizzazione)
 - Attività: Ciclismo
 - Indirizzo: Murten
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/murten/3125/7300
 - Su Ojou: https://ojou.ch/it/scheda/?id=EujXK4gT_bsNc-Wp5w9J9Q
+
+### Veloclub Meilen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Meilen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/meilen/445/178588
+- Su Ojou: https://ojou.ch/it/scheda/?id=kKWQrYUHsFdECyh6CWihRA
+
+### Veloclub Meiringen-Brienz (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Meiringen
+- Su Ojou: https://ojou.ch/it/scheda/?id=Lt3tgaesZuX1A8B9gcyCrQ
+
+### Veloclub Menzingen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Menzingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/menzingen/2657/108844
+- Su Ojou: https://ojou.ch/it/scheda/?id=f3fNgkJ6lpSzvT5ce06RxQ
+
+### Veloclub Muhen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Muhen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/muhen/5025/72436
+- Su Ojou: https://ojou.ch/it/scheda/?id=0_xv4o4Jrzy0qRoL5XEN5Q
+
+### Veloclub Näfels (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Glarus Nord
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182080
+- Su Ojou: https://ojou.ch/it/scheda/?id=ZXUQMvjKUF9SOtu66FT7rA
+
+### Veloclub Nebikon (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Nebikon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nebikon/2357/105420 https://www.nebikon.ch/freizeit/vereine.html/68
+- Su Ojou: https://ojou.ch/it/scheda/?id=Zrp8LN6vaiO2Po6ZWBbEsA
+
+### Veloclub Niederhelfenschwil (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Niederhelfenschwil
+- Descrizione: Sources: https://www.niederhelfenschwil.ch/de/Leben-in-Niederhelfenschwil/Freizeit-und-Kultur/Vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=Re1cxq1NDZ8Z_hxGpluE8w
+
+### Veloclub Niederhelfenschwil (Bussnang) (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Bussnang
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bussnang/6161/213952
+- Su Ojou: https://ojou.ch/it/scheda/?id=nfo2uDXhTmshSJcYHhhKeQ
+
+### Veloclub Niederlenz (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Niederlenz
+- Su Ojou: https://ojou.ch/it/scheda/?id=qYK6cznGnx4wswTFc-GhtA
+
+### Veloclub Niederrohrdorf (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Niederrohrdorf
+- Sito web: http://www.veloclub-niederrohrdorf.ch/
+- Descrizione: Sources: https://www.niederrohrdorf.ch/de/vereinsverzeichnis/index.php
+- Su Ojou: https://ojou.ch/it/scheda/?id=TdcqcL8-yncjPtY7prx5TA
+
+### Veloclub Niederrrohrdorf (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Fislisbach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/fislisbach/5061/81712
+- Su Ojou: https://ojou.ch/it/scheda/?id=dJ54uOl6yiS-Fbmfej2lsg
+
+### Veloclub Niederweningen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Niederweningen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/niederweningen/273/143428
+- Su Ojou: https://ojou.ch/it/scheda/?id=MY1-gnFtWRK-Chye0r9k5g
+
+### Veloclub Oberglatt (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Oberglatt
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberglatt/289/142568
+- Su Ojou: https://ojou.ch/it/scheda/?id=mWa4MgEpUR4cfz_MbnYIJA
+
+### Veloclub Oberriet (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Oberriet (SG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberriet-sg/4341/211008
+- Su Ojou: https://ojou.ch/it/scheda/?id=Lvm5qdxXz3QX1KkdIRaFIQ
+
+### Veloclub Oensingen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Oensingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oensingen/3261/64196
+- Su Ojou: https://ojou.ch/it/scheda/?id=fIccyLL1sv0rmx4ndHnRtg
+
+### Veloclub Oerlingen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzi: Kleinandelfingen; Benken (ZH)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kleinandelfingen/109/161144 https://www.kleinandelfingen.ch/bildung-kultur-freizeit/vereine.html/80 https://www.benken-zh.ch/dorfleben/vereine.html/122
+- Su Ojou: https://ojou.ch/it/scheda/?id=CykcBgQUMl2XyJqiz4kpqQ
+
+### Veloclub Pfäffikon (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Freienbach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184888
+- Su Ojou: https://ojou.ch/it/scheda/?id=vdXwlzOMz1S_UTwZX6UX_w
+
+### Veloclub Rain (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Rain
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/rain/2161/93936
+- Su Ojou: https://ojou.ch/it/scheda/?id=iUCtgHhCH9yGhmFQj9nRJQ
+
+### Veloclub Reichenburg (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Reichenburg
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/reichenburg/2509/189624 https://www.reichenburg.ch/freizeit-wirtschaft/freizeit/vereine.html/126
+- Su Ojou: https://ojou.ch/it/scheda/?id=9Ox7lMBAvxzPozH2itxYxA
+
+### Veloclub Reinach (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Reinach (BL)
+- Descrizione: Sources: https://www.reinach-bl.ch/de/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=I1-B5hodqkveMl8Eo-Mq3g
+
+### Veloclub Reinach AG (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Reinach (AG)
+- Su Ojou: https://ojou.ch/it/scheda/?id=zeWqxFuVrohjwMzZLYpbLA
+
+### Veloclub Restaurant Traube Müllheim (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Müllheim
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/mullheim/6129/166664 https://www.muellheim.ch/kultur-und-freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=Ty2kD5NxaJnQ0upzs9c0Bg
+
+### Veloclub Rheinfelden (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Rheinfelden
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/50128 https://www.rheinfelden.ch/de/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=ezCiwzJ2CmbZKhRPwkIhMw
+
+### Veloclub Rollers Wolhusen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Romoos
+- Su Ojou: https://ojou.ch/it/scheda/?id=Kv6b_UOcuRmMVh0LlIv1kQ
+
+### Veloclub Rothenburg (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Oberdorf (NW)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111816
+- Su Ojou: https://ojou.ch/it/scheda/?id=RMaPaiO0pvyPPKFA5VrfwA
+
+### Veloclub Saanenland (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Saanen
+- Su Ojou: https://ojou.ch/it/scheda/?id=E2A9VxV7wgFmVXrJxmptHw
+
+### Veloclub Schöftland (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Schöftland
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/schoftland/5365/72680
+- Su Ojou: https://ojou.ch/it/scheda/?id=v6prEnCdwT5saYhFx9caCQ
+
+### Veloclub Schönau, Oeschgen (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Oeschgen
+- Sito web: http://velocluboeschgen.clubdesk.ch/
+- Descrizione: Sources: https://www.oeschgen.ch/leben-gesellschaft/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=qB8UVWW0QpMPsoJKWD0jqA
+
+### Veloclub Schötz (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Schötz
+- Descrizione: Sources: https://www.schoetz.ch/de/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=nTFGgNaOtWoKvJpc4GIErQ
+
+### Veloclub Schüpfheim (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Schüpfheim
+- Sito web: http://www.veloclubschuepfheim.ch/
+- Descrizione: Sources: https://www.schuepfheim.ch/freizeit-tourismus/freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=Snpr8JvfQR0kZBZs2rLoKw
+
+### Veloclub Schwaderloch (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Schwaderloch
+- Su Ojou: https://ojou.ch/it/scheda/?id=qjTbXnuiHfbfcCNUcx5gzg
+
+### Veloclub Schwanden - Diesbach (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Glarus Süd
+- Su Ojou: https://ojou.ch/it/scheda/?id=CQxZyrZ3LWkr9-S9-IrNow
+
+### Veloclub Seuzach (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Seuzach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/seuzach/577/161768
+- Su Ojou: https://ojou.ch/it/scheda/?id=UploHzGF7rHLOXRtANatUw
+
+### Veloclub Sins (società o organizzazione)
+- Attività: Ciclismo
+- Indirizzo: Sins
+- Descrizione: Sources: https://www.sins.ch/leben/freizeit/vereine.html/176
+- Su Ojou: https://ojou.ch/it/scheda/?id=2sYXdqrgdRZHgz8dRUehxA

@@ -1,6 +1,6 @@
 # Eishockey auf Ojou: Postleitzahlen 7000-7999: Graubünden
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 20 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 25 Einträge, nach Postleitzahl sortiert.
 
 ### Trainingseishalle Obere Au (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -40,11 +40,31 @@
 - Beschreibung: Indoor rink. Home rink of EHC Vaduz-Schellenberg, HC Prättigau-Herrschaft. Sources: https://www.sihf.ch/de/game-center/club/teams/101041 https://www.openstreetmap.org/way/49167902
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nqw0UQ429ynBACPpVlxWjg
 
+### HC Prättigau-Herrschaft (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle Grüsch, Au 148, 7214 Grüsch
+- Website: https://www.hcph.ch/de
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101041 https://www.localcities.ch/fr/associations/grusch/4957/271189 https://www.gruesch.ch/uenschas-dorf/vereine.html/62 https://www.localcities.ch/fr/associations/klosters-serneus/4893/271189 https://www.localcities.ch/fr/associations/kublis/4873...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qMASe55ba944sNPNCMul1w
+
 ### Eisbahn Schiers (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Sagastägstrasse 23, 7220 Schiers
 - Beschreibung: Sources: https://www.openstreetmap.org/way/515474276 https://www.myswitzerland.com/en-ch/experiences/eisbahn-schiers/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BAhnqhYaNm32nckYDYevJg
+
+### HC Davos (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: VAT Arena, Talstrasse 41, 7270 Davos-Platz
+- Website: https://www.hcd.ch/de
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101151 https://www.localcities.ch/fr/associations/davos/4861/132380 https://www.localcities.ch/fr/associations/davos/4861/132396
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ODqdCCGCkzLUWyJkDN4umw
+
+### HC Davos (NAFS) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: VAT Arena, Talstrasse 41, 7270 Davos-Platz
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101016
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3EqoODbMHfj0K9UHPiaR9Q
 
 ### VAT Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -106,11 +126,23 @@
 - Beschreibung: Home rink of HC Zernez. Sources: https://www.sihf.ch/de/game-center/club/teams/101089 https://www.myswitzerland.com/en-ch/experiences/natural-ice-field-zernez/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9RLyKoPt10PYoLOd5TeP_g
 
+### Club da Hockey Engiadina (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle Gurlaina, 7550 Scuol
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101069
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aIlw10UR9F_2GSBf1Chl7A
+
 ### Eishalle Gurlaina (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Via da Gurlaina 5, 7550 Scuol
 - Beschreibung: Indoor rink. Home rink of Club da Hockey Engiadina, Hockey Grischun Sud. Sources: https://www.sihf.ch/de/game-center/club/teams/101338 https://www.openstreetmap.org/way/232270418 https://www.myswitzerland.com/en-ch/experiences/gurlaina-ice-rink/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MQ3PBYJRVbsN3KY-H4WnYQ
+
+### Hockey Grischun Sud (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle Gurlaina, 7550 Scuol
+- Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101338
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aMC-gY4QvesfOTQ5zkX3VQ
 
 ### Campo Sportivo Vicosoprano (Ort)
 - Aktivitäten: Eisbahn, Eishockey
