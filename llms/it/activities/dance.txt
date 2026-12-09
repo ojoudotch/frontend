@@ -1,6 +1,6 @@
 # Danza su Ojou
 
-> Gli annunci su Ojou con l'attività Danza (Dance (en), Danse (fr), Tanz (de)). 1059 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Danza (Dance (en), Danse (fr), Tanz (de)). 1059 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Corsi e scuole di danza di ogni stile.
 
@@ -8,14 +8,16 @@ Vedi anche: [Ginnastica](https://ojou.ch/llms/it/activities/gymnastics.txt), [Mu
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/dance/1.txt): 11 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/dance/3.txt): 3 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/dance/6.txt): 2 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/dance/8.txt): 3 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/dance/9.txt): 1 annuncio
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/dance/1.txt): 12 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/dance/2.txt): 1 annuncio
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/dance/3.txt): 17 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/dance/5.txt): 1 annuncio
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/dance/6.txt): 3 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/dance/8.txt): 5 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/dance/9.txt): 3 annunci
 - [Senza indirizzo (parte 1 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-1.txt): 189 annunci
-- [Senza indirizzo (parte 2 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-2.txt): 194 annunci
-- [Senza indirizzo (parte 3 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-3.txt): 203 annunci
+- [Senza indirizzo (parte 2 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-2.txt): 195 annunci
+- [Senza indirizzo (parte 3 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-3.txt): 201 annunci
 - [Senza indirizzo (parte 4 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-4.txt): 208 annunci
 - [Senza indirizzo (parte 5 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-5.txt): 203 annunci
-- [Senza indirizzo (parte 6 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-6.txt): 42 annunci
+- [Senza indirizzo (parte 6 di 6)](https://ojou.ch/llms/it/activities/dance/no-address-6.txt): 21 annunci

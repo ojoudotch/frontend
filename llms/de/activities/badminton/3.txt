@@ -1,6 +1,6 @@
 # Badminton auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 6 Einträge, nach Postleitzahl sortiert.
+> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 13 Einträge, nach Postleitzahl sortiert.
 
 ### BC Uni Bern (Verein oder Organisation)
 - Aktivitäten: Badminton
@@ -9,12 +9,46 @@
 - Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.bcunibern.ch/erwachsene/halle
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ao19-uzUTvoSJ-IUJzhbeQ
 
+### Badmintonclub Bremgarten (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adressen: Oro Sport Thalmatt, Bremgarten bei Bern; Wohlen bei Bern
+- Beschreibung: Sources: https://www.3047.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wnaYooMVJaHn3OAymA_sKg
+
+### Badmintonclub Bremgarten b. Bern (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Oro Sport Thalmatt, Wohlen bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wohlen-bei-bern/829/13256
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9ds6xWfUCtf1OlHqxRwhfw
+
+### Badminton Club Ittigen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Tivoli, Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t4pMpScOs0nAJLKD7Pkxpg
+
+### Badminton Club Zollikofen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Tivoli, Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tZCLfLlU6iiX6LFAhqFlkQ
+
 ### BC Schüpfen (Verein oder Organisation)
 - Aktivitäten: Badminton
 - Adresse: Schüpfen
 - Website: https://www.bcschuepfen.ch/
 - Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.localcities.ch/fr/associations/schupfen/685/14324 https://www.schuepfen.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=R5ECxGO9qp15MmE1LNV5fQ
+
+### Badminton Club Belp (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Budo Schule Gürbetal, Gürbestrasse 1A, Belp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/17620
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=obtmotLIlCczy_WN5-tJjA
+
+### Badminton Club Toffen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Budo Schule Gürbetal, Gürbestrasse 1A, Toffen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/toffen/1801/17800
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QgrgELuBVklCz94RG2S0Nw
 
 ### BC Mühleberg-Allenlüften (Verein oder Organisation)
 - Aktivitäten: Badminton
@@ -43,3 +77,10 @@
 - Website: https://www.badmintonclubgstaad.ch/
 - Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.localcities.ch/fr/associations/lenk/1673/35200 https://www.localcities.ch/fr/associations/zweisimmen/1685/35200 https://www.localcities.ch/fr/associations/saanen/1693/35200
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4EY9lhSSwmnTEWf-riRtHQ
+
+### Badmintonclub Olympica Brig (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Sportcenter Olympica, Industriestrasse 100, Brig-Glis
+- Website: https://www.bc-olympica-brig.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/38100 https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=adiUtfDFwbhnbqxP-MmD-w

@@ -1,23 +1,10 @@
 # Artistic swimming on Ojou
 
-> Listings on Ojou with the activity Artistic swimming (Natation artistique (fr), Synchronschwimmen (de), Nuoto artistico (it)). 12 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Artistic swimming (Natation artistique (fr), Synchronschwimmen (de), Nuoto artistico (it)). 12 listings, sorted by postal code. Published listings as of 2026-12-09.
 
 Swimming routines to music, in teams or solo.
 
 Also look at: [Swimming](https://ojou.ch/llms/en/activities/swimming.txt), [Diving](https://ojou.ch/llms/en/activities/diving.txt).
-
-### Genève Natation 1885 (club or organization)
-- Activities: Swimming, Artistic swimming, Diving, Water polo
-- Address: Genève
-- Website: https://www.gn1885.ch/
-- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- On Ojou: https://ojou.ch/en/listing/?id=Zl4XrojNDgNqWc_P9OHXpQ
-
-### Pully-Natation (club or organization)
-- Activities: Swimming, Artistic swimming
-- Address: Pully
-- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- On Ojou: https://ojou.ch/en/listing/?id=EVBw80QAPwMA5W4cmBTsZg
 
 ### Lausanne Aquatique (club or organization)
 - Activities: Swimming, Artistic swimming, Diving, Water polo
@@ -26,12 +13,25 @@ Also look at: [Swimming](https://ojou.ch/llms/en/activities/swimming.txt), [Divi
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
 - On Ojou: https://ojou.ch/en/listing/?id=lFey9KwN_zkt97uVYik22g
 
+### Pully-Natation (club or organization)
+- Activities: Swimming, Artistic swimming
+- Address: Piscine De Valmont, Pully
+- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- On Ojou: https://ojou.ch/en/listing/?id=EVBw80QAPwMA5W4cmBTsZg
+
 ### Morges-Natation (club or organization)
 - Activities: Swimming, Artistic swimming
 - Addresses: Centre, La Tuilière 12, 1163 Etoy; Piscine du Collège du Petit-Dézaley, Avenue du Delay 1, 1110 Morges; Piscine du Parc, Morges
 - Website: https://www.morges-natation.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.morges-natation.ch/cse.php https://www.morges-natation.ch/about_ecole.php
 - On Ojou: https://ojou.ch/en/listing/?id=9w6V5s0CfT9pcIKyl1EKzg
+
+### Genève Natation 1885 (club or organization)
+- Activities: Swimming, Artistic swimming, Diving, Water polo
+- Address: Summer Climbing Wall, Genève
+- Website: https://www.gn1885.ch/
+- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- On Ojou: https://ojou.ch/en/listing/?id=Zl4XrojNDgNqWc_P9OHXpQ
 
 ### Dauphins Synchro Vernier (club or organization)
 - Activities: Artistic swimming
@@ -48,20 +48,20 @@ Also look at: [Swimming](https://ojou.ch/llms/en/activities/swimming.txt), [Divi
 
 ### Romont Synchro (club or organization)
 - Activities: Artistic swimming, Swimming
-- Address: Romont
+- Address: Piscine d'Aigle, 1860 Romont
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=pLuEYfeE3Uf3TC_LqAzJ6A
 
 ### Cercle des Nageurs Monthey (club or organization)
 - Activities: Swimming, Artistic swimming
-- Address: Monthey
+- Address: Piscine de Monthey, Avenue de l'Europe 115, 1870 Monthey
 - Website: https://cenamo.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=uswSBDi-pX5eA1HJREoBWQ
 
 ### Artistic Swimming Bern (club or organization)
 - Activities: Artistic swimming, Swimming
-- Address: Bern
+- Address: Hallenbad Wyler, Scheibenstrasse 65, 3000 Bern
 - Website: https://artisticswimmingbern.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=umyvkDxJbE_c7gBpplKtVg
@@ -75,7 +75,7 @@ Also look at: [Swimming](https://ojou.ch/llms/en/activities/swimming.txt), [Divi
 
 ### Lugano Aquatics (club or organization)
 - Activities: Swimming, Artistic swimming, Water polo
-- Address: Lugano
+- Address: Piscina comunale Lugano, Viale Castagnola 4, 6900 Lugano
 - Website: https://nuoto.lugano-aquatics.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=e2Vww1o47Y_T1ToGs23F-A

@@ -1,6 +1,18 @@
 # Pattinaggio su Ojou: Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale
 
-> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 6 annunci, ordinati per codice postale.
+> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 9 annunci, ordinati per codice postale.
+
+### Eisclub St. Gallen (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Eishalle Lerchenfeld, Zürcher Strasse 152, St. Gallen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196684
+- Su Ojou: https://ojou.ch/it/scheda/?id=q2H3w35OtmoKbPX6LPBgLA
+
+### Eislauf-Hockey-Schule Stadtbären St. Gallen (società o organizzazione)
+- Attività: Hockey su ghiaccio, Pattinaggio
+- Indirizzo: Eishalle Lerchenfeld, Zürcher Strasse 152, St. Gallen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196580
+- Su Ojou: https://ojou.ch/it/scheda/?id=kj2CQcvOSOBTNvkZ8RBdeg
 
 ### Eissportzentrum Lerchenfeld (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -14,6 +26,12 @@
 - Indirizzo: Kasernenstrasse 71, 9100 Herisau
 - Descrizione: Indoor rink. Home rink of Blue Guard Hockey Team, Schlittschuh-Club Herisau. Sources: https://www.sihf.ch/de/game-center/club/teams/101037 https://www.openstreetmap.org/node/4241275546 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=1YtGeLNl1kaq3W7kRjI4vQ
+
+### Eislaufverein Herisau (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Eishalle herisau, Herisau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199652
+- Su Ojou: https://ojou.ch/it/scheda/?id=iO1FpAe8GtMEEUMwX7IFoA
 
 ### Kunsteisbahn Uzehalle (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling

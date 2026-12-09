@@ -1,6 +1,6 @@
 # Unihockey auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 10 Einträge, nach Postleitzahl sortiert.
+> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 12 Einträge, nach Postleitzahl sortiert.
 
 ### Spiders St. Margrethen (Verein oder Organisation)
 - Aktivitäten: Unihockey
@@ -13,6 +13,17 @@
 - Adresse: Oberstufenzentrum OSZ Gais, Gais AR
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AgBEuEEteweilD-UnmP5Lw
+
+### UHC Teufen / Bühler (Unihockeyclub) (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Eisbahn, Bühler
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tmQaMIUbXfdOpK4BaZlReA
+
+### Unihockeyclub Herisau (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200188
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cXDViAkivJ9wgVESxUQuGA
 
 ### Degersheimer All-Stars (Verein oder Organisation)
 - Aktivitäten: Unihockey

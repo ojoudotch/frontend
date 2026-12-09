@@ -1,18 +1,6 @@
 # Ski auf Ojou: Ohne Adresse (Teil 5 von 6)
 
-> Teil von [Ski auf Ojou](https://ojou.ch/llms/de/activities/skiing.txt). 191 Einträge, nach Postleitzahl sortiert.
-
-### Skiclub Crap Sogn Gion (Verein oder Organisation)
-- Aktivitäten: Ski
-- Adresse: Falera
-- Beschreibung: Sources: https://www.falera.net/myfalera/vereine-von-falera/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Uc59Wb25oqJ7n9pxm-W5iA
-
-### Skiclub Crest-Ault (Verein oder Organisation)
-- Aktivitäten: Ski
-- Adresse: Rhäzüns
-- Beschreibung: Sources: https://rhaezuens.ch/freizeit-kultur/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=H6fh88T7Ky3P_pDpZPOq3Q
+> Teil von [Ski auf Ojou](https://ojou.ch/llms/de/activities/skiing.txt). 190 Einträge, nach Postleitzahl sortiert.
 
 ### Skiclub Dallenwil (Verein oder Organisation)
 - Aktivitäten: Ski
@@ -1139,3 +1127,9 @@
 - Adresse: Glarus Süd
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182964
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tnmHldtW5CADZWTt6HQ2Pw
+
+### Skiclub Riethüsli, St. Gallen (Verein oder Organisation)
+- Aktivitäten: Ski
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196408
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LwbB9t1p0A0NY-Kl_4fyMg

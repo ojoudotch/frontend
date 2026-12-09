@@ -1,6 +1,6 @@
 # Calcio su Ojou
 
-> Gli annunci su Ojou con l'attività Calcio (Football (en), Football (fr), Fussball (de)). 1559 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Calcio (Football (en), Football (fr), Fussball (de)). 1559 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Società, squadre e campi di calcio.
 
@@ -8,19 +8,16 @@ Società, squadre e campi di calcio.
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/football/1.txt): 17 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/football/2.txt): 4 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/football/3.txt): 2 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/football/4.txt): 1 annuncio
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/football/5.txt): 2 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/football/6.txt): 4 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/football/7.txt): 1 annuncio
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/football/8.txt): 3 annunci
-- [Senza indirizzo (parte 1 di 8)](https://ojou.ch/llms/it/activities/football/no-address-1.txt): 202 annunci
-- [Senza indirizzo (parte 2 di 8)](https://ojou.ch/llms/it/activities/football/no-address-2.txt): 196 annunci
-- [Senza indirizzo (parte 3 di 8)](https://ojou.ch/llms/it/activities/football/no-address-3.txt): 198 annunci
-- [Senza indirizzo (parte 4 di 8)](https://ojou.ch/llms/it/activities/football/no-address-4.txt): 191 annunci
-- [Senza indirizzo (parte 5 di 8)](https://ojou.ch/llms/it/activities/football/no-address-5.txt): 185 annunci
-- [Senza indirizzo (parte 6 di 8)](https://ojou.ch/llms/it/activities/football/no-address-6.txt): 193 annunci
-- [Senza indirizzo (parte 7 di 8)](https://ojou.ch/llms/it/activities/football/no-address-7.txt): 191 annunci
-- [Senza indirizzo (parte 8 di 8)](https://ojou.ch/llms/it/activities/football/no-address-8.txt): 169 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 1 di 2)](https://ojou.ch/llms/it/activities/football/1-1.txt): 169 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 2 di 2)](https://ojou.ch/llms/it/activities/football/1-2.txt): 113 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/football/2.txt): 88 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/football/3.txt): 195 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/football/4.txt): 135 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/football/5.txt): 121 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino (parte 1 di 2)](https://ojou.ch/llms/it/activities/football/6-1.txt): 191 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino (parte 2 di 2)](https://ojou.ch/llms/it/activities/football/6-2.txt): 9 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/football/7.txt): 36 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 1 di 2)](https://ojou.ch/llms/it/activities/football/8-1.txt): 171 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 2)](https://ojou.ch/llms/it/activities/football/8-2.txt): 95 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/football/9.txt): 88 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/football/no-address.txt): 148 annunci

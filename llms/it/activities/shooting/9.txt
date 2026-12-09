@@ -1,6 +1,6 @@
 # Tiro su Ojou: Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale
 
-> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 49 annunci, ordinati per codice postale.
+> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 53 annunci, ordinati per codice postale.
 
 ### Ochsenweid Schützenverein (società o organizzazione)
 - Attività: Tiro
@@ -21,6 +21,12 @@
 - Sito web: http://www.ps-herisau-waldstatt.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/waldstatt/4161/200368
 - Su Ojou: https://ojou.ch/it/scheda/?id=2QrwJKGQ7ZEPqoGrTWj-Ig
+
+### Schützenverein Ochsenweid St. Gallen (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Schiesszentrum St. Gallen, Wehrstrasse 6, St. Gallen
+- Sito web: http://www.ochsenweid.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=3ACuugztNRngYeWyZyxDvA
 
 ### St. Fiden - St. Gallen Sportschützen (società o organizzazione)
 - Attività: Tiro
@@ -67,9 +73,15 @@
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=TGl_bL6RCPTysKIIUDIKtQ
 
+### Schützenverein Appenzell (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Schiessstand Mendle Meistersrüte, Möserstrasse 11, Appenzell
+- Sito web: http://www.svappenzell.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=j9lAjifBTicUiGj6PPKMyQ
+
 ### SV Uli Rotach Schwende (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Appenzell
+- Indirizzo: Schiessstand Mendle Meistersrüte, Möserstrasse 11, 9050 Appenzell
 - Sito web: https://www.ulirotach.ch/index.php/home.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=j4i7yNUfRVO5xBvMlROd5w
 
@@ -109,7 +121,7 @@
 
 ### Feldschützen Schwellbrunn (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Schwellbrunn
+- Indirizzo: Feldschützen Schwellbrunn, 886, 9103 Schwellbrunn
 - Sito web: https://feldschuetzen.schwellbrunn.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=RJoceh2ftyYztEcSkJSwoA
 
@@ -159,6 +171,12 @@
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=qjmiohn907ko10D40qui9w
 
+### Niederglatt Militärschützenverein (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Oberuzwil
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Su Ojou: https://ojou.ch/it/scheda/?id=NVJxeCOMaiOTMQezcYaBeQ
+
 ### Arbon-Roggwil Tälischützen (società o organizzazione)
 - Attività: Tiro
 - Indirizzi: Schiessanlage Tälisberg, 9320 Arbon; Thunstetten-Bützberg 300m, 44, 4922 Thunstetten
@@ -188,7 +206,7 @@
 
 ### Feldschützen Heiden (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Heiden
+- Indirizzo: Feldschützen Heiden, Büelenweg 10, 9410 Heiden
 - Sito web: https://www.fsgheiden.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=BHaYbLzC9rmPEtSKwD3jFA
 
@@ -213,7 +231,7 @@
 
 ### Pistolenschützen am Buechberg (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Thal
+- Indirizzo: Schiessstand, 9425 Thal
 - Sito web: https://www.psbuechberg.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=6j1fQYyd1CC6mkldTwYsLg
 
@@ -242,6 +260,13 @@
 - Sito web: https://www.pistolen-sennwald.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=Om9ABBSr_hf1rYw4hCWMJQ
+
+### Grabs Sportschützen (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Buchs Buchers Platz 300/50/25 m, Grabs
+- Sito web: https://sportschuetzengrabs.ch/
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Su Ojou: https://ojou.ch/it/scheda/?id=Kgb3uSABATdanmGFKteFBA
 
 ### Grabs Schützenverein (società o organizzazione)
 - Attività: Tiro

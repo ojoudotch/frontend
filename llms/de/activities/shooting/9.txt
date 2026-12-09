@@ -1,6 +1,6 @@
 # Schiessen auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 49 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 53 Einträge, nach Postleitzahl sortiert.
 
 ### Ochsenweid Schützenverein (Verein oder Organisation)
 - Aktivitäten: Schiessen
@@ -21,6 +21,12 @@
 - Website: http://www.ps-herisau-waldstatt.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/waldstatt/4161/200368
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2QrwJKGQ7ZEPqoGrTWj-Ig
+
+### Schützenverein Ochsenweid St. Gallen (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Schiesszentrum St. Gallen, Wehrstrasse 6, St. Gallen
+- Website: http://www.ochsenweid.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3ACuugztNRngYeWyZyxDvA
 
 ### St. Fiden - St. Gallen Sportschützen (Verein oder Organisation)
 - Aktivitäten: Schiessen
@@ -67,9 +73,15 @@
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TGl_bL6RCPTysKIIUDIKtQ
 
+### Schützenverein Appenzell (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Schiessstand Mendle Meistersrüte, Möserstrasse 11, Appenzell
+- Website: http://www.svappenzell.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=j9lAjifBTicUiGj6PPKMyQ
+
 ### SV Uli Rotach Schwende (Verein oder Organisation)
 - Aktivitäten: Schiessen
-- Adresse: Appenzell
+- Adresse: Schiessstand Mendle Meistersrüte, Möserstrasse 11, 9050 Appenzell
 - Website: https://www.ulirotach.ch/index.php/home.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j4i7yNUfRVO5xBvMlROd5w
 
@@ -109,7 +121,7 @@
 
 ### Feldschützen Schwellbrunn (Verein oder Organisation)
 - Aktivitäten: Schiessen
-- Adresse: Schwellbrunn
+- Adresse: Feldschützen Schwellbrunn, 886, 9103 Schwellbrunn
 - Website: https://feldschuetzen.schwellbrunn.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RJoceh2ftyYztEcSkJSwoA
 
@@ -159,6 +171,12 @@
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qjmiohn907ko10D40qui9w
 
+### Niederglatt Militärschützenverein (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Oberuzwil
+- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NVJxeCOMaiOTMQezcYaBeQ
+
 ### Arbon-Roggwil Tälischützen (Verein oder Organisation)
 - Aktivitäten: Schiessen
 - Adressen: Schiessanlage Tälisberg, 9320 Arbon; Thunstetten-Bützberg 300m, 44, 4922 Thunstetten
@@ -188,7 +206,7 @@
 
 ### Feldschützen Heiden (Verein oder Organisation)
 - Aktivitäten: Schiessen
-- Adresse: Heiden
+- Adresse: Feldschützen Heiden, Büelenweg 10, 9410 Heiden
 - Website: https://www.fsgheiden.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BHaYbLzC9rmPEtSKwD3jFA
 
@@ -213,7 +231,7 @@
 
 ### Pistolenschützen am Buechberg (Verein oder Organisation)
 - Aktivitäten: Schiessen
-- Adresse: Thal
+- Adresse: Schiessstand, 9425 Thal
 - Website: https://www.psbuechberg.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6j1fQYyd1CC6mkldTwYsLg
 
@@ -242,6 +260,13 @@
 - Website: https://www.pistolen-sennwald.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Om9ABBSr_hf1rYw4hCWMJQ
+
+### Grabs Sportschützen (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Buchs Buchers Platz 300/50/25 m, Grabs
+- Website: https://sportschuetzengrabs.ch/
+- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Kgb3uSABATdanmGFKteFBA
 
 ### Grabs Schützenverein (Verein oder Organisation)
 - Aktivitäten: Schiessen

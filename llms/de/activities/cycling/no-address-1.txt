@@ -1,6 +1,6 @@
 # Radsport auf Ojou: Ohne Adresse (Teil 1 von 4)
 
-> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 189 Einträge, nach Postleitzahl sortiert.
+> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 188 Einträge, nach Postleitzahl sortiert.
 
 ### 1050 Bike Team (Verein oder Organisation)
 - Aktivitäten: Radsport
@@ -445,12 +445,6 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/aeugst-am-albis/25/192912
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5TlYMOhzkxyHygu1zej1fw
 
-### Girls RV Zürich Tennis (Verein oder Organisation)
-- Aktivitäten: Tennis, Radsport
-- Adresse: Uitikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uitikon/637/269105
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KuTtYQEaxclVjl6nHCcGvw
-
 ### Gruppo ciclisti Ligornetto (Verein oder Organisation)
 - Aktivitäten: Radsport
 - Adresse: Mendrisio
@@ -480,12 +474,6 @@
 - Adresse: Wädenswil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/wadenswil/389/282731
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XmKweOFoYtEscELqOdqnsQ
-
-### Hans-Peter Brunner VC International (Verein oder Organisation)
-- Aktivitäten: Volleyball, Laufen, Radsport
-- Adresse: Brig-Glis
-- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=t3vX2R0CxJSnrqV4t9h3-Q
 
 ### Homepage des RMV Klausen (Verein oder Organisation)
 - Aktivitäten: Radsport
@@ -985,12 +973,6 @@
 - Adresse: Rothrist
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZTlobLtdAtEvDKXkO7sAsA
 
-### Radfahrerverein Wetzikon SRB/FCS (Verein oder Organisation)
-- Aktivitäten: Fussball, Radsport
-- Adresse: Wetzikon (ZH)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/174604
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EjGdvYEV3qR-vRKBBMQkPg
-
 ### Radfahrerverein Wetzikon, Abteilung Kunstfahren (Verein oder Organisation)
 - Aktivitäten: Radsport
 - Adresse: Wetzikon (ZH)
@@ -1007,11 +989,6 @@
 - Aktivitäten: Radsport
 - Adresse: Neuenhof
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=duqbdkCSybtXqT-j6ddoSg
-
-### Radfahrverein SRB Wynau (Verein oder Organisation)
-- Aktivitäten: Radsport, Reiten
-- Adresse: Wynau
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JctIiqhe8CmMy6_aX6BbUg
 
 ### Radrenn Club Luzern (Verein oder Organisation)
 - Aktivitäten: Radsport
@@ -1102,3 +1079,21 @@
 - Adresse: Mels
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190768
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cCA2oZiCmv_5JgFdRhcKqQ
+
+### Radsportverein Wetzikon RVW (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Wetzikon (ZH)
+- Beschreibung: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=T2EWjrgVAbIQq_WMNLedeA
+
+### Radsportvereinigung Pizol (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Mels
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190756
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TA-e6IhCI6QsuCBy3XPjYg
+
+### Rennvelo-Bike-Träff (Verein oder Organisation)
+- Aktivitäten: Radsport, Mountainbike
+- Adresse: Freienbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184836
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=n5eSyyfPwBt48mhVv0tZgg

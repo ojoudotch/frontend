@@ -1,6 +1,6 @@
 # Eislaufen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 27 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 35 Einträge, nach Postleitzahl sortiert.
 
 ### Kunsteisbahn Ka-We-De (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -22,6 +22,12 @@
 - Beschreibung: Home rink of EHC Rot-Blau Bern-Bümpliz, EHC Uni Bern. Sources: https://www.sihf.ch/de/game-center/club/teams/102013 https://www.openstreetmap.org/way/36831085 https://www.openstreetmap.org/way/873436967 https://www.openstreetmap.org/way/873436968 https://www.openstreetmap.org/way/873436969 https:...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ohXAexheTK9_sDNRzbS0Ww
 
+### Schlittschuh-Club Bern, Eislauf Sektion (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Kunsteisbahn Weyermannshaus, Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12264
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=emE1Jg2cgD8moCQH6Z5zDw
+
 ### Eisbahn Hirzenfeld (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Radiostrasse 53, 3053 Münchenbuchsee
@@ -29,12 +35,34 @@
 - Beschreibung: Home rink of HC Münchenbuchsee Moosseedorf. Sources: https://www.sihf.ch/de/game-center/club/teams/102058 https://www.openstreetmap.org/way/366544618 https://www.openstreetmap.org/relation/7557978
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nNbNJiWXbVMbNCeS8wkNdw
 
+### Eislauf Club EC Münchenbuchsee (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Eisbahn Hirzenfeld, Münchenbuchsee
+- Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dmHcxyiinm_n617cEN1khw
+
+### Eislaufclub Münchenbuchsee (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Eisbahn Hirzenfeld, Münchenbuchsee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0HA1e6Ip4RGX1i8RI4Ufwg
+
 ### Eishalle Leimacker (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Leimacker 4, 3186 Düdingen
 - Website: https://www.regionaleisbahn.ch/
 - Beschreibung: Indoor rink. Home rink of EHC Bösingen-SenSee, EHC SenSee Future, HC Düdingen Bulls, HC Gurmels, HC Salvenach-Jeuss, HC St. Ursen, Seisler Vikings. Sources: https://www.sihf.ch/de/game-center/club/teams/103127 https://www.openstreetmap.org/way/48549851 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uHv25UT0cbOZoSFiQoKnDA
+
+### Eislauf-Club Burgdorf (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Localnet-Arena, Burgdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FOrB7faRW5oJvm7Ck3VKBg
+
+### Eislaufclub Burgdorf (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Localnet-Arena, Burgdorf
+- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5_0r4ltXYl4YBq3l_S_ytg
 
 ### Localnet Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -59,6 +87,11 @@
 - Adresse: Grabenstrasse 8, 3600 Thun
 - Beschreibung: Indoor rink. Home rink of EHC Thun, HC Dragon Thun. Sources: https://www.sihf.ch/de/game-center/club/teams/102143 https://www.openstreetmap.org/way/48197824 https://www.openstreetmap.org/way/48197825 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisb...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S-g-sCpRXJUarwQFben0Vg
+
+### Eislauf-Club Thun (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Grabengut, Thun
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SvBlD_SBtgwk0sDTfO82ZQ
 
 ### Freizeit und Sportarena Adelboden (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -86,11 +119,22 @@
 - Beschreibung: Outdoor rink. Home rink of HC Gstaad-Saanenland. Sources: https://www.sihf.ch/de/game-center/club/teams/102135 https://www.openstreetmap.org/way/240465739 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-gstaad/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7yyfizq1c0Vtd2cEt0CQZg
 
+### Eislaufclub Jungfrau Interlaken (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Eissportzentrum Bödeli, Tellweg 7, Interlaken
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k8yQts72vTHwWuNNNuI7ZQ
+
 ### Eissportzentrum Jungfrau (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Tellweg 7, 3800 Matten b. Interlaken
 - Beschreibung: Indoor rink. Home rink of EHC Haslital, HC BEO Yetis. Sources: https://www.sihf.ch/de/game-center/club/teams/102083 https://www.openstreetmap.org/node/2895681010 https://www.openstreetmap.org/way/171051844 https://www.myswitzerland.com/en-ch/experiences/eissportzentrum-boedeli/ https://www.myswit...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zCwQywGXk52c4plUXtW4yA
+
+### Schlittschuh-Club Bönigen (Verein oder Organisation)
+- Aktivitäten: Eislaufen
+- Adresse: Eissportzentrum Bödeli, Tellweg 7, Bönigen
+- Website: https://www.scboenigen.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1XQNMHaE-plhLjoRT_HwoA
 
 ### Eisbahn Grindelwald (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey

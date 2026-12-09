@@ -1,6 +1,6 @@
 # Tiro su Ojou: Codici postali 4000-4999: Basilea e Soletta
 
-> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 68 annunci, ordinati per codice postale.
+> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 71 annunci, ordinati per codice postale.
 
 ### Birsigtal Pistolenclub (società o organizzazione)
 - Attività: Tiro
@@ -36,6 +36,11 @@
 - Sito web: https://www.allschwil.com/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.allschwil.ch/de/vereinsverzeichnis/
 - Su Ojou: https://ojou.ch/it/scheda/?id=bJ2cjbN8hQjxyyZ4lcfIww
+
+### Riehen Schiess-Sektion TV Kleinbasel (società o organizzazione)
+- Attività: Ginnastica, Tiro
+- Indirizzo: Turn- und Schwimmhalle Primarschule Wasserstelzen, Riehen
+- Su Ojou: https://ojou.ch/it/scheda/?id=lANW7drWfWyDFQPvxcWzRg
 
 ### Basel Militärschützen-Gesellschaft (società o organizzazione)
 - Attività: Tiro
@@ -124,7 +129,7 @@
 
 ### Seewen Feldschützen (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Seewen
+- Indirizzo: 4206 Seewen
 - Sito web: https://www.fs-seewen.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=Oup_6puavAcU8UafRTBwfw
@@ -174,6 +179,12 @@
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=UraiNqYwgxrKlyz6p9aMJg
 
+### Société de Tir Corban (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Corban 300 m, Val Terbi
+- Sito web: http://www.tir-corban.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=DzLhbWfdbFwK17rfBiNo1Q
+
 ### Magden Schützen (società o organizzazione)
 - Attività: Tiro
 - Indirizzo: Schiessanlage Dürrberg-Salzacker, 4312 Magden
@@ -189,7 +200,7 @@
 
 ### Feldschützen Wegenstetten (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Wegenstetten
+- Indirizzo: Gefahrenzone 1, 4317 Wegenstetten
 - Sito web: https://www.fsgwegenstetten.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=1jgLUO47SkrrMdXkclT3gg
 
@@ -247,18 +258,18 @@
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/holstein/4005/53880
 - Su Ojou: https://ojou.ch/it/scheda/?id=JEu9b3uwzbiBYEnPLIDCeQ
 
-### Oberdorf und Umgebung Sportschützen (società o organizzazione)
-- Attività: Tiro
-- Indirizzo: Oberdorf
-- Sito web: https://sportschuetzen-oberdorf.ch/
-- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/ziefen/3881/53276
-- Su Ojou: https://ojou.ch/it/scheda/?id=kjxNdX_unIqPIHOgcrhVNA
-
 ### Feldschützen Liestal (società o organizzazione)
 - Attività: Tiro
 - Indirizzo: Schützenhaus Feldschützen Bennwil, Bennwil
 - Sito web: http://fs-liestal.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=zw8SvR2sRe41XFfPfe_o1Q
+
+### Oberdorf und Umgebung Sportschützen (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: 4436 Oberdorf
+- Sito web: https://sportschuetzen-oberdorf.ch/
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/ziefen/3881/53276
+- Su Ojou: https://ojou.ch/it/scheda/?id=kjxNdX_unIqPIHOgcrhVNA
 
 ### Waldenburg Militärschützen (società o organizzazione)
 - Attività: Tiro
@@ -309,7 +320,7 @@
 
 ### Weissenstein Sportschützen (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Rüttenen
+- Indirizzo: 4522 Rüttenen
 - Sito web: https://spsw.clubdesk.com/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=-PSyJq_BSFIc67sex7d8fg
@@ -342,14 +353,14 @@
 
 ### Aeschi SO Pistolenklub (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Bolken
+- Indirizzo: 4556 Bolken
 - Sito web: https://www.pk-aeschi.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=foBBf9D7nIZOe_bXPD38EA
 
 ### Aeschi SO Sportschützen (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Aeschi
+- Indirizzo: Steinhof Weid 300m, 4556 Aeschi
 - Sito web: https://sportschuetzen-aeschi.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=wGvbEFRHe9cUZUbLD0HXvA
@@ -381,6 +392,13 @@
 - Sito web: https://www.sv-kappel.ch/
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.kappel-so.ch/index.asp?inc=organisation/gruppe.asp&typ=Nav2&cat=153 https://www.sv-kappel.ch/Daten/Vorstand/Vorstand.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=fCvni6RR-W8d_UdNK7yLGw
+
+### Olten Stadtschützen (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Steinrain 25.6, Olten
+- Sito web: https://www.stadtschuetzen-olten.ch/
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Su Ojou: https://ojou.ch/it/scheda/?id=4t_-zCM2k2VLaI99oshKBQ
 
 ### Strengelbach Pistolen-Sektion (società o organizzazione)
 - Attività: Tiro
@@ -430,7 +448,7 @@
 
 ### Werktagsschützen Schweikhof Weier i.E (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Rohrbach
+- Indirizzo: Sossaustrasse 17, 4938 Rohrbach
 - Sito web: https://www.weier.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=3RwOhjBc9vLHFxKPuxxPng
 

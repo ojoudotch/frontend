@@ -1,6 +1,6 @@
 # Volleyball auf Ojou: Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis
 
-> Teil von [Volleyball auf Ojou](https://ojou.ch/llms/de/activities/volleyball.txt). 20 Einträge, nach Postleitzahl sortiert.
+> Teil von [Volleyball auf Ojou](https://ojou.ch/llms/de/activities/volleyball.txt). 58 Einträge, nach Postleitzahl sortiert.
 
 ### Lausanne Amis-Gymnastes FSG (Verein oder Organisation)
 - Aktivitäten: Turnen, Volleyball
@@ -15,12 +15,43 @@
 - Beschreibung: Sources: https://www.volleyball.ch/de/game-center/club/902030
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SoZn0CSX5edgz3GGGUiHUw
 
+### Préverenges FSG (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey, Volleyball
+- Adresse: Préverenges
+- Website: https://gym-preverenges.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=80&cHash=db2bdeb4cc4788f9eb927c33cf0eef39
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=79O733zKu_88arpgb7Q_OQ
+
+### VBC Littoral (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Morges
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/morges/7285/246490
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UmbLg_3wfkDprOkirw_LMA
+
+### Volleyball Club VBC Préverenges (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Préverenges
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/preverenges/7241/298719
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5N5YX4XY-MESO7v9qPTCAA
+
 ### VBC Préverenges (Verein oder Organisation)
 - Aktivitäten: Volleyball
 - Adressen: Les Voiles du Léman - Bâbord, Préverenges; Collège du Léman, Chavannes-près-Renens
 - Website: https://www.vbcpreverenges.ch/
 - Beschreibung: Sources: https://www.volleyball.ch/de/game-center/club/902390
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8zuSsnrqrfpKHY-5Rg4TxA
+
+### VBC Bussigny (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Bussigny
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bussigny/7117/246162
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qNC-y8cqq8rF7Q_OSbMatA
+
+### VBC Pully (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Pully
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pully/7089/246630
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hfH_64MBXK7yTd9i6l9M2A
 
 ### Beach Halle Genève (Verein oder Organisation)
 - Aktivitäten: Volleyball
@@ -35,6 +66,45 @@
 - Website: https://www.beachcentergeneve.ch/
 - Beschreibung: Sources: https://www.svrge.ch/clubs https://www.volleyball.ch/de/game-center/club/901215
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M1HeU5y8SyEONYLKxcLeYg
+
+### CHÊNOIS VOLLEYBALL CLUB (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Chêne-Bougeries
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chene-bougeries/8493/1656
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lq9xoF4SDMs2CGPvcxc8oQ
+
+### Club de Volley-ball -Troinex VBC (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Troinex
+- Beschreibung: Sources: https://troinex.ch/vivre-ici/vie-sociale/liste-des-societes/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1GiTFWNttW-5cmwPpoPdLQ
+
+### VBC Veyrier (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Veyrier
+- Beschreibung: Sources: https://veyrier.ch/vivre-a-veyrier/culture-sports-et-loisirs/sport/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=C14lAlTXz0pld-VCTdLKUA
+
+### Veyrier Volley-Ball Club (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Veyrier
+- Beschreibung: Sources: https://veyrier.ch/vivre-a-veyrier/culture-sports-et-loisirs/sport/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s5q-btk-bnWl-4Bey-lvOg
+
+### Volleyball Troinex (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Troinex
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6tETAW5tGwxqF3vT5WuyBw
+
+### Lancy Beach Volleyball (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Lancy
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ToeU5VIQ8CJngDxqH76rxw
+
+### VBC Lancy (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Lancy
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9lnNkCdvuNXVA9VsDJaJsg
 
 ### Lancy Volley Club (Verein oder Organisation)
 - Aktivitäten: Volleyball
@@ -66,10 +136,37 @@
 
 ### Avully VBC (Verein oder Organisation)
 - Aktivitäten: Volleyball
-- Adresse: Confignon
+- Adresse: salle de gym de Plan-les-Ouates, 1232 Confignon
 - Website: https://avullyvbc.ch/
 - Beschreibung: Sources: https://www.svrge.ch/clubs https://www.volleyball.ch/de/game-center/club/901030
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-mBpahGqerg8UCuF60Z3tA
+
+### VBC PLO (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: salle de gym de Plan-les-Ouates, Plan-les-Ouates
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mBUCe449vLD-Kq_fpznI5A
+
+### VJGS Beachclub Genève (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: salle de gym de Plan-les-Ouates, Plan-les-Ouates
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FzwdeVL6tnmjYnNu2-_wow
+
+### Volley jeunesse Genéve Sud (Verein oder Organisation)
+- Aktivitäten: Jugendverein, Volleyball
+- Adresse: salle de gym de Plan-les-Ouates, Plan-les-Ouates
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/plan-les-ouates/8613/1716
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qVicE20VDvcxitZ0Lhc11w
+
+### Volley-ball Club Compesières (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: salle de gym de Plan-les-Ouates, Bardonnex
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5fVU9Qu88LM1kSkRqnUc-g
+
+### Volleyball Club d'Anières - Les Ancors (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Anières
+- Beschreibung: Sources: https://anieres.ch/societes-communales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ygQMlQOdGfmNY-CvBJa96A
 
 ### Veyrier Volleyball Club (Verein oder Organisation)
 - Aktivitäten: Volleyball
@@ -78,18 +175,86 @@
 - Beschreibung: Sources: https://www.svrge.ch/clubs https://www.volleyball.ch/de/game-center/club/901220 https://veyrier.ch/vivre-a-veyrier/culture-sports-et-loisirs/sport/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SV7yMlm-FerMR4o3aK7alA
 
+### Volleyball-Club La Côte (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Nyon
+- Website: https://www.vbclacote.ch/
+- Beschreibung: Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9Cmu4OXke1g6YoNx4PUHlQ
+
+### Black Sharks Bernex Volley-ball (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Bernex
+- Website: https://blacksharks-volleybernex.ch/
+- Beschreibung: Sources: https://www.bernex.ch/culture-sport-et-loisirs/associations-a-bernex-1916
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1d6heRfwxOiuCyPJHqz0Dw
+
+### Satigny Mandement VBC (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Russin
+- Beschreibung: Sources: https://www.svrge.ch/clubs https://www.volleyball.ch/de/game-center/club/901050 https://russin.ch/sport/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A4Kep19LkMWe0CA3htIksA
+
+### SATIGNY-VOLLEYBALL.CH (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Russin
+- Website: http://www.satigny-volleyball.ch/
+- Beschreibung: Sources: https://russin.ch/sport/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dg6YJ1OW15VpxM2PErS_2g
+
 ### PEPS VBC (Verein oder Organisation)
 - Aktivitäten: Volleyball
-- Adresse: Versoix
+- Adresse: Centre Sportif de Versoix, Route de l'Etraz 201, 1290 Versoix
 - Website: https://pepsvbc.ch/
 - Beschreibung: Sources: https://www.svrge.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9s4CadKU24jJQ95_Yqk-0A
 
+### VBC Peps (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Centre Sportif de Versoix, Route de l'Etraz 201, Versoix
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UNJjMzyziEcq758fEP4WyA
+
+### Volley-ball - Terre Sainte (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adressen: Bogis-Bossey; Chavannes-de-Bogis; Centre Sportif de Versoix, Route de l'Etraz 201, Chavannes-des-Bois; Commugny; Coppet; Founex; Mies; Tannay
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bogis-bossey/7309/299367 https://www.localcities.ch/fr/associations/chavannes-de-bogis/7373/299367 https://www.localcities.ch/fr/associations/chavannes-des-bois/7369/299367 https://www.localcities.ch/fr/associations/commugny/7353/299367 https://...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8Czgjst8G4lyhc14EEimfg
+
+### Volleyball Club Genthod-Bellevue (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Centre Sportif de la Vigne Blanche, Chemin des Tuileries 148, Bellevue
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uwE8mFUrNMykbltqr3sZXQ
+
+### VBC Grandson (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Centre Sportif Régional de Borné-Nau, Chemin Clos Samuel 22, Grandson
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grandson/7001/246294
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Okos6DQDCzaCvXLLGLE-_Q
+
+### Volley-ball Club Grandson (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Centre Sportif Régional de Borné-Nau, Chemin Clos Samuel 22, Grandson
+- Beschreibung: Sources: https://www.grandson.ch/vie-locale/societes-locales/liste-des-societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=x46p_XbPSwFCo82MP-UbxQ
+
+### Volley-Wellness Grandson (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Centre Sportif Régional de Borné-Nau, Chemin Clos Samuel 22, Grandson
+- Website: https://www.volley-wellness.com/index.php?option=com_content&view=article&id=13&Itemid=130
+- Beschreibung: Sources: https://www.grandson.ch/vie-locale/societes-locales/liste-des-societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jVlv3QoosstR_3p5Etivew
+
 ### fsg Moudon (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Volleyball
-- Adresse: Moudon
+- Adresse: 1510 Moudon
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2Zv0U1827dOrIIh0nSINkA
+
+### VBC Payerne-Granges (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Payerne
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/payerne/7601/246582
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bo_Mbma8Jqzsda7aS2t51Q
 
 ### Volley GraPa (Verein oder Organisation)
 - Aktivitäten: Volleyball
@@ -105,6 +270,22 @@
 - Beschreibung: Sources: https://swissvolley-fribourg.ch/clubs/ https://www.volleyball.ch/de/game-center/club/906090 https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/societes-locales https://www.vbc-chatel.ch/club/contact
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iNykqO9NSGoCxSeXqPQZzA
 
+### Club Sportif Morlon Beach (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Morlon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TT6QKUABD8mK7qhoqOCb1w
+
+### Holiday at Morlon beach (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Morlon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/morlon/2929/296958
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5iaOF-8Hcyy2ZgZJCurt5w
+
+### VBC Bulle (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Bulle
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2IpIPAqOxmgGW9gqy3dHkA
+
 ### Volley Unisport Fribourg (VUF) (Verein oder Organisation)
 - Aktivitäten: Volleyball
 - Adresse: Fribourg
@@ -118,12 +299,53 @@
 - Beschreibung: Sources: https://swissvolley-fribourg.ch/clubs/ https://www.volleyball.ch/de/game-center/club/906365
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VlXq2GStdjqqoVplp2Xeqw
 
+### Volleyball Tafers-St. Ursen (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: St. Ursen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zOZ1gguxHrP9mQhFcSgtug
+
 ### Frispike (BD Pérolles) (Verein oder Organisation)
 - Aktivitäten: Volleyball
 - Adresse: Route des Fruitiers 23, 1745 Lentigny
 - Website: https://www.frispike.ch/
 - Beschreibung: Sources: https://swissvolley-fribourg.ch/clubs/ https://www.volleyball.ch/de/game-center/club/906810
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=o3uUmucArGiImXvyg5oxKQ
+
+### Association Montreux Volley Masters (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Salle omnisports du Pierrier, Rue du Lac 117, Montreux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222555
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rxxS4IpDpsB_mNuWjqPTLQ
+
+### Clarens Volley-Détente (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Salle omnisports du Pierrier, Rue du Lac 117, Montreux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222583
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ldVhq1DH5hvzqulHB70WlQ
+
+### Montreux Volley (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Salle omnisports du Pierrier, Rue du Lac 117, Montreux
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222743
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Cf0GOTog6Zrd3bXm0TlBdA
+
+### Beach Soccer Club Lions Riviera (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Blonay - Saint-Légier
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/blonay-saint-legier/8954/223790
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mDjc1S2ZmR5rtwg-7EI-_A
+
+### VBC La Tour-de-Peilz (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: La Tour-de-Peilz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/la-tour-de-peilz/7705/246418
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yPGy11sWnm7bqYzfMZGCyg
+
+### VBC Vevey-Riviera (Verein oder Organisation)
+- Aktivitäten: Volleyball
+- Adresse: Vevey
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vevey/7741/246790
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_5wUkzqbUjMT7Ubcavb4Ow
 
 ### Gym Bramois (Verein oder Organisation)
 - Aktivitäten: Turnen, Volleyball

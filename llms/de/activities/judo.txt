@@ -1,6 +1,6 @@
 # Judo auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Judo (Judo (en), Judo (fr), Judo (it)). 302 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Judo (Judo (en), Judo (fr), Judo (it)). 302 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Japanische Kampfkunst mit Würfen und Haltegriffen.
 
@@ -8,7 +8,13 @@ Siehe auch: [Aikido](https://ojou.ch/llms/de/activities/aikido.txt), [Karate](ht
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/judo/1.txt): 3 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/judo/6.txt): 2 Einträge
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/judo/no-address-1.txt): 193 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/judo/no-address-2.txt): 104 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/judo/1.txt): 27 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/judo/2.txt): 5 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/judo/3.txt): 9 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/judo/4.txt): 8 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/judo/5.txt): 3 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/judo/6.txt): 4 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/judo/8.txt): 16 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/judo/9.txt): 7 Einträge
+- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/judo/no-address-1.txt): 191 Einträge
+- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/judo/no-address-2.txt): 32 Einträge

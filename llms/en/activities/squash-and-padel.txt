@@ -1,6 +1,6 @@
 # Squash and padel on Ojou
 
-> Listings on Ojou with the activity Squash and padel. 103 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Squash and padel. 103 listings, sorted by postal code. Published listings as of 2026-12-09.
 
 
 
@@ -41,11 +41,6 @@
 - Address: Liestal
 - About: Sources: https://www.localcities.ch/fr/associations/liestal/3833/221899
 - On Ojou: https://ojou.ch/en/listing/?id=kFG54jAfEixmfo5Vk_2mZQ
-
-### Centre FairPlay (tennis, badminton, squash) (club or organization)
-- Activities: Tennis, Squash and padel, Badminton
-- Address: Puidoux
-- On Ojou: https://ojou.ch/en/listing/?id=Hl-WFEKXc9guMzHTXSYzmA
 
 ### Centro Squash (club or organization)
 - Activities: Squash and padel
@@ -565,42 +560,59 @@
 - About: Sources: https://www.localcities.ch/fr/associations/zurich/609/137756
 - On Ojou: https://ojou.ch/en/listing/?id=n4FAEBI4YBNDMfowl3Arcg
 
-### Tennis - Squash - Racketlon (club or organization)
-- Activities: Tennis, Squash and padel
-- Address: Oberrohrdorf
-- Website: http://www.tsrohrdorferberg.ch/
-- About: Sources: https://www.oberrohrdorf.ch/freizeit/vereine/
-- On Ojou: https://ojou.ch/en/listing/?id=v2boiNcUpbIvyhDZN6WF6g
-
-### Tennis & Padel Club Lyss (club or organization)
-- Activities: Tennis, Squash and padel
-- Address: Lyss
-- Website: http://www.tpc-lyss.ch/
-- About: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
-- On Ojou: https://ojou.ch/en/listing/?id=D9GJeX5Lnw2FJ50lU1x4_g
-
-### Tennis & Squash Arena Düdingen (club or organization)
-- Activities: Tennis, Squash and padel
-- Address: Düdingen
-- On Ojou: https://ojou.ch/en/listing/?id=7vH8W2ohwQal4GUYHQCgUA
-
 ### Tennis Club Brugg (und Padel) (club or organization)
 - Activities: Tennis, Squash and padel
 - Address: Brugg
 - About: Sources: https://www.localcities.ch/fr/associations/brugg/5265/75552 https://www.brugg.ch/themen-a-z/vereine.html/29 https://www.localcities.ch/fr/associations/hausen-ag/5253/75552 https://www.localcities.ch/fr/associations/lupfig/5261/75552 https://www.localcities.ch/fr/associations/villigen/535...
 - On Ojou: https://ojou.ch/en/listing/?id=uk_NfAjYVZ1hANA-rBciVg
 
-### Tennis Club Brugg (und Padel) (Baden) (club or organization)
-- Activities: Tennis, Squash and padel
-- Addresses: Baden; Gebenstorf; Wettingen
-- About: Sources: https://www.localcities.ch/fr/associations/baden/5057/75552 https://www.localcities.ch/fr/associations/gebenstorf/5069/75552 https://www.localcities.ch/fr/associations/wettingen/5141/75552
-- On Ojou: https://ojou.ch/en/listing/?id=4HjN3XVskL50xvI-sPB_kw
+### UBS Squashclub Zürich (club or organization)
+- Activities: Squash and padel
+- Address: Zürich
+- About: Sources: https://www.localcities.ch/fr/associations/zurich/609/279389
+- On Ojou: https://ojou.ch/en/listing/?id=TEhA232rLj0TjGK2yHpbcg
+
+### UBS Squashclub Zürich (Bäretswil) (club or organization)
+- Activities: Squash and padel
+- Address: Bäretswil
+- About: Sources: https://www.localcities.ch/fr/associations/baretswil/337/222027
+- On Ojou: https://ojou.ch/en/listing/?id=7BjYwTjpFJPQad8Tko_kvQ
+
+### Centre FairPlay (tennis, badminton, squash) (club or organization)
+- Activities: Tennis, Squash and padel, Badminton
+- Address: Tennis FairPlay, Route du Verney 9, Puidoux
+- On Ojou: https://ojou.ch/en/listing/?id=Hl-WFEKXc9guMzHTXSYzmA
 
 ### TENNIS PADEL CLUB COLLOMBEY-MURAZ - TPCCM (club or organization)
 - Activities: Tennis, Squash and padel
-- Address: Collombey-Muraz
+- Address: Tennis Club Collombey-Muraz, Collombey-Muraz
 - About: Sources: https://www.collombey-muraz.ch/commune/clubs-sportifs-166.html
 - On Ojou: https://ojou.ch/en/listing/?id=FVg7DEG6BaxK9DFnlTPbWw
+
+### Tennis & Squash Arena Düdingen (club or organization)
+- Activities: Tennis, Squash and padel
+- Address: Düdingen
+- On Ojou: https://ojou.ch/en/listing/?id=7vH8W2ohwQal4GUYHQCgUA
+
+### Tennis & Padel Club Lyss (club or organization)
+- Activities: Tennis, Squash and padel
+- Address: Tennisanlage Grünau, Lyss
+- Website: http://www.tpc-lyss.ch/
+- About: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=D9GJeX5Lnw2FJ50lU1x4_g
+
+### Tennis Club Brugg (und Padel) (Baden) (club or organization)
+- Activities: Tennis, Squash and padel
+- Addresses: Tennis Baldegg, Baden; Tennisclub, Gebenstorf; Wettingen
+- About: Sources: https://www.localcities.ch/fr/associations/baden/5057/75552 https://www.localcities.ch/fr/associations/gebenstorf/5069/75552 https://www.localcities.ch/fr/associations/wettingen/5141/75552
+- On Ojou: https://ojou.ch/en/listing/?id=4HjN3XVskL50xvI-sPB_kw
+
+### Tennis - Squash - Racketlon (club or organization)
+- Activities: Tennis, Squash and padel
+- Address: Oberrohrdorf
+- Website: http://www.tsrohrdorferberg.ch/
+- About: Sources: https://www.oberrohrdorf.ch/freizeit/vereine/
+- On Ojou: https://ojou.ch/en/listing/?id=v2boiNcUpbIvyhDZN6WF6g
 
 ### Tennis und Squash Rohrdorferberg (club or organization)
 - Activities: Tennis, Squash and padel
@@ -614,15 +626,3 @@
 - Addresses: Oberrohrdorf; Remetschwil
 - About: Sources: https://www.oberrohrdorf.ch/freizeit/vereine/
 - On Ojou: https://ojou.ch/en/listing/?id=cOMhuB5Dv6W2RPnBRmOieA
-
-### UBS Squashclub Zürich (club or organization)
-- Activities: Squash and padel
-- Address: Zürich
-- About: Sources: https://www.localcities.ch/fr/associations/zurich/609/279389
-- On Ojou: https://ojou.ch/en/listing/?id=TEhA232rLj0TjGK2yHpbcg
-
-### UBS Squashclub Zürich (Bäretswil) (club or organization)
-- Activities: Squash and padel
-- Address: Bäretswil
-- About: Sources: https://www.localcities.ch/fr/associations/baretswil/337/222027
-- On Ojou: https://ojou.ch/en/listing/?id=7BjYwTjpFJPQad8Tko_kvQ

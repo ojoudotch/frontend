@@ -1,6 +1,6 @@
 # Musik auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 113 Einträge, nach Postleitzahl sortiert.
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 115 Einträge, nach Postleitzahl sortiert.
 
 ### Sinfonisches Blasorchester SIBO Bern (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -43,6 +43,12 @@
 - Website: https://unichorbern.ch/
 - Beschreibung: Sources: https://bkgv.ch/verband/choere/ https://unichorbern.ch/mitsingen/probeplan/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5A9kSL9L6PtSZE-kywGnZA
+
+### Kavallerie Bereitermusik Bern (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Allwetterplatz, Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12164
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NHJ1ILA_rOTTT0fSNcrsjQ
 
 ### Veteranen Musik Bern-Mittelland (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -274,6 +280,11 @@
 - Website: https://www.wasemusig.ch/
 - Beschreibung: Sources: https://bkmv.ch/vereine/ https://static.windband.ch/vereine.json
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1vnhlNd9gnpAyk8t0YFALw
+
+### Musikschule music-us Grosshöchstetten (Verein oder Organisation)
+- Aktivitäten: Musik, Fussball
+- Adresse: Grosshöchstetten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dw4UwxAJYbRJQDCgjeIePA
 
 ### Jugendchor / Kinderchor Oberemmental (Verein oder Organisation)
 - Aktivitäten: Musik

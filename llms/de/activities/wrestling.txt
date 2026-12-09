@@ -1,6 +1,6 @@
 # Ringen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Ringen (Wrestling (en), Lutte (fr), Lotta (it)). 316 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Ringen (Wrestling (en), Lutte (fr), Lotta (it)). 316 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Ringen, auch Schwingen.
 
@@ -8,8 +8,11 @@ Siehe auch: [Judo](https://ojou.ch/llms/de/activities/judo.txt), [Boxen](https:/
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/wrestling/1.txt): 1 Eintrag
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/wrestling/1.txt): 2 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/wrestling/2.txt): 1 Eintrag
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/wrestling/3.txt): 1 Eintrag
 - [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/wrestling/4.txt): 1 Eintrag
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/wrestling/6.txt): 2 Einträge
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-1.txt): 183 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-2.txt): 129 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/wrestling/6.txt): 10 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/wrestling/8.txt): 2 Einträge
+- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-1.txt): 185 Einträge
+- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/wrestling/no-address-2.txt): 114 Einträge

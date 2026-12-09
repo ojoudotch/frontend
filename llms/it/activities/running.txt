@@ -1,6 +1,6 @@
 # Corsa su Ojou
 
-> Gli annunci su Ojou con l'attività Corsa (Running (en), Course à pied (fr), Laufen (de)). 111 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Corsa (Running (en), Course à pied (fr), Laufen (de)). 111 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Società e gruppi di corsa.
 
@@ -105,12 +105,6 @@ Vedi anche: [Atletica leggera](https://ojou.ch/llms/it/activities/athletics.txt)
 - Indirizzo: Lengnau (BE)
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lengnau-be/869/9372
 - Su Ojou: https://ojou.ch/it/scheda/?id=M2oQQIvihM0vmSaqK-y5hQ
-
-### Hans-Peter Brunner VC International (società o organizzazione)
-- Attività: Pallavolo, Corsa, Ciclismo
-- Indirizzo: Brig-Glis
-- Descrizione: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
-- Su Ojou: https://ojou.ch/it/scheda/?id=t3vX2R0CxJSnrqV4t9h3-Q
 
 ### Heidiland-Runners (società o organizzazione)
 - Attività: Corsa
@@ -293,24 +287,6 @@ Vedi anche: [Atletica leggera](https://ojou.ch/llms/it/activities/athletics.txt)
 - Indirizzo: Wittenbach
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/wittenbach/4273/204708
 - Su Ojou: https://ojou.ch/it/scheda/?id=QV3BtjQCfhIgYj_Za47HLg
-
-### Läuferriege (società o organizzazione)
-- Attività: Ginnastica, Corsa
-- Indirizzo: Adligenswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95284
-- Su Ojou: https://ojou.ch/it/scheda/?id=XSw3PO0qLwviI6t1jy2Pdg
-
-### Läuferriege Ebikon (società o organizzazione)
-- Attività: Ginnastica, Corsa
-- Indirizzo: Ebikon
-- Descrizione: Sources: https://www.ebikon.ch/directories/vereinsverzeichnis
-- Su Ojou: https://ojou.ch/it/scheda/?id=BKyE_8Ezg--vt7q0lAq12w
-
-### Läuferriege Gettnau (società o organizzazione)
-- Attività: Ginnastica, Corsa
-- Indirizzi: Ettiswil; Willisau
-- Descrizione: Sources: https://willisau.ch/tourismus-freizeit/freizeit/vereinsverzeichnis/
-- Su Ojou: https://ojou.ch/it/scheda/?id=A9Fh2jnxjEvLe2IOP8E8GQ
 
 ### Läuferriege KTV Neuenkirch (società o organizzazione)
 - Attività: Ginnastica, Corsa
@@ -651,3 +627,27 @@ Vedi anche: [Atletica leggera](https://ojou.ch/llms/it/activities/athletics.txt)
 - Indirizzo: Olten
 - Descrizione: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Su Ojou: https://ojou.ch/it/scheda/?id=XncCAu98nSMasbuxo7s83g
+
+### Hans-Peter Brunner VC International (società o organizzazione)
+- Attività: Pallavolo, Corsa, Ciclismo
+- Indirizzo: Sportcenter Olympica, Industriestrasse 100, Brig-Glis
+- Descrizione: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=t3vX2R0CxJSnrqV4t9h3-Q
+
+### Läuferriege Ebikon (società o organizzazione)
+- Attività: Ginnastica, Corsa
+- Indirizzo: Street Workout, Ebikon
+- Descrizione: Sources: https://www.ebikon.ch/directories/vereinsverzeichnis
+- Su Ojou: https://ojou.ch/it/scheda/?id=BKyE_8Ezg--vt7q0lAq12w
+
+### Läuferriege (società o organizzazione)
+- Attività: Ginnastica, Corsa
+- Indirizzo: Vitaparcours Meggerwald, Adligenswil
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95284
+- Su Ojou: https://ojou.ch/it/scheda/?id=XSw3PO0qLwviI6t1jy2Pdg
+
+### Läuferriege Gettnau (società o organizzazione)
+- Attività: Ginnastica, Corsa
+- Indirizzi: Ettiswil; Kunz Sport, Leuenplatz 6, Willisau
+- Descrizione: Sources: https://willisau.ch/tourismus-freizeit/freizeit/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=A9Fh2jnxjEvLe2IOP8E8GQ

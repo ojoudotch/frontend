@@ -1,6 +1,6 @@
 # Atletica leggera su Ojou
 
-> Gli annunci su Ojou con l'attività Atletica leggera (Athletics (en), Athlétisme (fr), Leichtathletik (de)). 258 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Atletica leggera (Athletics (en), Athlétisme (fr), Leichtathletik (de)). 258 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Corsa, salti e lanci, di solito in una società.
 
@@ -8,14 +8,13 @@ Vedi anche: [Corsa](https://ojou.ch/llms/it/activities/running.txt), [Triathlon]
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/athletics/1.txt): 11 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/athletics/2.txt): 7 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/athletics/3.txt): 17 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/athletics/4.txt): 6 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/athletics/5.txt): 5 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/athletics/6.txt): 7 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/athletics/7.txt): 3 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/athletics/8.txt): 13 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/athletics/9.txt): 2 annunci
-- [Senza indirizzo (parte 1 di 2)](https://ojou.ch/llms/it/activities/athletics/no-address-1.txt): 159 annunci
-- [Senza indirizzo (parte 2 di 2)](https://ojou.ch/llms/it/activities/athletics/no-address-2.txt): 28 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/athletics/1.txt): 22 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/athletics/2.txt): 10 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/athletics/3.txt): 37 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/athletics/4.txt): 25 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/athletics/5.txt): 17 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/athletics/6.txt): 28 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/athletics/7.txt): 6 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/athletics/8.txt): 54 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/athletics/9.txt): 8 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/athletics/no-address.txt): 51 annunci

@@ -1,6 +1,6 @@
 # Wasserball auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Wasserball (Water polo (en), Water-polo (fr), Pallanuoto (it)). 30 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Wasserball (Water polo (en), Water-polo (fr), Pallanuoto (it)). 30 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Mannschaftssport mit Ball im Schwimmbecken.
 
@@ -12,43 +12,11 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/179152
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3Wm7UKWHz1uUiNEcruXQJw
 
-### Genève Natation 1885 (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Synchronschwimmen, Wasserspringen, Wasserball
-- Adresse: Genève
-- Website: https://www.gn1885.ch/
-- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zl4XrojNDgNqWc_P9OHXpQ
-
-### Lausanne Natation - section water-polo (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Wasserball
-- Adresse: Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/576
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=UGU5zFpMScUuF2s7XipqHA
-
-### Lugano nuoto pallanuoto sincro (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Wasserball
-- Adresse: Lugano
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124040
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=A8iGV67CdyyZDyURt4EJXg
-
 ### Riviera Barracudas Water-Polo (Verein oder Organisation)
 - Aktivitäten: Wasserball
 - Adresse: Riviera
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/riviera/6585/222771
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LP9nXpzdSqdroWYva1UfKw
-
-### Schwimmclub Frauenfeld - Wasserball (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Wasserball
-- Adresse: Frauenfeld
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164556
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LislaP8CA_DcnoWjuqHzvA
-
-### Società Pallanuoto Bissone (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Wasserball
-- Adresse: Bissone
-- Website: https://www.spbissone.ch/
-- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xCQ-kSVLNdAMg_Kfom09uQ
 
 ### Studenten Wasserball Zürich (Verein oder Organisation)
 - Aktivitäten: Wasserball
@@ -90,12 +58,25 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117756
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fTUDr5otCCyUnnDuy30xSg
 
+### Lausanne Natation - section water-polo (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserball
+- Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/576
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UGU5zFpMScUuF2s7XipqHA
+
 ### Lausanne Aquatique (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Synchronschwimmen, Wasserspringen, Wasserball
 - Adressen: Chemin du Viaduc 14, 1008 Prilly; Piscine de Grand-Vennes, Chemin des Abeilles 11, 1010 Lausanne; Piscine de Rovéréaz, Chemin de Rovéréaz 25, 1012 Lausanne
 - Website: https://www.lausanneaquatique.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lFey9KwN_zkt97uVYik22g
+
+### Genève Natation 1885 (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Synchronschwimmen, Wasserspringen, Wasserball
+- Adresse: Summer Climbing Wall, Genève
+- Website: https://www.gn1885.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zl4XrojNDgNqWc_P9OHXpQ
 
 ### Piscine de Bassins (Ort)
 - Aktivitäten: Schwimmen, Aquafit, Wasserball
@@ -148,7 +129,7 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 
 ### Schwimmclub Frosch Aegeri (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Wasserball
-- Adresse: Unterägeri
+- Adresse: Strandbad Lido, Lidostrasse 113, 6314 Unterägeri
 - Website: https://www.scfrosch.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kfQp1ZNx2Q8OwGxnNadfXQ
@@ -160,12 +141,25 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Beschreibung: Indoor and outdoor pools. 3 pools: 50 m swimming pool Diving pool 10 m non-swimmer pool Classes mentioned: swimming lessons, water polo, triathlon, scuba diving, and artistic swimming. Source: https://www.badi-info.ch/ti/tenero-cst.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Vm6hXkPdhiWst6C_gLQeCw
 
+### Società Pallanuoto Bissone (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserball
+- Adresse: Lido Comunale Bissone, Bissone
+- Website: https://www.spbissone.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xCQ-kSVLNdAMg_Kfom09uQ
+
 ### Lugano Aquatics (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Synchronschwimmen, Wasserball
-- Adresse: Lugano
+- Adresse: Piscina comunale Lugano, Viale Castagnola 4, 6900 Lugano
 - Website: https://nuoto.lugano-aquatics.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=e2Vww1o47Y_T1ToGs23F-A
+
+### Lugano nuoto pallanuoto sincro (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserball
+- Adresse: Piscina comunale Lugano, Viale Castagnola 4, Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124040
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A8iGV67CdyyZDyURt4EJXg
 
 ### Hallenbad Leimbach, Zürich (Ort)
 - Aktivitäten: Schwimmen, Aquafit, Wasserball
@@ -201,3 +195,9 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Website: https://www.wpwin.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ohwSayY8iGMdRY1SXFiMSw
+
+### Schwimmclub Frauenfeld - Wasserball (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserball
+- Adresse: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164556
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LislaP8CA_DcnoWjuqHzvA

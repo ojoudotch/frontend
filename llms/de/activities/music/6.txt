@@ -1,6 +1,6 @@
 # Musik auf Ojou: Postleitzahlen 6000-6999: Zentralschweiz und Tessin
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 98 Einträge, nach Postleitzahl sortiert.
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 99 Einträge, nach Postleitzahl sortiert.
 
 ### Brass Band Bürgermusik Luzern (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -173,6 +173,12 @@
 - Adresse: Wilhelmshöchi 3, 6215 Beromünster
 - Beschreibung: Sources: https://static.windband.ch/vereine.json https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0GlglJK1tMqZkGORx7BIMw
+
+### Reitermusik Gunzwil (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Beromünster
+- Beschreibung: Sources: https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=a9_nVHXDDxl6h68KHWGDTg
 
 ### Brass Band MG Egolzwil (Verein oder Organisation)
 - Aktivitäten: Musik

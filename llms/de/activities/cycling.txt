@@ -1,6 +1,6 @@
 # Radsport auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Radsport (Cycling (en), Cyclisme (fr), Ciclismo (it)). 733 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Radsport (Cycling (en), Cyclisme (fr), Ciclismo (it)). 733 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Strassenradsport und Veloclubs.
 
@@ -9,15 +9,15 @@ Siehe auch: [Mountainbike](https://ojou.ch/llms/de/activities/mountain-biking.tx
 ## Nach Region
 
 - [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/cycling/1.txt): 16 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/cycling/2.txt): 5 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/cycling/3.txt): 4 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/cycling/4.txt): 3 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/cycling/5.txt): 3 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/cycling/6.txt): 6 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/cycling/2.txt): 7 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/cycling/3.txt): 13 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/cycling/4.txt): 6 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/cycling/5.txt): 8 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/cycling/6.txt): 10 Einträge
 - [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/cycling/7.txt): 3 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/cycling/8.txt): 5 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/cycling/9.txt): 3 Einträge
-- [Ohne Adresse (Teil 1 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-1.txt): 189 Einträge
-- [Ohne Adresse (Teil 2 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-2.txt): 201 Einträge
-- [Ohne Adresse (Teil 3 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-3.txt): 198 Einträge
-- [Ohne Adresse (Teil 4 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-4.txt): 97 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/cycling/8.txt): 20 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/cycling/9.txt): 5 Einträge
+- [Ohne Adresse (Teil 1 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-1.txt): 188 Einträge
+- [Ohne Adresse (Teil 2 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-2.txt): 202 Einträge
+- [Ohne Adresse (Teil 3 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-3.txt): 200 Einträge
+- [Ohne Adresse (Teil 4 von 4)](https://ojou.ch/llms/de/activities/cycling/no-address-4.txt): 55 Einträge

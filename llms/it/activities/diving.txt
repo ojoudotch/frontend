@@ -1,6 +1,6 @@
 # Tuffi su Ojou
 
-> Gli annunci su Ojou con l'attività Tuffi (Diving (en), Plongeon (fr), Wasserspringen (de)). 171 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Tuffi (Diving (en), Plongeon (fr), Wasserspringen (de)). 171 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Tuffi dal trampolino e dalla piattaforma.
 
@@ -225,13 +225,6 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt), [Nuoto art
 - Descrizione: Sources: https://rhaezuens.ch/freizeit-kultur/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=ljQ0gQeJXAj96FYIF8gFGQ
 
-### Genève Natation 1885 (società o organizzazione)
-- Attività: Nuoto, Nuoto artistico, Tuffi, Pallanuoto
-- Indirizzo: Genève
-- Sito web: https://www.gn1885.ch/
-- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=Zl4XrojNDgNqWc_P9OHXpQ
-
 ### L' OURS SAINT Club de Plongée (società o organizzazione)
 - Attività: Tuffi
 - Indirizzo: Plan-les-Ouates
@@ -328,29 +321,11 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt), [Nuoto art
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/schenkon/2265/104172 https://www.schenkon.ch/freizeit/vereine.html/62
 - Su Ojou: https://ojou.ch/it/scheda/?id=9R59aMswsd9uaO4d-PQitg
 
-### Schwimm- u. Tauchclub St. Margrethen (società o organizzazione)
-- Attività: Nuoto, Tuffi
-- Indirizzo: St. Margrethen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/208660
-- Su Ojou: https://ojou.ch/it/scheda/?id=eLY3Z6J8xOdB6h8lJ6OT_Q
-
-### Schwimmclub Aarefisch (società o organizzazione)
-- Attività: Nuoto, Tuffi
-- Indirizzo: Aarau
-- Sito web: https://aarefisch.ch/
-- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
-- Su Ojou: https://ojou.ch/it/scheda/?id=14HO9Rx0JLQ-GUYy5SRzTg
-
 ### SE ORCA - Polizeitaucher Polizei BL (società o organizzazione)
 - Attività: Tuffi
 - Indirizzo: Liestal
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/liestal/3833/228406
 - Su Ojou: https://ojou.ch/it/scheda/?id=9rdad_ReuTnDTpZ4s7--Nw
-
-### SLRG Sektion Hallwilersee - Tauchgruppe (società o organizzazione)
-- Attività: Nuoto, Tuffi
-- Indirizzo: Windisch
-- Su Ojou: https://ojou.ch/it/scheda/?id=A5BoLfYTBYhD9kJgGYyXMg
 
 ### Sporttauchclub Delphin (società o organizzazione)
 - Attività: Tuffi
@@ -906,11 +881,6 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt), [Nuoto art
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/296422
 - Su Ojou: https://ojou.ch/it/scheda/?id=6BXZb6h9n_DlQcshY7-3Sw
 
-### Tauchgruppe SLRG Chur (società o organizzazione)
-- Attività: Nuoto, Tuffi
-- Indirizzo: Chur
-- Su Ojou: https://ojou.ch/it/scheda/?id=F6nZtreMEvV4CRny4_nvdQ
-
 ### Tauchgruppe Sunshine Divers, St. Gallen (società o organizzazione)
 - Attività: Tuffi
 - Indirizzo: St. Gallen
@@ -1042,3 +1012,33 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt), [Nuoto art
 - Sito web: https://www.lausanneaquatique.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
 - Su Ojou: https://ojou.ch/it/scheda/?id=lFey9KwN_zkt97uVYik22g
+
+### Genève Natation 1885 (società o organizzazione)
+- Attività: Nuoto, Nuoto artistico, Tuffi, Pallanuoto
+- Indirizzo: Summer Climbing Wall, Genève
+- Sito web: https://www.gn1885.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=Zl4XrojNDgNqWc_P9OHXpQ
+
+### Schwimmclub Aarefisch (società o organizzazione)
+- Attività: Nuoto, Tuffi
+- Indirizzo: Sportanlage Alte Kantonsschule, Tellistrasse 80, Aarau
+- Sito web: https://aarefisch.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Su Ojou: https://ojou.ch/it/scheda/?id=14HO9Rx0JLQ-GUYy5SRzTg
+
+### SLRG Sektion Hallwilersee - Tauchgruppe (società o organizzazione)
+- Attività: Nuoto, Tuffi
+- Indirizzo: Windisch
+- Su Ojou: https://ojou.ch/it/scheda/?id=A5BoLfYTBYhD9kJgGYyXMg
+
+### Tauchgruppe SLRG Chur (società o organizzazione)
+- Attività: Nuoto, Tuffi
+- Indirizzo: Freibad Obere Au, Grossbruggerweg 6, Chur
+- Su Ojou: https://ojou.ch/it/scheda/?id=F6nZtreMEvV4CRny4_nvdQ
+
+### Schwimm- u. Tauchclub St. Margrethen (società o organizzazione)
+- Attività: Nuoto, Tuffi
+- Indirizzo: Mineralheilbad St. Margrethen, Walzenhauserstrasse 2, St. Margrethen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/st-margrethen/4365/208660
+- Su Ojou: https://ojou.ch/it/scheda/?id=eLY3Z6J8xOdB6h8lJ6OT_Q

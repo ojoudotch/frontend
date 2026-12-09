@@ -276,13 +276,6 @@
 - Beschreibung: Sources: https://solothurner-choere.ch/chorverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hZzAOqg_YvduFI8cYguvHg
 
-### Concert Band Langendorf (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adressen: Schulhausstrasse 2, Langendorf; Konzertsaal, Untere Steingrubenstrasse 1, Solothurn
-- Website: https://www.cblangendorf.ch/
-- Beschreibung: Sources: https://www.sobv-online.ch/vereine/ https://static.windband.ch/vereine.json
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xunJxG6pdSuAd36n079SGg
-
 ### Junger Chor Solothurn (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Konzertsaal, Untere Steingrubenstrasse 1, Solothurn
@@ -310,6 +303,13 @@
 - Website: https://www.kantorei-solothurn.ch/
 - Beschreibung: Sources: https://solothurner-choere.ch/chorverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XzDSTmRll0Do8Sd553duyQ
+
+### Concert Band Langendorf (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adressen: Schulhausstrasse 2, Langendorf; Konzertsaal, Untere Steingrubenstrasse 1, Solothurn
+- Website: https://www.cblangendorf.ch/
+- Beschreibung: Sources: https://www.sobv-online.ch/vereine/ https://static.windband.ch/vereine.json
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xunJxG6pdSuAd36n079SGg
 
 ### MG Flumenthal (Verein oder Organisation)
 - Aktivitäten: Musik

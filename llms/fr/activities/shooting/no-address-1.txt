@@ -1,4 +1,4 @@
-# Tir sur Ojou : Sans adresse (partie 1 sur 26)
+# Tir sur Ojou : Sans adresse (partie 1 sur 25)
 
 > Fait partie de [Tir sur Ojou](https://ojou.ch/llms/fr/activities/shooting.txt). 202 annonces, triées par code postal.
 
@@ -274,20 +274,6 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/235482
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=p4y4c4oOgYpWl6vqr8A1GA
 
-### Affoltern a.A., Pistolenschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Affoltern am Albis
-- Site web : https://www.psgaffoltern.com/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=II8n-cDKhakxa13hNN5I3g
-
-### Affoltern a.A., Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Affoltern am Albis
-- Site web : https://sps-affoltern.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pvJa2h1fMDyYgV1y1OTp1w
-
 ### Affoltern Bezirksschützenverein (club ou organisation)
 - Activités : Tir
 - Adresse : Affoltern am Albis
@@ -351,13 +337,6 @@
 - Adresse : Zürich
 - Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/230234
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ggzzdrBURD5jyhkBzAMjTA
-
-### Albisrieden-Urdorf, Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Urdorf
-- Site web : https://www.xn--sportschtzen-albisrieden-2sc.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oNqpYYjBn3iN_mGue92XAQ
 
 ### Albula Sportschützen (club ou organisation)
 - Activités : Tir
@@ -1063,11 +1042,6 @@
 - Adresse : Herisau
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HvDJlnIzQIw5hxzUVf7GrA
 
-### Armbrustschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Flums
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=T6XRTNcODr84U-0uVTfTwg
-
 ### Armbrustschützengesellschaft (Flums) (club ou organisation)
 - Activités : Tir
 - Adresse : Flums
@@ -1150,3 +1124,27 @@
 - Adresse : Gersau
 - Description : Sources: https://www.localcities.ch/fr/associations/gersau/2473/114152
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nMxAAvMZ1x7zDbyNzjySfg
+
+### Armbrustschützenverein Affoltern am Albis und Umgebung (club ou organisation)
+- Activités : Tir
+- Adresse : Affoltern am Albis
+- Description : Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/192396
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FvaG83BCXhlR5wcx1vqU-A
+
+### Armbrustschützenverein Ägerital (club ou organisation)
+- Activités : Tir
+- Adresse : Oberägeri
+- Description : Sources: https://www.localcities.ch/fr/associations/oberageri/2689/247446
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zk-lEVp0H6d4ow6TmZj6aQ
+
+### Armbrustschützenverein Altstätten (club ou organisation)
+- Activités : Tir
+- Adresse : Altstätten
+- Description : Sources: https://www.localcities.ch/fr/associations/altstatten/4337/247654
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PqmkbbMMsaDOR_OGEkLFBg
+
+### Armbrustschützenverein Andelfingen (club ou organisation)
+- Activités : Tir
+- Adresse : Andelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kleinandelfingen/109/233010 https://www.localcities.ch/fr/associations/marthalen/113/161000 https://www.localcities.ch/fr/associations/andelfingen/93/233010
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tya4XLXaZfLw-ElToCrZIg

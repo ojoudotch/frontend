@@ -1,6 +1,6 @@
 # Schiessen auf Ojou: Ohne Adresse (Teil 1 von 27)
 
-> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 193 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 194 Einträge, nach Postleitzahl sortiert.
 
 ### 1. Schützenmeister, (Verein oder Organisation)
 - Aktivitäten: Schiessen
@@ -274,20 +274,6 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/235482
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=p4y4c4oOgYpWl6vqr8A1GA
 
-### Affoltern a.A., Pistolenschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Affoltern am Albis
-- Website: https://www.psgaffoltern.com/
-- Beschreibung: Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=II8n-cDKhakxa13hNN5I3g
-
-### Affoltern a.A., Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Affoltern am Albis
-- Website: https://sps-affoltern.ch/
-- Beschreibung: Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pvJa2h1fMDyYgV1y1OTp1w
-
 ### Affoltern Bezirksschützenverein (Verein oder Organisation)
 - Aktivitäten: Schiessen
 - Adresse: Affoltern am Albis
@@ -351,13 +337,6 @@
 - Adresse: Zürich
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/230234
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ggzzdrBURD5jyhkBzAMjTA
-
-### Albisrieden-Urdorf, Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Urdorf
-- Website: https://www.xn--sportschtzen-albisrieden-2sc.ch/
-- Beschreibung: Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oNqpYYjBn3iN_mGue92XAQ
 
 ### Albula Sportschützen (Verein oder Organisation)
 - Aktivitäten: Schiessen
@@ -1063,11 +1042,6 @@
 - Adresse: Herisau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HvDJlnIzQIw5hxzUVf7GrA
 
-### Armbrustschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Flums
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=T6XRTNcODr84U-0uVTfTwg
-
 ### Armbrustschützengesellschaft (Flums) (Verein oder Organisation)
 - Aktivitäten: Schiessen
 - Adresse: Flums
@@ -1097,3 +1071,32 @@
 - Adresse: Herisau
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199488
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MIiJ-QlyO4929_uEfI6RfQ
+
+### Armbrustschützengesellschaft Neuheim (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Neuheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/neuheim/2649/110512
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1TT5Bjs6fdvxDmjLs4DyuA
+
+### Armbrustschützengesellschaft Schwarzenburg (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cnGdbnO_KCSWsLr37QMNgQ
+
+### Armbrustschützengesellschaft Schwarzenburg (Uetendorf) (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Uetendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uetendorf/1905/32636
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cB5GnGlPYiZivNin2jVCkA
+
+### Armbrustschützengesellschaft Thun (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Thun
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kiwNJDH-jWMgkUVi6SSz9w
+
+### Armbrustschützengesellschaft Waldstatt (Verein oder Organisation)
+- Aktivitäten: Schiessen
+- Adresse: Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199496
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JiLAvhwdcQzuw3-HOsLsFQ

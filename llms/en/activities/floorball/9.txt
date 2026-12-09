@@ -1,6 +1,6 @@
 # Floorball on Ojou: Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland
 
-> Part of [Floorball on Ojou](https://ojou.ch/llms/en/activities/floorball.txt). 10 listings, sorted by postal code.
+> Part of [Floorball on Ojou](https://ojou.ch/llms/en/activities/floorball.txt). 12 listings, sorted by postal code.
 
 ### Spiders St. Margrethen (club or organization)
 - Activities: Floorball
@@ -13,6 +13,17 @@
 - Address: Oberstufenzentrum OSZ Gais, Gais AR
 - About: Sources: https://wc.swissunihockey.ch/clubs
 - On Ojou: https://ojou.ch/en/listing/?id=AgBEuEEteweilD-UnmP5Lw
+
+### UHC Teufen / Bühler (Unihockeyclub) (club or organization)
+- Activities: Floorball, Ice hockey
+- Address: Eisbahn, Bühler
+- On Ojou: https://ojou.ch/en/listing/?id=tmQaMIUbXfdOpK4BaZlReA
+
+### Unihockeyclub Herisau (club or organization)
+- Activities: Floorball, Ice hockey
+- Address: Eishalle herisau, Herisau
+- About: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200188
+- On Ojou: https://ojou.ch/en/listing/?id=cXDViAkivJ9wgVESxUQuGA
 
 ### Degersheimer All-Stars (club or organization)
 - Activities: Floorball

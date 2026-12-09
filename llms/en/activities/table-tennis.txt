@@ -1,6 +1,6 @@
 # Table tennis on Ojou
 
-> Listings on Ojou with the activity Table tennis (Tennis de table (fr), Tischtennis (de), Tennis da tavolo (it)). 536 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Table tennis (Tennis de table (fr), Tischtennis (de), Tennis da tavolo (it)). 536 listings, sorted by postal code. Published listings as of 2026-12-09.
 
 Table tennis (ping-pong) clubs and public tables.
 
@@ -8,14 +8,13 @@ Also look at: [Badminton](https://ojou.ch/llms/en/activities/badminton.txt), [Te
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/table-tennis/1.txt): 33 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/table-tennis/2.txt): 15 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/table-tennis/3.txt): 32 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/table-tennis/4.txt): 22 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/table-tennis/5.txt): 9 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/table-tennis/6.txt): 17 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/table-tennis/7.txt): 1 listing
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/table-tennis/8.txt): 34 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/table-tennis/9.txt): 9 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/table-tennis/no-address-1.txt): 191 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/table-tennis/no-address-2.txt): 173 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/table-tennis/1.txt): 87 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/table-tennis/2.txt): 30 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/table-tennis/3.txt): 89 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/table-tennis/4.txt): 58 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/table-tennis/5.txt): 35 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/table-tennis/6.txt): 53 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/table-tennis/7.txt): 6 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/table-tennis/8.txt): 100 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/table-tennis/9.txt): 29 listings
+- [No address](https://ojou.ch/llms/en/activities/table-tennis/no-address.txt): 49 listings

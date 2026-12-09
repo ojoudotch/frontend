@@ -1,6 +1,6 @@
 # Musik auf Ojou: Postleitzahlen 5000-5999: Aargau
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 36 Einträge, nach Postleitzahl sortiert.
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 39 Einträge, nach Postleitzahl sortiert.
 
 ### MG Erlinsbach (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -42,6 +42,23 @@
 - Website: https://www.mgmuhen.ch/
 - Beschreibung: Sources: https://static.windband.ch/vereine.json
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Wtt3He0mWuiVr-VJhSzzIA
+
+### Jodlerklub Echo Reitnau (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Reitnau
+- Beschreibung: Sources: https://www.reitnau.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fXXCj-uyYsteJ3tPRje1jA
+
+### Kirchenchor Reitnau (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Reitnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QRvwe3xb2EOhhV5_PpkoDA
+
+### Musikverein Reitnau (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Reitnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reitnau/5717/73088
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y7mGlje7oJe_66ekBLfz3Q
 
 ### MG Wittnau (Verein oder Organisation)
 - Aktivitäten: Musik

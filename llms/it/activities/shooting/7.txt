@@ -1,6 +1,6 @@
 # Tiro su Ojou: Codici postali 7000-7999: Grigioni
 
-> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 36 annunci, ordinati per codice postale.
+> Parte di [Tiro su Ojou](https://ojou.ch/llms/it/activities/shooting.txt). 38 annunci, ordinati per codice postale.
 
 ### Chur Freischützen Grütli (società o organizzazione)
 - Attività: Tiro
@@ -30,7 +30,7 @@
 
 ### Schützenbezirk Plessur (società o organizzazione)
 - Attività: Tiro
-- Indirizzo: Domat Ems
+- Indirizzo: Schiessanlage La Val, Via la Val 28, 7013 Domat Ems
 - Sito web: https://www.sb-plessur.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=lfLXtJwV-0aTaGUdOhecvg
 
@@ -108,6 +108,13 @@
 - Indirizzo: La Resgia, 7188 Sedrun
 - Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Su Ojou: https://ojou.ch/it/scheda/?id=kdNEOX8lIv4IP1WFxTb1og
+
+### Zizers Sportschützen (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Ochsengasse 27, Zizers
+- Sito web: https://www.sportschuetzen-zizers.ch/
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/zizers/4917/236626
+- Su Ojou: https://ojou.ch/it/scheda/?id=CNe0zhtM4WgOGRYTubQVJQ
 
 ### Küblis Pistolenschützen (società o organizzazione)
 - Attività: Tiro
@@ -197,6 +204,12 @@
 - Indirizzo: Zuoz
 - Sito web: https://sb-bernina.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=pHQVOcWXcGKWK18pI0B7ZA
+
+### Susch Società da tregants (società o organizzazione)
+- Attività: Tiro
+- Indirizzo: Zernez
+- Descrizione: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Su Ojou: https://ojou.ch/it/scheda/?id=YyJW89xuqnflun_SWY8epw
 
 ### Chalavaina Val Müstair Società da tregants (società o organizzazione)
 - Attività: Tiro

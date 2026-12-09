@@ -1,6 +1,6 @@
 # Wandern auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Wandern (Hiking (en), Randonnée (fr), Escursionismo (it)). 175 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Wandern (Hiking (en), Randonnée (fr), Escursionismo (it)). 175 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Wandergruppen und Wanderungen.
 
@@ -215,11 +215,6 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sarnen/2625/97456
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kSgqEnJXotduEVNeuNh_kA
 
-### Schwimm- und Wanderclub Glarnerland (Verein oder Organisation)
-- Aktivitäten: Schwimmen, Wandern
-- Adresse: Glarus Nord
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9xb9tt-v7N4aEQ5MpRME1w
-
 ### Senioren Münsingen Männer + Frauen Wandern (Verein oder Organisation)
 - Aktivitäten: Wandern
 - Adresse: Münsingen
@@ -418,12 +413,6 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Aktivitäten: Wandern
 - Adresse: Ostermundigen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MIgbhc7kC-FVhIJI2MO6eA
-
-### The Wanderer US-Car-Club Sursee (Verein oder Organisation)
-- Aktivitäten: Fussball, Wandern
-- Adresse: Geuensee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104868
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cX2W_dY_-bVM5fzuR5Ty1g
 
 ### Touristenclub Geissfluh (Wandern, Bergsteigen, Ski, Schneeschuh) (Verein oder Organisation)
 - Aktivitäten: Ski, Bergsteigen, Wandern
@@ -1022,3 +1011,14 @@ Siehe auch: [Bergsteigen](https://ojou.ch/llms/de/activities/mountaineering.txt)
 - Website: https://www.sc-linden.ch/
 - Beschreibung: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/linden/1357/33420
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EuuLtbhuXl1QaES3mbksQQ
+
+### The Wanderer US-Car-Club Sursee (Verein oder Organisation)
+- Aktivitäten: Fussball, Wandern
+- Adresse: Geuensee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104868
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cX2W_dY_-bVM5fzuR5Ty1g
+
+### Schwimm- und Wanderclub Glarnerland (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wandern
+- Adresse: lintharena, Glarus Nord
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9xb9tt-v7N4aEQ5MpRME1w

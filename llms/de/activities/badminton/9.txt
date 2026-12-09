@@ -1,6 +1,6 @@
 # Badminton auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 5 Einträge, nach Postleitzahl sortiert.
+> Teil von [Badminton auf Ojou](https://ojou.ch/llms/de/activities/badminton.txt). 8 Einträge, nach Postleitzahl sortiert.
 
 ### Badminton St. Gallen (Verein oder Organisation)
 - Aktivitäten: Badminton
@@ -29,6 +29,24 @@
 - Website: https://bcwil.ch/
 - Beschreibung: Sources: https://www.swiss-badminton.ch/breitensport/badminton-spielen/club-und-centersuche/clubs/ https://www.localcities.ch/fr/associations/wil-sg/4561/220943 https://www.stadtwil.ch/directories/vereinsverzeichnis https://www.localcities.ch/fr/associations/wilen-tg/6117/215072
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4jTZWZemfquO4ERVzjVTqw
+
+### Badminton Club Wil (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Sporthalle Sonnenhof, Bronschhoferstrasse 43, Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/220943 https://www.stadtwil.ch/directories/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dLxUoPkSjfElBF51-aaVRQ
+
+### Badminton-Club Wil SG (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Sporthalle Sonnenhof, Bronschhoferstrasse 43, Wilen (TG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wilen-tg/6117/215072
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KKVPGc07UU48xtu-SD4rDg
+
+### BiB - Badminton in Bronschhofen (Verein oder Organisation)
+- Aktivitäten: Badminton
+- Adresse: Sporthalle Sonnenhof, Bronschhoferstrasse 43, Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/215856 https://www.stadtwil.ch/directories/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BUisOU4sbPj_g5ZJ4QITaw
 
 ### Tennis- und Eventhalle Toggenburg (Verein oder Organisation)
 - Aktivitäten: Tennis, Squash, Badminton

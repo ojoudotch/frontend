@@ -1,6 +1,6 @@
 # Skiing on Ojou: No address (part 1 of 6)
 
-> Part of [Skiing on Ojou](https://ojou.ch/llms/en/activities/skiing.txt). 190 listings, sorted by postal code.
+> Part of [Skiing on Ojou](https://ojou.ch/llms/en/activities/skiing.txt). 189 listings, sorted by postal code.
 
 ### ACM Ski Team (club or organization)
 - Activities: Skiing
@@ -89,12 +89,6 @@
 - Address: Saint-George
 - Website: https://www.skidefond.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=_T2KMgFOkYCM_E6T7t9jDw
-
-### Circolo Operaio Boglia (sezioni Calcio, Ricreativa, Sci&Snow, Skater) (club or organization)
-- Activities: Circus, Football, Skiing
-- Address: Lugano
-- About: Sources: https://www.localcities.ch/fr/associations/lugano/6413/125688
-- On Ojou: https://ojou.ch/en/listing/?id=z3h0vMIFrh4BCE5jukgxUA
 
 ### Club 365 Ski- und Surfclub Schöftland (club or organization)
 - Activities: Water sports, Skiing
@@ -303,11 +297,6 @@
 - Address: Icogne
 - About: Sources: https://www.localcities.ch/fr/associations/icogne/8205/241542 http://www.icogne.ch/fr/vie-locale/culture-sport-et-loisirs/
 - On Ojou: https://ojou.ch/en/listing/?id=xm_EH1HLlCBtn7ljSDVdAg
-
-### Luzern Skiclub SATUS (club or organization)
-- Activities: Gymnastics, Skiing
-- Address: Luzern
-- On Ojou: https://ojou.ch/en/listing/?id=lrgOmOvReFUSb802MelgNw
 
 ### Mollendruz ski de fond (club or organization)
 - Activities: Skiing, Cross-country skiing
@@ -1146,3 +1135,9 @@
 - Address: Crans-Montana
 - About: Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
 - On Ojou: https://ojou.ch/en/listing/?id=nM5gIGaGajsxjnMHFTP2lw
+
+### Ski Club Mont-Soleil (club or organization)
+- Activities: Skiing
+- Address: Saint-Imier
+- About: Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=WxZGYmBk1RlEg81AK9v6dw

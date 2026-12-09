@@ -1,6 +1,12 @@
 # Eishockey auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 10 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 18 Einträge, nach Postleitzahl sortiert.
+
+### Eislauf-Hockey-Schule Stadtbären St. Gallen (Verein oder Organisation)
+- Aktivitäten: Eishockey, Eislaufen
+- Adresse: Eishalle Lerchenfeld, Zürcher Strasse 152, St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kj2CQcvOSOBTNvkZ8RBdeg
 
 ### Eissportzentrum Lerchenfeld (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -15,17 +21,54 @@
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101168
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4EQicuftsnhMPlie9AGSFw
 
+### UHC Teufen / Bühler (Unihockeyclub) (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Eisbahn, Bühler
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tmQaMIUbXfdOpK4BaZlReA
+
+### Blue Guard Hockey Team (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h8AY8RYIoWbuGL-Hwcl-5A
+
+### EHC - Polysport Herisau (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2-GgPPIZM4T6K6nRHCqDLA
+
+### EHC DURAZELL (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7HCKtpmmhY6UP6yBRHM5Aw
+
+### EHC Säntis 90 (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sPU4NINWx0l68cPshEzB-Q
+
 ### Eishalle Herisau (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Kasernenstrasse 71, 9100 Herisau
 - Beschreibung: Indoor rink. Home rink of Blue Guard Hockey Team, Schlittschuh-Club Herisau. Sources: https://www.sihf.ch/de/game-center/club/teams/101037 https://www.openstreetmap.org/node/4241275546 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1YtGeLNl1kaq3W7kRjI4vQ
 
+### Red Bulls Ice Hockey Club (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kqI6M7KB3Ret4paMIfCNFA
+
 ### Schlittschuh-Club Herisau (Verein oder Organisation)
 - Aktivitäten: Eishockey
 - Adresse: Sportzentrum Herisau, Kasernenstrasse 71, 9100 Herisau
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101037
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fKvoQZ1HHshRru9lKOLpBg
+
+### Unihockeyclub Herisau (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Eishalle herisau, Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200188
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cXDViAkivJ9wgVESxUQuGA
 
 ### Kunsteisbahn Uzehalle (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling

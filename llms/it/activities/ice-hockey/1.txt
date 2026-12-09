@@ -1,6 +1,6 @@
 # Hockey su ghiaccio su Ojou: Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese
 
-> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 50 annunci, ordinati per codice postale.
+> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 97 annunci, ordinati per codice postale.
 
 ### Patinoire de Montchoisi (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -14,11 +14,52 @@
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103122
 - Su Ojou: https://ojou.ch/it/scheda/?id=nTPsIXDjeSvKLYsVMcgGqA
 
+### HC Prilly Black Panthers (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Prilly
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/prilly/7085/292498
+- Su Ojou: https://ojou.ch/it/scheda/?id=hjfX-yki6sauycAWb-nGdQ
+
+### HC Renens Vipers (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Renens (VD)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/293598
+- Su Ojou: https://ojou.ch/it/scheda/?id=oh4Rn9qRUDik3jRSliFVLQ
+
+### Lausanne HC Féminin (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Jouxtens-Mézery
+- Su Ojou: https://ojou.ch/it/scheda/?id=ndsSjAKzNFJVwUqWX4aXZg
+
+### Lausanne HC Féminin (Jouxtens-Mézery) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Jouxtens-Mézery
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/jouxtens-mezery/7073/308161
+- Su Ojou: https://ojou.ch/it/scheda/?id=qygoaKbKGh0q_eazuIQKMA
+
+### Lausanne HC Féminin (Prilly) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Prilly
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/prilly/7085/308161
+- Su Ojou: https://ojou.ch/it/scheda/?id=uopYc6-sjEmAgQs280JThg
+
 ### LHC Academy Sàrl (società o organizzazione)
 - Attività: Hockey su ghiaccio
 - Indirizzo: Vaudoise Aréna, Ch.du. Viaduc 14, 1008 Lausanne
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103035
 - Su Ojou: https://ojou.ch/it/scheda/?id=QoHDGu1l7opjyQfZNEAfCg
+
+### Royal HC Lausanne (Jouxtens-Mézery) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Jouxtens-Mézery
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/jouxtens-mezery/7073/308197
+- Su Ojou: https://ojou.ch/it/scheda/?id=qFiW9OCCZRaEFZ82iMzNiQ
+
+### Royal HC Lausanne (Prilly) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: L'aréna, Prilly
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/prilly/7085/308197
+- Su Ojou: https://ojou.ch/it/scheda/?id=aFmc-PYOB6Tp6zRr4d7ZXA
 
 ### Vaudoise Aréna (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -45,12 +86,36 @@
 - Sito web: https://forwardhc.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=hPykJ5XMDgl47qqulQkAog
 
+### HC Forward Morges (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Eaux Minérales, Avenue Henry-Warnery 8, Morges
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/morges/7285/292518
+- Su Ojou: https://ojou.ch/it/scheda/?id=HXlgDgKiTYn_n1K-f8poQg
+
+### HC Forward-Morges (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Eaux Minérales, Avenue Henry-Warnery 8, Morges
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/morges/7285/307547
+- Su Ojou: https://ojou.ch/it/scheda/?id=0hfriy_XkkQu9nmqHEj3NA
+
+### HC Forward-Morges (LA) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Eaux Minérales, Avenue Henry-Warnery 8, Morges
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/morges/7285/308067
+- Su Ojou: https://ojou.ch/it/scheda/?id=_cOrg_TNJUBmzC7REufTLw
+
 ### Patinoire des Eaux Minérales (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
 - Indirizzo: Avenue Wanery 8, 1110 Morges
 - Sito web: https://www.ccmorges.ch/
 - Descrizione: Indoor rink. Home rink of Forward Morges Association, HC Marcelin, HC Nyon. Sources: https://www.sihf.ch/de/game-center/club/teams/103036 https://www.openstreetmap.org/node/11171028714 https://www.openstreetmap.org/way/1220230748 https://www.openstreetmap.org/way/1220230749 https://www.openstreet...
 - Su Ojou: https://ojou.ch/it/scheda/?id=1KmP1I-GULzWEP1itJkLyQ
+
+### Unihockey Club Yens-Morges (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzi: Yens; Patinoire des Eaux Minérales, Avenue Henry-Warnery 8, Morges
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/yens/7265/299419 https://www.yens.ch/culture-sport-loisirs/societes-locales https://www.localcities.ch/fr/associations/morges/7285/299419
+- Su Ojou: https://ojou.ch/it/scheda/?id=9JUAAfKt1qjxeyUH0vyxWg
 
 ### Hockey libre (attività settimanale)
 - Attività: Hockey su ghiaccio, Hockey libero
@@ -85,11 +150,63 @@
 - Descrizione: Indoor rink. Home rink of HC Trois-Chêne. Sources: https://www.sihf.ch/de/game-center/club/teams/103029 https://www.openstreetmap.org/node/3681997645 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=K5cveKmiwJnkolRtjpHo7g
 
+### Ass. Genève-Servette HC Féminin (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=rGam8Ipg3gi8GuiG-p4TKQ
+
+### Black Boys Hockey Club (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=01aJSm9GM-Jn49utu4VAEw
+
+### Genève Futur Hockey (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=s6MoZ1mwJNWD4OdUwYfjYg
+
+### Genève-Servette HC (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/219397
+- Su Ojou: https://ojou.ch/it/scheda/?id=UGAslKpPW4BqwmVG5S_uhQ
+
+### Genève-Servette HC (LA) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=GQ1ankcDNQDOZjK4tCMPzA
+
+### Genève-Servette HC (LN) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=NJ8BdEtM_08dAEhAEY1asA
+
+### Grand-Saconnex Unihockey Club (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=oaQpt0rF7ZlCHvsdOf905g
+
+### HC Academique Genève-Uni (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=gHnjkVBY9FSe9jaybrb52w
+
 ### Patinoire des Vernets (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Rue Francois-Dussaud 10, 1227 Les Acacias
 - Descrizione: Indoor rink. Home rink of Ass. Genève-Servette HC Féminin, Genève Futur Hockey, Genève-Servette HC, HC Académique Genève-Uni. Sources: https://www.sihf.ch/de/game-center/club/teams/103154 https://www.openstreetmap.org/node/6940428767 https://www.openstreetmap.org/way/15243920 https://www.openstre...
 - Su Ojou: https://ojou.ch/it/scheda/?id=RkJARgIlzrDBaR6a_7nK9g
+
+### Servette HC (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Vernets, Genève
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/geneve/8561/227438
+- Su Ojou: https://ojou.ch/it/scheda/?id=sZOJ8MN6xOELjPrjyxPZaA
+
+### Servette HC Hockey sur gazon (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Patinoire des Vernets, Genève
+- Su Ojou: https://ojou.ch/it/scheda/?id=mZW0J9yEMrTVCI8vl-YLQw
 
 ### Patinoire de Plan-les-Ouates (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -111,12 +228,25 @@
 - Età: da 5 a 6 anni
 - Su Ojou: https://ojou.ch/it/scheda/?id=zv6ZS5lLLPuadd1NddxDFQ
 
+### HC Nyon (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire de Nyon, Rue de Rive, Nyon
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nyon/7397/293586
+- Su Ojou: https://ojou.ch/it/scheda/?id=YCYwxJnk0RoFED_bIVi2xg
+
 ### Hockey Club de Nyon (società o organizzazione)
 - Attività: Hockey su ghiaccio, Pattinaggio
 - Indirizzo: Rue de Rive 11, 1260 Nyon
 - Sito web: https://hcnyon.ch/
 - Descrizione: Club de hockey depuis 1974 Ecole de hockey sur glace et de patinage artistique
 - Su Ojou: https://ojou.ch/it/scheda/?id=WZ9iB9GGKIAo5F-scj4nNw
+
+### Hockey Club Nyon (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire de Nyon, Rue de Rive, Nyon
+- Sito web: https://www.hcnyon.ch/
+- Descrizione: Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
+- Su Ojou: https://ojou.ch/it/scheda/?id=MRmjwHibrgpRK9Zpx107Nw
 
 ### Hockey libre (attività settimanale)
 - Attività: Hockey su ghiaccio, Hockey libero
@@ -183,6 +313,12 @@
 - Sito web: https://www.st-cergue.ch/index.php/activites/33577
 - Su Ojou: https://ojou.ch/it/scheda/?id=9pLg4pyxOavzU_LM2k96QQ
 
+### Unihockey Club Le Vaud (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Terrain Multi-Sports, Le Vaud
+- Descrizione: Sources: https://levaud.ch/vie-locale/
+- Su Ojou: https://ojou.ch/it/scheda/?id=tLKMxEqYYm498-p7PKSE7w
+
 ### Hockey libre (attività settimanale)
 - Attività: Hockey libero, Hockey su ghiaccio
 - Indirizzo: Route de Saint-Loup, 1290 Versoix
@@ -195,11 +331,22 @@
 - Sito web: https://www.facebook.com/people/Versoix-on-Ice/100063735870830/
 - Su Ojou: https://ojou.ch/it/scheda/?id=wKwC2RBEj_IJhMzT_5C5Zg
 
+### Bellevue-Genthod Hockey Club (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire de la Vigne Blanche, Chemin des Tuileries 148, Bellevue
+- Su Ojou: https://ojou.ch/it/scheda/?id=_t57beWrOp1tasgwn7olnQ
+
 ### HC Vallorbe (società o organizzazione)
 - Attività: Hockey su ghiaccio
 - Indirizzo: Patinoire du Frézillon, Route du Frézillon 1, 1337 Vallorbe
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103085
 - Su Ojou: https://ojou.ch/it/scheda/?id=bN-bC57kc-8jqkL2sg-9aA
+
+### Hockey-Club Vallorbe (HCV) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire, Vallorbe
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/vallorbe/7505/292538
+- Su Ojou: https://ojou.ch/it/scheda/?id=Fhcr2REzoEDdVKsu9dC17A
 
 ### Patinoire du Frézillon (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -220,11 +367,52 @@
 - Descrizione: Indoor rink. Home rink of HC Sioux, HC Yverdon-les-Bains, HCPC, Old Tigers Yverdon. Sources: https://www.sihf.ch/de/game-center/club/teams/103067 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patinoire-couverte-dyverdon-les-bains/
 - Su Ojou: https://ojou.ch/it/scheda/?id=YYo1dgteR-J6MQjUDr2cmQ
 
+### Lokomotiv Unihockeyclub Ste-Croix (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Patinoire, Sainte-Croix
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sainte-croix/7045/287002
+- Su Ojou: https://ojou.ch/it/scheda/?id=FKXo7F9mZDWJZd4LuOJ71A
+
+### Unihockey Club Payerne (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Payerne
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/payerne/7601/286638
+- Su Ojou: https://ojou.ch/it/scheda/?id=_j0Y6tzskYt7qV1hqQtIrw
+
+### ECOLE DE HOCKEY DES GRIFFONS (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Paccots, Route des Dailles 46a, Châtel-Saint-Denis
+- Sito web: https://www.lesgriffons.ch/ecole-de-hockey
+- Descrizione: Sources: https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=GQJieLcSoAMUMh3z472YMQ
+
+### HC Les Griffons (Châtel-Saint-Denis) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire des Paccots, Route des Dailles 46a, Châtel-Saint-Denis
+- Sito web: https://www.lesgriffons.ch/
+- Descrizione: Sources: https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=ssSZD442SEtTa9Z4s-oMzQ
+
 ### Patinoire des Paccots (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Route des Dailles 46a, 1619 Les Paccots
 - Descrizione: Indoor rink. Sources: https://www.openstreetmap.org/way/215894829 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=7lLCiA6e_HUGZ4uHAHTv6g
+
+### HC Bulle-La-Gruyére (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Espace Gruyère, Rue de Vevey 136, Bulle
+- Su Ojou: https://ojou.ch/it/scheda/?id=WyqCsfyITanJCya7zClHUQ
+
+### HC Les Griffons (Bulle) (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Espace Gruyère, Rue de Vevey 136, Bulle
+- Su Ojou: https://ojou.ch/it/scheda/?id=5K4AnD580YMbkNow3MaKFQ
+
+### Hockey Club Bulle-La Gruyère (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Espace Gruyère, Rue de Vevey 136, Le Pâquier (FR)
+- Su Ojou: https://ojou.ch/it/scheda/?id=p9IL4IpkSaRQ9dF6MyvheA
 
 ### Patinoire de Bulle (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -238,6 +426,12 @@
 - Indirizzo: Riau-de-la Maula 1, 1637 Charmey
 - Descrizione: Home rink of Hockey Club Bulle-La Gruyère. Source: https://www.sihf.ch/de/game-center/club/teams/103007
 - Su Ojou: https://ojou.ch/it/scheda/?id=fQSpCsreF6o8HLrp5WlZ_Q
+
+### HC Château-d'Oex (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Parc des sports, Château-d'Oex
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/chateau-d-oex/7641/292530
+- Su Ojou: https://ojou.ch/it/scheda/?id=3gLWN_HA9VeT0zga6XqMEQ
 
 ### Patinoire de Château-d'Œx (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -271,11 +465,55 @@
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103138 https://www.localcities.ch/fr/associations/fribourg/3025/219385 https://www.gotteron.ch/fr/BCFArena/Home
 - Su Ojou: https://ojou.ch/it/scheda/?id=XKb9qUjR4MtKI4zxrh-KJQ
 
+### HC Black-Cats (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: BCF Arena, Chemin Saint-Léonard 5, Fribourg
+- Su Ojou: https://ojou.ch/it/scheda/?id=Q8WIxiChUVEdnEymV1nB4Q
+
+### HC Fribourg-Gottéron (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: BCF Arena, Chemin Saint-Léonard 5, Fribourg
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/fribourg/3025/219385
+- Su Ojou: https://ojou.ch/it/scheda/?id=1L2ymGMfTgguvtxNhY1UBg
+
+### HC Vallee de Joux (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: BCF Arena, Chemin Saint-Léonard 5, Fribourg
+- Su Ojou: https://ojou.ch/it/scheda/?id=SwPPchzHi7bVc1xBMnyLzw
+
+### Skater Hockey-Club Givisiez (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: BCF Arena, Chemin Saint-Léonard 5, Givisiez
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/givisiez/3029/6884
+- Su Ojou: https://ojou.ch/it/scheda/?id=pGFKDW7yLonXnoL8BrkTLg
+
+### Ecole de Hockey de la patinoire "Jean Tinguely" (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire de Marly, Marly
+- Su Ojou: https://ojou.ch/it/scheda/?id=p_7_AqzmRmLBCgCD89i_DQ
+
+### HC Seniors Marly (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire de Marly, Marly
+- Su Ojou: https://ojou.ch/it/scheda/?id=LjF6c-XMZwQq_eU3l4HikQ
+
 ### Patinoire Jean Tinguely (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Route de Corbaroche 54, 1723 Marly
 - Descrizione: Indoor rink. Home rink of EHP Jean Tinguely, Fribourg Vikings, HC Black Cats, HC Bob Marly, HC DCA Payerne, HC Darkside, HC Ice Fighters, HC Le Mouret, HC Moitié Moitié, HC Plaffeien, HC RDV-Fribourg, HC Schönberg, HC Sunday Bears, HC Tilletz, Les Canonniers, Les Lynx de Fribourg. Sources: https:...
 - Su Ojou: https://ojou.ch/it/scheda/?id=TiiZWbvQoiWRK5mQmn4tsA
+
+### HC Monthey-Chablais (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire du Verney, Route du Verney 34, Monthey
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/monthey/8085/292534
+- Su Ojou: https://ojou.ch/it/scheda/?id=qfqfOtEV5hwWzXgCkggiUA
+
+### HC Monthey-Portes-du-Soleil Futur (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire du Verney, Route du Verney 34, Monthey
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/monthey/8085/307557
+- Su Ojou: https://ojou.ch/it/scheda/?id=awAPkbakoYp-JTK4KubJmA
 
 ### Patinoire du Verney (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -301,6 +539,24 @@
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/103313
 - Su Ojou: https://ojou.ch/it/scheda/?id=1JoL-GIbSHf-MxICKZny9w
 
+### HC Martigny II (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Martigny
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/martigny/8061/308167
+- Su Ojou: https://ojou.ch/it/scheda/?id=mAEt6ATs2I7ZPNbVx4oPiA
+
+### HC Valais Chablais Futur (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Martigny
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/martigny/8061/307551
+- Su Ojou: https://ojou.ch/it/scheda/?id=JFozFh5V7byuQuxG-EUVJw
+
+### Hockey-Club Bovernier (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Bovernier
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bovernier/8041/305063 https://www.bovernier.ch/fr/vivre-a-bovernier/societes-locales-32/
+- Su Ojou: https://ojou.ch/it/scheda/?id=l_cAxemdAWL2lAjboAnHHg
+
 ### Patinoire du Forum d'Octodure Martigny (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Rue d'Octodure 4B, 1920 Martigny
@@ -312,6 +568,12 @@
 - Indirizzo: Avenue de la Gare 29, 1933 Sembrancher
 - Descrizione: Sources: https://www.openstreetmap.org/way/586026403 https://www.myswitzerland.com/en-ch/experiences/patinoire-sembrancher/
 - Su Ojou: https://ojou.ch/it/scheda/?id=5lYRc8BnxebXf-AD26hXeQ
+
+### HC Sion II (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire couverte de l'Ancien Stand, Sion
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sion/8261/307561
+- Su Ojou: https://ojou.ch/it/scheda/?id=fk7vJQUNNSd3yAKmQ--Aow
 
 ### Patinoire de l'ancien Stand Sion (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -325,3 +587,9 @@
 - Indirizzo: Route des Ecluses, 1997 Haute-Nendaz
 - Descrizione: Outdoor rink. Home rink of HC Nendaz. Sources: https://www.sihf.ch/de/game-center/club/teams/103311 https://www.openstreetmap.org/way/249173766 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eisbahn-des-sportzentrums-nendaz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=szrx0nXlcI_uTxX7xxNiiA
+
+### HC Nendaz (società o organizzazione)
+- Attività: Hockey su ghiaccio
+- Indirizzo: Patinoire - Tennis, Route des Ecluses, Nendaz
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nendaz/7897/8268
+- Su Ojou: https://ojou.ch/it/scheda/?id=j-D0zXHaElCH5ocaoybjQQ

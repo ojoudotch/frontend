@@ -1,6 +1,6 @@
 # Atletica leggera su Ojou: Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne
 
-> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 7 annunci, ordinati per codice postale.
+> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 10 annunci, ordinati per codice postale.
 
 ### Cernier FSG (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -11,7 +11,7 @@
 
 ### Dombresson-Villiers FSG (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
-- Indirizzo: Dombresson
+- Indirizzo: 2056 Dombresson
 - Sito web: https://fsg-dombresson-villiers.ch/
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5c0dba73b
 - Su Ojou: https://ojou.ch/it/scheda/?id=NNEEHa6Uc7J-Q101R7hLfw
@@ -23,12 +23,25 @@
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=88&cHash=4630569d9f91ac3c7e3e40d88151b3d9 https://www.fsg-savagnier.c...
 - Su Ojou: https://ojou.ch/it/scheda/?id=Tu18vQFpKrDRpN8x4yHEkg
 
+### Club d'athlétisme des Franches-Montagnes (società o organizzazione)
+- Attività: Atletica leggera
+- Indirizzo: Saignelégier
+- Sito web: https://www.aja-athletisme.ch/clubs/
+- Descrizione: Sources: https://www.saignelegier.ch/Loisirs-et-tourisme/Sport-et-activites
+- Su Ojou: https://ojou.ch/it/scheda/?id=7au9alyY6ViebK5vDZpqfA
+
 ### Bienne Romande FSG (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera, Pallavolo
 - Indirizzi: Aikido Schule Biel-Bienne, Zukunftstrasse, 2503 Biel/Bienne; Schulhaus Battenberg, Brügg; Collège du Châtelet, Orpund
 - Sito web: https://www.bienneromande.ch/
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=11&cHash=bd78de218a2c6c904ba41b45a69b9473 https://www.localcities.ch/...
 - Su Ojou: https://ojou.ch/it/scheda/?id=giMfUE7R0wZzUaMtREVc_g
+
+### Leichtathletik TV Grenchen (società o organizzazione)
+- Attività: Ginnastica, Atletica leggera
+- Indirizzo: Grenchen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/grenchen/3533/9432
+- Su Ojou: https://ojou.ch/it/scheda/?id=EcSEjUC_70jw3jreaIbvLQ
 
 ### Lengnau bei Biel TV (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera, Unihockey, Korbball
@@ -39,10 +52,17 @@
 
 ### Nidau TV (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera, Unihockey, Pallavolo
-- Indirizzo: Nidau
+- Indirizzo: 2560 Nidau
 - Sito web: https://www.tvnidau.ch/
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=71&cHash=a810b165b631e72105dba1ed33628fb7
 - Su Ojou: https://ojou.ch/it/scheda/?id=A7AzBgzq3FqVxfPAd-nKJw
+
+### FSG Tavannes (società o organizzazione)
+- Attività: Ginnastica, Atletica leggera, Pallavolo
+- Indirizzo: Tavannes
+- Sito web: https://www.fsg-tavannes.ch/
+- Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86
+- Su Ojou: https://ojou.ch/it/scheda/?id=dIOWyX-nmQYBRDFJ9pQQ8g
 
 ### Alle FSG (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera

@@ -1,24 +1,6 @@
 # Radsport auf Ojou: Ohne Adresse (Teil 2 von 4)
 
-> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 201 Einträge, nach Postleitzahl sortiert.
-
-### Radsportverein Wetzikon RVW (Verein oder Organisation)
-- Aktivitäten: Radsport
-- Adresse: Wetzikon (ZH)
-- Beschreibung: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=T2EWjrgVAbIQq_WMNLedeA
-
-### Radsportvereinigung Pizol (Verein oder Organisation)
-- Aktivitäten: Radsport
-- Adresse: Mels
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190756
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TA-e6IhCI6QsuCBy3XPjYg
-
-### Rennvelo-Bike-Träff (Verein oder Organisation)
-- Aktivitäten: Radsport, Mountainbike
-- Adresse: Freienbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184836
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=n5eSyyfPwBt48mhVv0tZgg
+> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 202 Einträge, nach Postleitzahl sortiert.
 
 ### RMV Alpenrose Allmendingen (Verein oder Organisation)
 - Aktivitäten: Radsport
@@ -320,19 +302,6 @@
 - Website: https://eviden.com/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BpeBTeSf55lFRQ1GCP6vKg
 
-### Schaffhausen TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Volleyball, Radsport
-- Adresse: Schaffhausen
-- Website: https://tvschaffhausen.ch/
-- Beschreibung: Sources: https://www.shtv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=89&cHash=746ff6638cd2ac98b022fb7cbd086c1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GqKcoOGEfqHl7sNWQ-7ySQ
-
-### Schaffhausen VC Steingut (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Schaffhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/261269
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jIM6X4MK8bPNZvdQxvgZCg
-
 ### Seeland Indoor Cycling Verein (Verein oder Organisation)
 - Aktivitäten: Radsport
 - Adresse: Schüpfen
@@ -422,27 +391,11 @@
 - Adresse: Therwil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KZ6V_u-D0cJj8XaxF5hDGA
 
-### VC Bassersdorf-Nürensdorf (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Nürensdorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nurensdorf/213/276485
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3ZOoSA3IbRmv-_oeMdQ4Zw
-
 ### VC Bauma (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Bauma
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bauma/657/276565
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fR8da_LrW2mYR9ffGEetnQ
-
-### VC Bienna-Biel Kunstradfahrer (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Biel/Bienne
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1QhQk8qQVb4fVK4wIFzx_A
-
-### VC Binningen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Binningen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jhR1rIms_jODskuDMmCIdQ
 
 ### VC Bremgarten (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -471,11 +424,6 @@
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Nebikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vUhjf-z9yplNNQOZQr_LHg
-
-### VC Diegtertal Zunzgen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Zunzgen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mKugSsf5m-zLOysyDFw2-g
 
 ### VC Diessenhofen (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -530,12 +478,6 @@
 - Adresse: Hägglingen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-8IJAnXNjcS0D-cavVzUiQ
 
-### VC Hittnau (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Hittnau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hittnau/437/276557
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=p-m9mFGH8dcpSvT2dYjzjw
-
 ### VC Horgen (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Horgen
@@ -547,41 +489,17 @@
 - Adresse: Meisterschwanden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=itn9qpL60qOt7uzp-G-MwA
 
-### VC Industrie Schaffhausen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Schaffhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/276325
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y-UzCNWcnuxItFTYTp8hoA
-
-### VC International Brig (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Brig-Glis
-- Website: https://www.vc-international.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/38168 https://www.brig-glis.ch/freizeit-tourismus/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xgSp5QUDoBJh5p8qxeZRsw
-
 ### VC Jona (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Rapperswil-Jona
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/276597
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=daZRXVaS3HtxopoetFq-eg
 
-### VC Kanti Schaffhausen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Schaffhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/246850
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iTSOpyKFD2v9ui3dTDcqYg
-
 ### VC Küsnacht ZH (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Küsnacht (ZH)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/276549
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SW6HNRD33pC0cfWWkI6bLw
-
-### VC Küttigen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Küttigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=BDMOx0VDgi47ysB6CIWgcQ
 
 ### VC Landesgrenze (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -597,16 +515,6 @@
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Leibstadt
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IXdfirKpQ4lhH0VK566hEg
-
-### VC Los Unidos Ob.Seetal (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Bern
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=audEFf_4c10Hc6wUO1TN2g
-
-### VC Lyss (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Lyss
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZdoUxhkLzYYw4TThD-kDHA
 
 ### VC Maur (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -625,27 +533,10 @@
 - Adresse: Glarus Nord
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K1RKDJx67-S045eSf1pAnw
 
-### VC Mont-Tramelan (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Mont-Tramelan
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mont-tramelan/989/271905
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dLWpf-_uKHYIq1i2Oq7g4A
-
-### VC Möriken-Wildegg (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Möriken-Wildegg
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ut6kDdLlf2BdB74wV1c46g
-
 ### VC Murgenthal (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Murgenthal
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YNaSeYfYU8tlcgZ8-4plaQ
-
-### VC Nebikon (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Willisau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/willisau/2337/276221
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vUBF6ZH51528wxtUTkA0Vw
 
 ### VC Niederrohrdorf (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -703,12 +594,6 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/reichenburg/2509/276341
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Zk4ZNaMon7ggS2z0tJ6MKw
 
-### VC Rhein Diepoldsau (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Diepoldsau
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/diepoldsau/4325/275969
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Msb8lhiXi6M9a-09TLER2A
-
 ### VC Rheineck (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Rheineck
@@ -737,21 +622,6 @@
 - Beschreibung: Sources: http://www.wolhusen.ch/freizeit-wirtschaft/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SsKZSzvcFD93o12iHpq_XA
 
-### VC Rothenburg (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Bern
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QpWZqbjNePHJAU-bpnnMdg
-
-### VC Saanenland (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Saanen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nMUQ51TETL0iuSmDxBJAag
-
-### VC Safenwil-Kölliken (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Bern
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nhAT6ZbxsdlRSb5KEnaepQ
-
 ### VC Schöftland (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Schöftland
@@ -774,28 +644,10 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sins/5617/275893
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dO7L7luhGAAQjit_3jQyFg
 
-### VC Smash Winterthur (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Winterthur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157248
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RTJAC7j25phDTFXLdVnG0Q
-
 ### VC Spalen M. Untersekt. Basel (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Basel
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uftUd0phbfFoVxocbSi-Mg
-
-### VC Sportiva Schaffhausen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Schaffhausen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/276297
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wWHKhC5N_NhhGzHSuMVs5Q
-
-### VC St.Gallen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: St. Gallen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/275989
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=S45Gfo07waNNmklQrPH_og
 
 ### VC Steinhausen (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -808,11 +660,6 @@
 - Adresse: Steinmaur
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/steinmaur/309/276513
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XuUJ1PxBSc-fFNEuMbBKcQ
-
-### VC Sursee (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Sursee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gcuM25PVZ6v3Pe6LwLscWA
 
 ### VC Surselva (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -830,50 +677,16 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/adliswil/361/246886
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jqVXW827QLsGiGTixAPOWQ
 
-### VC Uettligen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adressen: Bern; Wohlen bei Bern
-- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6LVFg2ZhgMwCODenfsFFFw
-
-### VC Uznach (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Uznach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uznach/4453/276613
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ox919LLaKcYKxzshUVS04g
-
 ### VC Valposchiavo (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Poschiavo
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=61VqgaI4HqZE_qh00lYPeQ
-
-### VC Villmergen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Villmergen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HG5sxa-1wzGnFX-7Ebt3fg
-
-### VC Viry (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Bern
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ax0H5Ibpp75gGeu_GDpHww
-
-### VC Vivax Winterthur (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Winterthur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/246902
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9JrmZhO9rWpeBvdQMOMaTg
 
 ### VC Volketswil (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Volketswil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/volketswil/529/276609
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KYQYwXtMyPyNHt0dlX-Hsw
-
-### VC Volleya (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Winterthur
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/265185
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4OubZG_PqLIJUzvAFkiMpQ
 
 ### VC Wädenswil (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -885,17 +698,6 @@
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Muttenz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8LzA1pel0ecZTtkuLCDKDA
-
-### VC Wohlen (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adresse: Wohlen (AG)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wnqqPOSVOBRG36A2kuSdtA
-
-### VC-Spike (Verein oder Organisation)
-- Aktivitäten: Volleyball, Radsport
-- Adressen: Brütten; Dättlikon; Dinhard; Elsau; Hettlingen; Neftenbach; Pfungen; Seuzach; Winterthur; Wiesendangen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/brutten/525/265165 https://www.localcities.ch/fr/associations/dattlikon/537/265165 https://www.localcities.ch/fr/associations/dinhard/549/265165 https://www.localcities.ch/fr/associations/elsau/641/265165 https://www.localcities.ch/fr/associatio...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=J6Xchit6OF79l_-GO134Rw
 
 ### vcdiegtertal Webseite! (Verein oder Organisation)
 - Aktivitäten: Radsport
@@ -1141,3 +943,214 @@
 - Aktivitäten: Radsport
 - Adresse: Basel
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2esucer3lhup3djXjBd9sg
+
+### Vélo Club Perrefitte (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Perrefitte
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NSeF44VpkBmgXfp_M0fUEA
+
+### Velo Club Pfäffikon (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Freienbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/276321
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vLcvAT-HpRPzzL5RvVspwg
+
+### Velo Club Racing 93 Dübendorf (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Dübendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/171556
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ee16BxMFINwto_9acxL-yg
+
+### Velo Club Rheineck (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Rheineck
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rheineck/4313/207912
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4o-zAb-ExTPueKrYeJwjlA
+
+### Velo Club Riehen (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Riehen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/riehen/3705/45052 https://www.riehen.ch/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ac33fEHX1X-KEhxD7uDx_Q
+
+### Velo Club Seebach ‘Racing' (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Zürich
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=75VSaY75ohKdKdDKiwtcmg
+
+### Velo Club Seebach ‘Racing’ (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/138956
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NQKLnzv_Oc4EdD99iAIs-A
+
+### Velo Club Surselva (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Vals
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PdpX6mcceOD-wJxea_5PYA
+
+### Velo Club Vindonissa, Windisch (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Windisch
+- Beschreibung: Sources: https://www.windisch.ch/freizeit-mobilitaet/freizeit/vereine.html/57
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YBbdFCMd1i9z1J6_7u0sbw
+
+### Velo Club Wädenswil (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Freienbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186536
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WR6b2XnJxlc4TjKUWGC3Ow
+
+### Velo Club Zermatt (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Zermatt
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zermatt/8361/38972
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BtwlETj5WBjZnDAUonV-yQ
+
+### Velo Club Zürich 2 (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/138148
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZuyfKFMiSxAP701LaIPbKQ
+
+### Velo Trial Club Leuk (Verein oder Organisation)
+- Aktivitäten: Radsport, Motocross
+- Adresse: Leuk
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/leuk/8053/40624
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h_1Hy0iL2Yt4w0gow6zZ3Q
+
+### Velo Trial Club Stäfa (Verein oder Organisation)
+- Aktivitäten: Radsport, Motocross
+- Adresse: Stäfa
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stafa/453/179672
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mxc7HIA3_4oDmBcxrMGt4w
+
+### Velo Trial Club Zürich (Verein oder Organisation)
+- Aktivitäten: Radsport, Motocross
+- Adresse: Zürich
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/278445
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QsvE5KHP27EyXvitSQLSBw
+
+### Vélo Trial Moron (Verein oder Organisation)
+- Aktivitäten: Radsport, Motocross
+- Adresse: Valbirse
+- Website: https://velotrialmoron.ch/
+- Beschreibung: Sources: https://www.valbirse.ch/1137-culture,-loisirs-tourisme-societes-reunies-de-valbirse
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dWEqQhxh3fmxaYsoE0mX_w
+
+### Velo- + Montainbike-Club Aarwangen (VMCA) (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Busswil bei Melchnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/busswil-bei-melchnau/721/67960
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=quQMZw1wwZGGCB_4hNhSSw
+
+### Velo- und Freizeitclub Rheinau (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Rheinau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rheinau/125/161252
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=duSpw6nLpv67K-jKJ9Xf9Q
+
+### Velo- und Triathlonclub (Verein oder Organisation)
+- Aktivitäten: Radsport, Triathlon
+- Adresse: Gams
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gams/4373/243854
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xV3la46pXC-T3LQ6U2Jfdw
+
+### Velo-Club (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Buchs
+- Website: https://www.vcbuchs.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7uEHLDZ8jwUPFVyRvhdVjw
+
+### Velo-Club "Glückauf" Kaisten (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Kaisten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaisten/5421/74532
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ncc6IoCmWo_DfqaFbneO8w
+
+### Velo-Club Adler Dübendorf (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Fällanden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fallanden/485/140596
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=APoSvFdYG_Bz4DVM-HcIXw
+
+### Velo-Club Allschwil (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Allschwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OiOX2H6xivitaJS62os-_g
+
+### Velo-Club Altendorf (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Altendorf
+- Beschreibung: Sources: https://www.altendorf.ch/freizeit-kultur/vereine.html/111 https://www.localcities.ch/fr/associations/tuggen/2505/276293
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G-wZVc_3u2GNfmR2zvqO5w
+
+### Vélo-club Ayent (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Ayent
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ayent/7957/8060
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jworCH3oO2J7_RkMPKYERA
+
+### Velo-Club Biberstein (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Gränichen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u2OAHzIt7gSSsp19gpGXnA
+
+### Velo-Club Binningen (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Binningen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eIBjJdzpbij9___q1mlh3g
+
+### Velo-Club Born Boningen (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Boningen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/boningen/3553/61984 https://www.boningen.ch/freizeit/vereine.html/50
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O5b0KD5q_Whk_e5niTrc3A
+
+### Vélo-Club Broye Lucens (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Lucens
+- Website: https://www.vcbroye.ch/
+- Beschreibung: Sources: https://www.lucens.ch/N686/societes-locales.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XCClaiOcp0GV6Nc05I_3Gg
+
+### Velo-Club Bubikon (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Bubikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bubikon/317/175892
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d0uG2hJV4gerYXAW8m5lvA
+
+### Velo-Club Buchs AG (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Muhen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ABJg88OAWpLiD38mR36zQQ
+
+### Velo-Club Bützberg (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Madiswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0dbd-aRhI66nnWsFzRdAsw
+
+### Vélo-Club Chailly (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Lausanne
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/188
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D9vQYhOroHvoQhu2qauM_w
+
+### Vélo-Club Champvent (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Champvent
+- Website: https://veloclubchampvent.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/champvent/7765/303867 https://champvent.ch/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Aq2ZDidSETilm8t1OioJSA
+
+### Velo-Club Concordia Luzern (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Kriens
+- Website: https://www.vcc-luzern.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriens/2189/91820
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SZenUBr3iYXU9NK5NYo3rQ
+
+### Velo-Club Concordia Luzern (Kriens) (Verein oder Organisation)
+- Aktivitäten: Radsport
+- Adresse: Kriens
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WvrIKKGuN792NzVctvTrmg

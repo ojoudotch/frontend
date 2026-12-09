@@ -1,6 +1,6 @@
 # Hunting auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Hunting. 455 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Hunting. 455 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 
 
@@ -8,6 +8,8 @@
 
 ## Nach Region
 
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/hunting/6.txt): 1 Eintrag
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/hunting/9.txt): 1 Eintrag
 - [Ohne Adresse (Teil 1 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-1.txt): 172 Einträge
-- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-2.txt): 170 Einträge
-- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-3.txt): 113 Einträge
+- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-2.txt): 171 Einträge
+- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/hunting/no-address-3.txt): 110 Einträge

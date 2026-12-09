@@ -1,6 +1,6 @@
 # Pallanuoto su Ojou
 
-> Gli annunci su Ojou con l'attività Pallanuoto (Water polo (en), Water-polo (fr), Wasserball (de)). 30 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Pallanuoto (Water polo (en), Water-polo (fr), Wasserball (de)). 30 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Sport di squadra con la palla, giocato in piscina.
 
@@ -12,43 +12,11 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/179152
 - Su Ojou: https://ojou.ch/it/scheda/?id=3Wm7UKWHz1uUiNEcruXQJw
 
-### Genève Natation 1885 (società o organizzazione)
-- Attività: Nuoto, Nuoto artistico, Tuffi, Pallanuoto
-- Indirizzo: Genève
-- Sito web: https://www.gn1885.ch/
-- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=Zl4XrojNDgNqWc_P9OHXpQ
-
-### Lausanne Natation - section water-polo (società o organizzazione)
-- Attività: Nuoto, Pallanuoto
-- Indirizzo: Lausanne
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/576
-- Su Ojou: https://ojou.ch/it/scheda/?id=UGU5zFpMScUuF2s7XipqHA
-
-### Lugano nuoto pallanuoto sincro (società o organizzazione)
-- Attività: Nuoto, Pallanuoto
-- Indirizzo: Lugano
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124040
-- Su Ojou: https://ojou.ch/it/scheda/?id=A8iGV67CdyyZDyURt4EJXg
-
 ### Riviera Barracudas Water-Polo (società o organizzazione)
 - Attività: Pallanuoto
 - Indirizzo: Riviera
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/riviera/6585/222771
 - Su Ojou: https://ojou.ch/it/scheda/?id=LP9nXpzdSqdroWYva1UfKw
-
-### Schwimmclub Frauenfeld - Wasserball (società o organizzazione)
-- Attività: Nuoto, Pallanuoto
-- Indirizzo: Frauenfeld
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164556
-- Su Ojou: https://ojou.ch/it/scheda/?id=LislaP8CA_DcnoWjuqHzvA
-
-### Società Pallanuoto Bissone (società o organizzazione)
-- Attività: Nuoto, Pallanuoto
-- Indirizzo: Bissone
-- Sito web: https://www.spbissone.ch/
-- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=xCQ-kSVLNdAMg_Kfom09uQ
 
 ### Studenten Wasserball Zürich (società o organizzazione)
 - Attività: Pallanuoto
@@ -90,12 +58,25 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/altdorf-ur/2401/117756
 - Su Ojou: https://ojou.ch/it/scheda/?id=fTUDr5otCCyUnnDuy30xSg
 
+### Lausanne Natation - section water-polo (società o organizzazione)
+- Attività: Nuoto, Pallanuoto
+- Indirizzo: Piscine de Montétan, Route de Prilly 1, Lausanne
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/576
+- Su Ojou: https://ojou.ch/it/scheda/?id=UGU5zFpMScUuF2s7XipqHA
+
 ### Lausanne Aquatique (società o organizzazione)
 - Attività: Nuoto, Nuoto artistico, Tuffi, Pallanuoto
 - Indirizzi: Chemin du Viaduc 14, 1008 Prilly; Piscine de Grand-Vennes, Chemin des Abeilles 11, 1010 Lausanne; Piscine de Rovéréaz, Chemin de Rovéréaz 25, 1012 Lausanne
 - Sito web: https://www.lausanneaquatique.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.lausanneaquatique.ch/articles/lausanne-aquatique-x-adidas-un-nouveau-look-pour-briller-au-bord-des-bassins https://www.lausanneaquatique.ch/club/informations-pratiques
 - Su Ojou: https://ojou.ch/it/scheda/?id=lFey9KwN_zkt97uVYik22g
+
+### Genève Natation 1885 (società o organizzazione)
+- Attività: Nuoto, Nuoto artistico, Tuffi, Pallanuoto
+- Indirizzo: Summer Climbing Wall, Genève
+- Sito web: https://www.gn1885.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=Zl4XrojNDgNqWc_P9OHXpQ
 
 ### Piscine de Bassins (luogo)
 - Attività: Nuoto, Acquagym, Pallanuoto
@@ -148,7 +129,7 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 
 ### Schwimmclub Frosch Aegeri (società o organizzazione)
 - Attività: Nuoto, Pallanuoto
-- Indirizzo: Unterägeri
+- Indirizzo: Strandbad Lido, Lidostrasse 113, 6314 Unterägeri
 - Sito web: https://www.scfrosch.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=kfQp1ZNx2Q8OwGxnNadfXQ
@@ -160,12 +141,25 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Indoor and outdoor pools. 3 pools: 50 m swimming pool Diving pool 10 m non-swimmer pool Classes mentioned: swimming lessons, water polo, triathlon, scuba diving, and artistic swimming. Source: https://www.badi-info.ch/ti/tenero-cst.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=Vm6hXkPdhiWst6C_gLQeCw
 
+### Società Pallanuoto Bissone (società o organizzazione)
+- Attività: Nuoto, Pallanuoto
+- Indirizzo: Lido Comunale Bissone, Bissone
+- Sito web: https://www.spbissone.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=xCQ-kSVLNdAMg_Kfom09uQ
+
 ### Lugano Aquatics (società o organizzazione)
 - Attività: Nuoto, Nuoto artistico, Pallanuoto
-- Indirizzo: Lugano
+- Indirizzo: Piscina comunale Lugano, Viale Castagnola 4, 6900 Lugano
 - Sito web: https://nuoto.lugano-aquatics.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=e2Vww1o47Y_T1ToGs23F-A
+
+### Lugano nuoto pallanuoto sincro (società o organizzazione)
+- Attività: Nuoto, Pallanuoto
+- Indirizzo: Piscina comunale Lugano, Viale Castagnola 4, Lugano
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124040
+- Su Ojou: https://ojou.ch/it/scheda/?id=A8iGV67CdyyZDyURt4EJXg
 
 ### Hallenbad Leimbach, Zürich (luogo)
 - Attività: Nuoto, Acquagym, Pallanuoto
@@ -201,3 +195,9 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Sito web: https://www.wpwin.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=ohwSayY8iGMdRY1SXFiMSw
+
+### Schwimmclub Frauenfeld - Wasserball (società o organizzazione)
+- Attività: Nuoto, Pallanuoto
+- Indirizzo: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164556
+- Su Ojou: https://ojou.ch/it/scheda/?id=LislaP8CA_DcnoWjuqHzvA

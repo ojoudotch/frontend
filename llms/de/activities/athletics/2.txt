@@ -1,6 +1,6 @@
 # Leichtathletik auf Ojou: Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel
 
-> Teil von [Leichtathletik auf Ojou](https://ojou.ch/llms/de/activities/athletics.txt). 7 Einträge, nach Postleitzahl sortiert.
+> Teil von [Leichtathletik auf Ojou](https://ojou.ch/llms/de/activities/athletics.txt). 10 Einträge, nach Postleitzahl sortiert.
 
 ### Cernier FSG (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
@@ -11,7 +11,7 @@
 
 ### Dombresson-Villiers FSG (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
-- Adresse: Dombresson
+- Adresse: 2056 Dombresson
 - Website: https://fsg-dombresson-villiers.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5c0dba73b
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NNEEHa6Uc7J-Q101R7hLfw
@@ -23,12 +23,25 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=88&cHash=4630569d9f91ac3c7e3e40d88151b3d9 https://www.fsg-savagnier.c...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Tu18vQFpKrDRpN8x4yHEkg
 
+### Club d'athlétisme des Franches-Montagnes (Verein oder Organisation)
+- Aktivitäten: Leichtathletik
+- Adresse: Saignelégier
+- Website: https://www.aja-athletisme.ch/clubs/
+- Beschreibung: Sources: https://www.saignelegier.ch/Loisirs-et-tourisme/Sport-et-activites
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7au9alyY6ViebK5vDZpqfA
+
 ### Bienne Romande FSG (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Volleyball
 - Adressen: Aikido Schule Biel-Bienne, Zukunftstrasse, 2503 Biel/Bienne; Schulhaus Battenberg, Brügg; Collège du Châtelet, Orpund
 - Website: https://www.bienneromande.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=11&cHash=bd78de218a2c6c904ba41b45a69b9473 https://www.localcities.ch/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=giMfUE7R0wZzUaMtREVc_g
+
+### Leichtathletik TV Grenchen (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Grenchen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grenchen/3533/9432
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EcSEjUC_70jw3jreaIbvLQ
 
 ### Lengnau bei Biel TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Unihockey, Korbball
@@ -39,10 +52,17 @@
 
 ### Nidau TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Unihockey, Volleyball
-- Adresse: Nidau
+- Adresse: 2560 Nidau
 - Website: https://www.tvnidau.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=71&cHash=a810b165b631e72105dba1ed33628fb7
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=A7AzBgzq3FqVxfPAd-nKJw
+
+### FSG Tavannes (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik, Volleyball
+- Adresse: Tavannes
+- Website: https://www.fsg-tavannes.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dIOWyX-nmQYBRDFJ9pQQ8g
 
 ### Alle FSG (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik

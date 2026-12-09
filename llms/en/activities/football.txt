@@ -1,6 +1,6 @@
 # Football on Ojou
 
-> Listings on Ojou with the activity Football (Football (fr), Fussball (de), Calcio (it)). 1559 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Football (Football (fr), Fussball (de), Calcio (it)). 1559 listings, sorted by postal code. Published listings as of 2026-12-09.
 
 Football (soccer) clubs, teams, and pitches.
 
@@ -8,19 +8,16 @@ Football (soccer) clubs, teams, and pitches.
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/football/1.txt): 17 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/football/2.txt): 4 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/football/3.txt): 2 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/football/4.txt): 1 listing
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/football/5.txt): 2 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/football/6.txt): 4 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/football/7.txt): 1 listing
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/football/8.txt): 3 listings
-- [No address (part 1 of 8)](https://ojou.ch/llms/en/activities/football/no-address-1.txt): 207 listings
-- [No address (part 2 of 8)](https://ojou.ch/llms/en/activities/football/no-address-2.txt): 200 listings
-- [No address (part 3 of 8)](https://ojou.ch/llms/en/activities/football/no-address-3.txt): 203 listings
-- [No address (part 4 of 8)](https://ojou.ch/llms/en/activities/football/no-address-4.txt): 197 listings
-- [No address (part 5 of 8)](https://ojou.ch/llms/en/activities/football/no-address-5.txt): 189 listings
-- [No address (part 6 of 8)](https://ojou.ch/llms/en/activities/football/no-address-6.txt): 197 listings
-- [No address (part 7 of 8)](https://ojou.ch/llms/en/activities/football/no-address-7.txt): 196 listings
-- [No address (part 8 of 8)](https://ojou.ch/llms/en/activities/football/no-address-8.txt): 136 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/football/1-1.txt): 174 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/football/1-2.txt): 108 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/football/2.txt): 88 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/football/3.txt): 195 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/football/4.txt): 135 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/football/5.txt): 121 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 2)](https://ojou.ch/llms/en/activities/football/6-1.txt): 195 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 2)](https://ojou.ch/llms/en/activities/football/6-2.txt): 5 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/football/7.txt): 36 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 2)](https://ojou.ch/llms/en/activities/football/8-1.txt): 174 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 2)](https://ojou.ch/llms/en/activities/football/8-2.txt): 92 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/football/9.txt): 88 listings
+- [No address](https://ojou.ch/llms/en/activities/football/no-address.txt): 148 listings

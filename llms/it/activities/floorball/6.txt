@@ -1,6 +1,6 @@
 # Unihockey su Ojou: Codici postali 6000-6999: Svizzera centrale e Ticino
 
-> Parte di [Unihockey su Ojou](https://ojou.ch/llms/it/activities/floorball.txt). 15 annunci, ordinati per codice postale.
+> Parte di [Unihockey su Ojou](https://ojou.ch/llms/it/activities/floorball.txt). 17 annunci, ordinati per codice postale.
 
 ### Richenthal Cannibals (società o organizzazione)
 - Attività: Unihockey
@@ -21,6 +21,12 @@
 - Indirizzo: Dreifachhalle, 6060 Sarnen
 - Descrizione: Sources: https://wc.swissunihockey.ch/clubs
 - Su Ojou: https://ojou.ch/it/scheda/?id=9QS5po9474yKzN1N4R5DnQ
+
+### Unihockeyclub Wolhusen (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Wolhusen
+- Descrizione: Sources: http://www.wolhusen.ch/freizeit-wirtschaft/freizeit/vereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=1aZ0CrUhIelgmeJvrWHyPw
 
 ### UHC JW Sursee 86 (società o organizzazione)
 - Attività: Unihockey
@@ -70,7 +76,7 @@
 
 ### SFG Arbedo-Castione (società o organizzazione)
 - Attività: Ginnastica, Unihockey, Parkour, Pallavolo
-- Indirizzo: Bellinzona
+- Indirizzo: Palestra scuola elementare, Via alle Scuole 5, 6503 Bellinzona
 - Sito web: https://sfgarbedocastione.ch/
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
 - Su Ojou: https://ojou.ch/it/scheda/?id=ngQ6MiUDIoHf2nCI2IimZA
@@ -98,3 +104,9 @@
 - Indirizzo: Palestra Scuola Media Acquarossa, Acquarossa
 - Descrizione: Sources: https://wc.swissunihockey.ch/clubs
 - Su Ojou: https://ojou.ch/it/scheda/?id=QT0OzjlHqU5zXJPpyrrXew
+
+### Unihockey club Lugano (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Lugano
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124100
+- Su Ojou: https://ojou.ch/it/scheda/?id=B4f9DARKG84_0d_oXlguKw

@@ -1,6 +1,6 @@
 # Eishockey auf Ojou: Postleitzahlen 6000-6999: Zentralschweiz und Tessin
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 24 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 53 Einträge, nach Postleitzahl sortiert.
 
 ### Eiszentrum Luzern (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -9,11 +9,23 @@
 - Beschreibung: Indoor rink. Home rink of HC Luzern. Sources: https://www.sihf.ch/de/game-center/club/teams/101142 https://www.openstreetmap.org/way/95551558 https://www.openstreetmap.org/way/95551580 https://www.openstreetmap.org/way/104279008 https://skateconnect.ch/patinoires.html https://www.myswitzerland.co...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=--PJgvUVMxZ2v_h1K3jpCg
 
+### Unihockeyclub Wolhusen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Wolhusen
+- Beschreibung: Sources: http://www.wolhusen.ch/freizeit-wirtschaft/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1aZ0CrUhIelgmeJvrWHyPw
+
 ### Eishalle Sursee (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Moosgasse 3, 6210 Sursee
 - Beschreibung: Indoor rink. Home rink of EHC Indianas, EHC Penguins Sursee, EHC Sursee, HC Reidermoos. Sources: https://www.sihf.ch/de/game-center/club/teams/101147 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eishalle-sursee/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cXEFfxWgteFSyXVMQSk3Lg
+
+### HC Seetal (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Iceline Seetal, Hochdorf
+- Beschreibung: Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yl51CJSsWIF5SZXW0O-7cA
 
 ### LUNOXX Hockey (Verein oder Organisation)
 - Aktivitäten: Eishockey
@@ -33,11 +45,41 @@
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101090
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UQ5c2DRvFXLFAZotJo83VA
 
+### HC Zugerland (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: OYM Hall, Zug
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zug/2677/308125
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JdtS9UC99_N8nQfiU4cuNA
+
+### HC Zugerland Zug (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: OYM Hall, Zug
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zug/2677/108424
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jLq365CwIS8O7JSQpktr5g
+
+### HC 88 Baar (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Decathlon, Langgasse 40, Baar
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/baar/2685/294094
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yxbs74TkZsEoBrVrqin_uA
+
 ### Eishalle Engelberg (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Engelbergerstrasse 11, 6390 Engelberg
 - Beschreibung: Indoor rink. Home rink of EHC Engelberg-Titlis. Sources: https://www.sihf.ch/de/game-center/club/teams/101026 https://www.openstreetmap.org/way/281111189 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/natureisfeld-eishalle-sporting-park-engelberg/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vWxNFgGqkOstB1gFmjCe7w
+
+### HC Allenwinden Lumberjacks (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Rigihalle, Oberdorf 71, Küssnacht (SZ)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kussnacht-sz/2493/307515
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TJ3S_dXIpYvZlm5JIgz-Cw
+
+### HockeyClub Weggis-Küssnacht (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Rigihalle, Oberdorf 71, Küssnacht (SZ)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kussnacht-sz/2493/221827 https://www.kuessnacht.ch/freizeit/vereine/vereinsverzeichnis.html/43
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xdtsWIavSlMQzxEoD0BJEw
 
 ### KSC Küssnacht am Rigi (Verein oder Organisation)
 - Aktivitäten: Eishockey
@@ -50,6 +92,30 @@
 - Adresse: Oberdorf 71, 6403 Küssnacht am Rigi
 - Beschreibung: Indoor rink. Home rink of EHC Uri, HC Allenwinden Lumberjacks, HC Türlersee Haie, KSC Küssnacht am Rigi. Sources: https://www.sihf.ch/de/game-center/club/teams/101003 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=4 https://www.openstreetmap.org/way/154831391 https://www....
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7NiQfo8KdB82JGhXOhRusg
+
+### EHC Ibach (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Kunsteisbahn Zingel, Seemattliweg 29, Schwyz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwyz/2573/115512
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vTwBWqkr14iNl8vopN5Opw
+
+### HC STV Schwyz (Verein oder Organisation)
+- Aktivitäten: Turnen, Eishockey
+- Adresse: Kunsteisbahn Zingel, Seemattliweg 29, Schwyz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwyz/2573/115524
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6Mawy8WT_W57r2EvkzWP7w
+
+### Hockey Innerschwyz HCI (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Kunsteisbahn Zingel, Seemattliweg 29, Schwyz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwyz/2573/307505
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=v9ct6f3DnRXZcuRqJ4_3yA
+
+### Hockeyclub Red Eagles Ingenbohl (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Kunsteisbahn Zingel, Seemattliweg 29, Ingenbohl
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116492
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_PeygSRPs13sFb30euf1vQ
 
 ### Kunsteisbahn Zingel (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -124,11 +190,42 @@
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101152
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lUEBHC_SI8ETVPX8FxDczQ
 
+### HC Ambrì-Piotta (NL) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Gottardo Arena, Via Aerodromo 2, Quinto
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/quinto/6241/307997
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VzDTL5ws1zJN1SsE3Xt4aQ
+
 ### HC Ambri-Piotta Giovani (Verein oder Organisation)
 - Aktivitäten: Eishockey
 - Adresse: Gottardo Arena, 6775 Ambri
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/102145
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Qr5Bjc6Kv6OC3BTNG4iD7Q
+
+### HC Ambri-Piotta Sektion Stocksport (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Gottardo Arena, Via Aerodromo 2, Quinto
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/quinto/6241/247594
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7bf2rgXIvbWbJv2Ppcmfdw
+
+### HC Vallemaggia (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Gottardo Arena, Via Aerodromo 2, Quinto
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/quinto/6241/293546
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5gAddhX2oFy8F1hK3iL7Ww
+
+### HCAP - Hockey Club Ambrì Piotta (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Gottardo Arena, Via Aerodromo 2, Quinto
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/quinto/6241/121708
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2LfQdGEiVI9Kt-4ShQQzzQ
+
+### Hockey Club Chiasso (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Stadio del Ghiaccio Chiasso, Via 1. Agosto 2, Chiasso
+- Website: http://www.hc-chiasso.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chiasso/6557/122148 https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=U4n_E8ROqr-ZKWy4PnZR2g
 
 ### Stadio del ghiaccio Chiasso (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -143,8 +240,86 @@
 - Beschreibung: Indoor rink. Home rink of HC Lugano (SEAF), HC Pregassona Ceresio Red Fox. Sources: https://www.sihf.ch/de/game-center/club/teams/101050 https://www.openstreetmap.org/node/389504429 https://www.openstreetmap.org/node/9767014110 https://www.openstreetmap.org/way/38250650 https://www.openstreetmap....
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yUFwFZGKtIHlEpRyKvmJZg
 
+### HC Lugano (AL) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Reseghina, Via Chiosso 7a, Porza
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/porza/6481/307975
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Cqr91JouM2C6WntueooAGg
+
 ### HC Lugano (SEAF) (Verein oder Organisation)
 - Aktivitäten: Eishockey
 - Adresse: Cornèr Arena, Via Chiosso, 6948 Porza Ti
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/101050
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=X9dYECzkePKoTI3-IOzZ4w
+
+### HC Pregassona Ceresio Red Fox (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Reseghina, Via Chiosso 7a, Porza
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/porza/6481/308237
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LCAk2eNHXmBErBazWu-D9Q
+
+### Inline Hockey Eagles Vedeggio (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Reseghina, Via Chiosso 7a, Savosa
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/savosa/6485/247994
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-Ob_hh56keL5N6E7f412Tw
+
+### Inline Hockey Sayaluca Lugano (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Reseghina, Via Chiosso 7a, Cadempino
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/cadempino/6421/121908
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=H-VBf6-dpVvZPMXdwlcF0w
+
+### Ceresio Hockey Club (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/123116
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TanM2WvhEcnLGlnp_8CJfw
+
+### HC Lugano (NL) (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/308215
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FbcExFQGYGj-URp_Fs3nkA
+
+### HC Pregassona Ceresio RedFox (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/292522
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pVWMuz_rCZEwBywfrgWLEA
+
+### Hockey Athletic Club Lugano (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124012
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zsc2pmWQd8DB-Je0AYiiaA
+
+### Hockey Athletic Club Lugano - 1927 (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/240226
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UOm3T3rC13BBJoIKdtCgxw
+
+### Hockey Club Lugano (Verein oder Organisation)
+- Aktivitäten: Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124248
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jg4iKuKnxubomQl5q9y0OA
+
+### Inline Hockey Rangers Lugano-Sorengo (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/123584
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IzTg7_IQXx0fqDWQgABQaw
+
+### Unihockey club Lugano (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124100
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=B4f9DARKG84_0d_oXlguKw
+
+### Inline Hockey Club Malcantone (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Agno
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/agno/6329/125972
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5j3nMWDJsF8T99H6uY7j3A

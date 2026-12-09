@@ -1,6 +1,6 @@
 # Basketball auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Basketball (Basketball (en), Basketball (fr), Pallacanestro (it)). 380 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-08.
+> Einträge auf Ojou mit der Aktivität Basketball (Basketball (en), Basketball (fr), Pallacanestro (it)). 380 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
 
 Mannschaftssport mit Ball, in der Halle oder auf Aussenplätzen.
 
@@ -8,8 +8,13 @@ Siehe auch: [Volleyball](https://ojou.ch/llms/de/activities/volleyball.txt), [Ha
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/basketball/1.txt): 5 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/basketball/5.txt): 1 Eintrag
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/basketball/8.txt): 4 Einträge
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-1.txt): 185 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/basketball/no-address-2.txt): 185 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/basketball/1.txt): 122 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/basketball/2.txt): 11 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/basketball/3.txt): 9 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/basketball/4.txt): 13 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/basketball/5.txt): 9 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/basketball/6.txt): 31 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/basketball/7.txt): 5 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/basketball/8.txt): 53 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/basketball/9.txt): 9 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/basketball/no-address.txt): 118 Einträge

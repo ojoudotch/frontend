@@ -1,6 +1,6 @@
 # Escursionismo su Ojou
 
-> Gli annunci su Ojou con l'attività Escursionismo (Hiking (en), Randonnée (fr), Wandern (de)). 175 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Escursionismo (Hiking (en), Randonnée (fr), Wandern (de)). 175 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Gruppi ed escursioni a piedi.
 
@@ -215,11 +215,6 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt), 
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/sarnen/2625/97456
 - Su Ojou: https://ojou.ch/it/scheda/?id=kSgqEnJXotduEVNeuNh_kA
 
-### Schwimm- und Wanderclub Glarnerland (società o organizzazione)
-- Attività: Nuoto, Escursionismo
-- Indirizzo: Glarus Nord
-- Su Ojou: https://ojou.ch/it/scheda/?id=9xb9tt-v7N4aEQ5MpRME1w
-
 ### Senioren Münsingen Männer + Frauen Wandern (società o organizzazione)
 - Attività: Escursionismo
 - Indirizzo: Münsingen
@@ -418,12 +413,6 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt), 
 - Attività: Escursionismo
 - Indirizzo: Ostermundigen
 - Su Ojou: https://ojou.ch/it/scheda/?id=MIgbhc7kC-FVhIJI2MO6eA
-
-### The Wanderer US-Car-Club Sursee (società o organizzazione)
-- Attività: Calcio, Escursionismo
-- Indirizzo: Geuensee
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104868
-- Su Ojou: https://ojou.ch/it/scheda/?id=cX2W_dY_-bVM5fzuR5Ty1g
 
 ### Touristenclub Geissfluh (Wandern, Bergsteigen, Ski, Schneeschuh) (società o organizzazione)
 - Attività: Sci, Alpinismo, Escursionismo
@@ -1022,3 +1011,14 @@ Vedi anche: [Alpinismo](https://ojou.ch/llms/it/activities/mountaineering.txt), 
 - Sito web: https://www.sc-linden.ch/
 - Descrizione: Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/linden/1357/33420
 - Su Ojou: https://ojou.ch/it/scheda/?id=EuuLtbhuXl1QaES3mbksQQ
+
+### The Wanderer US-Car-Club Sursee (società o organizzazione)
+- Attività: Calcio, Escursionismo
+- Indirizzo: Geuensee
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/geuensee/2273/104868
+- Su Ojou: https://ojou.ch/it/scheda/?id=cX2W_dY_-bVM5fzuR5Ty1g
+
+### Schwimm- und Wanderclub Glarnerland (società o organizzazione)
+- Attività: Nuoto, Escursionismo
+- Indirizzo: lintharena, Glarus Nord
+- Su Ojou: https://ojou.ch/it/scheda/?id=9xb9tt-v7N4aEQ5MpRME1w

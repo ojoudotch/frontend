@@ -1,6 +1,6 @@
 # Hockey su ghiaccio su Ojou
 
-> Gli annunci su Ojou con l'attività Hockey su ghiaccio (Ice hockey (en), Hockey sur glace (fr), Eishockey (de)). 1075 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-08.
+> Gli annunci su Ojou con l'attività Hockey su ghiaccio (Ice hockey (en), Hockey sur glace (fr), Eishockey (de)). 1075 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
 
 Società e squadre di hockey su ghiaccio. Per giocare senza squadra, vedi hockey libero. Le piste sono sotto pista di ghiaccio.
 
@@ -8,17 +8,15 @@ Vedi anche: [Hockey libero](https://ojou.ch/llms/it/activities/drop-in-hockey.tx
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/ice-hockey/1.txt): 50 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/ice-hockey/2.txt): 18 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/ice-hockey/3.txt): 41 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/ice-hockey/4.txt): 12 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/ice-hockey/5.txt): 8 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/ice-hockey/6.txt): 24 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/ice-hockey/7.txt): 25 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/ice-hockey/8.txt): 34 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/ice-hockey/9.txt): 10 annunci
-- [Senza indirizzo (parte 1 di 5)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-1.txt): 201 annunci
-- [Senza indirizzo (parte 2 di 5)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-2.txt): 195 annunci
-- [Senza indirizzo (parte 3 di 5)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-3.txt): 193 annunci
-- [Senza indirizzo (parte 4 di 5)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-4.txt): 182 annunci
-- [Senza indirizzo (parte 5 di 5)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-5.txt): 82 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/ice-hockey/1.txt): 97 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/ice-hockey/2.txt): 38 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/ice-hockey/3.txt): 107 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/ice-hockey/4.txt): 54 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/ice-hockey/5.txt): 11 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/ice-hockey/6.txt): 53 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/ice-hockey/7.txt): 63 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/ice-hockey/8.txt): 118 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/ice-hockey/9.txt): 18 annunci
+- [Senza indirizzo (parte 1 di 3)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-1.txt): 199 annunci
+- [Senza indirizzo (parte 2 di 3)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-2.txt): 191 annunci
+- [Senza indirizzo (parte 3 di 3)](https://ojou.ch/llms/it/activities/ice-hockey/no-address-3.txt): 126 annunci

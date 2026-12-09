@@ -1,6 +1,6 @@
 # Tennis da tavolo su Ojou: Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese
 
-> Parte di [Tennis da tavolo su Ojou](https://ojou.ch/llms/it/activities/table-tennis.txt). 33 annunci, ordinati per codice postale.
+> Parte di [Tennis da tavolo su Ojou](https://ojou.ch/llms/it/activities/table-tennis.txt). 87 annunci, ordinati per codice postale.
 
 ### CTT Montriond-Ouchy (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -9,9 +9,15 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://cttmontriond.ch/club/acces
 - Su Ojou: https://ojou.ch/it/scheda/?id=iDOlraywrgxfWD3pvyUuBg
 
-### CTT Vaudoise-Assurances (società o organizzazione)
+### Club de Tennis de Table de Montriond (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Lausanne
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/532
+- Su Ojou: https://ojou.ch/it/scheda/?id=ifkJSwJacJQlD632XWdBHg
+
+### CTT Vaudoise-Assurances (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: 1007 Lausanne
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=Y6TZsVRYbcXSQIMD32A1Mg
 
@@ -29,12 +35,56 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=C4G0hS_S832m7kDU_3do1Q
 
-### CTT Chexbres (società o organizzazione)
+### CTT Trams-Renens (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Renens (VD)
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=cFcx3xgK-gVzNkIiMo9Jkw
+
+### Lausanne Club de Tennis de Table (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Renens (VD)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/848
+- Su Ojou: https://ojou.ch/it/scheda/?id=2FaU3xxEia1pUf8yizcUDg
+
+### Club de Tennis de Table de Romanel (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Romanel-sur-Lausanne
+- Sito web: https://cttromanel.ch/
+- Descrizione: Sources: https://www.romanel-sur-lausanne.ch/vivre-a-romanel/culture-et-loisirs/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=c4uYyWhLiNFV2kP8s9un-A
+
+### Club du Tennis de table de Chexbres (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Puidoux
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/puidoux/7109/299547
+- Su Ojou: https://ojou.ch/it/scheda/?id=L7KYVJIRf0JirIYSZCIeFw
+
+### Club de Tennis de Table Chexbres (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Chexbres
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/chexbres/7097/222251
+- Su Ojou: https://ojou.ch/it/scheda/?id=iviB5NRr_NjQC7yuwdMRlw
+
+### CTT Chexbres (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: 1071 Chexbres
 - Sito web: https://cttchexbres.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=P6O9tAqgG9uPvnFbd-rR0Q
+
+### Club de Tennis de Table (Servion) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Servion
+- Sito web: https://cttmezieres.ch/
+- Descrizione: Sources: https://www.servion.ch/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=fSqfyKzQgSCUj7rEsr-mHA
+
+### CTT Forward Morges (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Morges
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/morges/7285/222903
+- Su Ojou: https://ojou.ch/it/scheda/?id=NMS2ADx59y4pMfLhwpAeDw
 
 ### CTT Forward-Morges (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -43,6 +93,30 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=C5CEG44JznoJjkpMuvKjFA
 
+### Tennis de table Fleur de Lys (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Saint-Prex
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/saint-prex/7185/222291 https://www.saint-prex.ch/vie-locale/pratique/societe-locale/
+- Su Ojou: https://ojou.ch/it/scheda/?id=k4TKrfPWRVu2t4J5Cod82A
+
+### Club de tennis de table CTT Bougy (Bougy-Villars) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Bougy-Villars
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bougy-villars/6689/296186 https://bougy-villars.ch/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=ZwU73Mgp20oI6RtAcYFopg
+
+### CTT Bougy (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Bougy-Villars
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://bougy-villars.ch/societes-locales
+- Su Ojou: https://ojou.ch/it/scheda/?id=GGIrgvneJOaQ8dfoFtEYww
+
+### CTT ROLLE (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Rolle
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/rolle/7637/254321
+- Su Ojou: https://ojou.ch/it/scheda/?id=IH_9k109rK9oDVP9QIElrg
+
 ### CTT Silver Star (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Centre sportif de Varembé, Genève
@@ -50,12 +124,24 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=VEoDFp1Vl0p-tH6dLRj65w
 
+### Club de Tennis de Table de Châtelaine (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Vernier
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/vernier/8673/1616
+- Su Ojou: https://ojou.ch/it/scheda/?id=DVaPjvfU-ZBEeVQse97MQA
+
 ### CTT Rapid-Genève (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Genève
+- Indirizzo: CTT - Club de Tennis de Table de Meyrin, Rue De-Livron 2, 1205 Genève
 - Sito web: https://rapid-ge.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=iWfmBfz75MnEGCi99EXIRA
+
+### CLUB DE TENNIS DE TABLE D'ONEX (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Onex
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/onex/8665/227042
+- Su Ojou: https://ojou.ch/it/scheda/?id=gd4jGCjZNKjauw0pceeh5g
 
 ### CTT Onex (società o organizzazione)
 - Attività: Tennis da tavolo, Tennis
@@ -80,9 +166,22 @@
 
 ### CTT Grand Saconnex (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Le Grand-Saconnex
+- Indirizzo: CTT Mandement, 1218 Le Grand-Saconnex
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=nCCWUzGS6Mu1tmmWcyP1Eg
+
+### CTT Mandement – Tennis de table du Mandement (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: CTT Mandement, Russin
+- Sito web: http://www.cttmandement.ch/
+- Descrizione: Sources: https://russin.ch/sport/
+- Su Ojou: https://ojou.ch/it/scheda/?id=6nKjikJqzfV-Y0cnOoNeGQ
+
+### CTT ZZ-LANCY (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: CTT Mandement, Lancy
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lancy/8605/222887
+- Su Ojou: https://ojou.ch/it/scheda/?id=WS28pjOuAy58jojPbzwsEA
 
 ### CTT Châtelaine (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -91,11 +190,27 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.localcities.ch/fr/associations/vernier/8673/1616 https://www.cttchatelaine.ch/contact-acces/
 - Su Ojou: https://ojou.ch/it/scheda/?id=1NLBNq944paEg9IcYSwitg
 
+### CTT UGS-Chênois (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzi: Chêne-Bougeries; Chêne-Bourg; CTT - Club de Tennis de Table de Meyrin, Rue De-Livron 2, Genève; Thônex
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/chene-bougeries/8493/223011 https://www.localcities.ch/fr/associations/chene-bourg/8549/223011 https://www.localcities.ch/fr/associations/geneve/8561/223011 https://www.localcities.ch/fr/associations/thonex/8653/223011
+- Su Ojou: https://ojou.ch/it/scheda/?id=VY-Sbq3tgWkVsvZYdrutaA
+
+### Tennis de table - Club de tennis de table UGS-Chênois (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Chêne-Bougeries
+- Su Ojou: https://ojou.ch/it/scheda/?id=9qtwLjF2xFc2F2vzwj305w
+
 ### Carouge TTC (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: École Val d'Arve, Carouge (GE)
 - Sito web: https://www.carouge-ttc.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=PAuea3m-RoaeJK-Q8eaRng
+
+### Tennis de table Perl-Certoux (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Plan-les-Ouates
+- Su Ojou: https://ojou.ch/it/scheda/?id=lsFO9jNSeuTHpMWPAeQkxQ
 
 ### CTT Bernex (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -118,16 +233,41 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://ctt-puplinge.ch/contact/
 - Su Ojou: https://ojou.ch/it/scheda/?id=QKOPfSZHceWu2BwyaO6k8w
 
-### CTT Veyrier (società o organizzazione)
+### Club de Tennis de Table de Veyrier (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Veyrier
+- Descrizione: Sources: https://veyrier.ch/vivre-a-veyrier/culture-sports-et-loisirs/sport/
+- Su Ojou: https://ojou.ch/it/scheda/?id=r_OTNYhW32v4lv6F5K0-BQ
+
+### CTT Veyrier (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: 1255 Veyrier
 - Sito web: https://www.cttveyrier.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://veyrier.ch/vivre-a-veyrier/culture-sports-et-loisirs/sport/
 - Su Ojou: https://ojou.ch/it/scheda/?id=b1FlgQ0bCBQnKqaNd30jQQ
 
-### CTT Nyon (società o organizzazione)
+### Club de Tennis de Table (Eysins) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Eysins
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/eysins/7357/299067
+- Su Ojou: https://ojou.ch/it/scheda/?id=w_ikEmBVr3o0cXDmGwTrIQ
+
+### Club de tennis de table de Nyon (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Nyon
+- Sito web: https://www.tennisclubnyon.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/nyon/7397/222263 https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
+- Su Ojou: https://ojou.ch/it/scheda/?id=qfZmKFqpSMYFrD1FVRiTRA
+
+### CTT Eysins (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Eysins
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=QvX5WEV7oWcont9JiT4oow
+
+### CTT Nyon (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: 1260 Nyon
 - Sito web: https://tennisdetablenyon.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=_-rN9GpNQ-uap9NrqNeKMw
@@ -138,12 +278,29 @@
 - Descrizione: 3 table de ping pong avec un filet en metal
 - Su Ojou: https://ojou.ch/it/scheda/?id=iWv_rsuxtS_YTdjPeFmXqg
 
-### CTT Versoix (società o organizzazione)
+### USTS - Tennis de table (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzi: Bogis-Bossey; Chavannes-de-Bogis; Chavannes-des-Bois; Commugny; Coppet; Founex; Mies; Tannay
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bogis-bossey/7309/299359 https://www.localcities.ch/fr/associations/chavannes-de-bogis/7373/299359 https://www.localcities.ch/fr/associations/chavannes-des-bois/7369/299359 https://www.localcities.ch/fr/associations/commugny/7353/299359 https://...
+- Su Ojou: https://ojou.ch/it/scheda/?id=kUGRvcZYr0oxBsJLReKo_g
+
+### Club de Tennis de Table de Versoix (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Versoix
+- Su Ojou: https://ojou.ch/it/scheda/?id=TjGuO9dHkheXdTSdBYS1cw
+
+### CTT Versoix (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: 1290 Versoix
 - Sito web: https://www.cttversoix.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=Pe5-fz-Y4sG2mnt8ZQtejA
+
+### Club de tennis de table (Penthalaz) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Penthalaz
+- Descrizione: Sources: https://www.penthalaz.ch/associations/
+- Su Ojou: https://ojou.ch/it/scheda/?id=pLe750VhXx_7bbaXGOX3Cw
 
 ### CTT Penthalaz (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -152,6 +309,12 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://cttpenthalaz.ch/cttp-contacts
 - Su Ojou: https://ojou.ch/it/scheda/?id=DNITi5zZN06iaRpsJ7-dqw
 
+### CTT Orbe (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Orbe
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=HuXsPX-YavvnprPku-r2_g
+
 ### CTT Yverdon (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Patinoire Yverdon, Allée de Winterthour 1, 1400 Yverdon-les-Bains
@@ -159,18 +322,124 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=p9yPpKlthANxJosVFGML-Q
 
+### TTG - Club de tennis de table de Grandson (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Grandson
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/grandson/7001/222303
+- Su Ojou: https://ojou.ch/it/scheda/?id=l0E8f4IzPnGfyJkJWtcUyA
+
+### CTT Yvonand (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Yvonand
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=iTAeFZfVmBnclyAzqG8uaQ
+
+### CTT Cheyres (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Estavayer
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=P8kvZUwQ6HOl3iJs-e2Puw
+
+### CTT Estavayer (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Estavayer
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=O1uUtyeujUWIAX8Q7ki32A
+
+### Tennis de Table Cheyres (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Estavayer
+- Su Ojou: https://ojou.ch/it/scheda/?id=N0eYYHAXbxyBL2C185FiOg
+
+### Club de Tennis de Table de Domdidier (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Belmont-Broye
+- Sito web: https://www.tcdomdidier.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/belmont-broye/2777/222911 https://belmont-broye.ch/societes-locales/
+- Su Ojou: https://ojou.ch/it/scheda/?id=qvw4D5aentuz9SoMlso7ag
+
+### CTT Domdidier (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Belmont-Broye
+- Sito web: https://cttdomdidier.ch/
+- Descrizione: Sources: https://belmont-broye.ch/societes-locales/
+- Su Ojou: https://ojou.ch/it/scheda/?id=aa_TPVPtJsHs1ZeV4eRLNg
+
+### Club de Tennis de table Bulle (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Bulle
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bulle/2897/3652
+- Su Ojou: https://ojou.ch/it/scheda/?id=nBFpQXTJgsRMJlkA1aCoKQ
+
 ### CTT Bulle (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Vuadens
+- Indirizzo: 1628 Vuadens
 - Sito web: https://www.cttbulle.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.localcities.ch/fr/associations/bulle/2897/3652
 - Su Ojou: https://ojou.ch/it/scheda/?id=GFpGRWUvT-pzAw-51ZnGsA
 
+### CTT Château d'Oex (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Château-d'Oex
+- Sito web: https://ww16.quomodo.com/ttc?sub1=20261206-0636-3772-a120-35588f6cd218
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=vEpmxBSDkAR2tcJzoP3Fkg
+
+### Club de Tennis de Table de Romont-Villaz (membre USR) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Villaz
+- Su Ojou: https://ojou.ch/it/scheda/?id=liEeVLPHtoM87iHZFFQSgA
+
+### CTT Romont-Villaz (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Villaz
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=RNGGBBZw1u1MMG8LAFNimA
+
+### Tennis de table Villars-sur-Glâne (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Villars-sur-Glâne
+- Su Ojou: https://ojou.ch/it/scheda/?id=ulWnNZx8uvXfODSNvNDH6Q
+
+### Tischtennisklub Plaffeien (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Plaffeien
+- Su Ojou: https://ojou.ch/it/scheda/?id=n6brS7bBBEPDla0w-bfUuw
+
+### Club de tennis de table (CTT) (Marly) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Marly
+- Descrizione: Sources: https://www.marly.ch/sports
+- Su Ojou: https://ojou.ch/it/scheda/?id=q6v1zinnNiVOUu6gMqPc2g
+
+### CTT Marly (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Marly
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.marly.ch/sports
+- Su Ojou: https://ojou.ch/it/scheda/?id=GRn0l1NPi_giSNXq4q5t5Q
+
 ### CTT Rossens (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Rossens
+- Indirizzo: 1728 Rossens
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=DXkdv6z7Q7_T2KKqwTtoLQ
+
+### CTT Ependes (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Bois-d'Amont
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- Su Ojou: https://ojou.ch/it/scheda/?id=jNLWnCh-HlNGF_l1ZPhR5w
+
+### CTT EPENDES-LE MOURET (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Bois-d'Amont
+- Descrizione: Sources: https://www.bois-damont.ch/cultures-et-loisirs/carte-culture/
+- Su Ojou: https://ojou.ch/it/scheda/?id=tiTGved16S7cEqIKT-EO-g
+
+### Tennis de table romontois (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Cottens (FR)
+- Su Ojou: https://ojou.ch/it/scheda/?id=QoweDWlZBkl3YXRJ_8CsrQ
 
 ### CTT Fribourg (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -179,6 +448,12 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.cttfribourg.ch/index.php/fr/notre-salle
 - Su Ojou: https://ojou.ch/it/scheda/?id=wjSsqDr6Tlcm5okLzoCWVg
 
+### CTT Avry-Rosé (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Avry
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=R1SmRWThirFxaKzTITjaVg
+
 ### CTT Vevey (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Salle de gymnastique de la Veveyse 71, Rue Louis-Meyer, 1800 Vevey
@@ -186,11 +461,36 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=hiQD_vlMV9PEjd3777N-Cw
 
+### Club de Tennis de table (Blonay - Saint-Légier) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Blonay - Saint-Légier
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/blonay-saint-legier/8954/223802
+- Su Ojou: https://ojou.ch/it/scheda/?id=hWKl-7D-5QAYMceB2jZBaw
+
 ### CTT Nestlé (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: La Tour-de-Peilz
+- Indirizzo: 1814 La Tour-de-Peilz
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=HeMqlKVY1QIFBwit6fow4Q
+
+### Club de Tennis de table Blonay (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Montreux
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222247
+- Su Ojou: https://ojou.ch/it/scheda/?id=LFUlDcn8U33PDCSDn4V69Q
+
+### CTT Blonay (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Montreux
+- Sito web: https://www.cttblonay.ch/
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=e-L7m-osEYQu87nWG5YLWg
+
+### CTT Montreux-Riviera (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Montreux
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222631
+- Su Ojou: https://ojou.ch/it/scheda/?id=qX1JAppqFHFCL54e5lXYsA
 
 ### CTT Aigle (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -198,12 +498,36 @@
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=jMIymYGYjHlBbClZ4C7MnQ
 
+### CTT Yvorne (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Yvorne
+- Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
+- Su Ojou: https://ojou.ch/it/scheda/?id=bm5UIJBGzdzjhMjUDx9c1g
+
+### Club de Tennis de Table (CTT) (Collombey-Muraz) (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Collombey-Muraz
+- Descrizione: Sources: https://www.collombey-muraz.ch/commune/clubs-sportifs-166.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=vcmpThA-36rmGGKloJJ-cg
+
+### CTT Collombey-Muraz (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Collombey-Muraz
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/collombey-muraz/8089/222907
+- Su Ojou: https://ojou.ch/it/scheda/?id=fU9nxzB86fe37oL4qI3Qmg
+
 ### CTT Collombey/Muraz (società o organizzazione)
 - Attività: Tennis da tavolo
 - Indirizzo: Centre scolaire du Corbier, Route du Montagnier 81, 1868 Collombey
 - Sito web: https://cttcollombey-muraz.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/ https://www.collombey-muraz.ch/commune/clubs-sportifs-166.html https://cttcollombey-muraz.ch/plan-salle/
 - Su Ojou: https://ojou.ch/it/scheda/?id=RsmI1X15QoOJgik2zjUbjw
+
+### Club de Tennis de Table Monthey VS (società o organizzazione)
+- Attività: Tennis da tavolo
+- Indirizzo: Monthey
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/monthey/8085/222271
+- Su Ojou: https://ojou.ch/it/scheda/?id=7YBOECZzhW7WWZmyzML7pg
 
 ### AVVF (società o organizzazione)
 - Attività: Tennis da tavolo
@@ -214,13 +538,13 @@
 
 ### CTT Martigny (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Martigny
+- Indirizzo: 1920 Martigny
 - Sito web: https://cttmartigny.ch/
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=zXGngNMT-sYGgStj5kZSfQ
 
 ### CTT Sion (società o organizzazione)
 - Attività: Tennis da tavolo
-- Indirizzo: Sion
+- Indirizzo: 1950 Sion
 - Descrizione: Sources: https://www.swisstabletennis.ch/clubs-in-der-schweiz/
 - Su Ojou: https://ojou.ch/it/scheda/?id=zg-Db_cp3Ty6Cw73Cg3a7A

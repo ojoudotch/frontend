@@ -1,6 +1,6 @@
 # Curling auf Ojou: Postleitzahlen 7000-7999: Graubünden
 
-> Teil von [Curling auf Ojou](https://ojou.ch/llms/de/activities/curling.txt). 3 Einträge, nach Postleitzahl sortiert.
+> Teil von [Curling auf Ojou](https://ojou.ch/llms/de/activities/curling.txt). 5 Einträge, nach Postleitzahl sortiert.
 
 ### Arena Flims (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -8,6 +8,17 @@
 - Website: https://sportzentrum-flims.ch/
 - Beschreibung: Indoor rink. Home rink of EHC Flims. Sources: https://www.sihf.ch/de/game-center/team/heimarena/18-2-103187 https://www.openstreetmap.org/way/1031608545 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_yTFuxYDcnZJvDwxEnT4eQ
+
+### Curling Club Flims (Verein oder Organisation)
+- Aktivitäten: Curling
+- Adresse: Sportzentrum Prau la Selva, Via Prau la Selva 6, Flims
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ITd7xrTU0I8ExoOIna6OhQ
+
+### Curling Club Arosa (Verein oder Organisation)
+- Aktivitäten: Curling
+- Adresse: Sport-Center, Arosa
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/arosa/4921/128336
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dJobdJRLbfDFMcq32hK3nA
 
 ### Eisbahn Arosa (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling

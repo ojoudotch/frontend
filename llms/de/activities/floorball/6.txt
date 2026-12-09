@@ -1,6 +1,6 @@
 # Unihockey auf Ojou: Postleitzahlen 6000-6999: Zentralschweiz und Tessin
 
-> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 15 Einträge, nach Postleitzahl sortiert.
+> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 17 Einträge, nach Postleitzahl sortiert.
 
 ### Richenthal Cannibals (Verein oder Organisation)
 - Aktivitäten: Unihockey
@@ -21,6 +21,12 @@
 - Adresse: Dreifachhalle, 6060 Sarnen
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9QS5po9474yKzN1N4R5DnQ
+
+### Unihockeyclub Wolhusen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Wolhusen
+- Beschreibung: Sources: http://www.wolhusen.ch/freizeit-wirtschaft/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1aZ0CrUhIelgmeJvrWHyPw
 
 ### UHC JW Sursee 86 (Verein oder Organisation)
 - Aktivitäten: Unihockey
@@ -70,7 +76,7 @@
 
 ### SFG Arbedo-Castione (Verein oder Organisation)
 - Aktivitäten: Turnen, Unihockey, Parkour, Volleyball
-- Adresse: Bellinzona
+- Adresse: Palestra scuola elementare, Via alle Scuole 5, 6503 Bellinzona
 - Website: https://sfgarbedocastione.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ngQ6MiUDIoHf2nCI2IimZA
@@ -98,3 +104,9 @@
 - Adresse: Palestra Scuola Media Acquarossa, Acquarossa
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QT0OzjlHqU5zXJPpyrrXew
+
+### Unihockey club Lugano (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Lugano
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124100
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=B4f9DARKG84_0d_oXlguKw

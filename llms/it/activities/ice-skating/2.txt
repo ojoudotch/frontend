@@ -1,6 +1,6 @@
 # Pattinaggio su Ojou: Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne
 
-> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 11 annunci, ordinati per codice postale.
+> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 15 annunci, ordinati per codice postale.
 
 ### Patinoires du Littoral (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -34,11 +34,27 @@
 - Descrizione: Indoor rink. Home rink of HC Le Locle. Sources: https://www.sihf.ch/de/game-center/club/teams/103041 https://www.openstreetmap.org/way/35593205 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=2AIQllj__fPXMos9lPNsig
 
+### Club des Patineurs Biel - Bienne (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Paradice, Biel/Bienne
+- Su Ojou: https://ojou.ch/it/scheda/?id=rA5EMcpmCeAlqxwREC_u2Q
+
 ### Tissot Arena (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
 - Indirizzo: Boulevard des Sports 18, 2504 Biel/Bienne
 - Descrizione: Indoor rink. Home rink of EHC Biel-Bienne, EHC Biel-Bienne Spirit, EHC Kerzers, EHC Meinisberg, HC Büetigen. Sources: https://www.sihf.ch/de/game-center/club/teams/102018 https://www.openstreetmap.org/node/11305055151 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=INEaf01u-xKBBVx809j_fQ
+
+### Club des Patineurs Saint-Imier (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Patinoire d'Erguël, Saint-Imier
+- Descrizione: Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- Su Ojou: https://ojou.ch/it/scheda/?id=E5hi5NfsSlXgHjwD9CAbeQ
+
+### Club des Patineurs St. Imier (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Patinoire d'Erguël, Saint-Imier
+- Su Ojou: https://ojou.ch/it/scheda/?id=vBI2YtHREn13EkQroSZDDg
 
 ### Patinoire d'Erguël (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -58,6 +74,11 @@
 - Indirizzo: Chemin de la Piscine 14, 2740 Moutier
 - Descrizione: Indoor rink. Home rink of HC Crémines, HC Moutier. Sources: https://www.sihf.ch/de/game-center/club/teams/103019 https://www.openstreetmap.org/way/207859634 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=A7Qr7nfNPbkufiQe19Tr0w
+
+### Club de Patinage Artistique Delémont (società o organizzazione)
+- Attività: Pattinaggio
+- Indirizzo: Patinoire régionale, Delémont
+- Su Ojou: https://ojou.ch/it/scheda/?id=2-YplPoGmvm3f_PijD2euA
 
 ### Patinoire régionale de Delémont (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio

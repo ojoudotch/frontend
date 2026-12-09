@@ -1,42 +1,6 @@
 # Musik auf Ojou: Ohne Adresse (Teil 39 von 49)
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 203 Einträge, nach Postleitzahl sortiert.
-
-### Musikgesellschaft Zetzwil (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Zetzwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zetzwil/5417/88436
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uyv6GsP77d60cgGEW7DRYg
-
-### Musikgesellschaft Ziefen (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Ziefen
-- Beschreibung: Sources: https://www.ziefen.ch/freizeit-kultur/vereine.html/86
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=yTKEWlEM-vBD1_jISy-8hw
-
-### Musikgesellschaft Zimmerwald-Niedermuhlern (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Niedermuhlern
-- Website: https://www.mg-zimmerwald-niedermuhlern.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rubigen/1393/17164 https://niedermuhlern.ch/freizeit-tourismus-veranstaltungen/vereinsverzeichnis/ https://www.wald-be.ch/de/gesellschaft/freizeit
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JhI1tu29Ijwzbtnz-8R0Kg
-
-### Musikgesellschaft Zizers (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Chur
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kGn0BZIBcqh7BRkhjWjeZw
-
-### Musikgesellschaft Zollbrück (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adressen: Lauperswil; Rüderswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lauperswil/1809/29604 https://www.lauperswil.ch/freizeit/vereine https://www.ruederswil.ch/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EozkzYxL0tMx7tXs76L1RA
-
-### Musikgesellschaft Zollikofen (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: Münsingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16844
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lQVbbB6PehYdleSdSe_olQ
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 202 Einträge, nach Postleitzahl sortiert.
 
 ### Musikgesellschaft Zuckenriet (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -1104,11 +1068,6 @@
 - Adressen: Aristau; Beinwil (Freiamt); Geltwil; Merenschwand; Mühlau; Muri (AG)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FV354W25C5I65wm156a0cQ
 
-### Musikschule music-us Grosshöchstetten (Verein oder Organisation)
-- Aktivitäten: Musik, Fussball
-- Adresse: Grosshöchstetten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dw4UwxAJYbRJQDCgjeIePA
-
 ### Musikschule MUSIKA Frutigen (Verein oder Organisation)
 - Aktivitäten: Musik
 - Adresse: Därstetten
@@ -1143,3 +1102,39 @@
 - Aktivitäten: Musik
 - Adresse: Niederlenz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KFvhtj6iOY2FV7yve2Pveg
+
+### Musikschule Nuglar-St.Pantaleon (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adressen: Dornach; Nuglar-St. Pantaleon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dornach/3377/288762 https://www.localcities.ch/fr/associations/nuglar-st-pantaleon/3369/288762
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9609a6jLTLmX-CNVAauRWQ
+
+### Musikschule Oberdorf (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Oberdorf (SO)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberdorf-so/3573/288790
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=c4pwIYBXkxyGHvCrmkUbGQ
+
+### Musikschule Oberemmental (Bowil) (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Bowil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bowil/1329/288290
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NaXAcb-hCtz7J-wOyaIAhA
+
+### Musikschule Oberemmental (Signau) (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adressen: Signau; Eggiwil; Langnau im Emmental; Lauperswil; Röthenbach im Emmental; Rüderswil; Schangnau; Trub; Trubschachen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/signau/1773/288290 https://www.signau.ch/freizeit/vereine https://www.signau.ch/freizeit/tourismus/verkehrsverein-signauschuepbach https://www.localcities.ch/fr/associations/eggiwil/1805/288290 https://www.localcities.ch/fr/associations/langnau-...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3Lk8g-kRyU77_sgOM8Acog
+
+### Musikschule Oberemmental, Langnau i.E. (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29820 https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ho8XZr9ezup-0zHojnNCrw
+
+### Musikschule Oberengadin (Verein oder Organisation)
+- Aktivitäten: Musik
+- Adresse: St. Moritz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-moritz/4781/135784
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9Ho7OpdprUk4_DqDV-HDvQ

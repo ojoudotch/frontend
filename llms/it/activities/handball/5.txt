@@ -1,20 +1,60 @@
 # Pallamano su Ojou: Codici postali 5000-5999: Argovia
 
-> Parte di [Pallamano su Ojou](https://ojou.ch/llms/it/activities/handball.txt). 3 annunci, ordinati per codice postale.
+> Parte di [Pallamano su Ojou](https://ojou.ch/llms/it/activities/handball.txt). 14 annunci, ordinati per codice postale.
+
+### TSV Frick Handball (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Frick
+- Su Ojou: https://ojou.ch/it/scheda/?id=egkN7hSZcKjK0qcU-nUTiw
+
+### Handball Zurzibiet (società o organizzazione)
+- Attività: Pallamano
+- Indirizzi: Klingnau; Sporthallen Tiergarten, Neubergstrasse 6, Zurzach
+- Sito web: http://hbzurzibiet.ch/
+- Descrizione: Sources: https://www.klingnau.ch/gesellschaft/vereine-kultur
+- Su Ojou: https://ojou.ch/it/scheda/?id=pGTqDWaA5rALrXo8gg9Dvg
+
+### Handball Zurzibiet, Bad Zurzach (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Sporthallen Tiergarten, Neubergstrasse 6, Zurzach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78500
+- Su Ojou: https://ojou.ch/it/scheda/?id=nG6IhN-80enRU0o5puNoXw
+
+### Turnverein Bad Zurzach - Minihandball (società o organizzazione)
+- Attività: Ginnastica, Pallamano
+- Indirizzo: Sporthallen Tiergarten, Neubergstrasse 6, Zurzach
+- Su Ojou: https://ojou.ch/it/scheda/?id=qpEtVZEH-as1mrvGvC4twQ
+
+### STV Baden Handball "Städtli" (società o organizzazione)
+- Attività: Ginnastica, Pallamano
+- Indirizzo: Baden
+- Su Ojou: https://ojou.ch/it/scheda/?id=ccZ_xCZgxiVRU9fZk1zXvQ
+
+### SV Lägern Handball (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Baden
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/79344
+- Su Ojou: https://ojou.ch/it/scheda/?id=iOr2OpQArHVwkTyFBL3IfA
 
 ### BHV Wasserschloss (società o organizzazione)
 - Attività: Pallamano
-- Indirizzo: Untersiggenthal
+- Indirizzo: 5417 Untersiggenthal
 - Sito web: https://www.bhvwasserschloss.ch/
 - Descrizione: Sources: https://www.handball.ch/de/matchcenter/vereine/338923
 - Su Ojou: https://ojou.ch/it/scheda/?id=K0vOqqPoyCz-2z0LexRPWw
 
 ### Celtics 54 (società o organizzazione)
 - Attività: Pallamano
-- Indirizzo: Ehrendingen
+- Indirizzo: 5420 Ehrendingen
 - Sito web: https://hc-ehrendingen.ch/celtics
 - Descrizione: Sources: https://www.handball.ch/de/matchcenter/vereine/355343
 - Su Ojou: https://ojou.ch/it/scheda/?id=RGz7QWPReiFTSVlIYp2PFg
+
+### Handballclub Ehrendingen (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Ehrendingen
+- Descrizione: Sources: https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
+- Su Ojou: https://ojou.ch/it/scheda/?id=93_an1sKXyM3p2vsoA4prw
 
 ### HSG Baden-Endingen (società o organizzazione)
 - Attività: Pallamano
@@ -22,3 +62,24 @@
 - Sito web: https://www.baden-endingen.ch/
 - Descrizione: Sources: https://www.handball.ch/de/matchcenter/vereine/346223
 - Su Ojou: https://ojou.ch/it/scheda/?id=1ymGXGUrEPFuN0jkEOzQfA
+
+### Handball Wohlen (società o organizzazione)
+- Attività: Pallamano
+- Indirizzi: Dottikon; Wohlen (AG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/dottikon/5197/83628 https://www.localcities.ch/fr/associations/wohlen-ag/5241/227230
+- Su Ojou: https://ojou.ch/it/scheda/?id=06Ssm5RM1s81vRPYPC-H5g
+
+### Handballclub Berikon (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Rudolfstetten-Friedlisberg
+- Su Ojou: https://ojou.ch/it/scheda/?id=zQo4cAmfxJsHYbzJvOyNVA
+
+### Handball TV Seon (società o organizzazione)
+- Attività: Ginnastica, Pallamano
+- Indirizzo: Seon
+- Su Ojou: https://ojou.ch/it/scheda/?id=D0LlpqWfSfHylNOOpU6-lA
+
+### Schulsport Handball Seengen (società o organizzazione)
+- Attività: Pallamano
+- Indirizzo: Seengen
+- Su Ojou: https://ojou.ch/it/scheda/?id=FvMuurP06ZP1QqmthOztTw

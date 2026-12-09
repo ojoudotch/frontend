@@ -1,6 +1,6 @@
 # Running on Ojou
 
-> Listings on Ojou with the activity Running (Course à pied (fr), Laufen (de), Corsa (it)). 111 listings, sorted by postal code. Published listings as of 2026-12-08.
+> Listings on Ojou with the activity Running (Course à pied (fr), Laufen (de), Corsa (it)). 111 listings, sorted by postal code. Published listings as of 2026-12-09.
 
 Running clubs and groups.
 
@@ -105,12 +105,6 @@ Also look at: [Athletics](https://ojou.ch/llms/en/activities/athletics.txt), [Or
 - Address: Lengnau (BE)
 - About: Sources: https://www.localcities.ch/fr/associations/lengnau-be/869/9372
 - On Ojou: https://ojou.ch/en/listing/?id=M2oQQIvihM0vmSaqK-y5hQ
-
-### Hans-Peter Brunner VC International (club or organization)
-- Activities: Volleyball, Running, Cycling
-- Address: Brig-Glis
-- About: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
-- On Ojou: https://ojou.ch/en/listing/?id=t3vX2R0CxJSnrqV4t9h3-Q
 
 ### Heidiland-Runners (club or organization)
 - Activities: Running
@@ -293,24 +287,6 @@ Also look at: [Athletics](https://ojou.ch/llms/en/activities/athletics.txt), [Or
 - Address: Wittenbach
 - About: Sources: https://www.localcities.ch/fr/associations/wittenbach/4273/204708
 - On Ojou: https://ojou.ch/en/listing/?id=QV3BtjQCfhIgYj_Za47HLg
-
-### Läuferriege (club or organization)
-- Activities: Gymnastics, Running
-- Address: Adligenswil
-- About: Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95284
-- On Ojou: https://ojou.ch/en/listing/?id=XSw3PO0qLwviI6t1jy2Pdg
-
-### Läuferriege Ebikon (club or organization)
-- Activities: Gymnastics, Running
-- Address: Ebikon
-- About: Sources: https://www.ebikon.ch/directories/vereinsverzeichnis
-- On Ojou: https://ojou.ch/en/listing/?id=BKyE_8Ezg--vt7q0lAq12w
-
-### Läuferriege Gettnau (club or organization)
-- Activities: Gymnastics, Running
-- Addresses: Ettiswil; Willisau
-- About: Sources: https://willisau.ch/tourismus-freizeit/freizeit/vereinsverzeichnis/
-- On Ojou: https://ojou.ch/en/listing/?id=A9Fh2jnxjEvLe2IOP8E8GQ
 
 ### Läuferriege KTV Neuenkirch (club or organization)
 - Activities: Gymnastics, Running
@@ -651,3 +627,27 @@ Also look at: [Athletics](https://ojou.ch/llms/en/activities/athletics.txt), [Or
 - Address: Olten
 - About: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - On Ojou: https://ojou.ch/en/listing/?id=XncCAu98nSMasbuxo7s83g
+
+### Hans-Peter Brunner VC International (club or organization)
+- Activities: Volleyball, Running, Cycling
+- Address: Sportcenter Olympica, Industriestrasse 100, Brig-Glis
+- About: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- On Ojou: https://ojou.ch/en/listing/?id=t3vX2R0CxJSnrqV4t9h3-Q
+
+### Läuferriege Ebikon (club or organization)
+- Activities: Gymnastics, Running
+- Address: Street Workout, Ebikon
+- About: Sources: https://www.ebikon.ch/directories/vereinsverzeichnis
+- On Ojou: https://ojou.ch/en/listing/?id=BKyE_8Ezg--vt7q0lAq12w
+
+### Läuferriege (club or organization)
+- Activities: Gymnastics, Running
+- Address: Vitaparcours Meggerwald, Adligenswil
+- About: Sources: https://www.localcities.ch/fr/associations/adligenswil/2121/95284
+- On Ojou: https://ojou.ch/en/listing/?id=XSw3PO0qLwviI6t1jy2Pdg
+
+### Läuferriege Gettnau (club or organization)
+- Activities: Gymnastics, Running
+- Addresses: Ettiswil; Kunz Sport, Leuenplatz 6, Willisau
+- About: Sources: https://willisau.ch/tourismus-freizeit/freizeit/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=A9Fh2jnxjEvLe2IOP8E8GQ

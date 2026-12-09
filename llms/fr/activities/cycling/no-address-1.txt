@@ -1,6 +1,6 @@
 # Cyclisme sur Ojou : Sans adresse (partie 1 sur 4)
 
-> Fait partie de [Cyclisme sur Ojou](https://ojou.ch/llms/fr/activities/cycling.txt). 192 annonces, triées par code postal.
+> Fait partie de [Cyclisme sur Ojou](https://ojou.ch/llms/fr/activities/cycling.txt). 193 annonces, triées par code postal.
 
 ### 1050 Bike Team (club ou organisation)
 - Activités : Cyclisme
@@ -445,12 +445,6 @@
 - Description : Sources: https://www.localcities.ch/fr/associations/aeugst-am-albis/25/192912
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5TlYMOhzkxyHygu1zej1fw
 
-### Girls RV Zürich Tennis (club ou organisation)
-- Activités : Tennis, Cyclisme
-- Adresse : Uitikon
-- Description : Sources: https://www.localcities.ch/fr/associations/uitikon/637/269105
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=KuTtYQEaxclVjl6nHCcGvw
-
 ### Gruppo ciclisti Ligornetto (club ou organisation)
 - Activités : Cyclisme
 - Adresse : Mendrisio
@@ -480,12 +474,6 @@
 - Adresse : Wädenswil
 - Description : Sources: https://www.localcities.ch/fr/associations/wadenswil/389/282731
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XmKweOFoYtEscELqOdqnsQ
-
-### Hans-Peter Brunner VC International (club ou organisation)
-- Activités : Volleyball, Course à pied, Cyclisme
-- Adresse : Brig-Glis
-- Description : Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=t3vX2R0CxJSnrqV4t9h3-Q
 
 ### Homepage des RMV Klausen (club ou organisation)
 - Activités : Cyclisme
@@ -985,12 +973,6 @@
 - Adresse : Rothrist
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZTlobLtdAtEvDKXkO7sAsA
 
-### Radfahrerverein Wetzikon SRB/FCS (club ou organisation)
-- Activités : Football, Cyclisme
-- Adresse : Wetzikon (ZH)
-- Description : Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/174604
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EjGdvYEV3qR-vRKBBMQkPg
-
 ### Radfahrerverein Wetzikon, Abteilung Kunstfahren (club ou organisation)
 - Activités : Cyclisme
 - Adresse : Wetzikon (ZH)
@@ -1007,11 +989,6 @@
 - Activités : Cyclisme
 - Adresse : Neuenhof
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=duqbdkCSybtXqT-j6ddoSg
-
-### Radfahrverein SRB Wynau (club ou organisation)
-- Activités : Cyclisme, Équitation
-- Adresse : Wynau
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JctIiqhe8CmMy6_aX6BbUg
 
 ### Radrenn Club Luzern (club ou organisation)
 - Activités : Cyclisme
@@ -1120,3 +1097,31 @@
 - Adresse : Freienbach
 - Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184836
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=n5eSyyfPwBt48mhVv0tZgg
+
+### RMV Alpenrose Allmendingen (club ou organisation)
+- Activités : Cyclisme
+- Adresse : Allmendingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=klFofNHwhwGgIUw836wQBA
+
+### RMV Amriswil (club ou organisation)
+- Activités : Cyclisme
+- Adresse : Lengwil
+- Description : Sources: https://www.localcities.ch/fr/associations/lengwil/5989/276397
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FZVxjjozTjjyGU1GuXS9Gw
+
+### RMV Bischofszell (club ou organisation)
+- Activités : Cyclisme
+- Adresse : Bischofszell
+- Description : Sources: https://www.localcities.ch/fr/associations/bischofszell/5889/276389
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jwMhg2n1xI39wtYo-SFLVA
+
+### RMV Cham Hagendorn (club ou organisation)
+- Activités : Cyclisme
+- Adresse : Cham
+- Description : Sources: https://www.localcities.ch/fr/associations/cham/2681/276441
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DgYl61880PwOFxx5dbC2eA
+
+### RMV Chur (club ou organisation)
+- Activités : Cyclisme
+- Adresse : Chur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ROFfJCUUmqQ8khhrmviFMg

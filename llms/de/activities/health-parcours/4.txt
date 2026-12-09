@@ -1,6 +1,6 @@
 # Fitnessparcours auf Ojou: Postleitzahlen 4000-4999: Basel und Solothurn
 
-> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 50 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fitnessparcours auf Ojou](https://ojou.ch/llms/de/activities/health-parcours.txt). 51 Einträge, nach Postleitzahl sortiert.
 
 ### Zurich vitaparcours Basel Biozentrum der Universität Basel (Kurzparcours) (Ort)
 - Aktivitäten: Fitnessparcours
@@ -218,6 +218,13 @@
 - Website: https://www.zurichvitaparcours.ch/de/Finder/Details/ba269826-e0ab-4a06-a849-a4a20908b1be
 - Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=C_fYtcuhf5M7EziI9BF21g
+
+### Zurich vitaparcours Deitingen (Ort)
+- Aktivitäten: Fitnessparcours
+- Adresse: Deitingen
+- Website: https://www.zurichvitaparcours.ch/de/Finder/Details/0812bebc-c387-4734-a198-326a6e2f5b2a
+- Beschreibung: Source: https://www.zurichvitaparcours.ch/de/Finder
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uF8FXBYUFbBz3Vde7-q6zQ
 
 ### Zurich vitaparcours Biberist (Ort)
 - Aktivitäten: Fitnessparcours

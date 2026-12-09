@@ -1,6 +1,6 @@
 # Handball auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 7 Einträge, nach Postleitzahl sortiert.
+> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 10 Einträge, nach Postleitzahl sortiert.
 
 ### Club 72 Köniz (Verein oder Organisation)
 - Aktivitäten: Handball
@@ -16,12 +16,25 @@
 - Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=10&cHash=650d2e1a293b41886c3474139a...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=beEzYFe2hP-mIpp4jFUSdA
 
+### Handball Grauholz (Zollikofen) (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adressen: Zollikofen; Münchenbuchsee
+- Website: http://www.grauholz.ch/
+- Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qBs8k1CWRX7jhuW70_eLHw
+
 ### HG Ostermundigen (Verein oder Organisation)
 - Aktivitäten: Handball
 - Adresse: Bolligen Eisengasse, Eisengasse 3, 3065 Bolligen
 - Website: https://www.hgo.ch/
 - Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/140777
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JH0BpPIwo5_jCi_PFy45DQ
+
+### Handballgruppen Ostermundigen, Ittigen, Bolligen ( (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Bolligen
+- Beschreibung: Sources: https://www.bolligen.ch/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OxyqxnqfOabhZ39rvR5wwA
 
 ### Handball Grauholz (Verein oder Organisation)
 - Aktivitäten: Handball
@@ -42,6 +55,11 @@
 - Adresse: Biglen Espace Arena, Syrengasse 13, 3507 Biglen
 - Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/265709 https://www.localcities.ch/fr/associations/grosshochstetten/1293/227122
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_OgaecsQy8uhTjSmSpbTaQ
+
+### Handballgruppe Bödeli (Verein oder Organisation)
+- Aktivitäten: Handball
+- Adresse: Unterseen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t50fUdongtAMuFIUDTaIMg
 
 ### HC Brienzersee (Verein oder Organisation)
 - Aktivitäten: Handball

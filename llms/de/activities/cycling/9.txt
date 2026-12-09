@@ -1,6 +1,6 @@
 # Radsport auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 3 Einträge, nach Postleitzahl sortiert.
+> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 5 Einträge, nach Postleitzahl sortiert.
 
 ### Veloclub St.Gallen (Verein oder Organisation)
 - Aktivitäten: Radsport, Volleyball
@@ -8,6 +8,18 @@
 - Website: https://veloclubsg.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200032 https://veloclubsg.ch/jugend/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WQdLk5svAn2VA8LLs_-jug
+
+### VC St.Gallen (Verein oder Organisation)
+- Aktivitäten: Volleyball, Radsport
+- Adresse: St. Gallen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/275989
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S45Gfo07waNNmklQrPH_og
+
+### VC Rhein Diepoldsau (Verein oder Organisation)
+- Aktivitäten: Volleyball, Radsport
+- Adresse: Luegwies, Diepoldsau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/diepoldsau/4325/275969
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Msb8lhiXi6M9a-09TLER2A
 
 ### Radfahrer-Verein Sirnach (Verein oder Organisation)
 - Aktivitäten: Radsport
