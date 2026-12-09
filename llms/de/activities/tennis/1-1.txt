@@ -1,6 +1,6 @@
 # Tennis auf Ojou: Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 2)
 
-> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 163 Einträge, nach Postleitzahl sortiert.
+> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 164 Einträge, nach Postleitzahl sortiert.
 
 ### TAN Tennis Club (Verein oder Organisation)
 - Aktivitäten: Tennis
@@ -705,18 +705,17 @@
 - Beschreibung: Sources: https://levaud.ch/vie-locale/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Hd7aZlJuZcEdQNwl53pbRg
 
-### TC St. Cergue (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adressen: Chemin J. Jacques Rousseau, 1264 Saint-Cergue; Groupe d'Aéromodélisme de La Côte, Begnins
-- Website: https://tc-stcergue.ch/fr/accueil/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/216/tc-st-cergue.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6vKiwQCXDUjqf-3-rdX_ZA
-
 ### Tennis Club St-Cergue (Verein oder Organisation)
 - Aktivitäten: Tennis
 - Adresse: Tennis Club de Saint-Cergue, Saint-Cergue
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-cergue/7417/291006
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=x3dRtP0sJJ1PI80OxcenUg
+
+### Tennis Club St-Cergue (Verein oder Organisation)
+- Aktivitäten: Tennis
+- Adresse: Chemin J. Jacques Rousseau, 1264 Saint-Cergue
+- Website: https://tc-stcergue.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6vKiwQCXDUjqf-3-rdX_ZA
 
 ### Tennis-Club Chéserex-Gingins (Verein oder Organisation)
 - Aktivitäten: Tennis
@@ -1000,3 +999,8 @@
 - Website: http://tcaumont.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1142/tc-aumont-granges-de-vesin.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ndi5AxXb8AdmfOMKDrCAYg
+
+### Tennis Aumont et Granges-de-Vesin (Verein oder Organisation)
+- Aktivitäten: Tennis
+- Adresse: Les Montets
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S9Vl9D8r2Q1ihaUAddoOxA

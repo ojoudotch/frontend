@@ -45,7 +45,7 @@ Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune
 - [Football](https://ojou.ch/llms/fr/activities/football.txt) (1559 annonces) : Clubs, équipes et terrains de football. Dans les autres langues : Football (en), Fussball (de), Calcio (it).
 - [Football américain](https://ojou.ch/llms/fr/activities/american-football.txt) (18 annonces) : Sport d'équipe de contact avec un ballon ovale, y compris le flag football. Dans les autres langues : American football (en), American Football (de), Football americano (it). Voir aussi : Rugby.
 - [Golf](https://ojou.ch/llms/fr/activities/golf.txt) (129 annonces) : Parcours de golf, practices et cours. Dans les autres langues : Golf (en), Golf (de), Golf (it).
-- [Gymnastique](https://ojou.ch/llms/fr/activities/gymnastics.txt) (9520 annonces) : Gymnastique artistique et sociétés de gym. Dans les autres langues : Gymnastics (en), Turnen (de), Ginnastica (it). Voir aussi : Danse, Athlétisme.
+- [Gymnastique](https://ojou.ch/llms/fr/activities/gymnastics.txt) (9519 annonces) : Gymnastique artistique et sociétés de gym. Dans les autres langues : Gymnastics (en), Turnen (de), Ginnastica (it). Voir aussi : Danse, Athlétisme.
 - Haltérophilie (pas encore d'annonce) : Haltérophilie olympique et force athlétique, à la barre. Dans les autres langues : Weightlifting (en), Gewichtheben (de), Sollevamento pesi (it). Voir aussi : Athlétisme.
 - [Handball](https://ojou.ch/llms/fr/activities/handball.txt) (295 annonces) : Sport d'équipe en salle qui se joue à la main. Dans les autres langues : Handball (en), Handball (de), Pallamano (it). Voir aussi : Basketball, Volleyball.
 - [Hockey inline](https://ojou.ch/llms/fr/activities/inline-hockey.txt) (125 annonces) : Hockey en rollers en ligne avec un palet, en salle ou en plein air. Dans les autres langues : Inline hockey (en), Inlinehockey (de), Hockey in-line (it). Voir aussi : Hockey sur glace, Rink-hockey, Street-hockey.
@@ -105,7 +105,7 @@ Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune
 - [Ski nautique](https://ojou.ch/llms/fr/activities/water-skiing.txt) (2 annonces) : Ski nautique et wakeboard, derrière un bateau ou au téléski nautique. Dans les autres langues : Water skiing (en), Wasserski (de), Sci nautico (it). Voir aussi : Surf, Kitesurf.
 - [Snowboard](https://ojou.ch/llms/fr/activities/snowboarding.txt) (90 annonces) : Clubs, écoles et camps de snowboard. Dans les autres langues : Snowboarding (en), Snowboard (de), Snowboard (it). Voir aussi : Ski.
 - [Sports aériens](https://ojou.ch/llms/fr/activities/air-sports.txt) (114 annonces) : Clubs de parapente, de vol à voile et d'aéromodélisme. Dans les autres langues : Air sports (en), Flugsport (de), Sport aerei (it).
-- [Squash](https://ojou.ch/llms/fr/activities/squash.txt) (6 annonces) : Sport de raquette joué contre les murs d'un court en salle. Dans les autres langues : Squash (en), Squash (de), Squash (it). Voir aussi : Badminton.
+- [Squash](https://ojou.ch/llms/fr/activities/squash.txt) (8 annonces) : Sport de raquette joué contre les murs d'un court en salle. Dans les autres langues : Squash (en), Squash (de), Squash (it). Voir aussi : Badminton.
 - [Stand up paddle](https://ojou.ch/llms/fr/activities/stand-up-paddle.txt) (2 annonces) : Se tenir debout sur une planche et pagayer sur les lacs et les rivières. Dans les autres langues : Stand-up paddle (en), Stand-up-Paddling (de), Stand up paddle (it). Voir aussi : Canoë, Surf.
 - Street-hockey (pas encore d'annonce) : Hockey avec une balle, en baskets, sur un terrain dur extérieur. Dans les autres langues : Street hockey (en), Streethockey (de), Street hockey (it). Voir aussi : Hockey inline, Unihockey.
 - Surf (pas encore d'annonce) : Surf sur les vagues de rivière, les vagues statiques et en bassin. Dans les autres langues : Surfing (en), Surfen (de), Surf (it). Voir aussi : Planche à voile, Stand up paddle.
@@ -141,5 +141,5 @@ Des activités qu'un·e contributeur·rice a écrites avec ses propres mots, et 
 - [Martial arts](https://ojou.ch/llms/fr/activities/martial-arts.txt) (366 annonces)
 - [Pontoniers](https://ojou.ch/llms/fr/activities/pontoniers.txt) (78 annonces)
 - [Roller sports](https://ojou.ch/llms/fr/activities/roller-sports.txt) (37 annonces)
-- [Squash and padel](https://ojou.ch/llms/fr/activities/squash-and-padel.txt) (103 annonces)
+- [Squash and padel](https://ojou.ch/llms/fr/activities/squash-and-padel.txt) (102 annonces)
 - [Water sports](https://ojou.ch/llms/fr/activities/water-sports.txt) (75 annonces)

@@ -1,6 +1,6 @@
 # Tennis su Ojou: Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 1 di 2)
 
-> Parte di [Tennis su Ojou](https://ojou.ch/llms/it/activities/tennis.txt). 165 annunci, ordinati per codice postale.
+> Parte di [Tennis su Ojou](https://ojou.ch/llms/it/activities/tennis.txt). 166 annunci, ordinati per codice postale.
 
 ### TAN Tennis Club (società o organizzazione)
 - Attività: Tennis
@@ -705,18 +705,17 @@
 - Descrizione: Sources: https://levaud.ch/vie-locale/
 - Su Ojou: https://ojou.ch/it/scheda/?id=Hd7aZlJuZcEdQNwl53pbRg
 
-### TC St. Cergue (società o organizzazione)
-- Attività: Tennis
-- Indirizzi: Chemin J. Jacques Rousseau, 1264 Saint-Cergue; Groupe d'Aéromodélisme de La Côte, Begnins
-- Sito web: https://tc-stcergue.ch/fr/accueil/
-- Descrizione: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/216/tc-st-cergue.html
-- Su Ojou: https://ojou.ch/it/scheda/?id=6vKiwQCXDUjqf-3-rdX_ZA
-
 ### Tennis Club St-Cergue (società o organizzazione)
 - Attività: Tennis
 - Indirizzo: Tennis Club de Saint-Cergue, Saint-Cergue
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/saint-cergue/7417/291006
 - Su Ojou: https://ojou.ch/it/scheda/?id=x3dRtP0sJJ1PI80OxcenUg
+
+### Tennis Club St-Cergue (società o organizzazione)
+- Attività: Tennis
+- Indirizzo: Chemin J. Jacques Rousseau, 1264 Saint-Cergue
+- Sito web: https://tc-stcergue.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=6vKiwQCXDUjqf-3-rdX_ZA
 
 ### Tennis-Club Chéserex-Gingins (società o organizzazione)
 - Attività: Tennis
@@ -1012,3 +1011,9 @@
 - Sito web: http://tclucens.ch/
 - Descrizione: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/362/tc-lucens.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=KCDytYaPsiuudTUwTzpe-g
+
+### Tennis club Lucens (società o organizzazione)
+- Attività: Tennis
+- Indirizzo: Lucens
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/lucens/7313/290266
+- Su Ojou: https://ojou.ch/it/scheda/?id=oJUB2xK2YhMwosUrxgeNcQ

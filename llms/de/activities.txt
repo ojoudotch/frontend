@@ -97,7 +97,7 @@ Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. 
 - Skispringen (noch keine Einträge): Skispringen von Schanzen jeder Grösse, oft mit Nordischer Kombination. In anderen Sprachen: Ski jumping (en), Saut à skis (fr), Salto con gli sci (it). Siehe auch: Ski, Langlauf.
 - Skitouren (noch keine Einträge): Aufstieg mit Fellen und Abfahrt auf Ski, auch als Wettkampf. In anderen Sprachen: Ski touring (en), Ski de randonnée (fr), Scialpinismo (it). Siehe auch: Bergsteigen, Ski.
 - [Snowboard](https://ojou.ch/llms/de/activities/snowboarding.txt) (90 Einträge): Snowboardclubs, Schulen und Lager. In anderen Sprachen: Snowboarding (en), Snowboard (fr), Snowboard (it). Siehe auch: Ski.
-- [Squash](https://ojou.ch/llms/de/activities/squash.txt) (6 Einträge): Rückschlagsport gegen die Wände eines Indoor-Courts. In anderen Sprachen: Squash (en), Squash (fr), Squash (it). Siehe auch: Badminton.
+- [Squash](https://ojou.ch/llms/de/activities/squash.txt) (8 Einträge): Rückschlagsport gegen die Wände eines Indoor-Courts. In anderen Sprachen: Squash (en), Squash (fr), Squash (it). Siehe auch: Badminton.
 - [Stand-up-Paddling](https://ojou.ch/llms/de/activities/stand-up-paddle.txt) (2 Einträge): Stehend auf einem Brett paddeln, auf Seen und Flüssen. In anderen Sprachen: Stand-up paddle (en), Stand up paddle (fr), Stand up paddle (it). Siehe auch: Kanu, Surfen.
 - Streethockey (noch keine Einträge): Hockey mit Ball, in Turnschuhen, auf Hartplätzen. In anderen Sprachen: Street hockey (en), Street-hockey (fr), Street hockey (it). Siehe auch: Inlinehockey, Unihockey.
 - Surfen (noch keine Einträge): Surfen auf Flusswellen, stehenden Wellen und in Surfbecken. In anderen Sprachen: Surfing (en), Surf (fr), Surf (it). Siehe auch: Windsurfen, Stand-up-Paddling.
@@ -113,7 +113,7 @@ Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. 
 - Töpfern (noch keine Einträge): Töpfer- und Keramikkurse, an der Drehscheibe oder von Hand. In anderen Sprachen: Pottery (en), Poterie (fr), Ceramica (it). Siehe auch: Zeichnen und Malen.
 - [Trampolin](https://ojou.ch/llms/de/activities/trampoline.txt) (4 Einträge): Sprünge und Saltos auf dem Trampolin, im Verein oder in einer Trampolinhalle. In anderen Sprachen: Trampoline (en), Trampoline (fr), Trampolino (it). Siehe auch: Turnen.
 - [Triathlon](https://ojou.ch/llms/de/activities/triathlon.txt) (44 Einträge): Schwimmen, Velofahren und Laufen nacheinander. In anderen Sprachen: Triathlon (en), Triathlon (fr), Triathlon (it). Siehe auch: Schwimmen, Radsport, Laufen.
-- [Turnen](https://ojou.ch/llms/de/activities/gymnastics.txt) (9520 Einträge): Kunstturnen und Turnvereine. In anderen Sprachen: Gymnastics (en), Gymnastique (fr), Ginnastica (it). Siehe auch: Tanz, Leichtathletik.
+- [Turnen](https://ojou.ch/llms/de/activities/gymnastics.txt) (9519 Einträge): Kunstturnen und Turnvereine. In anderen Sprachen: Gymnastics (en), Gymnastique (fr), Ginnastica (it). Siehe auch: Tanz, Leichtathletik.
 - [Ultimate Frisbee](https://ojou.ch/llms/de/activities/ultimate.txt) (1 Eintrag): Mannschaftssport mit Frisbee, ohne Schiedsrichter. In anderen Sprachen: Ultimate frisbee (en), Ultimate (fr), Ultimate frisbee (it).
 - [Unihockey](https://ojou.ch/llms/de/activities/floorball.txt) (744 Einträge): Hallenhockey mit Plastikball und leichten Stöcken (Unihockey). In anderen Sprachen: Floorball (en), Unihockey (fr), Unihockey (it). Siehe auch: Eishockey.
 - [Volleyball](https://ojou.ch/llms/de/activities/volleyball.txt) (1472 Einträge): Volleyball in der Halle und im Sand. In anderen Sprachen: Volleyball (en), Volleyball (fr), Pallavolo (it). Siehe auch: Basketball, Handball.
@@ -141,5 +141,5 @@ Aktivitäten, die jemand in eigenen Worten eingetragen hat und die in der Liste 
 - [Martial arts](https://ojou.ch/llms/de/activities/martial-arts.txt) (366 Einträge)
 - [Pontoniers](https://ojou.ch/llms/de/activities/pontoniers.txt) (78 Einträge)
 - [Roller sports](https://ojou.ch/llms/de/activities/roller-sports.txt) (37 Einträge)
-- [Squash and padel](https://ojou.ch/llms/de/activities/squash-and-padel.txt) (103 Einträge)
+- [Squash and padel](https://ojou.ch/llms/de/activities/squash-and-padel.txt) (102 Einträge)
 - [Water sports](https://ojou.ch/llms/de/activities/water-sports.txt) (75 Einträge)

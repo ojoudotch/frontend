@@ -1,6 +1,6 @@
 # Tennis on Ojou: Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)
 
-> Part of [Tennis on Ojou](https://ojou.ch/llms/en/activities/tennis.txt). 170 listings, sorted by postal code.
+> Part of [Tennis on Ojou](https://ojou.ch/llms/en/activities/tennis.txt). 171 listings, sorted by postal code.
 
 ### TAN Tennis Club (club or organization)
 - Activities: Tennis
@@ -705,18 +705,17 @@
 - About: Sources: https://levaud.ch/vie-locale/
 - On Ojou: https://ojou.ch/en/listing/?id=Hd7aZlJuZcEdQNwl53pbRg
 
-### TC St. Cergue (club or organization)
-- Activities: Tennis
-- Addresses: Chemin J. Jacques Rousseau, 1264 Saint-Cergue; Groupe d'Aéromodélisme de La Côte, Begnins
-- Website: https://tc-stcergue.ch/fr/accueil/
-- About: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/216/tc-st-cergue.html
-- On Ojou: https://ojou.ch/en/listing/?id=6vKiwQCXDUjqf-3-rdX_ZA
-
 ### Tennis Club St-Cergue (club or organization)
 - Activities: Tennis
 - Address: Tennis Club de Saint-Cergue, Saint-Cergue
 - About: Sources: https://www.localcities.ch/fr/associations/saint-cergue/7417/291006
 - On Ojou: https://ojou.ch/en/listing/?id=x3dRtP0sJJ1PI80OxcenUg
+
+### Tennis Club St-Cergue (club or organization)
+- Activities: Tennis
+- Address: Chemin J. Jacques Rousseau, 1264 Saint-Cergue
+- Website: https://tc-stcergue.ch/
+- On Ojou: https://ojou.ch/en/listing/?id=6vKiwQCXDUjqf-3-rdX_ZA
 
 ### Tennis-Club Chéserex-Gingins (club or organization)
 - Activities: Tennis
@@ -1044,3 +1043,8 @@
 - Address: Payerne
 - About: Sources: https://www.localcities.ch/fr/associations/payerne/7601/290882
 - On Ojou: https://ojou.ch/en/listing/?id=lHWcnN5mCkC0wT2QkcxjgA
+
+### TC Valeyres sous Montagny (club or organization)
+- Activities: Tennis
+- Address: Montagny (FR)
+- On Ojou: https://ojou.ch/en/listing/?id=XeJFLqLL25VXVIkvVkmCtA

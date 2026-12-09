@@ -47,7 +47,7 @@ A listing can have several activities, and appears in the file of each. The acti
 - [Floorball](https://ojou.ch/llms/en/activities/floorball.txt) (744 listings): Indoor hockey with a plastic ball and light sticks (unihockey). In other languages: Unihockey (fr), Unihockey (de), Unihockey (it). Also: Ice hockey.
 - [Football](https://ojou.ch/llms/en/activities/football.txt) (1559 listings): Football (soccer) clubs, teams, and pitches. In other languages: Football (fr), Fussball (de), Calcio (it).
 - [Golf](https://ojou.ch/llms/en/activities/golf.txt) (129 listings): Golf courses, driving ranges, and lessons. In other languages: Golf (fr), Golf (de), Golf (it).
-- [Gymnastics](https://ojou.ch/llms/en/activities/gymnastics.txt) (9520 listings): Artistic gymnastics and gym clubs (Turnverein). In other languages: Gymnastique (fr), Turnen (de), Ginnastica (it). Also: Dance, Athletics.
+- [Gymnastics](https://ojou.ch/llms/en/activities/gymnastics.txt) (9519 listings): Artistic gymnastics and gym clubs (Turnverein). In other languages: Gymnastique (fr), Turnen (de), Ginnastica (it). Also: Dance, Athletics.
 - [Handball](https://ojou.ch/llms/en/activities/handball.txt) (295 listings): Indoor team sport played with the hands. In other languages: Handball (fr), Handball (de), Pallamano (it). Also: Basketball, Volleyball.
 - [Health Parcours](https://ojou.ch/llms/en/activities/health-parcours.txt) (611 listings): Free outdoor fitness trails with exercise stations along a forest path (vita parcours). In other languages: Parcours Santé (fr), Fitnessparcours (de), Percorso fitness (it). Also: Outdoor gym, Running, Hiking.
 - [Hiking](https://ojou.ch/llms/en/activities/hiking.txt) (175 listings): Hiking groups and outings. In other languages: Randonnée (fr), Wandern (de), Escursionismo (it). Also: Mountaineering, Health Parcours, Orienteering.
@@ -101,7 +101,7 @@ A listing can have several activities, and appears in the file of each. The acti
 - Ski touring (no listings yet): Climbing up mountains on skis with skins and skiing down, including racing. In other languages: Ski de randonnée (fr), Skitouren (de), Scialpinismo (it). Also: Mountaineering, Skiing.
 - [Skiing](https://ojou.ch/llms/en/activities/skiing.txt) (1423 listings): Alpine skiing, ski clubs, schools, and camps. In other languages: Ski (fr), Ski (de), Sci (it). Also: Snowboarding, Cross-country skiing.
 - [Snowboarding](https://ojou.ch/llms/en/activities/snowboarding.txt) (90 listings): Snowboarding clubs, schools, and camps. In other languages: Snowboard (fr), Snowboard (de), Snowboard (it). Also: Skiing.
-- [Squash](https://ojou.ch/llms/en/activities/squash.txt) (6 listings): Racket sport played against the walls of an indoor court. In other languages: Squash (fr), Squash (de), Squash (it). Also: Badminton.
+- [Squash](https://ojou.ch/llms/en/activities/squash.txt) (8 listings): Racket sport played against the walls of an indoor court. In other languages: Squash (fr), Squash (de), Squash (it). Also: Badminton.
 - [Stand-up paddle](https://ojou.ch/llms/en/activities/stand-up-paddle.txt) (2 listings): Standing on a board and paddling on lakes and rivers. In other languages: Stand up paddle (fr), Stand-up-Paddling (de), Stand up paddle (it). Also: Canoeing, Surfing.
 - Street hockey (no listings yet): Hockey with a ball, in shoes, on a hard outdoor court. In other languages: Street-hockey (fr), Streethockey (de), Street hockey (it). Also: Inline hockey, Floorball.
 - Surfing (no listings yet): Surfing on river waves, standing waves, and in surf pools. In other languages: Surf (fr), Surfen (de), Surf (it). Also: Windsurfing, Stand-up paddle.
@@ -141,5 +141,5 @@ Activities a contributor wrote in their own words, which the list above does not
 - [Martial arts](https://ojou.ch/llms/en/activities/martial-arts.txt) (366 listings)
 - [Pontoniers](https://ojou.ch/llms/en/activities/pontoniers.txt) (78 listings)
 - [Roller sports](https://ojou.ch/llms/en/activities/roller-sports.txt) (37 listings)
-- [Squash and padel](https://ojou.ch/llms/en/activities/squash-and-padel.txt) (103 listings)
+- [Squash and padel](https://ojou.ch/llms/en/activities/squash-and-padel.txt) (102 listings)
 - [Water sports](https://ojou.ch/llms/en/activities/water-sports.txt) (75 listings)
