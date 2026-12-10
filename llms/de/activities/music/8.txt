@@ -1,6 +1,6 @@
 # Musik auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau
 
-> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 126 Einträge, nach Postleitzahl sortiert.
+> Teil von [Musik auf Ojou](https://ojou.ch/llms/de/activities/music.txt). 125 Einträge, nach Postleitzahl sortiert.
 
 ### Konzertchor Harmonie Zürich (Verein oder Organisation)
 - Aktivitäten: Musik
@@ -256,13 +256,6 @@
 - Website: https://beggingen.ch/
 - Beschreibung: Sources: https://www.shkcv.ch/choere/gemischte-choere
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GwPMfGmNJMqxtm_gD7iVeg
-
-### fnfOzvSR (Verein oder Organisation)
-- Aktivitäten: Musik
-- Adresse: 1, Bargen (SH)
-- Website: http://www.example.com/
-- Beschreibung: Sources: https://static.windband.ch/vereine.json
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3iY0tPPy7NhMQSZ8rJ6rJg
 
 ### RONALP (Verein oder Organisation)
 - Aktivitäten: Musik

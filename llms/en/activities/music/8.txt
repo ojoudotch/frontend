@@ -1,6 +1,6 @@
 # Music on Ojou: Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau
 
-> Part of [Music on Ojou](https://ojou.ch/llms/en/activities/music.txt). 126 listings, sorted by postal code.
+> Part of [Music on Ojou](https://ojou.ch/llms/en/activities/music.txt). 125 listings, sorted by postal code.
 
 ### Konzertchor Harmonie Zürich (club or organization)
 - Activities: Music
@@ -256,13 +256,6 @@
 - Website: https://beggingen.ch/
 - About: Sources: https://www.shkcv.ch/choere/gemischte-choere
 - On Ojou: https://ojou.ch/en/listing/?id=GwPMfGmNJMqxtm_gD7iVeg
-
-### fnfOzvSR (club or organization)
-- Activities: Music
-- Address: 1, Bargen (SH)
-- Website: http://www.example.com/
-- About: Sources: https://static.windband.ch/vereine.json
-- On Ojou: https://ojou.ch/en/listing/?id=3iY0tPPy7NhMQSZ8rJ6rJg
 
 ### RONALP (club or organization)
 - Activities: Music

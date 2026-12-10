@@ -1,6 +1,6 @@
 # Musik auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Musik (Music (en), Musique (fr), Musica (it)). 10071 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-10.
+> Einträge auf Ojou mit der Aktivität Musik (Music (en), Musique (fr), Musica (it)). 10070 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-10.
 
 Musikschulen, Unterricht, Chöre und Bands.
 
@@ -16,7 +16,7 @@ Siehe auch: [Tanz](https://ojou.ch/llms/de/activities/dance.txt), [Theater](http
 - [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/music/5.txt): 39 Einträge
 - [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/music/6.txt): 99 Einträge
 - [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/music/7.txt): 53 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/music/8.txt): 126 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/music/8.txt): 125 Einträge
 - [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/music/9.txt): 37 Einträge
 - [Ohne Adresse (Teil 1 von 43)](https://ojou.ch/llms/de/activities/music/no-address-1.txt): 211 Einträge
 - [Ohne Adresse (Teil 2 von 43)](https://ojou.ch/llms/de/activities/music/no-address-2.txt): 212 Einträge
