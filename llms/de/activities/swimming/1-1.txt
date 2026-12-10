@@ -1,6 +1,6 @@
 # Schwimmen auf Ojou: Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 2)
 
-> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 123 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 128 Einträge, nach Postleitzahl sortiert.
 
 ### Piscine de Mon-Repos, Lausanne (Ort)
 - Aktivitäten: Schwimmen, Tauchen
@@ -12,37 +12,31 @@
 ### Aquarius Lausanne - Club de natation gay (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/1012
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MX1mLP8hyXailsB8-YP4-A
 
 ### Lausanne Natation - section faîtière (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/552
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zsyv-97sxHwWqCB0r8ZCcg
 
 ### Lausanne Natation - section natation (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/584
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7BFBUeRkk14XdbLBeZI2Tg
 
 ### Lausanne Natation - section plongeon (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/572
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SPWvEVCsiW6u4wmGPSPvrA
 
 ### Lausanne Natation - section water-polo (Verein oder Organisation)
 - Aktivitäten: Schwimmen, Wasserball
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/576
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UGU5zFpMScUuF2s7XipqHA
 
 ### Natation Pour Tous (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/772
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xR64SQ8JZ8p2RwicabsYmw
 
 ### Piscine de Boisy, Lausanne (Ort)
@@ -62,7 +56,6 @@
 ### Société de Sauvetage d'Ouchy (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Montétan, Route de Prilly 1, Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausanne/7057/680
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OE-XuyCb-rC66q5LnTbw5Q
 
 ### Piscine de Montchoisi Lausanne ❘ piscine à vagues (Ort)
@@ -89,7 +82,6 @@
 ### Bébés nageurs Lausanne Green Club (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de la Fleur-de-Lys, Romanel-sur-Lausanne
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/romanel-sur-lausanne/7113/292458
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-IbGMGc7pn81gCOxg5kycg
 
 ### Lausanne Aquatique (Verein oder Organisation)
@@ -168,7 +160,6 @@
 ### Pully Natation (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine De Valmont, Pully
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pully/7089/292430
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jG7agaWUg1PLjrbm8-0rWg
 
 ### Pully-Natation (Verein oder Organisation)
@@ -207,7 +198,6 @@
 ### Renens-Natation (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Renens, Renens (VD)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/renens-vd/7101/292434
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=c3rov-VbfxuGjV_fNox9Zg
 
 ### Piscine de la Plaine, Chavannes-près-Renens (Ort)
@@ -228,7 +218,7 @@
 - Aktivitäten: Schwimmen
 - Adresse: Piscine d'Echallens, Chemin du Collège 2, Echallens
 - Website: https://www.echallens-natation.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/echallens/6881/292398 https://www.echallens.ch/vivre-a-echallens/vie-culturelle-associative-et-sportive/societes-et-associations/membres.html
+- Beschreibung: Sources: https://www.echallens.ch/vivre-a-echallens/vie-culturelle-associative-et-sportive/societes-et-associations/membres.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CBbn1XzjIoYHmQQHnPAI-Q
 
 ### Piscine d'Echallens (Ort)
@@ -247,13 +237,11 @@
 ### Gym Pour tous (avec natation) (Verein oder Organisation)
 - Aktivitäten: Turnen, Schwimmen
 - Adresse: Piscine de Chexbres, Rue du Bourg-de-Crousaz 1, Puidoux
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/puidoux/7109/299587
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kuxmqWqJwaqe5qoIes6AiA
 
 ### Natation 1ère enfance "Les Canetons" (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Chexbres, Rue du Bourg-de-Crousaz 1, Puidoux
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/puidoux/7109/299591
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AzrES8H_2UQNoM0LDcMj2g
 
 ### Piscine de Chexbres (Ort)
@@ -266,19 +254,16 @@
 ### Société de Sauvetage "La Vedette" (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Chexbres, Rue du Bourg-de-Crousaz 1, Saint-Saphorin (Lavaux)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-saphorin-lavaux/7121/301659
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eMcp017ib6dOB85B5h9CVw
 
 ### Société de sauvetage "Le Glérolles" (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Chexbres, Rue du Bourg-de-Crousaz 1, Rivaz
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rivaz/7105/296662
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SBFsszhaYaJ_0Thm2iG9sg
 
 ### Morges Natation (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine du Parc, Morges
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/morges/7285/292418
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PmgvbVIFE34HHUbasRe7AA
 
 ### Piscine du Parc, Morges (Ort)
@@ -298,7 +283,6 @@
 ### Sauvetage (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de St-Prex, Saint-Prex
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-prex/7185/302527
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HRcann0azkJiOOxEafAZnw
 
 ### Centre Sportif d'Etoy (Ort)
@@ -311,7 +295,7 @@
 ### Club de natation de Buchillon (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Centre Sportif d'Etoy, La Tuilière 12, Buchillon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchillon/7173/298783 https://buchillon.ch/societes-locales
+- Beschreibung: Sources: https://buchillon.ch/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=anyvI8nPl_4d54Z6d6SL-g
 
 ### Morges-Natation (Verein oder Organisation)
@@ -614,7 +598,6 @@
 ### Cercles des Nageurs de Nyon (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine couverte du Rocher, Nyon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nyon/7397/292422
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=s2J1Vv2uJJcZc4NmmoGq7w
 
 ### Piscine Couverte du Cossy, Nyon (Ort)
@@ -648,7 +631,6 @@
 ### Bébés nageurs Bassins (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Piscine de Bassins, Rue de l'Ancienne Scierie 2, Bassins
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bassins/7317/292470
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U_UVC_wa6AlvbsQkpD2uBQ
 
 ### Piscine de Bassins (Ort)
@@ -764,7 +746,6 @@
 ### Cercle des Nageurs d'Yverdon (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Centre thermal d'Yverdon-les-Bains, Yverdon-les-Bains
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/yverdon-les-bains/7885/292446
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Dw_GbOdXVKLWqBzrY-FisA
 
 ### Cercle des Nageurs Yverdon (Verein oder Organisation)
@@ -801,3 +782,36 @@
 - Website: https://www.co-estavayer.ch/fr/pour-les-parents/piscine
 - Beschreibung: Source: https://www.openstreetmap.org/node/9241444801
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fKcfp2J0zbD3DK-NT5YJLQ
+
+### Piscine du Grand-Pré, Moudon (Ort)
+- Aktivitäten: Schwimmen
+- Adresse: Grand-Pré, Case postale 199, 1510 Moudon
+- Website: https://piscine-moudon.weebly.com/piscine.html
+- Beschreibung: Outdoor pool. Has water slides. 1 pool: Outdoor: swimming pool Sources: https://www.badi-info.ch/a/moudon.html https://www.openstreetmap.org/node/5048677179
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JGnphDm6KXncUWHX8B2Giw
+
+### Payerne-Natation (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Piscine du Collège de la Promenade, Payerne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bvneWkCwf-Q37RvbSrkCvA
+
+### Piscine de Payerne (Ort)
+- Aktivitäten: Schwimmen
+- Adresse: Case postale 391, 1530 Payerne
+- Website: https://www.piscine-payerne.ch/index.php/piscine
+- Beschreibung: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Sources: https://www.badi-info.ch/a/payerne.html https://www.openstreetmap.org/way/75916673
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Du-YSGQzJjcyrAenSZbZZg
+
+### Piscine du Collège de la Promenade (Ort)
+- Aktivitäten: Schwimmen
+- Adresse: Avenue du Stade 1, 1530 Payerne
+- Website: https://www.payerne.ch/loisirs/piscines/
+- Beschreibung: Source: https://www.openstreetmap.org/node/499570045
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=i_bH_rJO5Y7409H2gY4P4Q
+
+### Club de Natation d'Avenches (Verein oder Organisation)
+- Aktivitäten: Schwimmen
+- Adresse: Avenches
+- Website: https://cnavenches.ch/
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LWzPqECBjbNQYtXiliCmUg

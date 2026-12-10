@@ -1,6 +1,6 @@
 # Judo sur Ojou
 
-> Les annonces sur Ojou avec l'activité Judo (Judo (en), Judo (de), Judo (it)). 302 annonces, triées par code postal. Annonces publiées au 2026-12-09.
+> Les annonces sur Ojou avec l'activité Judo (Judo (en), Judo (de), Judo (it)). 302 annonces, triées par code postal. Annonces publiées au 2026-12-10.
 
 Art martial japonais de projections et d'immobilisations.
 
@@ -16,5 +16,4 @@ Art martial japonais de projections et d'immobilisations.
 - [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/judo/6.txt) : 4 annonces
 - [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/judo/8.txt) : 16 annonces
 - [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale](https://ojou.ch/llms/fr/activities/judo/9.txt) : 7 annonces
-- [Sans adresse (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/judo/no-address-1.txt) : 195 annonces
-- [Sans adresse (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/judo/no-address-2.txt) : 28 annonces
+- [Sans adresse](https://ojou.ch/llms/fr/activities/judo/no-address.txt) : 223 annonces

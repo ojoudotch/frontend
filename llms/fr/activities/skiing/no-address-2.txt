@@ -1,105 +1,15 @@
 # Ski sur Ojou : Sans adresse (partie 2 sur 6)
 
-> Fait partie de [Ski sur Ojou](https://ojou.ch/llms/fr/activities/skiing.txt). 191 annonces, triées par code postal.
-
-### Ski Club Mont-Bonvin (club ou organisation)
-- Activités : Ski
-- Adresse : Crans-Montana
-- Description : Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nM5gIGaGajsxjnMHFTP2lw
-
-### Ski Club Mont-Soleil (club ou organisation)
-- Activités : Ski
-- Adresse : Saint-Imier
-- Description : Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WxZGYmBk1RlEg81AK9v6dw
-
-### Ski Club Montanin (club ou organisation)
-- Activités : Ski
-- Adresse : Crans-Montana
-- Description : Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Pk2Ld50t9-ipy9pwIRMeJA
-
-### Ski Club Neyruz (club ou organisation)
-- Activités : Ski
-- Adresse : Neyruz (FR)
-- Description : Sources: https://www.neyruz.ch/vivre-a-neyruz/societes-sportives
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GEJFHhnPS_SL-QdUJzUn7w
-
-### Ski Club Niederbipp (club ou organisation)
-- Activités : Ski
-- Adresse : Niederbipp
-- Description : Sources: https://www.localcities.ch/fr/associations/niederbipp/1985/64496
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wpNYuhIUEPkQVvNxGtdErg
-
-### Ski Club Niven Bratsch (Gampel-Bratsch) (club ou organisation)
-- Activités : Ski
-- Adresse : Gampel-Bratsch
-- Description : Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/291718
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wqAQhc2JGhlxWpDIL4broA
-
-### Ski Club Niven Bratsch (Steg-Hohtenn) (club ou organisation)
-- Activités : Ski
-- Adresse : Steg-Hohtenn
-- Description : Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/291718
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=cJgD76-TklZkYsQ7BU5BaQ
-
-### Ski club Ovronnaz (club ou organisation)
-- Activités : Ski
-- Adresse : Leytron
-- Description : Sources: https://www.localcities.ch/fr/associations/leytron/8009/300623
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Za16AnQwpjqtjD-CqlkAGg
-
-### Ski Club Perce-Neige de Premier (club ou organisation)
-- Activités : Ski
-- Adresse : Premier
-- Description : Sources: https://premier.ch/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GsyQkBandtb5m2M8icJAAA
-
-### Ski Club Perrefitte (club ou organisation)
-- Activités : Ski
-- Adresse : Perrefitte
-- Description : Sources: https://perrefitte.ch/loisirs/societes-locales/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WTE1x2gn_SY6zDQWeNLslQ
-
-### Ski Club Piz Fass (club ou organisation)
-- Activités : Ski
-- Adresse : Hägglingen
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nyhk-woI-ZNDRkE4dlDY5A
-
-### Ski Club Solothurn-Althüsli (club ou organisation)
-- Activités : Ski
-- Adresse : Luterbach
-- Description : Sources: https://www.localcities.ch/fr/associations/luterbach/3521/58940
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GK5abDbXhe7aENGMHo8GDQ
-
-### Ski Club St. Jost (club ou organisation)
-- Activités : Ski
-- Adresse : Oberägeri
-- Description : Sources: https://www.localcities.ch/fr/associations/oberageri/2689/219705
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hkKCSMI0wRGbVtRjmsY6vA
-
-### Ski Club St.-Martin (club ou organisation)
-- Activités : Ski
-- Adresse : Saint-Martin (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/saint-martin-fr/3257/226990
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EAMzXk8Qm4msfjIFZ1eDEw
-
-### Ski Club Too Schuss (club ou organisation)
-- Activités : Ski
-- Adresses : Autigny; Chénens
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OaX-a506uxD0aKLGjGH7UA
+> Fait partie de [Ski sur Ojou](https://ojou.ch/llms/fr/activities/skiing.txt). 205 annonces, triées par code postal.
 
 ### Ski club Union des Patrouilleurs Alpins 10 (club ou organisation)
 - Activités : Ski
 - Adresse : Crissier
-- Description : Sources: https://www.localcities.ch/fr/associations/crissier/7081/876
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HRm3w4Ic2CDFdtt3pUcEwg
 
 ### Ski Club Uster (club ou organisation)
 - Activités : Ski
 - Adresse : Uster
-- Description : Sources: https://www.localcities.ch/fr/associations/uster/513/173580
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XG6pkGd-7yDZZ4dWp8ND9w
 
 ### Ski Club Val Ferret (club ou organisation)
@@ -118,7 +28,6 @@
 ### Ski Club Vélan (club ou organisation)
 - Activités : Ski
 - Adresse : Liddes
-- Description : Sources: https://www.localcities.ch/fr/associations/liddes/7921/7748
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nibHHeXG61ufiXzG7vZGbw
 
 ### Ski Club Vex Les Collons Thyon (club ou organisation)
@@ -130,7 +39,6 @@
 ### Ski Dream Ecromagny (DRE) (club ou organisation)
 - Activités : Ski
 - Adresse : Neuheim
-- Description : Sources: https://www.localcities.ch/fr/associations/neuheim/2649/241086
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=TQR9QKR4I-qsPWTfyJ5F0A
 
 ### Ski Klub & Schneesport Klub Schönbühl (club ou organisation)
@@ -141,7 +49,6 @@
 ### Ski Klub Bauma (club ou organisation)
 - Activités : Ski
 - Adresse : Bauma
-- Description : Sources: https://www.localcities.ch/fr/associations/bauma/657/163156
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OaV7jRUA4anDsQbx6dNmmw
 
 ### Ski Klub Dietikon (club ou organisation)
@@ -158,7 +65,7 @@
 ### Ski Nautique Club Crans Montana (CRA) (club ou organisation)
 - Activités : Water sports, Ski
 - Adresse : Crans-Montana
-- Description : Sources: https://www.localcities.ch/fr/associations/crans-montana/8273/241114 https://www.commune-cransmontana.ch/pages/societes-locales-1685
+- Description : Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Nt4ODbS19F-mxe_bjjNmcg
 
 ### Ski Nautique Club De Geneve (PER) (club ou organisation)
@@ -169,13 +76,11 @@
 ### Ski Nautique Club De Neuchatel (NEU) (club ou organisation)
 - Activités : Water sports, Ski
 - Adresse : Neuchâtel
-- Description : Sources: https://www.localcities.ch/fr/associations/neuchatel/8441/241082
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=RjX_8cZwPA8FSX727KEpJA
 
 ### Ski Nautique Club et wakeboard Lausanne (club ou organisation)
 - Activités : Water sports, Ski
 - Adresse : Genolier
-- Description : Sources: https://www.localcities.ch/fr/associations/genolier/7421/2036
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=C3p5CxfRDiGaT4jqtohR-w
 
 ### Ski Nautique Et Wakeboard Club De Lausanne (LAU) (club ou organisation)
@@ -194,13 +99,11 @@
 ### Ski nautique et Wakeboard Club Montreux (club ou organisation)
 - Activités : Water sports, Ski
 - Adresse : Montreux
-- Description : Sources: https://www.localcities.ch/fr/associations/montreux/7725/222791
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=n7BwhyAQCDCZRDsFgP_ySQ
 
 ### Ski Nautique Et Wakeboard Club Montreux (MON) (club ou organisation)
 - Activités : Water sports, Ski
 - Adresse : Montreux
-- Description : Sources: https://www.localcities.ch/fr/associations/montreux/7725/241110
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8aF9bDCoXUQche3eGFWkmg
 
 ### Ski Racing Team Silvaplana-GR (club ou organisation)
@@ -247,7 +150,6 @@
 ### Ski- & Snowboarclub (club ou organisation)
 - Activités : Ski
 - Adresse : Saas-Grund
-- Description : Sources: https://www.localcities.ch/fr/associations/saas-grund/8341/38712
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=DcQL41vqPebhpETrUYwlnw
 
 ### Ski- & Snowboardclub Küssnacht am Rigi (club ou organisation)
@@ -280,7 +182,6 @@
 ### Ski- & Snowboardschule Visperterminen (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Visperterminen
-- Description : Sources: https://www.localcities.ch/fr/associations/visperterminen/8357/39852
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LxBX-4m-6xVSmTCm9qfVhw
 
 ### Ski- & Sportclub Rüschlikon (club ou organisation)
@@ -302,7 +203,6 @@
 ### Ski- + Touristenclub Bockmattli Horgen (club ou organisation)
 - Activités : Ski
 - Adresse : Horgen
-- Description : Sources: https://www.localcities.ch/fr/associations/horgen/625/185312
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=vCtYTVEzxzzbMnFnhUSn2Q
 
 ### Ski- und Alpenklub Lopper Stansstad (club ou organisation)
@@ -332,7 +232,6 @@
 ### Ski- und Bergclub Melchsee-Frutt-Kerns (club ou organisation)
 - Activités : Ski
 - Adresse : Kerns
-- Description : Sources: https://www.localcities.ch/fr/associations/kerns/2629/97680
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uXITOBJBzNP2Tfa3-OJWNA
 
 ### Ski- und Bergclub Sassauna Fanas (club ou organisation)
@@ -344,7 +243,6 @@
 ### Ski- und Bergclub Sevelen (club ou organisation)
 - Activités : Ski
 - Adresse : Sevelen
-- Description : Sources: https://www.localcities.ch/fr/associations/sevelen/4377/212300
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V9Jqp2LCPiQe7LZGkd140w
 
 ### Ski- und Bergfreunde Thurnen (club ou organisation)
@@ -367,7 +265,6 @@
 ### Ski- und Snowboard Club Trimbach (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Trimbach
-- Description : Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62772
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_G21eaGUCWwxdFm9Qa0EBg
 
 ### Ski- und Snowboard-Club Schenkenberg (club ou organisation)
@@ -390,7 +287,7 @@
 ### Ski- und Snowboardclub «Richinen» (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Bellwald
-- Description : Sources: https://www.localcities.ch/fr/associations/bellwald/7953/41440 https://gemeinde.bellwald.ch/gewerbe-vereine
+- Description : Sources: https://gemeinde.bellwald.ch/gewerbe-vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Z15vsWE2lpKH5FqCUHrjIg
 
 ### Ski- und Snowboardclub Allalin (club ou organisation)
@@ -459,13 +356,11 @@
 ### Ski- und Snowboardclub St. Margrethen (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Au (SG)
-- Description : Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208880
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wFhOZktAGocAPggZj0EHVQ
 
 ### Ski- und Snowboardclub Staldenried / Gspon (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Staldenried
-- Description : Sources: https://www.localcities.ch/fr/associations/staldenried/8325/39932
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IWxj7sxoTPYUpZgbZ_lalw
 
 ### Ski- und Snowboardclub Sursee (club ou organisation)
@@ -476,7 +371,6 @@
 ### Ski- und Snowboardclub Vilters (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Vilters-Wangs
-- Description : Sources: https://www.localcities.ch/fr/associations/vilters-wangs/4421/133968
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3eRfN68GZZPuHIK9rdjZQw
 
 ### Ski- und Snowboardclub Wimmis (club ou organisation)
@@ -522,13 +416,12 @@
 ### Ski- und Sportclub Alpthal (club ou organisation)
 - Activités : Ski
 - Adresse : Alpthal
-- Description : Sources: https://www.localcities.ch/fr/associations/alpthal/2513/187856 https://www.alpthal.ch/vereine
+- Description : Sources: https://www.alpthal.ch/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lI0OOUjhVgHq3q_jYbnPIQ
 
 ### Ski- und Sportclub Erschmatt (club ou organisation)
 - Activités : Ski
 - Adresse : Leuk
-- Description : Sources: https://www.localcities.ch/fr/associations/leuk/8053/40928
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Ah_CDh3NIsZJw9ZS0qXARQ
 
 ### Ski- und Sportclub Fideris (club ou organisation)
@@ -564,25 +457,22 @@
 ### Ski- und Sportclub Richterswil-Samstagern (club ou organisation)
 - Activités : Ski
 - Adresse : Richterswil
-- Description : Sources: https://www.localcities.ch/fr/associations/richterswil/409/186672
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Ax0-EPDQ8q-bcUYNVMT9rw
 
 ### Ski- und Sportclub Richterswil-Samstagern - Snowboarder (club ou organisation)
 - Activités : Ski, Snowboard
 - Adresse : Richterswil
-- Description : Sources: https://www.localcities.ch/fr/associations/richterswil/409/184324
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0kGc9cAIEZVYCQzrTl5QWg
 
 ### Ski- und Sportclub Sisikon (club ou organisation)
 - Activités : Ski
 - Adresse : Sisikon
-- Description : Sources: https://www.localcities.ch/fr/associations/sisikon/2441/117084
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BQ__i9Yd0J0wVEdQdFLjDA
 
 ### Ski- und Sportclub Turbenthal (club ou organisation)
 - Activités : Ski
 - Adresse : Turbenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/turbenthal/569/162800 https://www.turbenthal.ch/freizeit/vereinsverzeichnis.html/35
+- Description : Sources: https://www.turbenthal.ch/freizeit/vereinsverzeichnis.html/35
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ifqrVxj4DVnF073QS0ICUQ
 
 ### Ski- und Sportclub Walkringen (club ou organisation)
@@ -593,19 +483,17 @@
 ### Ski- und Sportclub Zeneggen (club ou organisation)
 - Activités : Ski
 - Adresse : Zeneggen
-- Description : Sources: https://www.localcities.ch/fr/associations/zeneggen/8349/40008
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=yq2scUd32hSP82PL1WU6LQ
 
 ### Ski- und Sportklub Realp (club ou organisation)
 - Activités : Ski
 - Adresse : Realp
-- Description : Sources: https://www.localcities.ch/fr/associations/realp/2409/119084
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-MBTiAckk4JSVVqa9m7Aqg
 
 ### Ski- und Sportklub Schattdorf (club ou organisation)
 - Activités : Ski
 - Adresse : Schattdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/schattdorf/2529/118472 https://schattdorf.ch/erleben/vereine
+- Description : Sources: https://schattdorf.ch/erleben/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rlO5Ywp8UvFNJD-viS_8rQ
 
 ### Ski- und Touristenclub SKYLLA, Eptingen (club ou organisation)
@@ -622,13 +510,12 @@
 ### Ski- und Wanderclub Melchtal (club ou organisation)
 - Activités : Ski, Randonnée
 - Adresse : Kerns
-- Description : Sources: https://www.localcities.ch/fr/associations/kerns/2629/97804
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0uzs83_IMhFbjLF8vV2wog
 
 ### Ski- und Wanderclub Schönenberg-Kradolf und Sulgen (club ou organisation)
 - Activités : Ski, Randonnée
 - Adresse : Kradolf-Schönenberg
-- Description : Sources: https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/202580 https://kradolf-schoenenberg.ch/freizeit/vereine/
+- Description : Sources: https://kradolf-schoenenberg.ch/freizeit/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8RQIRF8FO8BoBOY77Xgdiw
 
 ### Ski- und Wanderclub Schönenberg-Kradolf-Sulgen (club ou organisation)
@@ -646,7 +533,6 @@
 ### Ski-Bob-Club-Mythen Schwyz (club ou organisation)
 - Activités : Ski
 - Adresse : Schwyz
-- Description : Sources: https://www.localcities.ch/fr/associations/schwyz/2573/115680
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UartQf3Htu1ZPXlBMAJyeQ
 
 ### Ski-Club "Giboulées" (club ou organisation)
@@ -698,13 +584,11 @@
 ### Ski-Club (Dorénaz) (club ou organisation)
 - Activités : Ski
 - Adresse : Dorénaz
-- Description : Sources: https://www.localcities.ch/fr/associations/dorenaz/8209/305802
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kVKRxUhPaZmJG04tRvI8Yw
 
 ### Ski-club (La Côte-aux-Fées) (club ou organisation)
 - Activités : Ski
 - Adresse : La Côte-aux-Fées
-- Description : Sources: https://www.localcities.ch/fr/associations/la-cote-aux-fees/8477/302211
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xLrBSt6O-HPJrYU_-Mjnvw
 
 ### SKI-CLUB (Moutier) (club ou organisation)
@@ -716,13 +600,11 @@
 ### Ski-Club (Rougemont) (club ou organisation)
 - Activités : Ski
 - Adresse : Rougemont
-- Description : Sources: https://www.localcities.ch/fr/associations/rougemont/7629/304027
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7Pajkm9W0YsFWc6jVFO0Vw
 
 ### Ski-Club (Saillon) (club ou organisation)
 - Activités : Ski
 - Adresse : Saillon
-- Description : Sources: https://www.localcities.ch/fr/associations/saillon/8073/300799
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6ujdb9iHKkcX-Sqh7rTq1w
 
 ### Ski-club (Sorvilier) (club ou organisation)
@@ -821,13 +703,11 @@
 ### Ski-Club Arbon (club ou organisation)
 - Activités : Ski
 - Adresse : Arbon
-- Description : Sources: https://www.localcities.ch/fr/associations/arbon/5853/205708
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=e7YDph74Eg9K3C88FG8WrQ
 
 ### Ski-Club Ardon (club ou organisation)
 - Activités : Ski
 - Adresse : Ardon
-- Description : Sources: https://www.localcities.ch/fr/associations/ardon/7893/7888
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wA2x6V7SjMuQ6cEVnM20Kg
 
 ### Ski-Club Arpettaz (club ou organisation)
@@ -840,13 +720,11 @@
 ### Ski-Club Arve Mols (club ou organisation)
 - Activités : Ski
 - Adresse : Quarten
-- Description : Sources: https://www.localcities.ch/fr/associations/quarten/4405/190568
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=YqzuDf-QDWNEPjw1DoxU8Q
 
 ### Ski-Club Arzier-Saint-Cergue (club ou organisation)
 - Activités : Ski
 - Adresse : Saint-Cergue
-- Description : Sources: https://www.localcities.ch/fr/associations/arzier-le-muids/7301/300015 https://www.localcities.ch/fr/associations/saint-cergue/7417/300015
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iRNjxwk0xwo5As5e5jhHWg
 
 ### Ski-Club Bad Ragaz (club ou organisation)
@@ -876,7 +754,6 @@
 ### Ski-Club Balmberg (club ou organisation)
 - Activités : Ski
 - Adresse : Rüttenen
-- Description : Sources: https://www.localcities.ch/fr/associations/ruttenen/3613/57868
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xdq6FiPDzmrXzRgCUFvEBA
 
 ### Ski-Club Basel (club ou organisation)
@@ -926,7 +803,6 @@
 ### Ski-Club Bettlach (club ou organisation)
 - Activités : Ski
 - Adresse : Bettlach
-- Description : Sources: https://www.localcities.ch/fr/associations/bettlach/3549/10028
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OAUjUIy5DYwXPF24AOJ3pA
 
 ### Ski-Club Beverin (club ou organisation)
@@ -1123,7 +999,6 @@
 ### Ski-club de Bovernier (club ou organisation)
 - Activités : Ski
 - Adresse : Bovernier
-- Description : Sources: https://www.localcities.ch/fr/associations/bovernier/8041/305087
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4OpoCsDAZ6w2fYqvgIcpEA
 
 ### Ski-Club de Buttes (club ou organisation)
@@ -1139,3 +1014,177 @@
 - Site web : http://www.ski-club-couvet.ch/
 - Description : Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xB1Q3oWoLFRhxpritMR7QA
+
+### Ski-Club de Fleurier (club ou organisation)
+- Activités : Ski
+- Adresse : Val-de-Travers
+- Site web : http://skiclubfleurier.ch/
+- Description : Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ae7tWoS1KdwgUpcEfZHkzQ
+
+### Ski-Club de Gimel (club ou organisation)
+- Activités : Ski
+- Adresse : Gimel
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6NQvELcSSIEqYI7qvnlyzw
+
+### Ski-club de Marchissy (club ou organisation)
+- Activités : Ski
+- Adresse : Marchissy
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9GdjXTeN47XKnm1_1wX2wA
+
+### Ski-Club de Miège (club ou organisation)
+- Activités : Ski
+- Adresse : Noble-Contrée
+- Description : Sources: https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscles%5D=Mots+cl%C3%A9s&aAnnuaireSearch%5Bidcategorie%5D=3&=0&aAnnuaireSearch%5Bidsubcategorie%5D=0&=0&dosearch=Rechercher https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscl...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZwHQvJHvqMZ2Eq5lMAzuag
+
+### Ski-Club de Morgins (club ou organisation)
+- Activités : Ski
+- Adresse : Troistorrents
+- Site web : https://www.ski-clubmorgins.ch/
+- Description : Sources: https://www.troistorrents.ch/commune/societes-sportives-276.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uE20SGngAdvBUDSFL42-IA
+
+### Ski-Club de Môtiers (club ou organisation)
+- Activités : Ski
+- Adresse : Val-de-Travers
+- Site web : http://www.skiclubmotiers.ch/
+- Description : Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hwzDbM7XmDGJ7JldlrYaGA
+
+### Ski-Club de Noës (club ou organisation)
+- Activités : Ski
+- Adresse : Sierre
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AXvgr_8uQ1UeccBg4Ofjfg
+
+### Ski-Club de Nyon (club ou organisation)
+- Activités : Ski
+- Adresse : Nyon
+- Description : Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=c6YTL6DORX3iFaNS1fnfHQ
+
+### Ski-Club de Puidoux (club ou organisation)
+- Activités : Ski
+- Adresse : Puidoux
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a8Zr356a-e0eYNyVVnH6Dw
+
+### Ski-Club de Rue et environs (club ou organisation)
+- Activités : Ski
+- Adresse : Rue
+- Site web : https://www.sc-rue.ch/
+- Description : Sources: https://rue.ch/notre-commune/societes-de-lintersociete/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qjWmcTG1IF54QIXPVGmC3Q
+
+### Ski-Club de Sierre (club ou organisation)
+- Activités : Ski
+- Adresse : Sierre
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bxJQUO3boihzPMXU_VNrRg
+
+### Ski-Club de Siviriez (club ou organisation)
+- Activités : Ski
+- Adresse : Siviriez
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ugusPTUSsN5eIWiTxGsafg
+
+### Ski-Club de Travers (club ou organisation)
+- Activités : Ski
+- Adresse : Val-de-Travers
+- Description : Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TV14tqCby2cLo5upyVmDFw
+
+### Ski-Club de Troistorrents (club ou organisation)
+- Activités : Ski
+- Adresse : Troistorrents
+- Description : Sources: https://www.troistorrents.ch/commune/societes-sportives-276.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=MJbiUevYZKARbV0Amct2Ag
+
+### Ski-Club de Veyras (club ou organisation)
+- Activités : Ski
+- Adresse : Noble-Contrée
+- Description : Sources: https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscles%5D=Mots+cl%C3%A9s&aAnnuaireSearch%5Bidcategorie%5D=3&=0&aAnnuaireSearch%5Bidsubcategorie%5D=0&=0&dosearch=Rechercher https://www.noble-contree.ch/fr/annuaire-communal-2239.html?aAnnuaireSearch%5Bmotscl...
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TZgoc9aE4vbSEAF3vR_Dvg
+
+### Ski-Club Degersheim (club ou organisation)
+- Activités : Ski
+- Adresse : Eschenbach (SG)
+- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/181140
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xn4Ee02ASHlW6cAkHhejLg
+
+### Ski-club Dent-Blanche Evolène région (club ou organisation)
+- Activités : Ski
+- Adresse : Evolène
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ttXMGVjd37b9KqCGX1hpYg
+
+### Ski-Club des Mosses (club ou organisation)
+- Activités : Ski
+- Adresse : Ormont-Dessous
+- Description : Sources: https://www.localcities.ch/fr/associations/ormont-dessous/6653/298519
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KlmLS_IJsKyiu-vpncQURA
+
+### Ski-Club Éclair (club ou organisation)
+- Activités : Ski
+- Adresse : Martigny-Combe
+- Description : Sources: https://www.martigny-combe.ch/fr/Vivre-a-Martigny-Combe/Societes-locales/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=J9u4DH5HyBImO1aDZ3PUaA
+
+### Ski-Club Entlebuch (club ou organisation)
+- Activités : Ski
+- Adresse : Entlebuch
+- Site web : https://skiclub-entlebuch.ch/
+- Description : Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/entlebuch/2033/101084
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7y_OCtf1xbRbA0S3CLbHrw
+
+### Ski-Club Enzian Berg (club ou organisation)
+- Activités : Ski
+- Adresse : Schmitten (FR)
+- Site web : https://www.skiclub-enzian.ch/
+- Description : Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/schmitten-fr/3189/19924
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FeDb3y_z2Ll7Cdkc53Vc-A
+
+### Ski-Club Ependes (club ou organisation)
+- Activités : Ski
+- Adresse : Bois-d'Amont
+- Site web : https://www.scependes.ch/
+- Description : Sources: https://www.swiss-ski.ch/skiclubs/ https://www.localcities.ch/fr/associations/ferpicloz/2981/6124
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oE5NzRBkKrMPD-zReYFvkw
+
+### Ski-Club Epesses (club ou organisation)
+- Activités : Ski
+- Adresse : Bourg-en-Lavaux
+- Description : Sources: https://www.localcities.ch/fr/associations/bourg-en-lavaux/7125/219497
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HBTw0GK0U6uG1sxFm5QfnQ
+
+### Ski-Club Eppenberg Bichwil (club ou organisation)
+- Activités : Ski
+- Adresse : Oberuzwil
+- Site web : http://www.sc-eppenbergbichwil.ch/
+- Description : Sources: https://www.swiss-ski.ch/skiclubs/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Avccuvh1yoEPyw7A9E4Qxw
+
+### Ski-Club Erlinsbach (club ou organisation)
+- Activités : Ski
+- Adresse : Erlinsbach (AG)
+- Site web : https://www.skicluberlinsbach.ch/
+- Description : Sources: https://www.swiss-ski.ch/skiclubs/ https://www.erlinsbach.ch/freizeit-kultur/vereine.html/123 https://www.erlinsbach-so.ch/freizeit-sport-kultur/vereine.html/190
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EWHtcArZJuDELbg1lMLTAw
+
+### Ski-Club Erlinsbach (Erlinsbach (AG) AG) (club ou organisation)
+- Activités : Ski
+- Adresse : Erlinsbach (AG)
+- Description : Sources: https://www.erlinsbach.ch/freizeit-kultur/vereine.html/123
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2TrVe-B8kJ_w2y4h5O6oJA
+
+### Ski-Club Erlinsbach (Erlinsbach (SO) SO) (club ou organisation)
+- Activités : Ski
+- Adresse : Erlinsbach (SO)
+- Description : Sources: https://www.erlinsbach-so.ch/freizeit-sport-kultur/vereine.html/190
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RnmW6mpd1W2UAV73FoRFVA
+
+### Ski-Club Erlinsbach SO (club ou organisation)
+- Activités : Ski
+- Adresse : Küttigen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WjKSPbSR1VPY56l6MWu37A
+
+### Ski-Club Erschwil (club ou organisation)
+- Activités : Ski
+- Adresse : Erschwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=b7SIpFtSILDQd1s928epkw

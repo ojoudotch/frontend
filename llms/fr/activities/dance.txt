@@ -1,6 +1,6 @@
 # Danse sur Ojou
 
-> Les annonces sur Ojou avec l'activité Danse (Dance (en), Tanz (de), Danza (it)). 1059 annonces, triées par code postal. Annonces publiées au 2026-12-09.
+> Les annonces sur Ojou avec l'activité Danse (Dance (en), Tanz (de), Danza (it)). 1059 annonces, triées par code postal. Annonces publiées au 2026-12-10.
 
 Cours et clubs de danse de tous styles.
 
@@ -15,9 +15,8 @@ Cours et clubs de danse de tous styles.
 - [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/dance/6.txt) : 3 annonces
 - [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/dance/8.txt) : 5 annonces
 - [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale](https://ojou.ch/llms/fr/activities/dance/9.txt) : 3 annonces
-- [Sans adresse (partie 1 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-1.txt) : 190 annonces
-- [Sans adresse (partie 2 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-2.txt) : 196 annonces
-- [Sans adresse (partie 3 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-3.txt) : 202 annonces
-- [Sans adresse (partie 4 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-4.txt) : 210 annonces
-- [Sans adresse (partie 5 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-5.txt) : 203 annonces
-- [Sans adresse (partie 6 sur 6)](https://ojou.ch/llms/fr/activities/dance/no-address-6.txt) : 16 annonces
+- [Sans adresse (partie 1 sur 5)](https://ojou.ch/llms/fr/activities/dance/no-address-1.txt) : 221 annonces
+- [Sans adresse (partie 2 sur 5)](https://ojou.ch/llms/fr/activities/dance/no-address-2.txt) : 227 annonces
+- [Sans adresse (partie 3 sur 5)](https://ojou.ch/llms/fr/activities/dance/no-address-3.txt) : 232 annonces
+- [Sans adresse (partie 4 sur 5)](https://ojou.ch/llms/fr/activities/dance/no-address-4.txt) : 244 annonces
+- [Sans adresse (partie 5 sur 5)](https://ojou.ch/llms/fr/activities/dance/no-address-5.txt) : 93 annonces

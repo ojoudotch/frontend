@@ -1,6 +1,6 @@
 # Ciclismo su Ojou
 
-> Gli annunci su Ojou con l'attività Ciclismo (Cycling (en), Cyclisme (fr), Radsport (de)). 733 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
+> Gli annunci su Ojou con l'attività Ciclismo (Cycling (en), Cyclisme (fr), Radsport (de)). 733 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-10.
 
 Ciclismo su strada e società ciclistiche.
 
@@ -17,7 +17,6 @@ Vedi anche: [Mountain bike](https://ojou.ch/llms/it/activities/mountain-biking.t
 - [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/cycling/7.txt): 3 annunci
 - [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/cycling/8.txt): 20 annunci
 - [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/cycling/9.txt): 5 annunci
-- [Senza indirizzo (parte 1 di 4)](https://ojou.ch/llms/it/activities/cycling/no-address-1.txt): 191 annunci
-- [Senza indirizzo (parte 2 di 4)](https://ojou.ch/llms/it/activities/cycling/no-address-2.txt): 205 annunci
-- [Senza indirizzo (parte 3 di 4)](https://ojou.ch/llms/it/activities/cycling/no-address-3.txt): 204 annunci
-- [Senza indirizzo (parte 4 di 4)](https://ojou.ch/llms/it/activities/cycling/no-address-4.txt): 45 annunci
+- [Senza indirizzo (parte 1 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-1.txt): 215 annunci
+- [Senza indirizzo (parte 2 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-2.txt): 238 annunci
+- [Senza indirizzo (parte 3 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-3.txt): 192 annunci

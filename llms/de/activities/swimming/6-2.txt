@@ -1,39 +1,6 @@
 # Schwimmen auf Ojou: Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 2)
 
-> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 9 Einträge, nach Postleitzahl sortiert.
-
-### Piscina Valgersa, Savosa (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Via Centro Sportivo 1, 6942 Crocifisso (Savosa)
-- Website: https://valgersa.ch/
-- Beschreibung: Outdoor pool. Has water slides. 1 pool: Non-swimmer pool Source: https://www.badi-info.ch/ti/savosa-piscina.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=o3Sy_ZsDnxDL12SFiKqmzg
-
-### Piscine coperte di A-CLUB, Savosa (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Via Centro Sportivo 5, 6942 Savosa
-- Website: https://a-club.ch/piscine/
-- Beschreibung: Indoor pool. Has water slides. 2 pools: Indoor: 25 m pool Indoor: 16 m pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/ti/savosa.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QEa-68F81Cre6gWD4nGvIg
-
-### Società Nuoto Lugano (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Piscina comunale Lugano, Viale Castagnola 4, Lugano
-- Website: https://www.lugano-aquatics.ch/
-- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HKLMCcyWlG7gTfI9Sf-66Q
-
-### Società Nuoto Valgersa (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Piscina comunale Lugano, Viale Castagnola 4, Lugano
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124348
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iXRzxRC4I7eRRcg03bqHMQ
-
-### SSS Lugano - Sezione della Società Svizzera di Salvataggio (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Piscina comunale Lugano, Viale Castagnola 4, Lugano
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lugano/6413/282495
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=8gUrBllvgWcRHKlOPMd2kw
+> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 4 Einträge, nach Postleitzahl sortiert.
 
 ### Centro balneare Capriasca e Val Colle – Arena sportiva (Ort)
 - Aktivitäten: Schwimmen
@@ -45,7 +12,6 @@
 ### Team Nuoto Tesserete (Verein oder Organisation)
 - Aktivitäten: Schwimmen
 - Adresse: Centro Balneare Capriasca e Val Colla, Capriasca
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/capriasca/6477/125224
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=i6m34P3fnkj4F851HUKhFA
 
 ### Centro Ondarte (Verein oder Organisation)

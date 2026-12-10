@@ -1,6 +1,6 @@
 # Schwimmen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Schwimmen (Swimming (en), Natation (fr), Nuoto (it)). 1165 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
+> Einträge auf Ojou mit der Aktivität Schwimmen (Swimming (en), Natation (fr), Nuoto (it)). 1165 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-10.
 
 Schwimmbäder, Schwimmclubs und Kurse.
 
@@ -8,18 +8,18 @@ Siehe auch: [Wasserball](https://ojou.ch/llms/de/activities/water-polo.txt), [Tr
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/1-1.txt): 123 Einträge
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/1-2.txt): 83 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/1-1.txt): 128 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/1-2.txt): 78 Einträge
 - [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/swimming/2.txt): 44 Einträge
 - [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/3-1.txt): 123 Einträge
 - [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/3-2.txt): 19 Einträge
 - [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/swimming/4.txt): 113 Einträge
 - [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/swimming/5.txt): 65 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/6-1.txt): 130 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/6-2.txt): 9 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 1 von 2)](https://ojou.ch/llms/de/activities/swimming/6-1.txt): 135 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 2)](https://ojou.ch/llms/de/activities/swimming/6-2.txt): 4 Einträge
 - [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/swimming/7.txt): 37 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 3)](https://ojou.ch/llms/de/activities/swimming/8-1.txt): 126 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 3)](https://ojou.ch/llms/de/activities/swimming/8-2.txt): 133 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 3)](https://ojou.ch/llms/de/activities/swimming/8-3.txt): 20 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 3)](https://ojou.ch/llms/de/activities/swimming/8-1.txt): 131 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 3)](https://ojou.ch/llms/de/activities/swimming/8-2.txt): 141 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 3)](https://ojou.ch/llms/de/activities/swimming/8-3.txt): 7 Einträge
 - [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/swimming/9.txt): 96 Einträge
 - [Ohne Adresse](https://ojou.ch/llms/de/activities/swimming/no-address.txt): 44 Einträge

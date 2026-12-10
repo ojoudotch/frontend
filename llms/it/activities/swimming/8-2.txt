@@ -1,32 +1,6 @@
 # Nuoto su Ojou: Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 3)
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 136 annunci, ordinati per codice postale.
-
-### Schwimmbad Reckholdern (luogo)
-- Attività: Nuoto
-- Indirizzo: Zweirütistrasse 8, 8422 Pfungen
-- Sito web: https://www.badi-info.ch/zh/pfungen-schwimmbad.html
-- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/483734790
-- Su Ojou: https://ojou.ch/it/scheda/?id=88GOpEbPyAjv0lxEJxGOKg
-
-### Frei- & Hallenbad Talegg Embrach (luogo)
-- Attività: Nuoto
-- Indirizzo: Taleggstrasse 30, 8424 Embrach
-- Sito web: https://www.embrach.ch/badi
-- Descrizione: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/zh/embrach-schwimmbad....
-- Su Ojou: https://ojou.ch/it/scheda/?id=af6yYlFSY4TNaD3w0i2ZKg
-
-### Schwimmclub Embrach (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/embrach/201/159816
-- Su Ojou: https://ojou.ch/it/scheda/?id=Opecjk1gGdcED0ZxaXMouA
-
-### Schwimmschule Blubberspass (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/embrach/201/219071
-- Su Ojou: https://ojou.ch/it/scheda/?id=MhzaGpW9Rgr2o59A_AsKOg
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 143 annunci, ordinati per codice postale.
 
 ### Schwimmbad Rorbas (luogo)
 - Attività: Nuoto
@@ -66,7 +40,6 @@
 ### Schwimmclub Rheinau (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Aquarina – Hallen- und Freibad Rheinau, Ellikonerstrasse 2, Rheinau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/rheinau/125/161204
 - Su Ojou: https://ojou.ch/it/scheda/?id=4hS0NzKHB0ni0YW7aOxLrw
 
 ### Schwimmbad Mösli (luogo)
@@ -127,7 +100,6 @@
 ### SLRG Sektion Bauma (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Bauma
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/bauma/657/163152
 - Su Ojou: https://ojou.ch/it/scheda/?id=07Na6p13hTrb2idRFvr5AQ
 
 ### Freibad Steg (luogo)
@@ -140,7 +112,6 @@
 ### Schwimm Sport Team Züri Oberland (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Freibad Steg, Ohrütistrasse 22, Fischenthal
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/fischenthal/341/291974
 - Su Ojou: https://ojou.ch/it/scheda/?id=1hdYgXGdCf56K6-dgTWQTQ
 
 ### Schwimm Sport Team Züri-Oberland (società o organizzazione)
@@ -166,13 +137,11 @@
 ### Schwimmclub Frauenfeld (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164548
 - Su Ojou: https://ojou.ch/it/scheda/?id=GZyIIxtPNmxYkFfWT2VzLQ
 
 ### Schwimmclub Frauenfeld - Wasserball (società o organizzazione)
 - Attività: Nuoto, Pallanuoto
 - Indirizzo: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164556
 - Su Ojou: https://ojou.ch/it/scheda/?id=LislaP8CA_DcnoWjuqHzvA
 
 ### SLRG Frauenfeld - Trainingsgruppe (società o organizzazione)
@@ -233,7 +202,6 @@
 ### SLRG Weinfelden (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Hallenbad Weinfelden, Weinfelden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/240286
 - Su Ojou: https://ojou.ch/it/scheda/?id=zJZnM-0t8kMqkL_EtcN0-g
 
 ### Schwimmschule Schwimmfreunde (società o organizzazione)
@@ -253,7 +221,6 @@
 ### Schwimmschule Amriswil (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Schwimmbad Amriswil, Amriswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/amriswil/5881/169752
 - Su Ojou: https://ojou.ch/it/scheda/?id=IBHXN-Aafi1IBIa3O9gNqQ
 
 ### SLRG Sektion Kreuzlingen (Hefenhofen) (società o organizzazione)
@@ -265,7 +232,7 @@
 ### Schwimmclub Romanshorn (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Seebad Romanshorn, Romanshorn
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/romanshorn/5885/170244 https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
+- Descrizione: Sources: https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
 - Su Ojou: https://ojou.ch/it/scheda/?id=50CdvdvNb82jv3aIP47y_w
 
 ### Seebad Romanshorn (luogo)
@@ -278,7 +245,7 @@
 ### SLRG Sektion Romanshorn (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Seebad Romanshorn, Romanshorn
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/romanshorn/5885/170316 https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
+- Descrizione: Sources: https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
 - Su Ojou: https://ojou.ch/it/scheda/?id=MzQIVMCXd5HVmRGCBgf6Ug
 
 ### Freibad Oberdorf (luogo)
@@ -352,13 +319,11 @@
 ### SchwimmClub Uster Masters (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Dorfbadi Uster, Florastrasse 22, Uster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/uster/513/172844
 - Su Ojou: https://ojou.ch/it/scheda/?id=2_2LcyUCws7iU1qzMBUDhw
 
 ### Schwimmclub Uster-Wallisellen (Uster ZH) (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Dorfbadi Uster, Florastrasse 22, Uster
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/uster/513/173520
 - Su Ojou: https://ojou.ch/it/scheda/?id=vNrdKcjKvDnw5RFluDqUEg
 
 ### Schwimmbad Eichbüel (luogo)
@@ -378,13 +343,12 @@
 ### Seniorenschwimmen Seegräben (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Badi Seegräben, Seegräben
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/seegraben/349/173824
 - Su Ojou: https://ojou.ch/it/scheda/?id=pBowvlzonMgSxmoLtNZD7A
 
 ### SLRG Sektion Wetzikon (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Meierwiese, Meierwiesen 6, Wetzikon (ZH)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/174628 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Descrizione: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
 - Su Ojou: https://ojou.ch/it/scheda/?id=hu0Vyw-NRevyCrHpgrU4Cw
 
 ### Hallenbad Schulhaus Feld (luogo)
@@ -396,7 +360,6 @@
 ### Bernis Schwimmsportschule (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Schwimmerbecken Badi, Tannenbergstrasse 1, Gossau (ZH)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/gossau-zh/345/223023
 - Su Ojou: https://ojou.ch/it/scheda/?id=uxHguU_DSItZLRELTAKI6g
 
 ### Kinderschwimmen Gossau ZH (società o organizzazione)
@@ -441,7 +404,6 @@
 ### SLRG Sektion Rüti (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Badi Rüti, Schwarz 1, Rüti (ZH)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/ruti-zh/357/175652
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZKKDMKBPcGxvbLJHfPBY6A
 
 ### Schwimmhalle (luogo)
@@ -474,13 +436,11 @@
 ### SLRG Sektion Wald (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Schwimmbad Sunnetal, Werkstrasse 18, Wald (ZH)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wald-zh/369/266181
 - Su Ojou: https://ojou.ch/it/scheda/?id=YeF8b2o7GxZ34fLUMa0pdA
 
 ### SLRG Wald (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Schwimmbad Sunnetal, Werkstrasse 18, Wald (ZH)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wald-zh/369/266505
 - Su Ojou: https://ojou.ch/it/scheda/?id=n1_j7jjWyP25NuvoJA_nBA
 
 ### Hallenbad Hanfländer (luogo)
@@ -540,7 +500,6 @@
 ### SKZ - Schwimmklub Zollikon (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Fohrbach - Hallen-/Freibad, Sauna und Fitnesscenter, Zollikon
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/zollikon/477/178280
 - Su Ojou: https://ojou.ch/it/scheda/?id=FXrOp8XIQ-S2IXytcS6glQ
 
 ### Holzbadi Wyden (luogo)
@@ -573,13 +532,11 @@
 ### SLRG Sektion Männedorf (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Strandbad Sonnenfeld, Ziegelhüttenweg 1, Männedorf
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/mannedorf/425/179372
 - Su Ojou: https://ojou.ch/it/scheda/?id=i7GL03-KOM2ymEECMtEelg
 
 ### SLRG Sektion Stäfa - Rettungsschwimmen (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Stäfa
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/stafa/453/176080
 - Su Ojou: https://ojou.ch/it/scheda/?id=dFS8Fe3VTL8pbTk2VnzJuw
 
 ### Hallenbad · Sauna · Seebad Schmerikon (luogo)
@@ -682,7 +639,6 @@
 ### SLRG Wädenswil (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Strandbad Rietliau, Seeweg 64, Wädenswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wadenswil/389/185916
 - Su Ojou: https://ojou.ch/it/scheda/?id=IJEL38crrmFEA-2cVEge-g
 
 ### Horn - Kleine Treppe (luogo)
@@ -694,7 +650,6 @@
 ### SLRG Sektion Richterswil (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Horn - Kleine Treppe, Richterswil
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/richterswil/409/184320
 - Su Ojou: https://ojou.ch/it/scheda/?id=_ewmd9VNVCdSV_gR-x3X0w
 
 ### IG Freizeit Wilen – Schwimmkurse in Wilen (società o organizzazione)
@@ -706,13 +661,11 @@
 ### Schweiz. Lebensrettungsgesellschaft SLRG, Sektion Rapperswil-Jona (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Badeanstalt Freienbach, Freienbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/177016
 - Su Ojou: https://ojou.ch/it/scheda/?id=2ZzfDkLu6GDzxCoYDhHkEg
 
 ### SLRG Sektion Rapperswil-Jona (Freienbach) (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Badeanstalt Freienbach, Freienbach
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/177080
 - Su Ojou: https://ojou.ch/it/scheda/?id=Bf5I74nqgOJAtZ4AsKmErQ
 
 ### Hallenbad Bergli, Horgen (luogo)
@@ -764,7 +717,6 @@
 ### SLRG Sektion Sihlsee (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Sihlseebadi, Staumauerstrasse 16, Einsiedeln
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187276
 - Su Ojou: https://ojou.ch/it/scheda/?id=CGHQmZIzui2w6idNyLrjxA
 
 ### Hallenbad Ybrig, Unteriberg (luogo)
@@ -795,7 +747,6 @@
 ### Schwimmclub Siebnen (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Hallenbad Sek 1, Wangen (SZ)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wangen-sz/2501/188960
 - Su Ojou: https://ojou.ch/it/scheda/?id=Jvx4Xx7uh85QWmU3ulEa1Q
 
 ### Hallenbad & Sauna Amden (luogo)
@@ -873,17 +824,88 @@
 ### Kinderschwimmen Wettswil a. Albis (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Hallenbad Wolfetsloh, Wettswil am Albis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192092
 - Su Ojou: https://ojou.ch/it/scheda/?id=aapkQ-YhO4KyeWijefNOEA
 
 ### Schwimmen - Muki/Baby/Aquafit (società o organizzazione)
 - Attività: Ginnastica, Nuoto
 - Indirizzo: Hallenbad Wolfetsloh, Wettswil am Albis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192168
 - Su Ojou: https://ojou.ch/it/scheda/?id=2DcNYKFG5mqUN8v10Bkzmg
 
 ### SLRG Sektion Wettswil a. Albis (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Hallenbad Wolfetsloh, Wettswil am Albis
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192192
 - Su Ojou: https://ojou.ch/it/scheda/?id=M6_Ira8cd_DI-I2UXKp-9A
+
+### Schwimmbad Stigeli (luogo)
+- Attività: Nuoto
+- Indirizzo: Mühlebergstrasse 52, 8910 Affoltern am Albis
+- Sito web: https://www.stadtaffoltern.ch/sportanlagen/10132
+- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/146875791
+- Su Ojou: https://ojou.ch/it/scheda/?id=HWNUghESRUX9-mCD0sICJA
+
+### Hallenbad Obfelden, Schulschwimmbad (luogo)
+- Attività: Nuoto, Acquagym
+- Indirizzo: Alte Landstrasse 39, 8912 Obfelden ZH
+- Sito web: https://www.obfelden.ch/freizeit/hallenbad-schlossaecher.html/127
+- Descrizione: Indoor pool. 1 pool: Indoor: 16 m teaching pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/zh/obfelden-hallenbad.html https://www.openstreetmap.org/node/6790370050
+- Su Ojou: https://ojou.ch/it/scheda/?id=jF95opjm5V9aXW47w5-2-g
+
+### Schwimmbad Obfelden (luogo)
+- Attività: Nuoto
+- Indirizzo: Wolserstrasse 71b, 8912 Obfelden
+- Sito web: https://www.badiobfelden.ch/
+- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/264104759
+- Su Ojou: https://ojou.ch/it/scheda/?id=7P8N7_t1FYYqNOQNd_4BHQ
+
+### Hallenbad Ottenbach, Schulschwimmbad (luogo)
+- Attività: Nuoto
+- Indirizzo: Schulhaus Chappelistein I, Schulrain, 8913 Ottenbach
+- Sito web: https://ps-ottenbach.ch/
+- Descrizione: Indoor pool. 1 pool: Indoor: 17 m teaching pool, 28°C Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/zh/ottenbach-hallenbad.html
+- Su Ojou: https://ojou.ch/it/scheda/?id=NIGucJTGxRPmmKnv9bdIpA
+
+### Schwimmbad Mettmenstetten (luogo)
+- Attività: Nuoto
+- Indirizzo: Bolletstrasse 14a, 8932 Mettmenstetten
+- Sito web: https://www.mettmenstetten.ch/tourismusbadeanstalt
+- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/308326180
+- Su Ojou: https://ojou.ch/it/scheda/?id=fvQfEoDPpfCg7CuWXg8jLQ
+
+### Hallenbad Pünt (luogo)
+- Attività: Nuoto
+- Indirizzo: Püntstrasse 12, 8942 Oberrieden
+- Descrizione: Indoor pool. Source: https://www.openstreetmap.org/way/44115957
+- Su Ojou: https://ojou.ch/it/scheda/?id=1LpwQEi65SRmP_GrbQuzLg
+
+### Schwimmbad Im Moos (luogo)
+- Attività: Nuoto
+- Indirizzo: Schulstrasse 48, 8952 Schlieren
+- Sito web: https://www.badi-info.ch/zh/schlieren-schwimmbad.html
+- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/38910359
+- Su Ojou: https://ojou.ch/it/scheda/?id=tLvxb9_fg5LmQSERC2YDAQ
+
+### Schwimmbad Fondli, Dietikon (luogo)
+- Attività: Nuoto, Acquagym
+- Indirizzo: Fondlistrasse 7, 8953 Dietikon
+- Sito web: https://www.dietikon.ch/badifondli
+- Descrizione: Indoor and outdoor pools. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Outdoor: diving pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/zh/dietikon-schwimmbad.html http...
+- Su Ojou: https://ojou.ch/it/scheda/?id=o7gb5ed_aAJCBK52TL34rw
+
+### Hallenbad Geroldswil (luogo)
+- Attività: Nuoto, Acquagym
+- Indirizzo: Huebwiesenstrasse 36, 8954 Geroldswil
+- Sito web: https://www.geroldswil.ch/verwaltungpolitik/verwaltung/abteilungen/bevoelkerungsdienste/hallenbad.html/583
+- Descrizione: Indoor pool. 4 pools: Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Indoor: swimming pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/zh/geroldswil-hallenbad.html https://www.openstreetmap.org/node/2577545824
+- Su Ojou: https://ojou.ch/it/scheda/?id=f0ITeagrGmsWgs59lf5ccA
+
+### Schweizerische Lebensrettungs-Gesellschaft (SLRG) Sektion Altberg (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Hallenbad Geroldswil, Geroldswil
+- Descrizione: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Su Ojou: https://ojou.ch/it/scheda/?id=p-V1zvMvx-4meWZvHdl-XA
+
+### Schwimmclub Limmattal (società o organizzazione)
+- Attività: Nuoto
+- Indirizzo: Hallenbad Geroldswil, Geroldswil
+- Descrizione: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Su Ojou: https://ojou.ch/it/scheda/?id=JYK7wt8jPWBQALbguQyTyg

@@ -1,23 +1,21 @@
 # Hunting sur Ojou : Sans adresse (partie 1 sur 3)
 
-> Fait partie de [Hunting sur Ojou](https://ojou.ch/llms/fr/activities/hunting.txt). 175 annonces, triées par code postal.
+> Fait partie de [Hunting sur Ojou](https://ojou.ch/llms/fr/activities/hunting.txt). 222 annonces, triées par code postal.
 
 ### Abbaye des Chasseurs (club ou organisation)
 - Activités : Hunting
 - Adresse : Moiry
-- Description : Sources: https://www.localcities.ch/fr/associations/moiry/6849/301235 https://moiry.ch/vie-pratique/societes-locales
+- Description : Sources: https://moiry.ch/vie-pratique/societes-locales
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=w0rfbczYR-1lwCpg0M47jg
 
 ### Abbaye des chasseurs de L'Abergement (club ou organisation)
 - Activités : Hunting
 - Adresse : L'Abergement
-- Description : Sources: https://www.localcities.ch/fr/associations/l-abergement/7441/297182
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rY8--hqXl6qwYaeCetrx-w
 
 ### Amicale des chasseurs (club ou organisation)
 - Activités : Hunting
 - Adresse : Ayent
-- Description : Sources: https://www.localcities.ch/fr/associations/ayent/7957/224170
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FidkcUYuIViFplx2soF7EA
 
 ### Amicale des chasseurs d'Hérémence, Vex, Les Agettes (club ou organisation)
@@ -29,19 +27,17 @@
 ### Amicale des Chasseurs de la Rive Droite (club ou organisation)
 - Activités : Hunting
 - Adresse : Saint-Martin (VS)
-- Description : Sources: https://www.localcities.ch/fr/associations/saint-martin-vs/8005/304747 https://www.saint-martin.ch/fr/vivre-a-saint-martin/societes-locales-21/
+- Description : Sources: https://www.saint-martin.ch/fr/vivre-a-saint-martin/societes-locales-21/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=YCKMEN33hdZqCrdqg5Ypmg
 
 ### Amicale des Chasseurs du Diabley (club ou organisation)
 - Activités : Hunting
 - Adresse : Dorénaz
-- Description : Sources: https://www.localcities.ch/fr/associations/dorenaz/8209/305778
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AypnWA8f9quZSVR9kMFbVg
 
 ### Amicale des chasseurs La Grande-Garde (club ou organisation)
 - Activités : Hunting
 - Adresse : Leytron
-- Description : Sources: https://www.localcities.ch/fr/associations/leytron/8009/300579
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=onk8opItE3yIAYLGruXzeA
 
 ### Auberge du Chasseur d'Essertines-sur-Rolle (club ou organisation)
@@ -66,7 +62,6 @@
 ### Cacciatori della Capriasca (club ou organisation)
 - Activités : Hunting
 - Adresse : Lugano
-- Description : Sources: https://www.localcities.ch/fr/associations/lugano/6413/125408
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QJ6u9VRZjrszQouPiXCsbQ
 
 ### Chorale des chasseurs de Nendaz (club ou organisation)
@@ -96,7 +91,6 @@
 ### Diana Aubonne (club ou organisation)
 - Activités : Hunting
 - Adresse : Aubonne
-- Description : Sources: https://www.localcities.ch/fr/associations/aubonne/6665/299655
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1AmfscUQQMekp7SPwbCdCQ
 
 ### Diana de Salvan (amicale des chasseurs) (club ou organisation)
@@ -138,13 +132,13 @@
 ### Groupement des chasseurs (Bovernier) (club ou organisation)
 - Activités : Hunting
 - Adresses : Bovernier; Isérables
-- Description : Sources: https://www.localcities.ch/fr/associations/bovernier/8041/305107 https://www.bovernier.ch/fr/vivre-a-bovernier/societes-locales-32/ https://www.localcities.ch/fr/associations/iserables/8025/225662 https://iserables.ch/societes_et_associations/
+- Description : Sources: https://www.bovernier.ch/fr/vivre-a-bovernier/societes-locales-32/ https://iserables.ch/societes_et_associations/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=cKRGTpLoR_cumMjIvt-Ugw
 
 ### Groupement des chasseurs (Lavey-Morcles) (club ou organisation)
 - Activités : Hunting
 - Adresse : Lavey-Morcles
-- Description : Sources: https://www.localcities.ch/fr/associations/lavey-morcles/6637/305223 https://lavey.ch/lieux/44/societes-locales
+- Description : Sources: https://lavey.ch/lieux/44/societes-locales
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=97wqHjijPcRqKW4nZrNB1g
 
 ### Hege und Jagdaufsicht (club ou organisation)
@@ -156,19 +150,17 @@
 ### Hege- und Jagdverein Hubertus Interlaken (club ou organisation)
 - Activités : Hunting
 - Adresse : Gündlischwand
-- Description : Sources: https://www.localcities.ch/fr/associations/gundlischwand/1217/36988
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u-pOWiOzuBjmf4Fi7d2idg
 
 ### Hubertusgesellschaft Escholzmatt (club ou organisation)
 - Activités : Hunting
 - Adresse : Escholzmatt-Marbach
-- Description : Sources: https://www.localcities.ch/fr/associations/escholzmatt-marbach/2057/101988 https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
+- Description : Sources: https://www.escholzmatt-marbach.ch/freizeit-kirche/freizeit-tourismus/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4QzKDpoeV8UlrnmMLxNZcg
 
 ### Hubertusjünger Baltschieder / Lalden (club ou organisation)
 - Activités : Hunting
 - Adresse : Baltschieder
-- Description : Sources: https://www.localcities.ch/fr/associations/baltschieder/8329/40032
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7Wn3k8CjPDZ5Bc8wotduUQ
 
 ### Hubertusverein (club ou organisation)
@@ -180,7 +172,6 @@
 ### Hubertusverein Randa (club ou organisation)
 - Activités : Hunting
 - Adresse : St. Niklaus
-- Description : Sources: https://www.localcities.ch/fr/associations/st-niklaus/8321/39228
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AVfb4sAGi1QDJ1xKkyL7EQ
 
 ### Hüttenwarte Jagdhütte Guggenhusen (club ou organisation)
@@ -204,55 +195,47 @@
 ### Jagd Thurgau, Bussnang (club ou organisation)
 - Activités : Hunting
 - Adresse : Weinfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167364
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0rsbBGCeotYg7RN0rUWy2g
 
 ### Jagd- und Wildschutzverein Amt Burgdorf (club ou organisation)
 - Activités : Hunting
 - Adresse : Burgdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25588
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=koPM0hN5wqhxFoTZdZ1INQ
 
 ### Jagd- und Wildschutzverein Amt Seftigen (club ou organisation)
 - Activités : Hunting
 - Adresse : Toffen
-- Description : Sources: https://www.localcities.ch/fr/associations/toffen/1801/17848
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HZAqfbmYxuDipY2x9r9x3w
 
 ### Jagd- und Wildschutzverein Amt Trachselwald (club ou organisation)
 - Activités : Hunting
 - Adresse : Trachselwald
-- Description : Sources: https://www.localcities.ch/fr/associations/trachselwald/1957/27748
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=l79Mep2hr6Mp1gqb3lP7rQ
 
 ### Jagd- und Wildschutzverein Belp (club ou organisation)
 - Activités : Hunting
 - Adresse : Belp
-- Description : Sources: https://www.localcities.ch/fr/associations/belp/1729/17688
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=DEU8iLgCC82cebEPYY_GsQ
 
 ### Jagd- und Wildschutzverein Blumenstein (club ou organisation)
 - Activités : Hunting
 - Adresse : Blumenstein
-- Description : Sources: https://www.localcities.ch/fr/associations/blumenstein/1797/31848
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-TF0RSNdacWabIg851F9PQ
 
 ### Jagd- und Wildschutzverein Grindelwald (club ou organisation)
 - Activités : Hunting
 - Adresse : Grindelwald
-- Description : Sources: https://www.localcities.ch/fr/associations/grindelwald/1241/37032
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mTsKPdeCGP4OWAT1L7BZuw
 
 ### Jagd- und Wildschutzverein Interlaken (club ou organisation)
 - Activités : Hunting
 - Adresse : Leissigen
-- Description : Sources: https://www.localcities.ch/fr/associations/leissigen/1265/34056
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GptgcEAoG4qw6MeCS4vM4w
 
 ### Jagd- und Wildschutzverein Oberemmental (club ou organisation)
 - Activités : Hunting
 - Adresses : Langnau im Emmental; Rüderswil
-- Description : Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29744 https://www.ruederswil.ch/vereine
+- Description : Sources: https://www.ruederswil.ch/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Gu2CH4sWm1-9KA3974wmRQ
 
 ### Jagd- und Wildschutzverein Oberemmental (JWVO) (club ou organisation)
@@ -277,7 +260,6 @@
 ### Jagd-, Natur- und Wildschutzverein Mumpf (club ou organisation)
 - Activités : Hunting
 - Adresse : Mumpf
-- Description : Sources: https://www.localcities.ch/fr/associations/mumpf/5701/284036
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0SMVhASPjuB3J5WOdM1kIQ
 
 ### Jagd-Revierkommission Ebikon-Hundsrücken (club ou organisation)
@@ -302,7 +284,6 @@
 ### Jagdaufseher Kleinlützel (club ou organisation)
 - Activités : Hunting
 - Adresse : Kleinlützel
-- Description : Sources: https://www.localcities.ch/fr/associations/kleinlutzel/3717/49180
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rBslGf0UbCj4JD0X-qb7HQ
 
 ### Jagdaufsicht Attelwil (club ou organisation)
@@ -320,13 +301,12 @@
 ### Jagdgesellschaft -Gommiswald (club ou organisation)
 - Activités : Hunting
 - Adresse : Gommiswald
-- Description : Sources: https://www.localcities.ch/fr/associations/gommiswald/4469/181448 https://gommiswald.ch/gemeinde/freizeit/vereine/
+- Description : Sources: https://gommiswald.ch/gemeinde/freizeit/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9MvH_Av4wUlSQ1qJKMNQPg
 
 ### Jagdgesellschaft "Blauenstein" Kleinlützel (club ou organisation)
 - Activités : Hunting
 - Adresse : Kleinlützel
-- Description : Sources: https://www.localcities.ch/fr/associations/kleinlutzel/3717/49244
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Z1tKcWsr7NoUiTbmCeJs0w
 
 ### Jagdgesellschaft "Burgchopf" Dittingen (club ou organisation)
@@ -338,43 +318,38 @@
 ### Jagdgesellschaft "Herrliberg" (club ou organisation)
 - Activités : Hunting
 - Adresse : Boniswil
-- Description : Sources: https://www.localcities.ch/fr/associations/boniswil/5477/87044
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nsbkOCaJxwiXlzvQA-LYkw
 
 ### Jagdgesellschaft "Hubertus" Zofingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Bottenwil
-- Description : Sources: https://www.localcities.ch/fr/associations/bottenwil/5713/66524
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=K6veRB0AqsKKVDRcy8Z3KA
 
 ### Jagdgesellschaft "Pächfels" Dittingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Muttenz
-- Description : Sources: https://www.localcities.ch/fr/associations/muttenz/3693/45368
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3ySakyn4w_e0RJgMXEPfqw
 
 ### Jagdgesellschaft "Seengen" (club ou organisation)
 - Activités : Hunting
 - Adresse : Seengen
-- Description : Sources: https://www.localcities.ch/fr/associations/seengen/5505/87148 https://www.seengen.ch/freizeit/vereine.html/22
+- Description : Sources: https://www.seengen.ch/freizeit/vereine.html/22
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7gqHOg4Ezz-PlrS_Z184Ww
 
 ### Jagdgesellschaft "St. Stephan" (club ou organisation)
 - Activités : Hunting
 - Adresse : Wangen bei Olten
-- Description : Sources: https://www.localcities.ch/fr/associations/wangen-bei-olten/3629/61348
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6-xmHJgG462HgWTkIoe9oA
 
 ### Jagdgesellschaft Adler Frenkendorf (club ou organisation)
 - Activités : Hunting
 - Adresse : Frenkendorf
-- Description : Sources: https://www.localcities.ch/fr/associations/frenkendorf/3821/51768
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qxpot0Y51sawbJ9SZP2nXA
 
 ### Jagdgesellschaft Altbüron (club ou organisation)
 - Activités : Hunting
 - Adresse : Altbüron
-- Description : Sources: https://www.localcities.ch/fr/associations/altburon/2297/100716 https://www.altbueron.ch/dorflaebe/vereine.html/22
+- Description : Sources: https://www.altbueron.ch/dorflaebe/vereine.html/22
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=aT18-xBOTLM1F6cXb8JftA
 
 ### Jagdgesellschaft Altishofen (club ou organisation)
@@ -386,13 +361,11 @@
 ### Jagdgesellschaft Alvier (club ou organisation)
 - Activités : Hunting
 - Adresse : Widnau
-- Description : Sources: https://www.localcities.ch/fr/associations/widnau/4333/209528
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=76X74Uths9XUnZcFhwZgvg
 
 ### Jagdgesellschaft am Bischofsberg, Bischofszell (club ou organisation)
 - Activités : Hunting
 - Adresse : Bischofszell
-- Description : Sources: https://www.localcities.ch/fr/associations/bischofszell/5889/202796
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6xqn9wPD6DBWjEc6K2nA2g
 
 ### Jagdgesellschaft Amlikon (club ou organisation)
@@ -404,13 +377,11 @@
 ### Jagdgesellschaft Amriswil (club ou organisation)
 - Activités : Hunting
 - Adresse : Hefenhofen
-- Description : Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168712
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bfZ1WfTROmTU3lWqYhLeLA
 
 ### Jagdgesellschaft Arboldswil (club ou organisation)
 - Activités : Hunting
 - Adresse : Zofingen
-- Description : Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65632
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=sPlQyrwylHfQmUy9_121Xg
 
 ### Jagdgesellschaft Arlesheim (club ou organisation)
@@ -428,31 +399,28 @@
 ### Jagdgesellschaft Bachhalde, Endingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Langnau am Albis
-- Description : Sources: https://www.localcities.ch/fr/associations/langnau-am-albis/377/141828
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uRM8-K1j6ZWJyX4G90_99w
 
 ### Jagdgesellschaft Baden Baregg (club ou organisation)
 - Activités : Hunting
 - Adresse : Obersiggenthal
-- Description : Sources: https://www.localcities.ch/fr/associations/obersiggenthal/5097/79856
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=k-ymoVMI5FftJUgyWHqzAQ
 
 ### Jagdgesellschaft Ballwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Ballwil
-- Description : Sources: https://www.localcities.ch/fr/associations/ballwil/2085/106528
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6MruZM4ZC9rOankxbww_9A
 
 ### Jagdgesellschaft Bärenfels Duggingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Duggingen
-- Description : Sources: https://www.localcities.ch/fr/associations/duggingen/3749/47580 https://www.duggingen.ch/freizeit-und-vereine/vereine
+- Description : Sources: https://www.duggingen.ch/freizeit-und-vereine/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mi_FgwsaTBG-6gUwvP3_0A
 
 ### Jagdgesellschaft Bärenfels Roggenburg (club ou organisation)
 - Activités : Hunting
 - Adresse : Roggenburg
-- Description : Sources: https://www.localcities.ch/fr/associations/roggenburg/3809/11928 https://www.roggenburg.ch/vereine/
+- Description : Sources: https://www.roggenburg.ch/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XzUnp-ZnS9yXshoPZlfSRw
 
 ### Jagdgesellschaft Bärengraben (club ou organisation)
@@ -464,7 +432,6 @@
 ### Jagdgesellschaft Bärschwil-Grindel (club ou organisation)
 - Activités : Hunting
 - Adresse : Bärschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/barschwil/3661/49372
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=duLcs5fAgQ0D3JK1fM4fVg
 
 ### Jagdgesellschaft Beichlen (club ou organisation)
@@ -476,25 +443,21 @@
 ### Jagdgesellschaft Beinwil am See (club ou organisation)
 - Activités : Hunting
 - Adresse : Seon
-- Description : Sources: https://www.localcities.ch/fr/associations/seon/5513/86884
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=TWatNYhRZ3BCoczDVxGi0w
 
 ### Jagdgesellschaft Benken (club ou organisation)
 - Activités : Hunting
 - Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189668
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Y0SGuw0gI2hFWFtb1Pb63Q
 
 ### Jagdgesellschaft Berg am Irchel (club ou organisation)
 - Activités : Hunting
 - Adresse : Berg am Irchel
-- Description : Sources: https://www.localcities.ch/fr/associations/berg-am-irchel/65/159256
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=un_LshG6qPD-hm5HFQ1Wvg
 
 ### Jagdgesellschaft Biberstein (club ou organisation)
 - Activités : Hunting
 - Adresse : Biberstein
-- Description : Sources: https://www.localcities.ch/fr/associations/biberstein/4997/71072
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XUbi4GJTNZRToSPDTPXoPg
 
 ### Jagdgesellschaft Bildberg-Mogelsberg (Neckertal) (club ou organisation)
@@ -506,13 +469,11 @@
 ### Jagdgesellschaft Bildberg-Mogelsberg (St. Gallen) (club ou organisation)
 - Activités : Hunting
 - Adresse : St. Gallen
-- Description : Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196724
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZzjDGwhycEHJFcTSoQFLFA
 
 ### Jagdgesellschaft Blauen und Zwingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Blauen
-- Description : Sources: https://www.localcities.ch/fr/associations/blauen/3769/48088
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Sk6fdkbUA4v734LLeja3Cw
 
 ### Jagdgesellschaft Boppelsen (club ou organisation)
@@ -530,13 +491,12 @@
 ### Jagdgesellschaft Bremgarten-Fischbach-Göslikon (club ou organisation)
 - Activités : Hunting
 - Adresse : Fischbach-Göslikon
-- Description : Sources: https://www.localcities.ch/fr/associations/fischbach-goslikon/5169/83196
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=y2OhVyzY4Spqmk9AqyrDkQ
 
 ### Jagdgesellschaft Bretzwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Bretzwil
-- Description : Sources: https://www.localcities.ch/fr/associations/bretzwil/4001/47764 https://www.bretzwil.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.bretzwil.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8g4hMtU4l4cF07BTCdzKaQ
 
 ### Jagdgesellschaft Brislach (club ou organisation)
@@ -548,49 +508,41 @@
 ### Jagdgesellschaft Buchberg-Rüdlingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Rüdlingen
-- Description : Sources: https://www.localcities.ch/fr/associations/rudlingen/4117/160832
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Jq_TH94fdXJ61tM4k5c22g
 
 ### Jagdgesellschaft Buchs Suret (club ou organisation)
 - Activités : Hunting
 - Adresse : Buchs (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/buchs-ag/4981/71628
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=w3ULqxVnBW9BFwv9ux-oaw
 
 ### Jagdgesellschaft Bütschwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Goldach
-- Description : Sources: https://www.localcities.ch/fr/associations/goldach/4277/206872
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=heFnbZ86wL7Eo2HjC3JzyQ
 
 ### Jagdgesellschaft Buttisholz (club ou organisation)
 - Activités : Hunting
 - Adresse : Buttisholz
-- Description : Sources: https://www.localcities.ch/fr/associations/buttisholz/2201/92516
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HJfUU0YtD592IY7rOKXbxw
 
 ### Jagdgesellschaft Dättlikon (club ou organisation)
 - Activités : Hunting
 - Adresse : Dättlikon
-- Description : Sources: https://www.localcities.ch/fr/associations/dattlikon/537/159424
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9HLYPxaBTTsLkYTL13fexQ
 
 ### Jagdgesellschaft Degersheim (club ou organisation)
 - Activités : Hunting
 - Adresse : Degersheim
-- Description : Sources: https://www.localcities.ch/fr/associations/degersheim/4501/200964
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qPuKRCFRHWtFaJZ0DsBCLw
 
 ### Jagdgesellschaft Diana Buus (club ou organisation)
 - Activités : Hunting
 - Adresse : Buus
-- Description : Sources: https://www.localcities.ch/fr/associations/buus/3873/56148
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rwMGmkrfJVW-msbb9cuqsA
 
 ### Jagdgesellschaft Diana Egliswil (club ou organisation)
 - Activités : Hunting
 - Adresse : Seon
-- Description : Sources: https://www.localcities.ch/fr/associations/seon/5513/86880
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=01XNfnEbeI2-DpGYJduAKw
 
 ### Jagdgesellschaft Diegten (club ou organisation)
@@ -602,19 +554,17 @@
 ### Jagdgesellschaft Diegten-Känerkinden (club ou organisation)
 - Activités : Hunting
 - Adresse : Känerkinden
-- Description : Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55832 https://www.kaenerkinden.ch/leben-freizeit/vereine
+- Description : Sources: https://www.kaenerkinden.ch/leben-freizeit/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rbLH78M-ciQOqh0kjyEvCg
 
 ### Jagdgesellschaft Diepflingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Muttenz
-- Description : Sources: https://www.localcities.ch/fr/associations/muttenz/3693/45360
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=N2J2a7064qa7tHIlHzwplw
 
 ### Jagdgesellschaft Dietschwil (Jonschwil) (club ou organisation)
 - Activités : Hunting
 - Adresse : Jonschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/215244
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V1R3e30wQGGWUQJ55Mzofg
 
 ### Jagdgesellschaft Dietschwil (Kirchberg (SG)) (club ou organisation)
@@ -626,13 +576,12 @@
 ### Jagdgesellschaft Doppleschwand (club ou organisation)
 - Activités : Hunting
 - Adresse : Doppleschwand
-- Description : Sources: https://www.localcities.ch/fr/associations/doppleschwand/2069/99404 https://www.doppleschwand.ch/doppleschwand/vereine/
+- Description : Sources: https://www.doppleschwand.ch/doppleschwand/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=rHK0jT_8-CH8A0JfjS-V9Q
 
 ### Jagdgesellschaft Dörflingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Dörflingen
-- Description : Sources: https://www.localcities.ch/fr/associations/dorflingen/4061/147588
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZdFrPx-fWUHN6q1wiefejA
 
 ### Jagdgesellschaft Dürrenäsch-Leutwil (club ou organisation)
@@ -644,7 +593,6 @@
 ### Jagdgesellschaft Dürrenäsch-Leutwil (Sarmenstorf) (club ou organisation)
 - Activités : Hunting
 - Adresse : Sarmenstorf
-- Description : Sources: https://www.localcities.ch/fr/associations/sarmenstorf/5193/84716
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=VQ6UVnSg-GT99c6W7S3hMg
 
 ### Jagdgesellschaft Ebersecken (club ou organisation)
@@ -656,13 +604,11 @@
 ### Jagdgesellschaft Egerkingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Freienbach
-- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186272
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Ms-GPwerQPrATywbSv9IkQ
 
 ### Jagdgesellschaft Eggersriet (club ou organisation)
 - Activités : Hunting
 - Adresse : Rorschacherberg
-- Description : Sources: https://www.localcities.ch/fr/associations/rorschacherberg/4305/207048
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GPNhs0gSHEduIy1QLZxI1Q
 
 ### Jagdgesellschaft Egnach (club ou organisation)
@@ -680,31 +626,29 @@
 ### Jagdgesellschaft Emmen-Littauerberg (club ou organisation)
 - Activités : Hunting
 - Adresse : Emmen
-- Description : Sources: https://www.localcities.ch/fr/associations/emmen/2101/92804
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kZ6TMsBZPWoVrTIDhOzQzQ
 
 ### Jagdgesellschaft Entlebuch-Dorf-Alpeliegg (club ou organisation)
 - Activités : Hunting
 - Adresse : Entlebuch
-- Description : Sources: https://www.localcities.ch/fr/associations/entlebuch/2033/100952 https://www.entlebuch.ch/freizeit/vereine.html/165
+- Description : Sources: https://www.entlebuch.ch/freizeit/vereine.html/165
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fZqOPjbd6hZYroRO4j8QOA
 
 ### Jagdgesellschaft Entlebuch-Ebnet-Rengg (club ou organisation)
 - Activités : Hunting
 - Adresse : Entlebuch
-- Description : Sources: https://www.localcities.ch/fr/associations/entlebuch/2033/101008 https://www.entlebuch.ch/freizeit/vereine.html/165
+- Description : Sources: https://www.entlebuch.ch/freizeit/vereine.html/165
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=g13ajDIrTyPtSdSIuB8K7Q
 
 ### Jagdgesellschaft Entlebuch-Entlenmatt-Rothbach (club ou organisation)
 - Activités : Hunting
 - Adresse : Entlebuch
-- Description : Sources: https://www.entlebuch.ch/freizeit/vereine.html/165 https://www.localcities.ch/fr/associations/schupfheim/2053/101464
+- Description : Sources: https://www.entlebuch.ch/freizeit/vereine.html/165
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BN5e4XB3yL3eKUwP5X0z8w
 
 ### Jagdgesellschaft Eptingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Eptingen
-- Description : Sources: https://www.localcities.ch/fr/associations/eptingen/3997/55676
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=C6TvryHukSa14xGQp5ADrQ
 
 ### Jagdgesellschaft Erlen und Zihlschlacht-West (club ou organisation)
@@ -716,7 +660,6 @@
 ### Jagdgesellschaft Ernetschwil (Glarus Nord) (club ou organisation)
 - Activités : Hunting
 - Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189700
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MJdyaLQwtkjKP6Tjl-4iJw
 
 ### Jagdgesellschaft Ernetschwil (Gommiswald) (club ou organisation)
@@ -728,31 +671,26 @@
 ### Jagdgesellschaft Eschenbach (club ou organisation)
 - Activités : Hunting
 - Adresse : Luzern
-- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/90032
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u00jtPmyAAw7wVgrMJDkMA
 
 ### Jagdgesellschaft Falkenstein Revier 32 (club ou organisation)
 - Activités : Hunting
 - Adresse : Oberbuchsiten
-- Description : Sources: https://www.localcities.ch/fr/associations/oberbuchsiten/3281/62412
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xy59Mt2Y_GKrKg35XYyYdw
 
 ### Jagdgesellschaft Felben-Wellhausen (club ou organisation)
 - Activités : Hunting
 - Adresse : Frauenfeld
-- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163848
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=krhoyWI8k6ZxED5EC-Vslg
 
 ### Jagdgesellschaft Felsplatte (club ou organisation)
 - Activités : Hunting
 - Adresse : Metzerlen-Mariastein
-- Description : Sources: https://www.localcities.ch/fr/associations/metzerlen-mariastein/3345/223318
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4GF8lgpoCp9YnEpJNqTcFg
 
 ### Jagdgesellschaft Fischbach (club ou organisation)
 - Activités : Hunting
 - Adresse : Fischbach
-- Description : Sources: https://www.localcities.ch/fr/associations/fischbach/2289/100544
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V_DuaDjR6O_R2CW38HzrWw
 
 ### Jagdgesellschaft Flüh (club ou organisation)
@@ -764,19 +702,16 @@
 ### Jagdgesellschaft Frauenfeld-Nord (club ou organisation)
 - Activités : Hunting
 - Adresse : Kreuzlingen
-- Description : Sources: https://www.localcities.ch/fr/associations/kreuzlingen/6013/150408
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=2YqIZ4j2RCxY69M1BhhY9g
 
 ### Jagdgesellschaft Frauenfeld-Süd (club ou organisation)
 - Activités : Hunting
 - Adresse : Frauenfeld
-- Description : Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163820
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=znDQYW6SHWlx4hlfkz4rRA
 
 ### Jagdgesellschaft Gähwil (Bassersdorf) (club ou organisation)
 - Activités : Hunting
 - Adresse : Bassersdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/bassersdorf/153/151636
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=VUxHyQ_c06HSB2dS_yBsJQ
 
 ### Jagdgesellschaft Gähwil (Kirchberg (SG)) (club ou organisation)
@@ -788,19 +723,17 @@
 ### Jagdgesellschaft Gaiserwald (club ou organisation)
 - Activités : Hunting
 - Adresse : Gaiserwald
-- Description : Sources: https://www.localcities.ch/fr/associations/gaiserwald/4537/197296
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=xzQICf4S_PbKAgrAruEeKg
 
 ### Jagdgesellschaft Ganterschwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Bütschwil-Ganterschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/butschwil-ganterschwil/4517/216912 https://www.buetschwil-ganterschwil.ch/freizeit-kultur/vereine.html/34
+- Description : Sources: https://www.buetschwil-ganterschwil.ch/freizeit-kultur/vereine.html/34
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=zhx8TOlT2M7IYk8lfzdyyA
 
 ### Jagdgesellschaft Gauschla (club ou organisation)
 - Activités : Hunting
 - Adresse : Wartau
-- Description : Sources: https://www.localcities.ch/fr/associations/wartau/4393/212536
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QrHRuJCuoMVvUoOK7_snmw
 
 ### Jagdgesellschaft Geissflue-Gugen (club ou organisation)
@@ -818,13 +751,11 @@
 ### Jagdgesellschaft Gelfingen/Sulz (club ou organisation)
 - Activités : Hunting
 - Adresse : Meggen
-- Description : Sources: https://www.localcities.ch/fr/associations/meggen/2177/95656
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Aj3btTWHmFSdMWhMBYCQwQ
 
 ### Jagdgesellschaft Gelterkinden (club ou organisation)
 - Activités : Hunting
 - Adresse : Rothenfluh
-- Description : Sources: https://www.localcities.ch/fr/associations/rothenfluh/3961/56448
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0TfMKYcWa7sSWz7vvoh8uw
 
 ### Jagdgesellschaft Geuensee-Büron (club ou organisation)
@@ -836,13 +767,12 @@
 ### Jagdgesellschaft Girlen Revier 112 (club ou organisation)
 - Activités : Hunting
 - Adresse : Ebnat-Kappel
-- Description : Sources: https://www.localcities.ch/fr/associations/ebnat-kappel/4457/217956
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GKGqherN5Hwjiji7Oeq4DA
 
 ### Jagdgesellschaft Glattburg-Oberbüren (club ou organisation)
 - Activités : Hunting
 - Adresse : Oberbüren
-- Description : Sources: https://www.localcities.ch/fr/associations/oberburen/4525/202036 https://www.oberbueren.ch/gesellschaft/vereine.html/65
+- Description : Sources: https://www.oberbueren.ch/gesellschaft/vereine.html/65
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EQ91yUzIFz_xKxFgRFDcPA
 
 ### Jagdgesellschaft Glichenberg (club ou organisation)
@@ -854,31 +784,26 @@
 ### Jagdgesellschaft Goldingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Eschenbach (SG)
-- Description : Sources: https://www.localcities.ch/fr/associations/eschenbach-sg/4449/176664
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uMViGVChjT0Z22ggs4c4Gw
 
 ### Jagdgesellschaft Gontenschwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Gontenschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/gontenschwil/5333/88232
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8UeUUvOcmEvx6hGUXfedKw
 
 ### Jagdgesellschaft Gonzen (club ou organisation)
 - Activités : Hunting
 - Adresse : Wartau
-- Description : Sources: https://www.localcities.ch/fr/associations/wartau/4393/212484
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=BWZH7YfG-0Y06D9WtfkUkg
 
 ### Jagdgesellschaft Grabs-Ost (club ou organisation)
 - Activités : Hunting
 - Adresse : Grabs
-- Description : Sources: https://www.localcities.ch/fr/associations/grabs/4361/211508
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=V5BNr86M-P-NzzGVcMW08Q
 
 ### Jagdgesellschaft Grabs-West (club ou organisation)
 - Activités : Hunting
 - Adresse : Grabs
-- Description : Sources: https://www.localcities.ch/fr/associations/grabs/4361/211524
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tlM4I2O3EwSz5-JZsIGmmQ
 
 ### Jagdgesellschaft Gräppelen (club ou organisation)
@@ -890,7 +815,6 @@
 ### Jagdgesellschaft Greppen (club ou organisation)
 - Activités : Hunting
 - Adresse : Greppen
-- Description : Sources: https://www.localcities.ch/fr/associations/greppen/2145/113984
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=l-rfJICNQRtLDPHdTsqJuA
 
 ### Jagdgesellschaft Grosswangen-Ettiswil (club ou organisation)
@@ -902,7 +826,6 @@
 ### Jagdgesellschaft Güttingen (club ou organisation)
 - Activités : Hunting
 - Adresse : Güttingen
-- Description : Sources: https://www.localcities.ch/fr/associations/guttingen/5977/170616
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MA14032PlHHeXKsqrxBxng
 
 ### Jagdgesellschaft Hämikon-Müswangen (club ou organisation)
@@ -920,7 +843,6 @@
 ### Jagdgesellschaft Hauptwil-Gottshaus (Arbon) (club ou organisation)
 - Activités : Hunting
 - Adresse : Arbon
-- Description : Sources: https://www.localcities.ch/fr/associations/arbon/5853/205532
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ya9_wb-EyKLFQgLrepMDvQ
 
 ### Jagdgesellschaft Hemberg-Ost (club ou organisation)
@@ -938,13 +860,11 @@
 ### Jagdgesellschaft Hendschiken (club ou organisation)
 - Activités : Hunting
 - Adresse : Dottikon
-- Description : Sources: https://www.localcities.ch/fr/associations/dottikon/5197/83596
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0SVewnL9fw8PjBJavEYfpg
 
 ### Jagdgesellschaft Herznach (club ou organisation)
 - Activités : Hunting
 - Adresse : Münchwilen (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/munchwilen-ag/5457/51540
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8XdfMtLcom8-l94wbZAsng
 
 ### Jagdgesellschaft Hilfern (club ou organisation)
@@ -956,55 +876,48 @@
 ### Jagdgesellschaft Himmelried (club ou organisation)
 - Activités : Hunting
 - Adresse : Himmelried
-- Description : Sources: https://www.localcities.ch/fr/associations/himmelried/3685/47636
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iItBNPV2Da23iIwZEq7v9g
 
 ### Jagdgesellschaft Hirschthal (club ou organisation)
 - Activités : Hunting
 - Adresse : Oberentfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/oberentfelden/5045/72104
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5_7dUcPBt9mgrhIr_w1a5g
 
 ### Jagdgesellschaft Hittnau (club ou organisation)
 - Activités : Hunting
 - Adresse : Hittnau
-- Description : Sources: https://www.localcities.ch/fr/associations/hittnau/437/153892
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lcWv_SZ9r9R8HfPtQ5JBBw
 
 ### Jagdgesellschaft Hochdorf (club ou organisation)
 - Activités : Hunting
 - Adresse : Hochdorf
-- Description : Sources: https://www.localcities.ch/fr/associations/hochdorf/2129/106944 https://www.hochdorf.ch/freizeit/vereine.html/249
+- Description : Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=2kJeC26YcKcs5m3erop__A
 
 ### Jagdgesellschaft Holderbank (Holderbank (AG) AG) (club ou organisation)
 - Activités : Hunting
 - Adresse : Holderbank (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/holderbank-ag/5521/75256
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=j-ZFyl9vX1yATVghBnAMjA
 
 ### Jagdgesellschaft Holderbank (Holderbank (SO) SO) (club ou organisation)
 - Activités : Hunting
 - Adresse : Holderbank (SO)
-- Description : Sources: https://www.localcities.ch/fr/associations/holderbank-so/3289/65316
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bGRBUT_wTz52UNnJzMj4uQ
 
 ### Jagdgesellschaft Holzenberg, Ziefen (club ou organisation)
 - Activités : Hunting
 - Adresse : Ziefen
-- Description : Sources: https://www.localcities.ch/fr/associations/ziefen/3881/53192 https://www.ziefen.ch/freizeit-kultur/vereine.html/86
+- Description : Sources: https://www.ziefen.ch/freizeit-kultur/vereine.html/86
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AXhDHmF6KKlL_7faQp3_Kw
 
 ### Jagdgesellschaft Horw-Biregg (club ou organisation)
 - Activités : Hunting
 - Adresse : Horw
-- Description : Sources: https://www.localcities.ch/fr/associations/horw/2197/96072
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=oypv0bG227odTkYPN73m1g
 
 ### Jagdgesellschaft Hubertus (club ou organisation)
 - Activités : Hunting
 - Adresse : Kienberg
-- Description : Sources: https://www.localcities.ch/fr/associations/kienberg/3421/56484
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=inkVnWZ03ij3fMIxIK0wZg
 
 ### Jagdgesellschaft Hubertus Ufhusen (club ou organisation)
@@ -1022,35 +935,287 @@
 ### Jagdgesellschaft Hundsrücken (club ou organisation)
 - Activités : Hunting
 - Adresse : Ebikon
-- Description : Sources: https://www.localcities.ch/fr/associations/ebikon/2169/94136
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Jlo53BDKLuK0BP5OYm0iXg
 
 ### Jagdgesellschaft Jonenthal (club ou organisation)
 - Activités : Hunting
 - Adresse : Oberlunkhofen
-- Description : Sources: https://www.localcities.ch/fr/associations/oberlunkhofen/5177/193244
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=gP2F1zI4nCk6rEGfvqIl3g
 
 ### Jagdgesellschaft Jonschwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Jonschwil
-- Description : Sources: https://www.localcities.ch/fr/associations/jonschwil/4497/215232
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JHAiHXcjXi8zEQ9b7pC2NQ
 
 ### Jagdgesellschaft Kaiseraugst (club ou organisation)
 - Activités : Hunting
 - Adresse : Kaiseraugst
-- Description : Sources: https://www.localcities.ch/fr/associations/kaiseraugst/5641/49616
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4qIsPULV8LOy19WCtIMTcw
 
 ### Jagdgesellschaft Kesswil-Hefenhofen (club ou organisation)
 - Activités : Hunting
 - Adresse : Hefenhofen
-- Description : Sources: https://www.hefenhofen.ch/leben-arbeiten-und-wohnen/vereine https://www.localcities.ch/fr/associations/romanshorn/5885/170092
+- Description : Sources: https://www.hefenhofen.ch/leben-arbeiten-und-wohnen/vereine
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ElrEFhF2cRF6U5Y6ngkYTw
 
 ### Jagdgesellschaft Knutwil (club ou organisation)
 - Activités : Hunting
 - Adresse : Mauensee
-- Description : Sources: https://www.localcities.ch/fr/associations/mauensee/2225/104012
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=HJq9-766Vx0KFNgSod2eKg
+
+### Jagdgesellschaft Kottwil (club ou organisation)
+- Activités : Hunting
+- Adresses : Alberswil; Ettiswil
+- Description : Sources: https://ettiswil.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G-S1vprFz3kTd6N5n6dVOw
+
+### Jagdgesellschaft Kreuzberg (club ou organisation)
+- Activités : Hunting
+- Adresse : Dagmersellen
+- Description : Sources: https://dagmersellen.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iGH5hte0Vzv9fuwB95kmjQ
+
+### Jagdgesellschaft Kreuzlingen (club ou organisation)
+- Activités : Hunting
+- Adresse : Kreuzlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dsIfJ5Vi-HQ0vDhfz0_S5w
+
+### Jagdgesellschaft Krinau (club ou organisation)
+- Activités : Hunting
+- Adresse : Wattwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4g1ArBEqMYYObZLaZwIOuw
+
+### Jagdgesellschaft Kyburg (club ou organisation)
+- Activités : Hunting
+- Adresse : Zürich
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sUeINixZlqJzFQq2IxdtWQ
+
+### Jagdgesellschaft Langnau am Albis (club ou organisation)
+- Activités : Hunting
+- Adresse : Langnau am Albis
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eMugxlL3tVj0dxFEY_1S8Q
+
+### Jagdgesellschaft Lausen (club ou organisation)
+- Activités : Hunting
+- Adresse : Lausen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FFmXe10Zl9aLv4_tMnrvjg
+
+### Jagdgesellschaft Lauwil (club ou organisation)
+- Activités : Hunting
+- Adresse : Lauwil
+- Description : Sources: https://www.lauwil.ch/de/unser-dorf/dorfleben/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=j9mjIkOor9vPhUS-1EXn9w
+
+### Jagdgesellschaft Lauwil (Arlesheim) (club ou organisation)
+- Activités : Hunting
+- Adresse : Arlesheim
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IxpIIBk6gMBcDUmRyZnhjA
+
+### Jagdgesellschaft Lichtensteig (club ou organisation)
+- Activités : Hunting
+- Adresse : Lichtensteig
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=12bql-TjPEx2GIKttanLgg
+
+### Jagdgesellschaft Lupsingen (club ou organisation)
+- Activités : Hunting
+- Adresse : Liestal
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QA1WK64zi3Jn6SQMWAQvYg
+
+### Jagdgesellschaft Lütisburg (club ou organisation)
+- Activités : Hunting
+- Adresse : Lütisburg
+- Description : Sources: https://www.luetisburg.ch/freizeit-tourismus/vereine/vereine.html/190
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V9uI79AlIddnZ11l74Npgg
+
+### Jagdgesellschaft Lütisburg (Gossau (SG)) (club ou organisation)
+- Activités : Hunting
+- Adresse : Gossau (SG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xNZErOuR5marOifgLr9i9w
+
+### Jagdgesellschaft Meggen (club ou organisation)
+- Activités : Hunting
+- Adresse : Meggen
+- Description : Sources: https://www.meggen.ch/directories/vereinsliste
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jVkxivIgOklWi0iL4RIaGQ
+
+### Jagdgesellschaft Menznau-Geiss (club ou organisation)
+- Activités : Hunting
+- Adresse : Menznau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JzNjteactUpi9if6TynbdA
+
+### Jagdgesellschaft Menznau-Menzberg (club ou organisation)
+- Activités : Hunting
+- Adresse : Menznau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XSSDFULAEeTx_Az_X1Ec7g
+
+### Jagdgesellschaft Menznau-Twerenegg (club ou organisation)
+- Activités : Hunting
+- Adresse : Menznau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=IEsyFtpAEoAXXcSx_szspw
+
+### Jagdgesellschaft Müllheim (club ou organisation)
+- Activités : Hunting
+- Adresse : Müllheim
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Eh9GAkQ3HR9GqLXp1aOeXQ
+
+### Jagdgesellschaft Muolen (club ou organisation)
+- Activités : Hunting
+- Adresse : Muolen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eNYx6BVYt29wFNmxt8fqbg
+
+### Jagdgesellschaft Murgenthal (club ou organisation)
+- Activités : Hunting
+- Adresse : Murgenthal
+- Description : Sources: https://www.murgenthal.ch/leben/freizeit-sport/vereine.html/241
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AVJSCYgDqwKAQa-QOTOReQ
+
+### Jagdgesellschaft Müselbach (Kirchberg (SG)) (club ou organisation)
+- Activités : Hunting
+- Adresse : Kirchberg (SG)
+- Description : Sources: https://www.kirchberg.ch/freizeit/vereine.html/40
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DIS7oAgM0DbOla1ppPWnGQ
+
+### Jagdgesellschaft Müselbach (Niederhelfenschwil) (club ou organisation)
+- Activités : Hunting
+- Adresse : Niederhelfenschwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-DN8lbe80yxcW6Qz5pv_yg
+
+### Jagdgesellschaft Nassen-Ruer (club ou organisation)
+- Activités : Hunting
+- Adresse : Neckertal
+- Site web : http://www.jagd-nassen-ruer.ch/
+- Description : Sources: https://www.neckertal.ch/de/Leben-im-Neckertal/Vereine-und-Kirchen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=A1iq1bEdy1RyCKJgMCwjcA
+
+### Jagdgesellschaft Neudorf (club ou organisation)
+- Activités : Hunting
+- Adresse : Beromünster
+- Description : Sources: https://www.beromuenster.ch/de/vereinsverzeichnis/?navid=678148678148 https://www.beromuenster.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ehpd9C1LbZgJuIwGp06bRw
+
+### Jagdgesellschaft Niederdorf (club ou organisation)
+- Activités : Hunting
+- Adresse : Niederdorf
+- Description : Sources: https://www.niederdorf.ch/freizeit-kultur/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hIzp23vIHG7i_Ycl0ESkGA
+
+### Jagdgesellschaft Niederhelfenschwil (club ou organisation)
+- Activités : Hunting
+- Adresse : Niederhelfenschwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=F7VjsaYFUWewxP9pTm1KXQ
+
+### Jagdgesellschaft Nottwil (club ou organisation)
+- Activités : Hunting
+- Adresse : Nottwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=n8ljq5Lv6Nv5jLtzHkgBSg
+
+### Jagdgesellschaft Oberdorf BL (club ou organisation)
+- Activités : Hunting
+- Adresse : Liedertswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bXPQqETCGioIdErVDCDJ6w
+
+### Jagdgesellschaft Oberglatt (club ou organisation)
+- Activités : Hunting
+- Adresse : Weiach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Q7eUW-Q-tiHSA2pctVXjrQ
+
+### Jagdgesellschaft Obersiggenthal (club ou organisation)
+- Activités : Hunting
+- Adresse : Obersiggenthal
+- Description : Sources: https://www.obersiggenthal.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=n_cE832bMfzatQNUxzI7Jw
+
+### Jagdgesellschaft Obersiggenthal (Hausen (AG)) (club ou organisation)
+- Activités : Hunting
+- Adresse : Hausen (AG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=N-fpFJlCXG8-D5GmHhFusw
+
+### Jagdgesellschaft Oberuzwil (club ou organisation)
+- Activités : Hunting
+- Adresse : Flawil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lD2bE4FhfvQep_8XGB_Htg
+
+### Jagdgesellschaft Oberwil-Lieli (club ou organisation)
+- Activités : Hunting
+- Adresse : Oberwil-Lieli
+- Description : Sources: https://www.oberwil-lieli.ch/wohnen-leben/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NSdPPiKKfabXA4QUbeblsQ
+
+### Jagdgesellschaft Oeschgen (club ou organisation)
+- Activités : Hunting
+- Adresse : Oeschgen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=CLS7AikWdUKg8td4xIV8Kg
+
+### Jagdgesellschaft Oltingen (club ou organisation)
+- Activités : Hunting
+- Adresse : Zeglingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=W46nXg3Wlu-PwlIIC1ILFA
+
+### Jagdgesellschaft Otelfingen (club ou organisation)
+- Activités : Hunting
+- Adresse : Otelfingen
+- Description : Sources: https://www.otelfingen.ch/freizeit/vereine.html/158
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=94O-Bm0a0_UKWFFIw4Wv3A
+
+### Jagdgesellschaft Pardiel (club ou organisation)
+- Activités : Hunting
+- Adresse : Bad Ragaz
+- Description : Sources: https://www.localcities.ch/fr/associations/bad-ragaz/4397/133316
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WXiO0cJsjkFkHhtbiBu9yA
+
+### Jagdgesellschaft Pfäffikon Pfaffberg (club ou organisation)
+- Activités : Hunting
+- Adresse : Pfäffikon
+- Site web : https://www.pfaffberg.ch/
+- Description : Sources: https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QHoh85R6earpq2b5VLyGkQ
+
+### Jagdgesellschaft Pfaffnau (club ou organisation)
+- Activités : Hunting
+- Adresse : Pfaffnau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4mNqMIxuX_Es1b4_sJosCw
+
+### Jagdgesellschaft Pfyn (club ou organisation)
+- Activités : Hunting
+- Adresse : Warth-Weiningen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JxfR3DvWGtiuIRklatvqtQ
+
+### Jagdgesellschaft Regensberg (club ou organisation)
+- Activités : Hunting
+- Adresse : Regensberg
+- Description : Sources: https://www.regensberg.ch/leben/vereine.html/26/l/de https://www.regensberg.ch/leben/vereine.html/26
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FTsuhsMvqq3-uZZDuiyIFA
+
+### Jagdgesellschaft Reiden (club ou organisation)
+- Activités : Hunting
+- Adresse : Reiden
+- Description : Sources: https://www.reiden.ch/dienstleistungen-und-angebote/sport-freizeit/vereinsverzeichnis.html/116/l/de
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=h96T9uv3_y6xV6fVj4VeiA
+
+### Jagdgesellschaft Reiden (Muri bei Bern) (club ou organisation)
+- Activités : Hunting
+- Adresse : Muri bei Bern
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=izvJvAzHLD2HJvzlUGrP7g
+
+### Jagdgesellschaft Reigoldswil (club ou organisation)
+- Activités : Hunting
+- Adresse : Reigoldswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Eb6Q7AjGWLPpcy1OcmCVSA
+
+### Jagdgesellschaft Reinach (club ou organisation)
+- Activités : Hunting
+- Adresse : Reinach (BL)
+- Description : Sources: https://www.reinach-bl.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V4yi4iE-N9-urBWtS4Rxgg
+
+### Jagdgesellschaft Retschwil (club ou organisation)
+- Activités : Hunting
+- Adresse : Hitzkirch
+- Description : Sources: https://www.hitzkirch.ch/portraet/vereinsliste.html/36
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eimoUde6LSWDEHh372Oy9w
+
+### Jagdgesellschaft Revier 39 (club ou organisation)
+- Activités : Hunting
+- Adresse : Wohlenschwil
+- Description : Sources: https://www.wohlenschwil.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5eKSI3ZS_w79F4p4BRu4ww

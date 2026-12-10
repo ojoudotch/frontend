@@ -1,6 +1,6 @@
 # Schiessen auf Ojou
 
-> Einträge auf Ojou mit der Aktivität Schiessen (Shooting (en), Tir (fr), Tiro (it)). 6086 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-09.
+> Einträge auf Ojou mit der Aktivität Schiessen (Shooting (en), Tir (fr), Tiro (it)). 6086 Einträge, nach Postleitzahl sortiert. Veröffentlichte Einträge, Stand 2026-12-10.
 
 Schützenvereine und Schiessanlagen, meist Gewehr und Pistole, teils Bogen.
 
@@ -21,30 +21,26 @@ Schützenvereine und Schiessanlagen, meist Gewehr und Pistole, teils Bogen.
 - [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 3)](https://ojou.ch/llms/de/activities/shooting/8-2.txt): 115 Einträge
 - [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 3)](https://ojou.ch/llms/de/activities/shooting/8-3.txt): 72 Einträge
 - [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/shooting/9.txt): 53 Einträge
-- [Ohne Adresse (Teil 1 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-1.txt): 194 Einträge
-- [Ohne Adresse (Teil 2 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-2.txt): 188 Einträge
-- [Ohne Adresse (Teil 3 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-3.txt): 190 Einträge
-- [Ohne Adresse (Teil 4 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-4.txt): 193 Einträge
-- [Ohne Adresse (Teil 5 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-5.txt): 208 Einträge
-- [Ohne Adresse (Teil 6 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-6.txt): 200 Einträge
-- [Ohne Adresse (Teil 7 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-7.txt): 193 Einträge
-- [Ohne Adresse (Teil 8 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-8.txt): 199 Einträge
-- [Ohne Adresse (Teil 9 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-9.txt): 200 Einträge
-- [Ohne Adresse (Teil 10 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-10.txt): 198 Einträge
-- [Ohne Adresse (Teil 11 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-11.txt): 194 Einträge
-- [Ohne Adresse (Teil 12 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-12.txt): 197 Einträge
-- [Ohne Adresse (Teil 13 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-13.txt): 190 Einträge
-- [Ohne Adresse (Teil 14 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-14.txt): 193 Einträge
-- [Ohne Adresse (Teil 15 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-15.txt): 193 Einträge
-- [Ohne Adresse (Teil 16 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-16.txt): 186 Einträge
-- [Ohne Adresse (Teil 17 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-17.txt): 199 Einträge
-- [Ohne Adresse (Teil 18 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-18.txt): 197 Einträge
-- [Ohne Adresse (Teil 19 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-19.txt): 193 Einträge
-- [Ohne Adresse (Teil 20 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-20.txt): 191 Einträge
-- [Ohne Adresse (Teil 21 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-21.txt): 186 Einträge
-- [Ohne Adresse (Teil 22 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-22.txt): 179 Einträge
-- [Ohne Adresse (Teil 23 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-23.txt): 189 Einträge
-- [Ohne Adresse (Teil 24 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-24.txt): 190 Einträge
-- [Ohne Adresse (Teil 25 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-25.txt): 192 Einträge
-- [Ohne Adresse (Teil 26 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-26.txt): 191 Einträge
-- [Ohne Adresse (Teil 27 von 27)](https://ojou.ch/llms/de/activities/shooting/no-address-27.txt): 33 Einträge
+- [Ohne Adresse (Teil 1 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-1.txt): 217 Einträge
+- [Ohne Adresse (Teil 2 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-2.txt): 223 Einträge
+- [Ohne Adresse (Teil 3 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-3.txt): 226 Einträge
+- [Ohne Adresse (Teil 4 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-4.txt): 225 Einträge
+- [Ohne Adresse (Teil 5 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-5.txt): 223 Einträge
+- [Ohne Adresse (Teil 6 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-6.txt): 218 Einträge
+- [Ohne Adresse (Teil 7 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-7.txt): 228 Einträge
+- [Ohne Adresse (Teil 8 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-8.txt): 228 Einträge
+- [Ohne Adresse (Teil 9 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-9.txt): 228 Einträge
+- [Ohne Adresse (Teil 10 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-10.txt): 237 Einträge
+- [Ohne Adresse (Teil 11 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-11.txt): 225 Einträge
+- [Ohne Adresse (Teil 12 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-12.txt): 221 Einträge
+- [Ohne Adresse (Teil 13 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-13.txt): 219 Einträge
+- [Ohne Adresse (Teil 14 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-14.txt): 217 Einträge
+- [Ohne Adresse (Teil 15 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-15.txt): 218 Einträge
+- [Ohne Adresse (Teil 16 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-16.txt): 211 Einträge
+- [Ohne Adresse (Teil 17 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-17.txt): 218 Einträge
+- [Ohne Adresse (Teil 18 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-18.txt): 227 Einträge
+- [Ohne Adresse (Teil 19 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-19.txt): 200 Einträge
+- [Ohne Adresse (Teil 20 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-20.txt): 217 Einträge
+- [Ohne Adresse (Teil 21 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-21.txt): 223 Einträge
+- [Ohne Adresse (Teil 22 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-22.txt): 227 Einträge
+- [Ohne Adresse (Teil 23 von 23)](https://ojou.ch/llms/de/activities/shooting/no-address-23.txt): 180 Einträge

@@ -1,6 +1,6 @@
 # Activités sur Ojou
 
-> Toutes les activités sous lesquelles Ojou classe ses annonces, ce que chacune couvre, et lesquelles lire avec elle. Chacune renvoie au fichier de ses annonces. Annonces publiées au 2026-12-09.
+> Toutes les activités sous lesquelles Ojou classe ses annonces, ce que chacune couvre, et lesquelles lire avec elle. Chacune renvoie au fichier de ses annonces. Annonces publiées au 2026-12-10.
 
 Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune. Les activités sont étroites exprès : une patinoire est classée sous Patinoire, et son patinage public sous Patinage, donc pour une question sur le hockey sur glace, il faut aussi lire les fichiers indiqués sous « Voir aussi ». Les activités sans annonce sont nommées pour qu'on sache qu'il n'y en a pas.
 
@@ -52,7 +52,7 @@ Une annonce peut avoir plusieurs activités et figure dans le fichier de chacune
 - [Hockey sur gazon](https://ojou.ch/llms/fr/activities/field-hockey.txt) (15 annonces) : Hockey avec crosse et balle sur gazon ou synthétique, et en salle l'hiver. Dans les autres langues : Field hockey (en), Landhockey (de), Hockey su prato (it). Voir aussi : Hockey sur glace, Lacrosse.
 - [Hockey sur glace](https://ojou.ch/llms/fr/activities/ice-hockey.txt) (1075 annonces) : Clubs et équipes de hockey sur glace. Pour jouer sans équipe, voir hockey sur glace libre. Les patinoires sont sous patinoire. Dans les autres langues : Ice hockey (en), Eishockey (de), Hockey su ghiaccio (it). Voir aussi : Hockey sur glace libre, Patinoire, Patinage.
 - [Hockey sur glace libre](https://ojou.ch/llms/fr/activities/drop-in-hockey.txt) (5 annonces) : Glace réservée pour que chacun·e puisse venir jouer au hockey, sans équipe. Dans les autres langues : Drop-in ice hockey (en), Freies Eishockey (de), Hockey libero (it). Voir aussi : Hockey sur glace, Patinoire, Patinage.
-- [Hornuss](https://ojou.ch/llms/fr/activities/hornussen.txt) (424 annonces) : Jeu d'équipe suisse où un camp frappe un palet au loin et l'autre l'arrête avec des palettes en bois. Dans les autres langues : Hornussen (en), Hornussen (de), Hornussen (it). Voir aussi : Lutte suisse.
+- [Hornuss](https://ojou.ch/llms/fr/activities/hornussen.txt) (423 annonces) : Jeu d'équipe suisse où un camp frappe un palet au loin et l'autre l'arrête avec des palettes en bois. Dans les autres langues : Hornussen (en), Hornussen (de), Hornussen (it). Voir aussi : Lutte suisse.
 - [Indiaca](https://ojou.ch/llms/fr/activities/indiaca.txt) (11 annonces) : Jeu proche du volleyball, avec un volant à plumes frappé à la main. Dans les autres langues : Indiaca (en), Indiaca (de), Indiaca (it). Voir aussi : Volleyball, Balle au poing.
 - [Jeunesse](https://ojou.ch/llms/fr/activities/youth-society.txt) (381 annonces) : Sociétés de jeunesse des villages romands, qui organisent les fêtes et le sport du village. Dans les autres langues : Youth society (en), Jugendverein (de), Società giovanile (it). Voir aussi : Scouts.
 - [Ju-jitsu](https://ojou.ch/llms/fr/activities/ju-jitsu.txt) (1 annonce) : Art martial japonais d'autodéfense, avec projections, immobilisations et coups. Dans les autres langues : Ju-jitsu (en), Ju-Jitsu (de), Ju-jitsu (it). Voir aussi : Judo, Aïkido.

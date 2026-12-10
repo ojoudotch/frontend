@@ -1,6 +1,6 @@
 # Aktivitäten auf Ojou
 
-> Alle Aktivitäten, unter denen Ojou Einträge führt, was jede umfasst und welche anderen dazugehören. Jede führt zu einer Datei mit ihren Einträgen. Veröffentlichte Einträge, Stand 2026-12-09.
+> Alle Aktivitäten, unter denen Ojou Einträge führt, was jede umfasst und welche anderen dazugehören. Jede führt zu einer Datei mit ihren Einträgen. Veröffentlichte Einträge, Stand 2026-12-10.
 
 Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. Die Aktivitäten sind bewusst eng gefasst: Eine Eisbahn steht unter Eisbahn und ihr öffentliches Eislaufen unter Eislaufen. Wer nach Eishockey fragt, sollte also auch die Dateien unter "Siehe auch" lesen. Aktivitäten ohne Einträge sind aufgeführt, damit klar ist, dass es keine gibt.
 
@@ -42,7 +42,7 @@ Ein Eintrag kann mehrere Aktivitäten haben und steht in der Datei jeder davon. 
 - Gewichtheben (noch keine Einträge): Olympisches Gewichtheben und Kraftdreikampf mit der Langhantel. In anderen Sprachen: Weightlifting (en), Haltérophilie (fr), Sollevamento pesi (it). Siehe auch: Leichtathletik.
 - [Golf](https://ojou.ch/llms/de/activities/golf.txt) (129 Einträge): Golfplätze, Driving Ranges und Unterricht. In anderen Sprachen: Golf (en), Golf (fr), Golf (it).
 - [Handball](https://ojou.ch/llms/de/activities/handball.txt) (295 Einträge): Mannschaftssport in der Halle, mit der Hand gespielt. In anderen Sprachen: Handball (en), Handball (fr), Pallamano (it). Siehe auch: Basketball, Volleyball.
-- [Hornussen](https://ojou.ch/llms/de/activities/hornussen.txt) (424 Einträge): Schweizer Mannschaftsspiel, bei dem eine Seite den Nouss ins Ries schlägt und die andere ihn mit Schindeln abwehrt. In anderen Sprachen: Hornussen (en), Hornuss (fr), Hornussen (it). Siehe auch: Schwingen.
+- [Hornussen](https://ojou.ch/llms/de/activities/hornussen.txt) (423 Einträge): Schweizer Mannschaftsspiel, bei dem eine Seite den Nouss ins Ries schlägt und die andere ihn mit Schindeln abwehrt. In anderen Sprachen: Hornussen (en), Hornuss (fr), Hornussen (it). Siehe auch: Schwingen.
 - Hundesport (noch keine Einträge): Kynologische Vereine, Agility und Welpenkurse. In anderen Sprachen: Dog sports (en), Cynologie (fr), Cinofilia (it).
 - [Indiaca](https://ojou.ch/llms/de/activities/indiaca.txt) (11 Einträge): Volleyballähnliches Spiel mit einem gefiederten Ball, der mit der Hand geschlagen wird. In anderen Sprachen: Indiaca (en), Indiaca (fr), Indiaca (it). Siehe auch: Volleyball, Faustball.
 - [Inlinehockey](https://ojou.ch/llms/de/activities/inline-hockey.txt) (125 Einträge): Hockey auf Inlineskates mit Puck, drinnen oder draussen. In anderen Sprachen: Inline hockey (en), Hockey inline (fr), Hockey in-line (it). Siehe auch: Eishockey, Rollhockey, Streethockey.

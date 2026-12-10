@@ -1,6 +1,6 @@
 # Judo on Ojou
 
-> Listings on Ojou with the activity Judo (Judo (fr), Judo (de), Judo (it)). 302 listings, sorted by postal code. Published listings as of 2026-12-09.
+> Listings on Ojou with the activity Judo (Judo (fr), Judo (de), Judo (it)). 302 listings, sorted by postal code. Published listings as of 2026-12-10.
 
 Japanese martial art of throws and holds.
 
@@ -16,5 +16,4 @@ Also look at: [Aikido](https://ojou.ch/llms/en/activities/aikido.txt), [Karate](
 - [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/judo/6.txt): 4 listings
 - [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/judo/8.txt): 16 listings
 - [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/judo/9.txt): 7 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/judo/no-address-1.txt): 201 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/judo/no-address-2.txt): 22 listings
+- [No address](https://ojou.ch/llms/en/activities/judo/no-address.txt): 223 listings

@@ -1,6 +1,6 @@
 # Attività su Ojou
 
-> Tutte le attività sotto cui Ojou classifica gli annunci, cosa comprende ognuna e quali altre leggere insieme. Ognuna rimanda al file dei suoi annunci. Annunci pubblicati al 2026-12-09.
+> Tutte le attività sotto cui Ojou classifica gli annunci, cosa comprende ognuna e quali altre leggere insieme. Ognuna rimanda al file dei suoi annunci. Annunci pubblicati al 2026-12-10.
 
 Un annuncio può avere più attività e compare nel file di ognuna. Le attività sono strette di proposito: una pista di ghiaccio è sotto Pista di ghiaccio e il suo pattinaggio pubblico sotto Pattinaggio, quindi chi chiede dell'hockey su ghiaccio dovrebbe leggere anche i file sotto "Vedi anche". Le attività senza annunci sono elencate perché si sappia che non ce ne sono.
 
@@ -47,7 +47,7 @@ Un annuncio può avere più attività e compare nel file di ognuna. Le attività
 - [Hockey su ghiaccio](https://ojou.ch/llms/it/activities/ice-hockey.txt) (1075 annunci): Società e squadre di hockey su ghiaccio. Per giocare senza squadra, vedi hockey libero. Le piste sono sotto pista di ghiaccio. In altre lingue: Ice hockey (en), Hockey sur glace (fr), Eishockey (de). Vedi anche: Hockey libero, Pista di ghiaccio, Pattinaggio.
 - [Hockey su pista](https://ojou.ch/llms/it/activities/rink-hockey.txt) (2 annunci): Hockey sui pattini a rotelle con la pallina. In altre lingue: Rink hockey (en), Rink-hockey (fr), Rollhockey (de). Vedi anche: Hockey in-line.
 - [Hockey su prato](https://ojou.ch/llms/it/activities/field-hockey.txt) (15 annunci): Hockey con bastone e palla su erba o sintetico, d'inverno al coperto. In altre lingue: Field hockey (en), Hockey sur gazon (fr), Landhockey (de). Vedi anche: Hockey su ghiaccio, Lacrosse.
-- [Hornussen](https://ojou.ch/llms/it/activities/hornussen.txt) (424 annunci): Gioco di squadra svizzero in cui una squadra colpisce un disco lontano e l'altra lo ferma con palette di legno. In altre lingue: Hornussen (en), Hornuss (fr), Hornussen (de). Vedi anche: Lotta svizzera.
+- [Hornussen](https://ojou.ch/llms/it/activities/hornussen.txt) (423 annunci): Gioco di squadra svizzero in cui una squadra colpisce un disco lontano e l'altra lo ferma con palette di legno. In altre lingue: Hornussen (en), Hornuss (fr), Hornussen (de). Vedi anche: Lotta svizzera.
 - [Immersione subacquea](https://ojou.ch/llms/it/activities/scuba-diving.txt) (29 annunci): Club e corsi di immersione con autorespiratore, in lago e in piscina. In altre lingue: Scuba diving (en), Plongée (fr), Tauchen (de). Vedi anche: Nuoto.
 - [Indiaca](https://ojou.ch/llms/it/activities/indiaca.txt) (11 annunci): Gioco simile alla pallavolo, con un volano piumato colpito con la mano. In altre lingue: Indiaca (en), Indiaca (fr), Indiaca (de). Vedi anche: Pallavolo, Faustball.
 - [Ju-jitsu](https://ojou.ch/llms/it/activities/ju-jitsu.txt) (1 annuncio): Arte marziale giapponese di autodifesa con proiezioni, immobilizzazioni e colpi. In altre lingue: Ju-jitsu (en), Ju-jitsu (fr), Ju-Jitsu (de). Vedi anche: Judo, Aikido.

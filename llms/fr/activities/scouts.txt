@@ -1,6 +1,6 @@
 # Scouts sur Ojou
 
-> Les annonces sur Ojou avec l'activité Scouts (Scouts (en), Pfadi (de), Scout (it)). 1952 annonces, triées par code postal. Annonces publiées au 2026-12-09.
+> Les annonces sur Ojou avec l'activité Scouts (Scouts (en), Pfadi (de), Scout (it)). 1952 annonces, triées par code postal. Annonces publiées au 2026-12-10.
 
 Groupes scouts et de jeunesse pour enfants et jeunes, comme les scouts, la Cevi ou Jungwacht Blauring (Jubla), avec des activités en plein air, des camps et des rencontres chaque semaine.
 
@@ -16,13 +16,12 @@ Groupes scouts et de jeunesse pour enfants et jeunes, comme les scouts, la Cevi 
 - [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/scouts/6.txt) : 22 annonces
 - [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/scouts/8.txt) : 27 annonces
 - [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale](https://ojou.ch/llms/fr/activities/scouts/9.txt) : 11 annonces
-- [Sans adresse (partie 1 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-1.txt) : 193 annonces
-- [Sans adresse (partie 2 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-2.txt) : 188 annonces
-- [Sans adresse (partie 3 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-3.txt) : 176 annonces
-- [Sans adresse (partie 4 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-4.txt) : 197 annonces
-- [Sans adresse (partie 5 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-5.txt) : 204 annonces
-- [Sans adresse (partie 6 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-6.txt) : 183 annonces
-- [Sans adresse (partie 7 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-7.txt) : 186 annonces
-- [Sans adresse (partie 8 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-8.txt) : 175 annonces
-- [Sans adresse (partie 9 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-9.txt) : 181 annonces
-- [Sans adresse (partie 10 sur 10)](https://ojou.ch/llms/fr/activities/scouts/no-address-10.txt) : 122 annonces
+- [Sans adresse (partie 1 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-1.txt) : 224 annonces
+- [Sans adresse (partie 2 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-2.txt) : 212 annonces
+- [Sans adresse (partie 3 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-3.txt) : 204 annonces
+- [Sans adresse (partie 4 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-4.txt) : 228 annonces
+- [Sans adresse (partie 5 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-5.txt) : 212 annonces
+- [Sans adresse (partie 6 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-6.txt) : 202 annonces
+- [Sans adresse (partie 7 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-7.txt) : 194 annonces
+- [Sans adresse (partie 8 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-8.txt) : 201 annonces
+- [Sans adresse (partie 9 sur 9)](https://ojou.ch/llms/fr/activities/scouts/no-address-9.txt) : 128 annonces

@@ -1,45 +1,6 @@
 # Nuoto su Ojou: Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 2 di 2)
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 81 annunci, ordinati per codice postale.
-
-### Piscine de Payerne (luogo)
-- Attività: Nuoto
-- Indirizzo: Case postale 391, 1530 Payerne
-- Sito web: https://www.piscine-payerne.ch/index.php/piscine
-- Descrizione: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Sources: https://www.badi-info.ch/a/payerne.html https://www.openstreetmap.org/way/75916673
-- Su Ojou: https://ojou.ch/it/scheda/?id=Du-YSGQzJjcyrAenSZbZZg
-
-### Piscine du Collège de la Promenade (luogo)
-- Attività: Nuoto
-- Indirizzo: Avenue du Stade 1, 1530 Payerne
-- Sito web: https://www.payerne.ch/loisirs/piscines/
-- Descrizione: Source: https://www.openstreetmap.org/node/499570045
-- Su Ojou: https://ojou.ch/it/scheda/?id=i_bH_rJO5Y7409H2gY4P4Q
-
-### Club de Natation d'Avenches (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Avenches
-- Sito web: https://cnavenches.ch/
-- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=LWzPqECBjbNQYtXiliCmUg
-
-### Piscine communale (luogo)
-- Attività: Nuoto
-- Indirizzo: Chemin des Crêts 21, 1618 Châtel-St-Denis
-- Sito web: https://www.chatel-st-denis.ch/fr/vivre-a-chatel-st-denis/culture-sport-et-loisirs/sport/piscine-communale
-- Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/node/12965753354
-- Su Ojou: https://ojou.ch/it/scheda/?id=AzzVgLzPthsDv5htQoG_FQ
-
-### Sporting Bulle Natation (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Bulle
-- Su Ojou: https://ojou.ch/it/scheda/?id=akyGieJzGetvQ0NGNyXXFw
-
-### Piscine communale de Bulle (luogo)
-- Attività: Nuoto
-- Indirizzo: Rue Louis-Bornet 11, 1630 Bulle
-- Descrizione: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/bulle.html https://www.openstreetmap.org/relation/14695172
-- Su Ojou: https://ojou.ch/it/scheda/?id=hXhtdH6AorhyJVnqPYLSuA
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 75 annunci, ordinati per codice postale.
 
 ### Ecole de natation le Lagon Bleu (società o organizzazione)
 - Attività: Nuoto
@@ -164,7 +125,6 @@
 ### Vevey Natation (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de Vevey-Corseaux Plage, Vevey
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/vevey/7741/292442
 - Su Ojou: https://ojou.ch/it/scheda/?id=9T70Sg6pWJ7_5M7Ml7ik5g
 
 ### Piscine de Mousquetaires, La Tour-de-Peilz (luogo)
@@ -177,7 +137,6 @@
 ### Société de sauvetage "Le Doyen" (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine des Mousquetaires, Place des Anciens-Fossés 13, La Tour-de-Peilz
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/la-tour-de-peilz/7705/228342
 - Su Ojou: https://ojou.ch/it/scheda/?id=PCmyVE7lKuwhQQM4eIYePQ
 
 ### Ecole Suisse de Natation de Puidoux-Chexbres (società o organizzazione)
@@ -190,7 +149,6 @@
 ### Montreux-natation (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de la Maladaire, Chemin de la Maladaire 1, Montreux
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/montreux/7725/222747
 - Su Ojou: https://ojou.ch/it/scheda/?id=DtTWuwY7BiXKJei-gHEabw
 
 ### Piscine de la Foge (luogo)
@@ -215,7 +173,6 @@
 ### Sauvetage TERRITET "Dame du Lac" (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de la Maladaire, Chemin de la Maladaire 1, Montreux
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/montreux/7725/228194
 - Su Ojou: https://ojou.ch/it/scheda/?id=PLOaA3iMyOhbaMBIi3R-SQ
 
 ### Piscine du Casino Montreux (luogo)
@@ -235,13 +192,12 @@
 ### Société de sauvetage de Villeneuve (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de Villeneuve, Villeneuve (VD)
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/villeneuve-vd/6661/228390
 - Su Ojou: https://ojou.ch/it/scheda/?id=qXn0R3FsClWC7BgAnn6XoQ
 
 ### Société de sauvetage La Dame du Lac (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de Villeneuve, Veytaux
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/veytaux/7757/305355 https://veytaux.ch/lieux/40/societes-locales-et-sports
+- Descrizione: Sources: https://veytaux.ch/lieux/40/societes-locales-et-sports
 - Su Ojou: https://ojou.ch/it/scheda/?id=SyRSdVy-waqcfxvQo-_JOw
 
 ### Club de « Leysin Natation » (società o organizzazione)
@@ -260,7 +216,6 @@
 ### Club de Natation Marsouins Aigle (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine d'Aigle, Aigle
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aigle/6605/292390
 - Su Ojou: https://ojou.ch/it/scheda/?id=en7C782cHgywnglxDS9aaw
 
 ### Piscine d'Aigle (luogo)
@@ -293,7 +248,6 @@
 ### Cercle des Nageurs de Monthey (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de Monthey, Avenue de l'Europe 115, Monthey
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/monthey/8085/292374
 - Su Ojou: https://ojou.ch/it/scheda/?id=h_n4bTJ00RWRqGIl9ogxRg
 
 ### Cercle des Nageurs Monthey (società o organizzazione)
@@ -353,7 +307,6 @@
 ### St-Maurice Natation (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Centre Sportif, Saint-Maurice
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/saint-maurice/8197/292386
 - Su Ojou: https://ojou.ch/it/scheda/?id=MDVLzGMYQ8tjHxbSGAClRA
 
 ### St. Maurice-Natation (società o organizzazione)
@@ -399,7 +352,6 @@
 ### Martigny Natation (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine municipale de Martigny, Martigny
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/martigny/8061/292370
 - Su Ojou: https://ojou.ch/it/scheda/?id=SEgkRw9taC8vLX0Zw2CDcQ
 
 ### Martigny-Natation (società o organizzazione)
@@ -466,13 +418,11 @@
 ### Cercle des Nageurs de Sion (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de la Blancherie, Sion
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sion/8261/292378
 - Su Ojou: https://ojou.ch/it/scheda/?id=grdo5ajVj-mtqMqfvLL2jg
 
 ### EleonoreNatation (società o organizzazione)
 - Attività: Nuoto
 - Indirizzo: Piscine de la Blancherie, Sion
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/sion/8261/294386
 - Su Ojou: https://ojou.ch/it/scheda/?id=5sEvrFCYL3su0vrPjrT7dw
 
 ### Piscine Couverte de l'Ancien Stand, St-Guérin, Sion (luogo)

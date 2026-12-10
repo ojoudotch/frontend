@@ -1,6 +1,6 @@
 # Hunting on Ojou
 
-> Listings on Ojou with the activity Hunting. 455 listings, sorted by postal code. Published listings as of 2026-12-09.
+> Listings on Ojou with the activity Hunting. 455 listings, sorted by postal code. Published listings as of 2026-12-10.
 
 
 
@@ -10,6 +10,6 @@
 
 - [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/hunting/6.txt): 1 listing
 - [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/hunting/9.txt): 1 listing
-- [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-1.txt): 180 listings
-- [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-2.txt): 180 listings
-- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-3.txt): 93 listings
+- [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-1.txt): 226 listings
+- [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-2.txt): 219 listings
+- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-3.txt): 8 listings

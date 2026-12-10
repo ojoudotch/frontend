@@ -1,51 +1,6 @@
 # Gymnastique sur Ojou : Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 2 sur 2)
 
-> Fait partie de [Gymnastique sur Ojou](https://ojou.ch/llms/fr/activities/gymnastics.txt). 32 annonces, triées par code postal.
-
-### FSG Chernex (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Collège Vinet, Montreux
-- Site web : https://fsgchernex.ch/
-- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=EK1TJAS2wqsDn4q2C2d5SQ
-
-### FSG Gym La Tour (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Salle de sport des Marronniers, La Tour-de-Peilz
-- Site web : https://gymlatour.ch/
-- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vbw-UWB3rn59LiOQu6602w
-
-### La Tour Gym FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Salle de sport des Marronniers, La Tour-de-Peilz
-- Description : Sources: https://www.localcities.ch/fr/associations/la-tour-de-peilz/7705/263869
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=xiMolqZtG9s8QFIlpld46w
-
-### Vevey Gym Dames FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Salle de sport des Marronniers, Vevey
-- Description : Sources: https://www.localcities.ch/fr/associations/vevey/7741/263881
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=uJRpXsI-wV9y-QXx-bDJDg
-
-### Vevey Jeunes-Patriotes FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Salle de sport des Marronniers, Vevey
-- Description : Sources: https://www.localcities.ch/fr/associations/vevey/7741/263889
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NR1zF2Mt3ufacb5QinS4Tg
-
-### Vevey-Ancienne FSG (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Salle de sport des Marronniers, Vevey
-- Description : Sources: https://www.localcities.ch/fr/associations/vevey/7741/263873
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NZT5qyRqPaLgbcHSafXcEQ
-
-### All Skills (club ou organisation)
-- Activités : Gymnastique
-- Adresse : Clarens
-- Site web : https://allskills.ch/
-- Description : Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=3&cHash=1ca60cb87ca107b9e3bd5bd902731d94
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=7blwkwmx9nuVmBse0sY1Pw
+> Fait partie de [Gymnastique sur Ojou](https://ojou.ch/llms/fr/activities/gymnastics.txt). 25 annonces, triées par code postal.
 
 ### Chillon FSG (club ou organisation)
 - Activités : Gymnastique
@@ -63,7 +18,6 @@
 ### Les Diablerets Soc. de gym (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Ormont-Dessus
-- Description : Sources: https://www.localcities.ch/fr/associations/ormont-dessus/6649/263917
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tS5GBDttFVB5H4GdLeaS6A
 
 ### Vérossaz Sté mixte "L'Eglantine" (club ou organisation)
@@ -101,7 +55,6 @@
 ### Société de gym le Catogne (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Sembrancher
-- Description : Sources: https://www.localcities.ch/fr/associations/sembrancher/7925/7460
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9mdcS8PzrVfxm6ChGyABeg
 
 ### Gym Arlequin Vollèges (club ou organisation)
@@ -113,19 +66,16 @@
 ### Gym des Ainés Pro Senectute (Val de Bagnes) (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita de Verbier, Val de Bagnes
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-bagnes/8922/7632
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hrqi7teJj9QBhd01i7IaQQ
 
 ### Gym-Arlequin (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita de Verbier, Val de Bagnes
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-bagnes/8922/7612
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=oLE3TTZFrzbJL1vBZo35NA
 
 ### Vollèges Arlequin FSG (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita de Verbier, Val de Bagnes
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-bagnes/8922/263369
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IWWpbEMUJYppGBuLBe-LDQ
 
 ### Gym Evasion (club ou organisation)
@@ -157,7 +107,6 @@
 ### Ayent "La Farandole" FSG (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Ayent
-- Description : Sources: https://www.localcities.ch/fr/associations/ayent/7957/263445
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LMhLKX8oaJ1KaY4-mzZ6cQ
 
 ### Gymnastique des Ainés (club ou organisation)
@@ -169,25 +118,23 @@
 ### Gymnastique des Ainés (Arbaz) (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita Anzère, Arbaz
-- Description : Sources: https://www.localcities.ch/fr/associations/arbaz/8285/8088 https://www.arbaz.ch/commune/societes-locales.html
+- Description : Sources: https://www.arbaz.ch/commune/societes-locales.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=vLzB-52fo0JUoIT3mQwynQ
 
 ### La Farandole - société de gymnastique (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Ayent
-- Description : Sources: https://www.localcities.ch/fr/associations/ayent/7957/8028
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=x8T6dR7G6KpIi7p3Inzejg
 
 ### Vita Gym Arbaz (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita Anzère, Arbaz
-- Description : Sources: https://www.localcities.ch/fr/associations/arbaz/8285/8128 https://www.arbaz.ch/commune/societes-locales.html
+- Description : Sources: https://www.arbaz.ch/commune/societes-locales.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mw8RmwAB-pjnJqiYyjXPFw
 
 ### Vita-Gym Arbaz (club ou organisation)
 - Activités : Gymnastique
 - Adresse : Parcours Vita Anzère, Arbaz
-- Description : Sources: https://www.localcities.ch/fr/associations/arbaz/8285/263441
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=acKdrFMB-b4lHPrZLmHk5g
 
 ### Mâche Sté de gym «La Gentiane» (club ou organisation)

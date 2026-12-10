@@ -1,6 +1,6 @@
 # Musica su Ojou
 
-> Gli annunci su Ojou con l'attività Musica (Music (en), Musique (fr), Musik (de)). 10071 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-09.
+> Gli annunci su Ojou con l'attività Musica (Music (en), Musique (fr), Musik (de)). 10071 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-10.
 
 Scuole di musica, lezioni, cori e gruppi.
 
@@ -18,51 +18,46 @@ Vedi anche: [Danza](https://ojou.ch/llms/it/activities/dance.txt), [Teatro](http
 - [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/music/7.txt): 53 annunci
 - [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/music/8.txt): 126 annunci
 - [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/music/9.txt): 37 annunci
-- [Senza indirizzo (parte 1 di 48)](https://ojou.ch/llms/it/activities/music/no-address-1.txt): 189 annunci
-- [Senza indirizzo (parte 2 di 48)](https://ojou.ch/llms/it/activities/music/no-address-2.txt): 187 annunci
-- [Senza indirizzo (parte 3 di 48)](https://ojou.ch/llms/it/activities/music/no-address-3.txt): 190 annunci
-- [Senza indirizzo (parte 4 di 48)](https://ojou.ch/llms/it/activities/music/no-address-4.txt): 195 annunci
-- [Senza indirizzo (parte 5 di 48)](https://ojou.ch/llms/it/activities/music/no-address-5.txt): 180 annunci
-- [Senza indirizzo (parte 6 di 48)](https://ojou.ch/llms/it/activities/music/no-address-6.txt): 181 annunci
-- [Senza indirizzo (parte 7 di 48)](https://ojou.ch/llms/it/activities/music/no-address-7.txt): 212 annunci
-- [Senza indirizzo (parte 8 di 48)](https://ojou.ch/llms/it/activities/music/no-address-8.txt): 190 annunci
-- [Senza indirizzo (parte 9 di 48)](https://ojou.ch/llms/it/activities/music/no-address-9.txt): 188 annunci
-- [Senza indirizzo (parte 10 di 48)](https://ojou.ch/llms/it/activities/music/no-address-10.txt): 177 annunci
-- [Senza indirizzo (parte 11 di 48)](https://ojou.ch/llms/it/activities/music/no-address-11.txt): 173 annunci
-- [Senza indirizzo (parte 12 di 48)](https://ojou.ch/llms/it/activities/music/no-address-12.txt): 185 annunci
-- [Senza indirizzo (parte 13 di 48)](https://ojou.ch/llms/it/activities/music/no-address-13.txt): 208 annunci
-- [Senza indirizzo (parte 14 di 48)](https://ojou.ch/llms/it/activities/music/no-address-14.txt): 202 annunci
-- [Senza indirizzo (parte 15 di 48)](https://ojou.ch/llms/it/activities/music/no-address-15.txt): 205 annunci
-- [Senza indirizzo (parte 16 di 48)](https://ojou.ch/llms/it/activities/music/no-address-16.txt): 195 annunci
-- [Senza indirizzo (parte 17 di 48)](https://ojou.ch/llms/it/activities/music/no-address-17.txt): 194 annunci
-- [Senza indirizzo (parte 18 di 48)](https://ojou.ch/llms/it/activities/music/no-address-18.txt): 191 annunci
-- [Senza indirizzo (parte 19 di 48)](https://ojou.ch/llms/it/activities/music/no-address-19.txt): 191 annunci
-- [Senza indirizzo (parte 20 di 48)](https://ojou.ch/llms/it/activities/music/no-address-20.txt): 191 annunci
-- [Senza indirizzo (parte 21 di 48)](https://ojou.ch/llms/it/activities/music/no-address-21.txt): 199 annunci
-- [Senza indirizzo (parte 22 di 48)](https://ojou.ch/llms/it/activities/music/no-address-22.txt): 202 annunci
-- [Senza indirizzo (parte 23 di 48)](https://ojou.ch/llms/it/activities/music/no-address-23.txt): 196 annunci
-- [Senza indirizzo (parte 24 di 48)](https://ojou.ch/llms/it/activities/music/no-address-24.txt): 191 annunci
-- [Senza indirizzo (parte 25 di 48)](https://ojou.ch/llms/it/activities/music/no-address-25.txt): 197 annunci
-- [Senza indirizzo (parte 26 di 48)](https://ojou.ch/llms/it/activities/music/no-address-26.txt): 190 annunci
-- [Senza indirizzo (parte 27 di 48)](https://ojou.ch/llms/it/activities/music/no-address-27.txt): 197 annunci
-- [Senza indirizzo (parte 28 di 48)](https://ojou.ch/llms/it/activities/music/no-address-28.txt): 200 annunci
-- [Senza indirizzo (parte 29 di 48)](https://ojou.ch/llms/it/activities/music/no-address-29.txt): 195 annunci
-- [Senza indirizzo (parte 30 di 48)](https://ojou.ch/llms/it/activities/music/no-address-30.txt): 190 annunci
-- [Senza indirizzo (parte 31 di 48)](https://ojou.ch/llms/it/activities/music/no-address-31.txt): 205 annunci
-- [Senza indirizzo (parte 32 di 48)](https://ojou.ch/llms/it/activities/music/no-address-32.txt): 204 annunci
-- [Senza indirizzo (parte 33 di 48)](https://ojou.ch/llms/it/activities/music/no-address-33.txt): 205 annunci
-- [Senza indirizzo (parte 34 di 48)](https://ojou.ch/llms/it/activities/music/no-address-34.txt): 193 annunci
-- [Senza indirizzo (parte 35 di 48)](https://ojou.ch/llms/it/activities/music/no-address-35.txt): 185 annunci
-- [Senza indirizzo (parte 36 di 48)](https://ojou.ch/llms/it/activities/music/no-address-36.txt): 190 annunci
-- [Senza indirizzo (parte 37 di 48)](https://ojou.ch/llms/it/activities/music/no-address-37.txt): 186 annunci
-- [Senza indirizzo (parte 38 di 48)](https://ojou.ch/llms/it/activities/music/no-address-38.txt): 194 annunci
-- [Senza indirizzo (parte 39 di 48)](https://ojou.ch/llms/it/activities/music/no-address-39.txt): 202 annunci
-- [Senza indirizzo (parte 40 di 48)](https://ojou.ch/llms/it/activities/music/no-address-40.txt): 182 annunci
-- [Senza indirizzo (parte 41 di 48)](https://ojou.ch/llms/it/activities/music/no-address-41.txt): 184 annunci
-- [Senza indirizzo (parte 42 di 48)](https://ojou.ch/llms/it/activities/music/no-address-42.txt): 190 annunci
-- [Senza indirizzo (parte 43 di 48)](https://ojou.ch/llms/it/activities/music/no-address-43.txt): 196 annunci
-- [Senza indirizzo (parte 44 di 48)](https://ojou.ch/llms/it/activities/music/no-address-44.txt): 194 annunci
-- [Senza indirizzo (parte 45 di 48)](https://ojou.ch/llms/it/activities/music/no-address-45.txt): 189 annunci
-- [Senza indirizzo (parte 46 di 48)](https://ojou.ch/llms/it/activities/music/no-address-46.txt): 188 annunci
-- [Senza indirizzo (parte 47 di 48)](https://ojou.ch/llms/it/activities/music/no-address-47.txt): 194 annunci
-- [Senza indirizzo (parte 48 di 48)](https://ojou.ch/llms/it/activities/music/no-address-48.txt): 150 annunci
+- [Senza indirizzo (parte 1 di 43)](https://ojou.ch/llms/it/activities/music/no-address-1.txt): 214 annunci
+- [Senza indirizzo (parte 2 di 43)](https://ojou.ch/llms/it/activities/music/no-address-2.txt): 213 annunci
+- [Senza indirizzo (parte 3 di 43)](https://ojou.ch/llms/it/activities/music/no-address-3.txt): 205 annunci
+- [Senza indirizzo (parte 4 di 43)](https://ojou.ch/llms/it/activities/music/no-address-4.txt): 209 annunci
+- [Senza indirizzo (parte 5 di 43)](https://ojou.ch/llms/it/activities/music/no-address-5.txt): 197 annunci
+- [Senza indirizzo (parte 6 di 43)](https://ojou.ch/llms/it/activities/music/no-address-6.txt): 212 annunci
+- [Senza indirizzo (parte 7 di 43)](https://ojou.ch/llms/it/activities/music/no-address-7.txt): 217 annunci
+- [Senza indirizzo (parte 8 di 43)](https://ojou.ch/llms/it/activities/music/no-address-8.txt): 219 annunci
+- [Senza indirizzo (parte 9 di 43)](https://ojou.ch/llms/it/activities/music/no-address-9.txt): 202 annunci
+- [Senza indirizzo (parte 10 di 43)](https://ojou.ch/llms/it/activities/music/no-address-10.txt): 190 annunci
+- [Senza indirizzo (parte 11 di 43)](https://ojou.ch/llms/it/activities/music/no-address-11.txt): 219 annunci
+- [Senza indirizzo (parte 12 di 43)](https://ojou.ch/llms/it/activities/music/no-address-12.txt): 238 annunci
+- [Senza indirizzo (parte 13 di 43)](https://ojou.ch/llms/it/activities/music/no-address-13.txt): 231 annunci
+- [Senza indirizzo (parte 14 di 43)](https://ojou.ch/llms/it/activities/music/no-address-14.txt): 225 annunci
+- [Senza indirizzo (parte 15 di 43)](https://ojou.ch/llms/it/activities/music/no-address-15.txt): 212 annunci
+- [Senza indirizzo (parte 16 di 43)](https://ojou.ch/llms/it/activities/music/no-address-16.txt): 207 annunci
+- [Senza indirizzo (parte 17 di 43)](https://ojou.ch/llms/it/activities/music/no-address-17.txt): 211 annunci
+- [Senza indirizzo (parte 18 di 43)](https://ojou.ch/llms/it/activities/music/no-address-18.txt): 214 annunci
+- [Senza indirizzo (parte 19 di 43)](https://ojou.ch/llms/it/activities/music/no-address-19.txt): 226 annunci
+- [Senza indirizzo (parte 20 di 43)](https://ojou.ch/llms/it/activities/music/no-address-20.txt): 216 annunci
+- [Senza indirizzo (parte 21 di 43)](https://ojou.ch/llms/it/activities/music/no-address-21.txt): 202 annunci
+- [Senza indirizzo (parte 22 di 43)](https://ojou.ch/llms/it/activities/music/no-address-22.txt): 213 annunci
+- [Senza indirizzo (parte 23 di 43)](https://ojou.ch/llms/it/activities/music/no-address-23.txt): 226 annunci
+- [Senza indirizzo (parte 24 di 43)](https://ojou.ch/llms/it/activities/music/no-address-24.txt): 239 annunci
+- [Senza indirizzo (parte 25 di 43)](https://ojou.ch/llms/it/activities/music/no-address-25.txt): 240 annunci
+- [Senza indirizzo (parte 26 di 43)](https://ojou.ch/llms/it/activities/music/no-address-26.txt): 230 annunci
+- [Senza indirizzo (parte 27 di 43)](https://ojou.ch/llms/it/activities/music/no-address-27.txt): 224 annunci
+- [Senza indirizzo (parte 28 di 43)](https://ojou.ch/llms/it/activities/music/no-address-28.txt): 241 annunci
+- [Senza indirizzo (parte 29 di 43)](https://ojou.ch/llms/it/activities/music/no-address-29.txt): 243 annunci
+- [Senza indirizzo (parte 30 di 43)](https://ojou.ch/llms/it/activities/music/no-address-30.txt): 223 annunci
+- [Senza indirizzo (parte 31 di 43)](https://ojou.ch/llms/it/activities/music/no-address-31.txt): 199 annunci
+- [Senza indirizzo (parte 32 di 43)](https://ojou.ch/llms/it/activities/music/no-address-32.txt): 206 annunci
+- [Senza indirizzo (parte 33 di 43)](https://ojou.ch/llms/it/activities/music/no-address-33.txt): 203 annunci
+- [Senza indirizzo (parte 34 di 43)](https://ojou.ch/llms/it/activities/music/no-address-34.txt): 219 annunci
+- [Senza indirizzo (parte 35 di 43)](https://ojou.ch/llms/it/activities/music/no-address-35.txt): 228 annunci
+- [Senza indirizzo (parte 36 di 43)](https://ojou.ch/llms/it/activities/music/no-address-36.txt): 205 annunci
+- [Senza indirizzo (parte 37 di 43)](https://ojou.ch/llms/it/activities/music/no-address-37.txt): 211 annunci
+- [Senza indirizzo (parte 38 di 43)](https://ojou.ch/llms/it/activities/music/no-address-38.txt): 228 annunci
+- [Senza indirizzo (parte 39 di 43)](https://ojou.ch/llms/it/activities/music/no-address-39.txt): 220 annunci
+- [Senza indirizzo (parte 40 di 43)](https://ojou.ch/llms/it/activities/music/no-address-40.txt): 203 annunci
+- [Senza indirizzo (parte 41 di 43)](https://ojou.ch/llms/it/activities/music/no-address-41.txt): 218 annunci
+- [Senza indirizzo (parte 42 di 43)](https://ojou.ch/llms/it/activities/music/no-address-42.txt): 215 annunci
+- [Senza indirizzo (parte 43 di 43)](https://ojou.ch/llms/it/activities/music/no-address-43.txt): 99 annunci

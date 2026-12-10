@@ -1,356 +1,15 @@
-# Pêche sur Ojou : Sans adresse (partie 2 sur 3)
+# Pêche sur Ojou : Sans adresse (partie 2 sur 2)
 
-> Fait partie de [Pêche sur Ojou](https://ojou.ch/llms/fr/activities/fishing.txt). 178 annonces, triées par code postal.
-
-### Fischereiverein Val Lumnezia (club ou organisation)
-- Activités : Pêche
-- Adresse : Lumnezia
-- Description : Sources: https://www.localcities.ch/fr/associations/lumnezia/4621/294242
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WrYs7SfoPXQVxlmqc25QtA
-
-### Fischereiverein Val Müstair (club ou organisation)
-- Activités : Pêche
-- Adresse : Val Müstair
-- Description : Sources: https://www.localcities.ch/fr/associations/val-mustair/4845/136928
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZydDY0VpQ0PvA55xhNxzLQ
-
-### Fischereiverein Vals (club ou organisation)
-- Activités : Pêche
-- Adresse : Vals
-- Description : Sources: https://www.localcities.ch/fr/associations/vals/4593/294246
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=urWt-8BQ3kPsmhM3FNy-xQ
-
-### Fischereiverein Vierwaldstättersee (club ou organisation)
-- Activités : Pêche
-- Adresse : Luzern
-- Description : Sources: https://www.localcities.ch/fr/associations/luzern/2181/294402
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=3PylotIOShwxyRyS7Ac1pA
-
-### Fischereiverein Wägital (club ou organisation)
-- Activités : Pêche
-- Adresse : Innerthal
-- Site web : https://fischereiverein-waegital.clubdesk.com/
-- Description : Sources: https://www.localcities.ch/fr/associations/innerthal/2489/142052 https://www.innerthal.ch/freizeit/vereinsverzeichnis-1387
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WD-Wh_BkMXspLxj-UgRdlQ
-
-### Fischereiverein Wägital , Präsident Fabrizio Arquilla (club ou organisation)
-- Activités : Pêche
-- Adresse : Vorderthal
-- Description : Sources: https://www.vorderthal.ch/freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=2K4gOS8oPmvNYwsjtwAKCw
-
-### Fischereiverein Waldkirch (club ou organisation)
-- Activités : Pêche
-- Adresse : Waldkirch
-- Description : Sources: https://www.localcities.ch/fr/associations/waldkirch/4613/295286
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=sucDxZLWaIeBEyuWWDDbUA
-
-### Fischereiverein Wangen und Umgebung (club ou organisation)
-- Activités : Pêche
-- Adresses : Inkwil; Wangen an der Aare
-- Description : Sources: https://www.localcities.ch/fr/associations/inkwil/1993/25112 https://www.wangen-a-a.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9yAEkW3lx7D4mIh3DhIg5A
-
-### Fischereiverein Wängi (club ou organisation)
-- Activités : Pêche
-- Adresse : Wängi
-- Description : Sources: https://www.localcities.ch/fr/associations/wangi/6077/215556 https://www.waengi.ch/leben/freizeit/vereine.html/64
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=frUu9RVaIyboaW_Hu7LUCw
-
-### Fischereiverein Wartau (club ou organisation)
-- Activités : Pêche
-- Adresse : Wartau
-- Description : Sources: https://www.localcities.ch/fr/associations/wartau/4393/212544
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=K70JwJpQnehsmRVh_2wu6Q
-
-### Fischereiverein Weggis (club ou organisation)
-- Activités : Pêche
-- Adresse : Weggis
-- Description : Sources: https://www.localcities.ch/fr/associations/weggis/2217/110712
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y4j02sizkpJGI6rClATnvA
-
-### Fischereiverein Werdenberg (club ou organisation)
-- Activités : Pêche
-- Adresses : Buchs (SG); Gams; Grabs
-- Description : Sources: https://www.localcities.ch/fr/associations/buchs-sg/4345/211488 https://www.gams.ch/gesellschaft-freizeit/freizeit/vereine.html/41 https://www.localcities.ch/fr/associations/grabs/4361/283247
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=jSNDUNKD4R6eG3XLKGlSkg
-
-### Fischereiverein Wettswil a.A. (club ou organisation)
-- Activités : Pêche
-- Adresse : Wettswil am Albis
-- Description : Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192068
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=BWJIVUNg39N84CRYFo-f7A
-
-### Fischereiverein Wohlensee Bern (club ou organisation)
-- Activités : Pêche
-- Adresse : Wohlen bei Bern
-- Description : Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=PVL1BH4sI0z-0_q4ieiIDg
-
-### Fischereiverein Wolfwil (club ou organisation)
-- Activités : Pêche
-- Adresse : Wolfwil
-- Description : Sources: https://www.localcities.ch/fr/associations/wolfwil/3301/62480
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NSKTvOZ6GUL7SoSoQAEM-A
-
-### Fischereiverein Zürich 1883 (club ou organisation)
-- Activités : Pêche
-- Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/295618
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4qDJ7NgyPAhanXnE-Fyjxw
-
-### Fischereiverein Zurzach (club ou organisation)
-- Activités : Pêche
-- Adresse : Zurzach
-- Description : Sources: https://www.localcities.ch/fr/associations/zurzach/8942/78744
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OKEINejfP4pM94lCCAVdrg
-
-### Fischereiverein Zweisimmen - FVZ (club ou organisation)
-- Activités : Pêche
-- Adresse : Zweisimmen
-- Description : Sources: https://www.localcities.ch/fr/associations/zweisimmen/1685/35216
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=WuHe4Es7VnNgcmjB7BBe0Q
-
-### Fischereiveren Rüdlingen (club ou organisation)
-- Activités : Pêche
-- Adresse : Rüdlingen
-- Description : Sources: https://www.localcities.ch/fr/associations/rudlingen/4117/295182
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GvyBZMRTH9fXsj2AOnvRkw
-
-### Fischerverein (club ou organisation)
-- Activités : Pêche
-- Adresse : Nidau
-- Description : Sources: https://www.localcities.ch/fr/associations/nidau/1561/284403
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=RdHqEZjdA4as2waZVyqQyQ
-
-### Fischerverein 5436 Würenlos und Umgebung (club ou organisation)
-- Activités : Pêche
-- Adresse : Würenlos
-- Description : Sources: https://www.wuerenlos.ch/freizeit/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Say2wLFW6eZFdfk7UdXGoA
-
-### Fischerverein Aarburg (club ou organisation)
-- Activités : Pêche
-- Adresse : Aarburg
-- Description : Sources: https://www.localcities.ch/fr/associations/aarburg/5697/63584
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=hHC3LQAnIjzcUc4ibjkn6A
-
-### Fischerverein Aare-Bielersee (club ou organisation)
-- Activités : Pêche
-- Adresse : Brügg
-- Description : Sources: https://www.localcities.ch/fr/associations/brugg/1517/283992 https://www.bruegg.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=V-Dd4Z9OkqDt5tODJ_DwXw
-
-### Fischerverein Aergeratal (club ou organisation)
-- Activités : Pêche
-- Adresse : Plasselb
-- Description : Sources: https://www.localcities.ch/fr/associations/plasselb/3181/6400
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ft93vmtqZAxaWlzHB9EDXQ
-
-### Fischerverein Altreu (club ou organisation)
-- Activités : Pêche
-- Adresse : Selzach
-- Description : Sources: https://www.selzach.ch/dorfleben/vereine/vereine/vereine.html/101
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gEHT25dRWcSX5-_YdltWkA
-
-### Fischerverein am Rhein Kaisten (club ou organisation)
-- Activités : Pêche
-- Adresse : Schwaderloch
-- Description : Sources: https://www.localcities.ch/fr/associations/schwaderloch/5469/293290
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6Xg-_pEYK4OqMPtDuDf7vw
-
-### Fischerverein Andelfingen (club ou organisation)
-- Activités : Pêche
-- Adresse : Andelfingen
-- Description : Sources: https://www.localcities.ch/fr/associations/andelfingen/93/154696
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1XVphr5Fhud7cRR95exLag
-
-### Fischerverein Bellwald (club ou organisation)
-- Activités : Pêche
-- Adresse : Bellwald
-- Description : Sources: https://www.localcities.ch/fr/associations/bellwald/7953/41472
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=l7s7oKjrDYSUXD2DcB9yvQ
-
-### Fischerverein Bezirk Leuk (club ou organisation)
-- Activités : Pêche
-- Adresse : Leuk
-- Description : Sources: https://www.localcities.ch/fr/associations/leuk/8053/40556
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kyvUcsfUxd_ts3YVWBeG8Q
-
-### Fischerverein Birsfelden Rhein Birs (club ou organisation)
-- Activités : Pêche
-- Adresse : Birsfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/45220 https://www.birsfelden.ch/de/vereinsverzeichnis/index.php https://www.birsfelden.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9Y4KwUiuwtZ4SKnGGglpCA
-
-### Fischerverein Boswil (club ou organisation)
-- Activités : Pêche
-- Adresse : Boswil
-- Site web : https://www.fischerverein-boswil.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/boswil/5589/85468 https://www.boswil.ch/freizeit/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=mDKTmnxG18JrJcmIDI9M6Q
-
-### Fischerverein Boswil (und Umgebung) (club ou organisation)
-- Activités : Pêche
-- Adresse : Kallern
-- Site web : https://www.fischerverein-boswil.ch/
-- Description : Sources: https://www.kallern.ch/leben/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MXgYH6YOcVd1iDz9I6-_GA
-
-### Fischerverein Büsserach (club ou organisation)
-- Activités : Pêche
-- Adresse : Büsserach
-- Description : Sources: https://www.localcities.ch/fr/associations/busserach/3665/48436
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=n7yXr-apdQN-Htu8XFfMcQ
-
-### Fischerverein Castrisch (club ou organisation)
-- Activités : Pêche
-- Adresse : Ilanz/Glion
-- Description : Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/128988
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5SZsvj1mrTEwpzTwqpHocQ
-
-### Fischerverein Churwalden (club ou organisation)
-- Activités : Pêche
-- Adresse : Churwalden
-- Description : Sources: https://www.localcities.ch/fr/associations/churwalden/4881/128624 https://churwalden.ch/ueber-churwalden/vereine/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vi-eEKhkqDmUQS2j2ABF9A
-
-### Fischerverein Domat/Ems (club ou organisation)
-- Activités : Pêche
-- Adresse : Domat/Ems
-- Description : Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127424
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nDt4BNpCc-cp7p6RMF5Daw
-
-### Fischerverein Erlenwäldli Ipsach (club ou organisation)
-- Activités : Pêche
-- Adresse : Ipsach
-- Description : Sources: https://www.localcities.ch/fr/associations/ipsach/1541/45372 https://www.ipsach.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=I30KgxrOA2_LhaLxbfc2Bw
-
-### Fischerverein Felsberg (club ou organisation)
-- Activités : Pêche
-- Adresse : Felsberg
-- Description : Sources: https://www.localcities.ch/fr/associations/felsberg/4733/127300
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZfvvZghRB91292Lp7ioidg
-
-### Fischerverein Fidelius (club ou organisation)
-- Activités : Pêche
-- Adresse : Uezwil
-- Description : Sources: https://www.localcities.ch/fr/associations/uezwil/5213/85040
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qkDwu8k-OsUhnUDrCZDkXw
-
-### Fischerverein Forelle Gurmels (club ou organisation)
-- Activités : Pêche
-- Adresse : Gurmels
-- Description : Sources: https://www.localcities.ch/fr/associations/gurmels/3121/20368
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4r6TqRlZ2gjwLaTSfIKo3w
-
-### Fischerverein Frutigen (club ou organisation)
-- Activités : Pêche
-- Adresse : Frutigen
-- Description : Sources: https://www.localcities.ch/fr/associations/frutigen/1173/34268 https://www.frutigen.ch/de/vereinsverzeichnis/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=DBDslnDnguzaREqFFc-1ig
-
-### Fischerverein Gibidumsee (club ou organisation)
-- Activités : Pêche
-- Adresse : Visperterminen
-- Description : Sources: https://www.localcities.ch/fr/associations/visperterminen/8357/39792
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=whrvha_RKp2Wtf1PBc3vPA
-
-### Fischerverein Gondo-Zwischbergen (club ou organisation)
-- Activités : Pêche
-- Adresse : Simplon
-- Description : Sources: https://www.localcities.ch/fr/associations/simplon/7853/38484
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=I8tIw5upM3K0URcbal0cwQ
-
-### Fischerverein Güttingen (club ou organisation)
-- Activités : Pêche
-- Adresse : Güttingen
-- Description : Sources: https://www.localcities.ch/fr/associations/guttingen/5977/170584 https://www.guettingen.ch/freizeit/vereine/vereinsliste.html/90
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YKXgd1mK9JgchvN7Dvrmzg
-
-### Fischerverein Hampuss (club ou organisation)
-- Activités : Pêche
-- Adresse : Oberdorf (NW)
-- Description : Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111496
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HZI8-r9uL_zL62ks_xYHhw
-
-### Fischerverein Kaisten (club ou organisation)
-- Activités : Pêche
-- Adresse : Sisseln
-- Description : Sources: https://www.localcities.ch/fr/associations/sisseln/5465/51580
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=qH89hiK0ZqJpe-y5_PDm_A
-
-### Fischerverein Kandersteg (club ou organisation)
-- Activités : Pêche
-- Adresse : Kandersteg
-- Description : Sources: https://www.localcities.ch/fr/associations/kandersteg/1213/34624
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UzLbs3f105xfVzDaTT_w4Q
-
-### Fischerverein Kerenzen (club ou organisation)
-- Activités : Pêche
-- Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182128
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OgZmbTkPS2e4LeUM_wbvHQ
-
-### Fischerverein Koblenz (club ou organisation)
-- Activités : Pêche
-- Adresse : Koblenz
-- Description : Sources: https://www.localcities.ch/fr/associations/koblenz/5797/78104
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=GJVl_ipiNkGQvs-O7hTk2Q
-
-### Fischerverein Linthal (club ou organisation)
-- Activités : Pêche
-- Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/183228
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=xLXxPy4HiHaVyqiG4ZimHA
-
-### Fischerverein Meilen (club ou organisation)
-- Activités : Pêche
-- Adresse : Meilen
-- Description : Sources: https://www.localcities.ch/fr/associations/meilen/445/178672
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YhOWP2um5eDmVRL6FzJNNA
-
-### Fischerverein Menziken (club ou organisation)
-- Activités : Pêche
-- Adresse : Menziken
-- Description : Sources: https://www.localcities.ch/fr/associations/menziken/5369/88868
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=o-y1Ccw5HBm9TEuqtA1CVg
-
-### Fischerverein Mollis (club ou organisation)
-- Activités : Pêche
-- Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182132
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=kQVJYmG1fe2lEMygQG4nzg
-
-### Fischerverein Näfels-Oberurnen (club ou organisation)
-- Activités : Pêche
-- Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/181952
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=aiLzOHHQNSaX_90AF8G4XQ
-
-### Fischerverein Netstal (club ou organisation)
-- Activités : Pêche
-- Adresse : Glarus Nord
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/181964
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=1wGfhTROMb9-z5hvGW0v0w
-
-### Fischerverein Oberfreiamt-Sins (club ou organisation)
-- Activités : Pêche
-- Adresse : Sins
-- Description : Sources: https://www.localcities.ch/fr/associations/sins/5617/86408 https://www.sins.ch/leben/freizeit/vereine.html/176
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wjV36MpaXencxeLwPWqDuA
+> Fait partie de [Pêche sur Ojou](https://ojou.ch/llms/fr/activities/fishing.txt). 189 annonces, triées par code postal.
 
 ### Fischerverein Obersaxen (club ou organisation)
 - Activités : Pêche
 - Adresse : Obersaxen Mundaun
-- Description : Sources: https://www.localcities.ch/fr/associations/obersaxen-mundaun/5017/129268
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fB-kqsddM3DdhpVPTUsTdA
 
 ### Fischerverein Obwalden (club ou organisation)
 - Activités : Pêche
 - Adresse : Sachseln
-- Description : Sources: https://www.localcities.ch/fr/associations/sachseln/2609/97796
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3lQvBFRQTwgWXM8FgzZGGg
 
 ### Fischerverein Pfäffikersee (club ou organisation)
@@ -375,13 +34,11 @@
 ### Fischerverein Plaffeien-Schwarzsee (club ou organisation)
 - Activités : Pêche
 - Adresse : Plaffeien
-- Description : Sources: https://www.localcities.ch/fr/associations/plaffeien/3161/5760
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MSqZ8sM3oaAsr1PfPSdFNQ
 
 ### Fischerverein Pratteln (club ou organisation)
 - Activités : Pêche
 - Adresse : Nuglar-St. Pantaleon
-- Description : Sources: https://www.localcities.ch/fr/associations/nuglar-st-pantaleon/3369/52496
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=isolQ36LN-hOKbWo9bN1Sw
 
 ### Fischerverein RAL (club ou organisation)
@@ -393,7 +50,6 @@
 ### Fischerverein Rhein Augst (club ou organisation)
 - Activités : Pêche
 - Adresse : Birsfelden
-- Description : Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/45160
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=J1c1MZTgofpUSc-bT0R0Xw
 
 ### Fischerverein Saane/Sense (club ou organisation)
@@ -405,19 +61,16 @@
 ### Fischerverein Salouf (club ou organisation)
 - Activités : Pêche
 - Adresse : Surses
-- Description : Sources: https://www.localcities.ch/fr/associations/surses/4581/135524
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=zmV5pnyTZl-RpEcgbkCaCw
 
 ### Fischerverein Schmitten (club ou organisation)
 - Activités : Pêche
 - Adresse : Schmitten (GR)
-- Description : Sources: https://www.localcities.ch/fr/associations/schmitten-gr/4569/135636
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XYCplyuvVL9lylT4OJuSQg
 
 ### Fischerverein Schwanden (club ou organisation)
 - Activités : Pêche
 - Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182724
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9wLdLoEyeogT_QiXHHoYhQ
 
 ### Fischerverein Seetal (club ou organisation)
@@ -429,7 +82,6 @@
 ### Fischerverein Seetal (Beinwil am See) (club ou organisation)
 - Activités : Pêche
 - Adresse : Beinwil am See
-- Description : Sources: https://www.localcities.ch/fr/associations/beinwil-am-see/5313/87312
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Bv_wSUYB_8lrArktZID9mA
 
 ### Fischerverein Seetal (Seengen) (club ou organisation)
@@ -441,25 +93,21 @@
 ### Fischerverein Sempachersee, Sursee (club ou organisation)
 - Activités : Pêche
 - Adresse : Sursee
-- Description : Sources: https://www.localcities.ch/fr/associations/sursee/2249/103432
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=AkWvazz6N_9dBJNXf7MG4g
 
 ### Fischerverein Sernftal (club ou organisation)
 - Activités : Pêche
 - Adresse : Glarus Süd
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182944
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mLg_pZiIXmQfKHn8tynEjQ
 
 ### Fischerverein Sitter I (club ou organisation)
 - Activités : Pêche
 - Adresse : Hauptwil-Gottshaus
-- Description : Sources: https://www.localcities.ch/fr/associations/hauptwil-gottshaus/5913/295302
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=J7LeFe4TLGcw61A1MGlaeA
 
 ### Fischerverein Stausee Killwangen (club ou organisation)
 - Activités : Pêche
 - Adresse : Killwangen
-- Description : Sources: https://www.localcities.ch/fr/associations/killwangen/5073/194876
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=EC553iVTv6B1iuCAaQV1Xw
 
 ### Fischerverein Steg (club ou organisation)
@@ -470,43 +118,36 @@
 ### Fischerverein Steg (Gampel-Bratsch) (club ou organisation)
 - Activités : Pêche
 - Adresse : Gampel-Bratsch
-- Description : Sources: https://www.localcities.ch/fr/associations/gampel-bratsch/8049/291490
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=q06PVjvB8fgcTOWoG52H7w
 
 ### Fischerverein Steg (Steg-Hohtenn) (club ou organisation)
 - Activités : Pêche
 - Adresse : Steg-Hohtenn
-- Description : Sources: https://www.localcities.ch/fr/associations/steg-hohtenn/8169/291490
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=qQ6AZrnUUpf0cOC_nZ4N_Q
 
 ### Fischerverein Stein am Rhein (club ou organisation)
 - Activités : Pêche
 - Adresse : Stein am Rhein
-- Description : Sources: https://www.localcities.ch/fr/associations/stein-am-rhein/4113/148660
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=iu2Lvq_ovepvqPdGYkeF2A
 
 ### Fischerverein Surses (club ou organisation)
 - Activités : Pêche
 - Adresse : Surses
-- Description : Sources: https://www.localcities.ch/fr/associations/surses/4581/294206
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=0NkOePI6flqp0H4n6d3o1A
 
 ### Fischerverein Tamins (club ou organisation)
 - Activités : Pêche
 - Adresse : Tamins
-- Description : Sources: https://www.localcities.ch/fr/associations/tamins/4737/127820
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=1lREmBrE5wvyO-ltSJJF0Q
 
 ### Fischerverein Täsch (club ou organisation)
 - Activités : Pêche
 - Adresse : Täsch
-- Description : Sources: https://www.localcities.ch/fr/associations/tasch/8369/39520
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=i21f3teW4E0R6_AP_LIrXA
 
 ### Fischerverein Täuffelen (club ou organisation)
 - Activités : Pêche
 - Adresse : Hagneck
-- Description : Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11224
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=RaUeujUIq2gYXdoBdY-AnQ
 
 ### Fischerverein Thur 3 (club ou organisation)
@@ -518,37 +159,31 @@
 ### Fischerverein Thur 7 (club ou organisation)
 - Activités : Pêche
 - Adresse : Herdern
-- Description : Sources: https://www.localcities.ch/fr/associations/herdern/6069/295298
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=z7pYRXhDPU1esFK2W8DhFw
 
 ### Fischerverein Trin / Uniun da pescadurs (club ou organisation)
 - Activités : Pêche
 - Adresse : Trin
-- Description : Sources: https://www.localcities.ch/fr/associations/trin/4749/127704
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=7TtTAO826PoVoMVYkNhrBg
 
 ### Fischerverein Unterengadin (club ou organisation)
 - Activités : Pêche
 - Adresse : Scuol
-- Description : Sources: https://www.localcities.ch/fr/associations/scuol/4769/137148
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fetjnYYqeMNmXcLiRJ6OXA
 
 ### Fischerverein Untersee, Ermatingen (club ou organisation)
 - Activités : Pêche
 - Adresse : Salenstein
-- Description : Sources: https://www.localcities.ch/fr/associations/salenstein/6145/149208
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=2wyPbdQqiGcSzAoRIwy6qw
 
 ### Fischerverein Val Schons (club ou organisation)
 - Activités : Pêche
 - Adresse : Domat/Ems
-- Description : Sources: https://www.localcities.ch/fr/associations/domat-ems/4745/127444
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=f69R7xYTvbdG_xukZ9tUZQ
 
 ### Fischerverein Visp (club ou organisation)
 - Activités : Pêche
 - Adresse : Grächen
-- Description : Sources: https://www.localcities.ch/fr/associations/grachen/8309/39344
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jsclJWno6wugRK-Bl_2JxA
 
 ### Fischerverein Vorderprättigau (club ou organisation)
@@ -567,25 +202,22 @@
 ### Fischerverein Wohlen (club ou organisation)
 - Activités : Pêche
 - Adresse : Hägglingen
-- Description : Sources: https://www.localcities.ch/fr/associations/hagglingen/5181/83804
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hTn6S9GYwYE9Im2rxK2P6Q
 
 ### Fischerverein Würenlingen (club ou organisation)
 - Activités : Pêche
 - Adresse : Würenlingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wurenlingen/5121/77220 https://www.wuerenlingen.ch/freizeit/vereine/
+- Description : Sources: https://www.wuerenlingen.ch/freizeit/vereine/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=N1YsYLwFgtazQtH7BaE4cw
 
 ### Fischerverein Würenlos (club ou organisation)
 - Activités : Pêche
 - Adresse : Wettingen
-- Description : Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80608
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=y1Z1ERiTz1ki-GfpoLgzIA
 
 ### Fischerverein Würenlos u. Umgebung (club ou organisation)
 - Activités : Pêche
 - Adresse : Würenlos
-- Description : Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/293294
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=8uXw-U9klucqo5XDF9K5kg
 
 ### Fischerverein Würmlitaucher (club ou organisation)
@@ -609,43 +241,36 @@
 ### Fliegenfischen Oberwallis (club ou organisation)
 - Activités : Pêche
 - Adresse : Naters
-- Description : Sources: https://www.localcities.ch/fr/associations/naters/7869/295330
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=lHDLYqSf9Tg3Z2kj3NAeZQ
 
 ### Fliegenfischerclub Bünztal (club ou organisation)
 - Activités : Pêche
 - Adresse : Wohlen (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/wohlen-ag/5241/84360
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=jQbXKiICs6O1e89lzLUY7w
 
 ### Fliegenfischerclub Kyburg Winterthur (club ou organisation)
 - Activités : Pêche
 - Adresse : Winterthur
-- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/295406
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=G1YR0pAgA-exmwyWIFJWSA
 
 ### Fliegenfischerzunft Sihl (club ou organisation)
 - Activités : Pêche
 - Adresse : Zürich
-- Description : Sources: https://www.localcities.ch/fr/associations/zurich/609/295410
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uk5OHqU-mkPZ2-JrpbFISQ
 
 ### FLYFI - Freier Kreis fairer Fliegenfischer, St. Gallen (club ou organisation)
 - Activités : Pêche
 - Adresse : Grub (AR)
-- Description : Sources: https://www.localcities.ch/fr/associations/grub-ar/4201/197564
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=PrVaiOIA8LPudarP2z2-Gw
 
 ### Freie Fischervereinigung Greifensee-Schwerzenbach (club ou organisation)
 - Activités : Pêche
 - Adresse : Greifensee
-- Description : Sources: https://www.localcities.ch/fr/associations/greifensee/469/172436
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=gIvWOYhlWrlurSztrLJ0mw
 
 ### Fricktalischer Fischereiverein Sisseln (club ou organisation)
 - Activités : Pêche
 - Adresse : Sisseln
-- Description : Sources: https://www.localcities.ch/fr/associations/sisseln/5465/51596
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=tFsZ4ztv2pKxbFpnLzTZYw
 
 ### Innerschwyzer Fischereiverein Schwyz (club ou organisation)
@@ -657,7 +282,6 @@
 ### Innerschwyzer Fischerverein (club ou organisation)
 - Activités : Pêche
 - Adresse : Schwyz
-- Description : Sources: https://www.localcities.ch/fr/associations/schwyz/2573/295190
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=fviq2e5l4If5kFqKy7Qfgw
 
 ### Jugendfischerei (club ou organisation)
@@ -669,13 +293,11 @@
 ### Jugoslawischer Sportfischerverein Birr (club ou organisation)
 - Activités : Pêche
 - Adresse : Lupfig
-- Description : Sources: https://www.localcities.ch/fr/associations/lupfig/5261/76504
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=LOLJC3MCCE3Tu0ZZxBQ2TA
 
 ### Kant. Fischereiverband Basel-Stadt (club ou organisation)
 - Activités : Pêche
 - Adresse : Basel
-- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/293494
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=OktQf5RCj5tN0uFy1_Zd3g
 
 ### La Confrérie des Pêcheurs de Saxon (club ou organisation)
@@ -688,7 +310,6 @@
 ### La Société de Pêche (club ou organisation)
 - Activités : Pêche
 - Adresse : Icogne
-- Description : Sources: https://www.localcities.ch/fr/associations/icogne/8205/241538
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=IWZqkXDgCGm2cz8xgFAB_A
 
 ### La société de pêche et d'embellissement (club ou organisation)
@@ -700,31 +321,26 @@
 ### Les Pêcheurs en rivière de la Broye Fribourgeoise (club ou organisation)
 - Activités : Pêche
 - Adresse : Lully (FR)
-- Description : Sources: https://www.localcities.ch/fr/associations/lully-fr/2725/2660
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=GQvbwH4TrwQfaHPGZ8nsVA
 
 ### Natura Pêche (club ou organisation)
 - Activités : Pêche
 - Adresse : Sierre
-- Description : Sources: https://www.localcities.ch/fr/associations/sierre/8249/277821
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=JsjGfP1r6BJkS_xdXpVckw
 
 ### Oberländischer Fischereiverein, Interlaken (club ou organisation)
 - Activités : Pêche
 - Adresse : Bönigen
-- Description : Sources: https://www.localcities.ch/fr/associations/bonigen/1181/36692
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u3KVdSBlgT6QGp2OdMpTvg
 
 ### Pêche (club ou organisation)
 - Activités : Pêche
 - Adresse : Arbaz
-- Description : Sources: https://www.localcities.ch/fr/associations/arbaz/8285/240938
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=nw1wgs0h-2Yy0ycYtFP_RA
 
 ### Pêcheurs (club ou organisation)
 - Activités : Pêche
 - Adresse : Bavois
-- Description : Sources: https://www.localcities.ch/fr/associations/bavois/7501/305263
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=waFUCC8NBjyAc7_bF25RHA
 
 ### Pêcheurs Amateurs du Léman P.A.L. vs (club ou organisation)
@@ -736,7 +352,6 @@
 ### Pêcheurs en rivière section Aubonne (club ou organisation)
 - Activités : Pêche
 - Adresse : Aubonne
-- Description : Sources: https://www.localcities.ch/fr/associations/aubonne/6665/299683
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=eLEzNfqO2Szxe0Uy84g-_A
 
 ### Pêcheurs en rivières (club ou organisation)
@@ -748,13 +363,12 @@
 ### Pêcheurs en rivières de la Broye Fribourgeoise, Fétigny (club ou organisation)
 - Activités : Pêche
 - Adresse : Fétigny-Ménières
-- Description : Sources: https://www.localcities.ch/fr/associations/fetigny-menieres/2721/301007
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=NMyJEB1s8u2d5rG5Q9riFQ
 
 ### Pêcheurs en rivières Ormonts-Leysin (club ou organisation)
 - Activités : Pêche
 - Adresse : Leysin
-- Description : Sources: https://www.localcities.ch/fr/associations/leysin/6669/307166 https://leysin.ch/local/societes-locales/ https://www.localcities.ch/fr/associations/ormont-dessous/6653/307166 https://www.localcities.ch/fr/associations/ormont-dessus/6649/307166
+- Description : Sources: https://leysin.ch/local/societes-locales/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4w_KXs-Y5h54-EeUyz1Oog
 
 ### Pêcheurs sportifs Vallée de (club ou organisation)
@@ -767,31 +381,26 @@
 ### Pesca club Novazzano (club ou organisation)
 - Activités : Pêche
 - Adresse : Novazzano
-- Description : Sources: https://www.localcities.ch/fr/associations/novazzano/6573/122844
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=dSbPRvTvZv4mFCdUMI4YHA
 
 ### PESCA SPORTIVA (club ou organisation)
 - Activités : Pêche
 - Adresse : Quinto
-- Description : Sources: https://www.localcities.ch/fr/associations/quinto/6241/121704
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=hoO1uPzFmhRqOhFHUWr1mw
 
 ### Pescatori Capriasca .. (club ou organisation)
 - Activités : Pêche
 - Adresse : Capriasca
-- Description : Sources: https://www.localcities.ch/fr/associations/capriasca/6477/125340
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=v5zUUUZ4LbZ5TNgFDkDF4w
 
 ### Reusstaler Fliegenfischerclub (club ou organisation)
 - Activités : Pêche
 - Adresse : Lupfig
-- Description : Sources: https://www.localcities.ch/fr/associations/lupfig/5261/293414
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=CQcRGcxDbHtZg1Pn1WHPMA
 
 ### Rheinfischerverein am St.Gallischen Rhein (club ou organisation)
 - Activités : Pêche
 - Adresse : Oberegg
-- Description : Sources: https://www.localcities.ch/fr/associations/oberegg/4249/209392
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=dpet0rILakaenDtU38aTnA
 
 ### Riverside Fliegenfischer Club Suhrental (club ou organisation)
@@ -809,7 +418,7 @@
 ### Seefischerverein Erlach (club ou organisation)
 - Activités : Pêche
 - Adresse : Erlach
-- Description : Sources: https://www.localcities.ch/fr/associations/erlach/1053/32080 https://www.erlach.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.erlach.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=WTb_yhdTsFpklYQwmWiA1A
 
 ### Seefischerverein Heidsee (club ou organisation)
@@ -822,37 +431,32 @@
 - Activités : Pêche
 - Adresses : Biel/Bienne; Sutz-Lattrigen
 - Site web : http://sportfischerverein-sutz-lattrigen.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/294026 https://www.sutz-lattrigen.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.sutz-lattrigen.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=KKTEbbrUpudJRWNYplIOCg
 
 ### Seesportfischerverein Zürich und Zollikon (club ou organisation)
 - Activités : Pêche
 - Adresse : Greifensee
-- Description : Sources: https://www.localcities.ch/fr/associations/greifensee/469/172592
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=_UN-UDPBxzZMBqmCqMMbQw
 
 ### Sezione Pescatori Agno Bacino-Sud (club ou organisation)
 - Activités : Pêche
 - Adresse : Bioggio
-- Description : Sources: https://www.localcities.ch/fr/associations/bioggio/6333/126276
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=u4vIInRQY4S_HGoG8MST3A
 
 ### Sezione pescatori malcantonese (club ou organisation)
 - Activités : Pêche
 - Adresse : Caslano
-- Description : Sources: https://www.localcities.ch/fr/associations/caslano/6373/126180
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=MZLywHDP2MTB7ymR_MPdjQ
 
 ### Sociatione Pesca Sportiva „il Delfino“, Gelterkinden (club ou organisation)
 - Activités : Pêche
 - Adresse : Oensingen
-- Description : Sources: https://www.localcities.ch/fr/associations/oensingen/3261/64140
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FueqAHDe-wKUN0orkCbf2A
 
 ### Società di pesca “La Leventinese” (club ou organisation)
 - Activités : Pêche
 - Adresse : Faido
-- Description : Sources: https://www.localcities.ch/fr/associations/faido/6213/121512
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=67S9EmFk_QPxS8vG-2L8Bw
 
 ### Società di pesca Alta Leventina (club ou organisation)
@@ -864,13 +468,11 @@
 ### Società pesca Moesa (club ou organisation)
 - Activités : Pêche
 - Adresse : Grono
-- Description : Sources: https://www.localcities.ch/fr/associations/grono/4901/294234
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=5gHGLwuxNHQLAxkw0FIPVw
 
 ### Società pescatori Bregaglia (club ou organisation)
 - Activités : Pêche
 - Adresse : Bregaglia
-- Description : Sources: https://www.localcities.ch/fr/associations/bregaglia/4821/137468
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pWtfC8vEtKiR_DQGM26N4Q
 
 ### Società Pescatori di Vallemaggia , 6676 Bignasco (club ou organisation)
@@ -882,13 +484,11 @@
 ### Società Pescatori Poschiavo (club ou organisation)
 - Activités : Pêche
 - Adresse : Poschiavo
-- Description : Sources: https://www.localcities.ch/fr/associations/poschiavo/4589/294198
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=wTKzeJNxJkg_oOwHQgwqYg
 
 ### Société de pêche "Le Héron" (club ou organisation)
 - Activités : Pêche
 - Adresse : Lajoux (JU)
-- Description : Sources: https://www.localcities.ch/fr/associations/lajoux-ju/8833/304043
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=umkIQMSNirmFvGknpGs7EA
 
 ### Société de pêche « L'Etang » (club ou organisation)
@@ -899,7 +499,6 @@
 ### Société de pêche « L’Etang » (club ou organisation)
 - Activités : Pêche
 - Adresse : Vendlincourt
-- Description : Sources: https://www.localcities.ch/fr/associations/vendlincourt/8865/303375
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pPrPMqGgWWYEM0NToXYtwg
 
 ### Société de Pêche « Les Platons » (club ou organisation)
@@ -917,7 +516,6 @@
 ### Société de Pêche (Val-de-Charmey) (club ou organisation)
 - Activités : Pêche
 - Adresse : Val-de-Charmey
-- Description : Sources: https://www.localcities.ch/fr/associations/val-de-charmey/2937/3996
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=9j-jlP15ITJFigFduAPraA
 
 ### Société de pêche Basse-Gruyère (club ou organisation)
@@ -937,13 +535,11 @@
 ### Société de pêche de Broc et environs (club ou organisation)
 - Activités : Pêche
 - Adresse : Broc
-- Description : Sources: https://www.localcities.ch/fr/associations/broc/2885/3912
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=thWgAxJsqHHRf4q_lD9DmA
 
 ### Société de pêche de Champex (club ou organisation)
 - Activités : Pêche
 - Adresse : Orsières
-- Description : Sources: https://www.localcities.ch/fr/associations/orsieres/7933/7604
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=524lKzgwnpEdZNTsYSwNBA
 
 ### Société de pêche de l'Etang de la Gruère (club ou organisation)
@@ -955,7 +551,7 @@
 ### Société de pêche de l'étang de Plain-de-Saigne (club ou organisation)
 - Activités : Pêche
 - Adresse : Montfaucon
-- Description : Sources: https://www.localcities.ch/fr/associations/montfaucon/8773/303319 https://www.montfaucon.ch/societes-locales
+- Description : Sources: https://www.montfaucon.ch/societes-locales
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=kOkW4rF01OfobtSEkf0xkw
 
 ### Société de Pêche de la Sonnaz (club ou organisation)
@@ -968,7 +564,7 @@
 ### Société de pêche de Marly et environs (club ou organisation)
 - Activités : Pêche
 - Adresse : Marly
-- Description : Sources: https://www.localcities.ch/fr/associations/marly/3033/300151 https://www.marly.ch/sports https://www.localcities.ch/fr/associations/gibloux/3069/6096
+- Description : Sources: https://www.marly.ch/sports
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6FY19XQ-R8RUDVItMpTm8w
 
 ### Société de pêche L'APRON de Soubey (club ou organisation)
@@ -980,37 +576,33 @@
 ### Société de pêche L’APRON de Soubey (club ou organisation)
 - Activités : Pêche
 - Adresse : Soubey
-- Description : Sources: https://www.localcities.ch/fr/associations/soubey/8777/300395 https://www.soubey.ch/societes-locales/
+- Description : Sources: https://www.soubey.ch/societes-locales/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=laEexqo51KcGVs1wOxzmaw
 
 ### Société de pêche La Montagnettaz (club ou organisation)
 - Activités : Pêche
 - Adresse : Corbières
-- Description : Sources: https://www.localcities.ch/fr/associations/corbieres/2881/305051 https://corbieres.ch/intersocietes/
+- Description : Sources: https://corbieres.ch/intersocietes/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=UvgzbxmfvHE245GrCp3nDQ
 
 ### Société des Pêcheurs (Ayent) (club ou organisation)
 - Activités : Pêche
 - Adresse : Ayent
-- Description : Sources: https://www.localcities.ch/fr/associations/ayent/7957/8068
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=VqcSVaEtF0PrN4i_WSxXKg
 
 ### Société des Pêcheurs (Cortébert) (club ou organisation)
 - Activités : Pêche
 - Adresse : Cortébert
-- Description : Sources: https://www.localcities.ch/fr/associations/cortebert/1001/304167
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=2Q0wIiS18RUtYM6hxbUs4Q
 
 ### Société des pêcheurs (Court) (club ou organisation)
 - Activités : Pêche
 - Adresse : Court
-- Description : Sources: https://www.localcities.ch/fr/associations/court/1465/11820
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=pZlheeN7HfxMpDgM2vQYlg
 
 ### SOCIETE DES PECHEURS (Moutier) (club ou organisation)
 - Activités : Pêche
 - Adresse : Moutier
-- Description : Sources: https://www.localcities.ch/fr/associations/moutier/1449/278081
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ON8i7l5bbQ_GYiwO8rrQ-g
 
 ### Société des pêcheurs de la Haute Areuse (club ou organisation)
@@ -1022,13 +614,11 @@
 ### Société des pêcheurs du Vieux-Emosson (club ou organisation)
 - Activités : Pêche
 - Adresse : Finhaut
-- Description : Sources: https://www.localcities.ch/fr/associations/finhaut/8253/301387
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=bXZf3OiXf2-elcl1QS9R7g
 
 ### Société des pêcheurs en rivières (club ou organisation)
 - Activités : Pêche
 - Adresse : Les Clées
-- Description : Sources: https://www.localcities.ch/fr/associations/les-clees/7497/296170
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=YOXlJ6nRYsNnfXw3sO-pKQ
 
 ### Société des Petits Pêcheurs de Nyon (FIPAL) (club ou organisation)
@@ -1040,7 +630,7 @@
 ### Société sportive des pêcheurs "La Suze" (club ou organisation)
 - Activités : Pêche
 - Adresse : Sauge
-- Description : Sources: https://www.localcities.ch/fr/associations/sauge/1049/304611 https://www.sauge-jb.ch/index.php?option=com_content&view=article&id=18&Itemid=122
+- Description : Sources: https://www.sauge-jb.ch/index.php?option=com_content&view=article&id=18&Itemid=122
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=uFnxwJmnxeXpYJgUTGODCQ
 
 ### Société Vaudoise des Pêcheurs en Rivières (club ou organisation)
@@ -1052,29 +642,386 @@
 ### Société vaudoise des pêcheurs en rivières - section Montreux (club ou organisation)
 - Activités : Pêche
 - Adresse : Montreux
-- Description : Sources: https://www.localcities.ch/fr/associations/montreux/7725/222823
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=mEsuD0I8D-gmKrezZMab6g
 
 ### Sportfischer Arlesheim (club ou organisation)
 - Activités : Pêche
 - Adresse : Arlesheim
-- Description : Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/46736 https://www.arlesheim.ch/de/vereinsverzeichnis/
+- Description : Sources: https://www.arlesheim.ch/de/vereinsverzeichnis/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4JsbUIIix_3R1zsMMxjedg
 
 ### Sportfischer Lauerzersee (club ou organisation)
 - Activités : Pêche
 - Adresse : Ingenbohl
-- Description : Sources: https://www.localcities.ch/fr/associations/ingenbohl/2545/116676
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=QzE8GzZ8jw11AAFn1nGqyg
 
 ### Sportfischer Mörigen (club ou organisation)
 - Activités : Pêche
 - Adresse : Mörigen
-- Description : Sources: https://www.localcities.ch/fr/associations/morigen/1585/11192
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FkuhPoTcNhwogAVgX2uZvw
 
 ### Sportfischer Muri-Gümligen (club ou organisation)
 - Activités : Pêche
 - Adresse : Bern
-- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/12772
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=N8hWZqihDTeQ1LcjRlUyaA
+
+### Sportfischer Schaffhausen (club ou organisation)
+- Activités : Pêche
+- Adresse : Schaffhausen
+- Description : Sources: https://www.localcities.ch/fr/associations/schaffhausen/4109/295178
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RB9Fd2meE_DUnXlA6Hm2nA
+
+### Sportfischer Thur II Bischofszell (club ou organisation)
+- Activités : Pêche
+- Adresse : Bischofszell
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Mc2qYFzKOalfruijpJiIzg
+
+### Sportfischer Verein Höngg (club ou organisation)
+- Activités : Pêche
+- Adresse : Thalwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TUi7LmUDurdlindW_fZK2Q
+
+### Sportfischer Verein Team Rotfeder 06 (club ou organisation)
+- Activités : Pêche
+- Adresse : Oensingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FY2N6Oy_ZG4lTvd8TsSV2Q
+
+### Sportfischer Vitznau (club ou organisation)
+- Activités : Pêche
+- Adresse : Vitznau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WCQxMUp3tfaYpt2fWI4L5A
+
+### Sportfischer- und Casting Club Glarus (club ou organisation)
+- Activités : Pêche
+- Adresse : Glarus Nord
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WfV8YvShzZ6qGZTH1FBX-A
+
+### Sportfischer-Club Reigoldswil (club ou organisation)
+- Activités : Pêche
+- Adresse : Reigoldswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z8jGn8IJ8yDTloV4HjqmTA
+
+### Sportfischer-Verein Wohlen (club ou organisation)
+- Activités : Pêche
+- Adresse : Wohlen (AG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nFbr3dF2l9Wf-LA1pK-eHA
+
+### Sportfischer-Vereinigung Kloster Fahr Unterengstringen (club ou organisation)
+- Activités : Pêche
+- Adresse : Unterengstringen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bYEVwburJIf4q1RFpmguXw
+
+### Sportfischereiverein Lommis-Lauchetal (club ou organisation)
+- Activités : Pêche
+- Adresse : Lommis
+- Description : Sources: https://lommis.ch/leben/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rsnu0RSAlSj9IfOo6GNlyw
+
+### Sportfischerteam Barracuda, Möhlin (club ou organisation)
+- Activités : Pêche
+- Adresse : Möhlin
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=22T3s-yVXqOAJOxzPzYuhQ
+
+### Sportfischerverein 3 Tannen (club ou organisation)
+- Activités : Pêche
+- Adresse : Kappel (SO)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=RlmTMrV71CcJ-m3apVjH7g
+
+### Sportfischerverein Altenrhein (club ou organisation)
+- Activités : Pêche
+- Adresse : St. Gallen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7dYxjopKSLKPYCg1qNx4fw
+
+### Sportfischerverein Altnau (club ou organisation)
+- Activités : Pêche
+- Adresse : Gossau (SG)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=y_3Eoa5kTLW-D6Nb3-GG0Q
+
+### Sportfischerverein am Greifensee Uster (club ou organisation)
+- Activités : Pêche
+- Adresse : Uster
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jlM9KJYPR-BEYwz2MKKd9w
+
+### Sportfischerverein am Türlersee (club ou organisation)
+- Activités : Pêche
+- Adresse : Aeugst am Albis
+- Description : Sources: https://www.aeugst-albis.ch/leben/vereine.html/25
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Jr7RkbRzxfUYZ8JvqEXJHA
+
+### Sportfischerverein Baldeggersee (club ou organisation)
+- Activités : Pêche
+- Adresse : Hochdorf
+- Description : Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NI2h3uKdHJIWACTDeY6WPQ
+
+### Sportfischerverein Baldeggersee (Hochdorf) (club ou organisation)
+- Activités : Pêche
+- Adresse : Hochdorf
+- Description : Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iFvbvvBP5pUKcmDwJC-AxA
+
+### Sportfischerverein Baldeggersee (Horw) (club ou organisation)
+- Activités : Pêche
+- Adresse : Horw
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-l9NtvRs0FYByTjPglc0Sg
+
+### Sportfischerverein Bezirk Brig (club ou organisation)
+- Activités : Pêche
+- Adresse : Brig-Glis
+- Description : Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BSkkvXhq2cwHWBGaC6cq2w
+
+### Sportfischerverein Bezirk Brig Nyffenegger Roger (club ou organisation)
+- Activités : Pêche
+- Adresse : Naters
+- Site web : https://www.fischerverein-brig.ch/
+- Description : Sources: https://www.naters.ch/entdecken-erleben/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3dQxbcdOjIzOZk-S48mn_w
+
+### Sportfischerverein Bezirk Visp (club ou organisation)
+- Activités : Pêche
+- Adresse : Visp
+- Description : Sources: https://gemeinde.graechen.ch/vereine/ https://www.baltschieder.ch/leben-und-freizeit/freizeit-tourismus/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3eZQvppjGCTluiRbxSilGA
+
+### Sportfischerverein Bremgarten (SFVB) (club ou organisation)
+- Activités : Pêche
+- Adresse : Oberwil-Lieli
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Wp9eb6BOOtduoPF7PMXg0A
+
+### Sportfischerverein Fulenbach (club ou organisation)
+- Activités : Pêche
+- Adresse : Fulenbach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rurQQXnHtHOxldTxWGMbVQ
+
+### Sportfischerverein Glattal (club ou organisation)
+- Activités : Pêche
+- Adresse : Dübendorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d2Q2ZYDYB9xllxDlDon-fg
+
+### Sportfischerverein Glattfelden und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Glattfelden
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DCdzvTGaFuu4CFWEn75IzQ
+
+### Sportfischerverein Hallwilersee (club ou organisation)
+- Activités : Pêche
+- Adresse : Meisterschwanden
+- Description : Sources: https://www.meisterschwanden.ch/dorfleben/vereine.html/83
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lR7BAI_qx4pqdbFiRzO_mQ
+
+### Sportfischerverein Hard Zürich (club ou organisation)
+- Activités : Pêche
+- Adresse : Zürich
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_SKM2GU0N0bZaDNXll7YCw
+
+### Sportfischerverein Hauptwil (club ou organisation)
+- Activités : Pêche
+- Adresse : Hauptwil-Gottshaus
+- Description : Sources: https://www.hauptwil-gottshaus.ch/freizeit/vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=22pTq8n9201C2biPQd1PUg
+
+### Sportfischerverein Höfe (club ou organisation)
+- Activités : Pêche
+- Adresse : Freienbach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SacrmdaljAsN-BF6INKBIA
+
+### Sportfischerverein Ins (club ou organisation)
+- Activités : Pêche
+- Adresse : Vinelz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9-5uUK35CJYWEUyqw45jFw
+
+### Sportfischerverein Koblenz (club ou organisation)
+- Activités : Pêche
+- Adresse : Koblenz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=KLwbRhnZxLTIvbgv8BzEAg
+
+### Sportfischerverein Kreuzlingen (club ou organisation)
+- Activités : Pêche
+- Adresse : Kreuzlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oU7D8Jiz0PNJPp8rgoOBIA
+
+### Sportfischerverein La Truite (club ou organisation)
+- Activités : Pêche
+- Adresse : Basel
+- Description : Sources: https://www.localcities.ch/fr/associations/basel/3681/293482
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=S83cJA5eFyubuKRAio7zJQ
+
+### Sportfischerverein Le Saumon (club ou organisation)
+- Activités : Pêche
+- Adresse : Pratteln
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=M3Wa9-XSs92lAygiCygViw
+
+### Sportfischerverein Lengnau & Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Meinisberg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=E71ZeRcTiUe05EsLyTM-8w
+
+### Sportfischerverein Lengnau und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Lengnau (BE)
+- Description : Sources: https://www.lengnau.ch/themen/freizeit/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=gEpRz0tPDKrU2dPVFw0cKg
+
+### Sportfischerverein Lenzburg – Seon (club ou organisation)
+- Activités : Pêche
+- Adresse : Niederlenz
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lXDPHTsrtdSrX9_vtfokyQ
+
+### Sportfischerverein Lutersee (club ou organisation)
+- Activités : Pêche
+- Adresse : Wolfenschiessen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oTdOh3xbDDb7fQXpBLyHMA
+
+### Sportfischerverein Lyss (club ou organisation)
+- Activités : Pêche
+- Adresse : Lyss
+- Description : Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r9YkVK5Tf2HXfAF6KOkuwg
+
+### Sportfischerverein March (club ou organisation)
+- Activités : Pêche
+- Adresses : Lachen; Altendorf
+- Description : Sources: https://www.localcities.ch/fr/associations/lachen/2537/188340 https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25 https://www.altendorf.ch/freizeit-kultur/vereine.html/111
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Daj00AC-8bFZI4rPcHcYBQ
+
+### Sportfischerverein Maur und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Maur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=n0puierqJUURroqoiRBGUg
+
+### Sportfischerverein Meisterschwanden (club ou organisation)
+- Activités : Pêche
+- Adresse : Reinach (AG)
+- Description : Sources: https://www.localcities.ch/fr/associations/reinach-ag/5425/88708
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cC18bMKEHQ-nPxnXQsQl6g
+
+### Sportfischerverein Niederurnen (club ou organisation)
+- Activités : Pêche
+- Adresse : Glarus Nord
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=H-gyn5SFxFI52f052kxEcQ
+
+### Sportfischerverein Oetwil an der Limmat (club ou organisation)
+- Activités : Pêche
+- Adresse : Oetwil an der Limmat
+- Description : Sources: https://www.localcities.ch/fr/associations/oetwil-an-der-limmat/645/191416
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NJ1whzC5FnesVMMyRMjX8A
+
+### Sportfischerverein rechtes Thunerseeufer (club ou organisation)
+- Activités : Pêche
+- Adresse : Thun
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OSoadlD_aHgIyMSuWjdU0g
+
+### Sportfischerverein Richterswil-Wädenswil (club ou organisation)
+- Activités : Pêche
+- Adresse : Richterswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_ZXw33tCdQPzPLP3lI_aEg
+
+### Sportfischerverein Rüttenen (club ou organisation)
+- Activités : Pêche
+- Adresse : Rüttenen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=QMn0aguDHoVcay8JFVaB-Q
+
+### Sportfischerverein Samnaun (club ou organisation)
+- Activités : Pêche
+- Adresse : Samnaun
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wNKrdKG4BSpvrC-TGG5JcA
+
+### Sportfischerverein Schwarzenburg und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Schwarzenburg
+- Description : Sources: https://www.localcities.ch/fr/associations/bern/801/13180 https://www.schwarzenburg.ch/freizeit/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ASJuxSd9YGmal1DrFQKdfA
+
+### Sportfischerverein Sirnach-Münchwilen und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Sirnach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=idcXx3YuvUeMiAIUYiEJhg
+
+### Sportfischerverein Sutz-Lattrigen (club ou organisation)
+- Activités : Pêche
+- Adresse : Mörigen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7mDFw59ua2GDUTyg9zWWCg
+
+### Sportfischerverein Thusis und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Thusis
+- Description : Sources: https://thusis.ch/gesellschaft/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mNOwqwG4hJ2y527NcQG9zA
+
+### Sportfischerverein UBS (club ou organisation)
+- Activités : Pêche
+- Adresse : Zürich
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=vKtDKfhd7t_CC58URlqRQA
+
+### Sportfischerverein Uesslingen (club ou organisation)
+- Activités : Pêche
+- Adresse : Uesslingen-Buch
+- Description : Sources: https://www.uesslingen-buch.ch/leben/vereine/uebersicht-vereine.html/58
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7a17pZRTWgYX-_hUaP3NbQ
+
+### Sportfischerverein Vully und Umgebung (club ou organisation)
+- Activités : Pêche
+- Adresse : Düdingen
+- Description : Sources: https://www.localcities.ch/fr/associations/dudingen/3177/19980
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=m-8dF8pZuWvMj_r-fXekqg
+
+### Sportfischerverein Walensee (club ou organisation)
+- Activités : Pêche
+- Adresse : Walenstadt
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=z2x9zM5bvJBducBQlL08rQ
+
+### Sportfischerverein Zürcher Oberland (club ou organisation)
+- Activités : Pêche
+- Adresse : Rüti (ZH)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hBEUsWkzzQe2IwCxHMw9Ww
+
+### Sportfischerverein Zürich (club ou organisation)
+- Activités : Pêche
+- Adresse : Zürich
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hRxUbFpyRU36t3yxIWXOoA
+
+### Sportfischervereinigung Sihl und Alp (club ou organisation)
+- Activités : Pêche
+- Adresse : Freienbach
+- Description : Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186448
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nHC-qCRBWxsSB_tgjxxGlQ
+
+### Sté de Pêche « Etang Monnier » (club ou organisation)
+- Activités : Pêche
+- Adresse : Basse-Vendline
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sBLv0VZyIR2XqUUlwhWdJg
+
+### Sté Vaudoise des Pêcheurs en Rivières (club ou organisation)
+- Activités : Pêche
+- Adresse : L'Isle
+- Description : Sources: https://www.localcities.ch/fr/associations/l-isle/6841/305846
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=VrsxxvDLwYyl2JoUE4eSog
+
+### UNIUN DA PESCADURS / FISCHERVEREIN PARDIALA, (club ou organisation)
+- Activités : Pêche
+- Adresse : Breil/Brigels
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NQ0sJ76q_aj14A0rXtdmgQ
+
+### Uniun da pescadurs Tujetsch / Fischerverein Tujetsch (club ou organisation)
+- Activités : Pêche
+- Adresse : Tujetsch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iPpnYpbMC45VE3H1RLpmXg
+
+### Verein für Bodensee-Fischereimuseum Ermatingen (club ou organisation)
+- Activités : Pêche
+- Adresse : Ermatingen
+- Site web : https://www.vereinbodenseefischereimuseum.ch/
+- Description : Sources: https://www.ermatingen.ch/de/Leben-am-Untersee/Freizeit,-Kultur,-Vereine/Vereine
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hE3w7Wi1c6ycI2Lhw2BX2g
+
+### Vereinigte Fischereivereine Aarau-Brugg (club ou organisation)
+- Activités : Pêche
+- Adresse : Brugg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bzWJj6O6mXM2mBc1xLiINQ
+
+### Zuger Fischereiverein (club ou organisation)
+- Activités : Pêche
+- Adresse : Zug
+- Description : Sources: https://www.localcities.ch/fr/associations/zug/2677/108304
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Oq2e4YCssojwBBzsQDkQLw
