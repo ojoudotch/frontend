@@ -1,0 +1,274 @@
+{
+  "_preload-helper-BC-nrc9z.js": {
+    "file": "assets/preload-helper-BC-nrc9z.js",
+    "name": "preload-helper"
+  },
+  "_rolldown-runtime-hePW80VL.js": {
+    "file": "assets/rolldown-runtime-hePW80VL.js",
+    "name": "rolldown-runtime"
+  },
+  "client/activities/aikido.svg": {
+    "file": "assets/aikido-BJgGcCcW.svg",
+    "src": "client/activities/aikido.svg"
+  },
+  "client/activities/athletics.svg": {
+    "file": "assets/athletics-uN4HDv1O.svg",
+    "src": "client/activities/athletics.svg"
+  },
+  "client/activities/badminton.svg": {
+    "file": "assets/badminton-DwTMZomv.svg",
+    "src": "client/activities/badminton.svg"
+  },
+  "client/activities/basketball.svg": {
+    "file": "assets/basketball-B4epJ1NG.svg",
+    "src": "client/activities/basketball.svg"
+  },
+  "client/activities/boxing.svg": {
+    "file": "assets/boxing-0QJHhpWz.svg",
+    "src": "client/activities/boxing.svg"
+  },
+  "client/activities/chess.svg": {
+    "file": "assets/chess-BCKl6W1k.svg",
+    "src": "client/activities/chess.svg"
+  },
+  "client/activities/cricket.svg": {
+    "file": "assets/cricket-DEp8TROB.svg",
+    "src": "client/activities/cricket.svg"
+  },
+  "client/activities/cycling.svg": {
+    "file": "assets/cycling-CXu0zn2N.svg",
+    "src": "client/activities/cycling.svg"
+  },
+  "client/activities/dance.svg": {
+    "file": "assets/dance-D8JojcEb.svg",
+    "src": "client/activities/dance.svg"
+  },
+  "client/activities/football.svg": {
+    "file": "assets/football-Dk2f20Nj.svg",
+    "src": "client/activities/football.svg"
+  },
+  "client/activities/gymnastics.svg": {
+    "file": "assets/gymnastics-GviBUlOR.svg",
+    "src": "client/activities/gymnastics.svg"
+  },
+  "client/activities/handball.svg": {
+    "file": "assets/handball-D9dojJFh.svg",
+    "src": "client/activities/handball.svg"
+  },
+  "client/activities/health-parcours.svg": {
+    "file": "assets/outdoor-gym-DcBxglFh.svg",
+    "src": "client/activities/health-parcours.svg"
+  },
+  "client/activities/ice-hockey.svg": {
+    "file": "assets/ice-hockey-C7SnMKix.svg",
+    "src": "client/activities/ice-hockey.svg"
+  },
+  "client/activities/ice-skating.svg": {
+    "file": "assets/ice-skating-BnM7vSE7.svg",
+    "src": "client/activities/ice-skating.svg"
+  },
+  "client/activities/indoor-swimming-pool.svg": {
+    "file": "assets/indoor-swimming-pool-DI_hTNjk.svg",
+    "src": "client/activities/indoor-swimming-pool.svg"
+  },
+  "client/activities/judo.svg": {
+    "file": "assets/judo-E4b_hNDq.svg",
+    "src": "client/activities/judo.svg"
+  },
+  "client/activities/krav-maga.svg": {
+    "file": "assets/krav-maga-BT2dtfQV.svg",
+    "src": "client/activities/krav-maga.svg"
+  },
+  "client/activities/martial-arts.svg": {
+    "file": "assets/martial-arts-BGmqK6X6.svg",
+    "src": "client/activities/martial-arts.svg"
+  },
+  "client/activities/music.svg": {
+    "file": "assets/music-Do5q1sax.svg",
+    "src": "client/activities/music.svg"
+  },
+  "client/activities/outdoor-gym.svg": {
+    "file": "assets/outdoor-gym-DcBxglFh.svg",
+    "src": "client/activities/health-parcours.svg"
+  },
+  "client/activities/petanque.svg": {
+    "file": "assets/petanque-DhHHWHFt.svg",
+    "src": "client/activities/petanque.svg"
+  },
+  "client/activities/shooting.svg": {
+    "file": "assets/shooting-Bb7ghY8G.svg",
+    "src": "client/activities/shooting.svg"
+  },
+  "client/activities/skate-park.svg": {
+    "file": "assets/skate-park-BsJaCtj4.svg",
+    "src": "client/activities/skate-park.svg"
+  },
+  "client/activities/skiing.svg": {
+    "file": "assets/skiing-CpPEoOHw.svg",
+    "src": "client/activities/skiing.svg"
+  },
+  "client/activities/squash.svg": {
+    "file": "assets/squash-Bep5pqg9.svg",
+    "src": "client/activities/squash.svg"
+  },
+  "client/activities/swimming.svg": {
+    "file": "assets/swimming-CSAcqv-K.svg",
+    "src": "client/activities/swimming.svg"
+  },
+  "client/activities/table-tennis.svg": {
+    "file": "assets/table-tennis-Ckfb0xCd.svg",
+    "src": "client/activities/table-tennis.svg"
+  },
+  "client/activities/tennis.svg": {
+    "file": "assets/tennis-BcFEkgLt.svg",
+    "src": "client/activities/tennis.svg"
+  },
+  "client/activities/volleyball.svg": {
+    "file": "assets/volleyball-DWg6caRg.svg",
+    "src": "client/activities/volleyball.svg"
+  },
+  "client/activities/yoga.svg": {
+    "file": "assets/yoga-BFzg9ZBH.svg",
+    "src": "client/activities/yoga.svg"
+  },
+  "client/fonts/commissioner-normal-ext.woff2": {
+    "file": "assets/commissioner-normal-ext-CkQ52iWu.woff2",
+    "src": "client/fonts/commissioner-normal-ext.woff2"
+  },
+  "client/fonts/commissioner-normal-latin.woff2": {
+    "file": "assets/commissioner-normal-latin-DH9EmWm8.woff2",
+    "src": "client/fonts/commissioner-normal-latin.woff2"
+  },
+  "client/fonts/inter-italic-ext.woff2": {
+    "file": "assets/inter-italic-ext-D6ke0lXJ.woff2",
+    "src": "client/fonts/inter-italic-ext.woff2"
+  },
+  "client/fonts/inter-italic-latin.woff2": {
+    "file": "assets/inter-italic-latin-CFePW7Dw.woff2",
+    "src": "client/fonts/inter-italic-latin.woff2"
+  },
+  "client/fonts/inter-normal-ext.woff2": {
+    "file": "assets/inter-normal-ext-B_-bZUTo.woff2",
+    "src": "client/fonts/inter-normal-ext.woff2"
+  },
+  "client/fonts/inter-normal-latin.woff2": {
+    "file": "assets/inter-normal-latin-8kRkwJBP.woff2",
+    "src": "client/fonts/inter-normal-latin.woff2"
+  },
+  "client/icon.png": {
+    "file": "assets/icon-DsQO2RUO.png",
+    "src": "client/icon.png"
+  },
+  "client/icon.svg": {
+    "file": "assets/icon-BjSeRj-F.svg",
+    "src": "client/icon.svg"
+  },
+  "client/listing-page.ts": {
+    "file": "assets/listing-page-CMz5cGyS.js",
+    "name": "listing-page",
+    "src": "client/listing-page.ts",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-BC-nrc9z.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-CnmoYzKA.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-BC-nrc9z.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
+      "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
+      "shared/qr_bill.ts"
+    ],
+    "css": [
+      "assets/index-Bnfiz-OB.css"
+    ],
+    "assets": [
+      "assets/aikido-BJgGcCcW.svg",
+      "assets/athletics-uN4HDv1O.svg",
+      "assets/badminton-DwTMZomv.svg",
+      "assets/basketball-B4epJ1NG.svg",
+      "assets/boxing-0QJHhpWz.svg",
+      "assets/chess-BCKl6W1k.svg",
+      "assets/cricket-DEp8TROB.svg",
+      "assets/cycling-CXu0zn2N.svg",
+      "assets/dance-D8JojcEb.svg",
+      "assets/football-Dk2f20Nj.svg",
+      "assets/gymnastics-GviBUlOR.svg",
+      "assets/handball-D9dojJFh.svg",
+      "assets/outdoor-gym-DcBxglFh.svg",
+      "assets/ice-hockey-C7SnMKix.svg",
+      "assets/ice-skating-BnM7vSE7.svg",
+      "assets/indoor-swimming-pool-DI_hTNjk.svg",
+      "assets/judo-E4b_hNDq.svg",
+      "assets/krav-maga-BT2dtfQV.svg",
+      "assets/martial-arts-BGmqK6X6.svg",
+      "assets/music-Do5q1sax.svg",
+      "assets/petanque-DhHHWHFt.svg",
+      "assets/shooting-Bb7ghY8G.svg",
+      "assets/skate-park-BsJaCtj4.svg",
+      "assets/skiing-CpPEoOHw.svg",
+      "assets/squash-Bep5pqg9.svg",
+      "assets/swimming-CSAcqv-K.svg",
+      "assets/table-tennis-Ckfb0xCd.svg",
+      "assets/tennis-BcFEkgLt.svg",
+      "assets/volleyball-DWg6caRg.svg",
+      "assets/yoga-BFzg9ZBH.svg",
+      "assets/commissioner-normal-ext-CkQ52iWu.woff2",
+      "assets/commissioner-normal-latin-DH9EmWm8.woff2",
+      "assets/inter-italic-ext-D6ke0lXJ.woff2",
+      "assets/inter-italic-latin-CFePW7Dw.woff2",
+      "assets/inter-normal-ext-B_-bZUTo.woff2",
+      "assets/inter-normal-latin-8kRkwJBP.woff2",
+      "assets/icon-BjSeRj-F.svg",
+      "assets/icon-DsQO2RUO.png"
+    ]
+  },
+  "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/MarkerCluster.css": {
+    "file": "assets/MarkerCluster-CKGHnt6k.css",
+    "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/MarkerCluster.css"
+  },
+  "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js": {
+    "file": "assets/leaflet.markercluster-src-DpTg4qZ1.js",
+    "name": "leaflet.markercluster-src",
+    "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js"
+    ]
+  },
+  "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js": {
+    "file": "assets/leaflet-src-CnwRVwKF.js",
+    "name": "leaflet-src",
+    "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js"
+    ]
+  },
+  "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css": {
+    "file": "assets/leaflet-vh-t_kPv.css",
+    "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css"
+  },
+  "shared/qr_bill.ts": {
+    "file": "assets/qr_bill-C6ieo_e9.js",
+    "name": "qr_bill",
+    "src": "shared/qr_bill.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-hePW80VL.js",
+      "_preload-helper-BC-nrc9z.js",
+      "index.html"
+    ]
+  }
+}
