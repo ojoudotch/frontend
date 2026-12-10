@@ -1,11 +1,7 @@
 {
-  "_preload-helper-BC-nrc9z.js": {
-    "file": "assets/preload-helper-BC-nrc9z.js",
+  "_preload-helper-Bvroio7S.js": {
+    "file": "assets/preload-helper-Bvroio7S.js",
     "name": "preload-helper"
-  },
-  "_rolldown-runtime-hePW80VL.js": {
-    "file": "assets/rolldown-runtime-hePW80VL.js",
-    "name": "rolldown-runtime"
   },
   "client/activities/aikido.svg": {
     "file": "assets/aikido-BJgGcCcW.svg",
@@ -164,26 +160,24 @@
     "src": "client/icon.svg"
   },
   "client/listing-page.ts": {
-    "file": "assets/listing-page-CMz5cGyS.js",
+    "file": "assets/listing-page-QOt_HoGn.js",
     "name": "listing-page",
     "src": "client/listing-page.ts",
     "isEntry": true,
     "imports": [
-      "_rolldown-runtime-hePW80VL.js",
-      "_preload-helper-BC-nrc9z.js"
+      "_preload-helper-Bvroio7S.js"
     ],
     "dynamicImports": [
       "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js"
     ]
   },
   "index.html": {
-    "file": "assets/index-CnmoYzKA.js",
+    "file": "assets/index-JRmwgdyz.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
-      "_rolldown-runtime-hePW80VL.js",
-      "_preload-helper-BC-nrc9z.js"
+      "_preload-helper-Bvroio7S.js"
     ],
     "dynamicImports": [
       "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
@@ -191,7 +185,7 @@
       "shared/qr_bill.ts"
     ],
     "css": [
-      "assets/index-Bnfiz-OB.css"
+      "assets/index-DQY0jkAI.css"
     ],
     "assets": [
       "assets/aikido-BJgGcCcW.svg",
@@ -239,21 +233,21 @@
     "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/MarkerCluster.css"
   },
   "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js": {
-    "file": "assets/leaflet.markercluster-src-DpTg4qZ1.js",
+    "file": "assets/leaflet.markercluster-src-Cl-wxiP2.js",
     "name": "leaflet.markercluster-src",
     "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
     "isDynamicEntry": true,
     "imports": [
-      "_rolldown-runtime-hePW80VL.js"
+      "_preload-helper-Bvroio7S.js"
     ]
   },
   "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js": {
-    "file": "assets/leaflet-src-CnwRVwKF.js",
+    "file": "assets/leaflet-src-DV4lqGsO.js",
     "name": "leaflet-src",
     "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
     "isDynamicEntry": true,
     "imports": [
-      "_rolldown-runtime-hePW80VL.js"
+      "_preload-helper-Bvroio7S.js"
     ]
   },
   "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css": {
@@ -261,14 +255,12 @@
     "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css"
   },
   "shared/qr_bill.ts": {
-    "file": "assets/qr_bill-C6ieo_e9.js",
+    "file": "assets/qr_bill-B97zqKuT.js",
     "name": "qr_bill",
     "src": "shared/qr_bill.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_rolldown-runtime-hePW80VL.js",
-      "_preload-helper-BC-nrc9z.js",
-      "index.html"
+      "_preload-helper-Bvroio7S.js"
     ]
   }
 }
