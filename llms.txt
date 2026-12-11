@@ -7,20 +7,15 @@ The site and its data are in English, French, German, and Italian. Each language
 ## How to answer a question with this data
 
 1. Pick the activity asked about, and the ones the list of activities in the language of the question names as related: a question about ice hockey is also a question about ice rinks, public skating, and drop-in ice hockey.
-2. Where the question names a town or a region, open the list of cantons, then the canton it is in. That file names the activities with listings in the canton, each linking to just those listings, sorted by postal code.
-3. Otherwise read the activity's own file, for the whole country. A long one is split by region (the first digit of the Swiss postal code), so read the region asked about.
-4. Each listing gives its kind, address, times or dates, ages, website, and its page on Ojou. Link to that page in the answer, and say that times change: the club's or place's own website has the last word.
+2. Read the file of each. A long one is split by region (the first digit of the Swiss postal code), so read the region asked about.
+3. Each listing gives its kind, address, times or dates, ages, website, and its page on Ojou. Link to that page in the answer, and say that times change: the club's or place's own website has the last word.
 
 ## Data
 
 - [Activities on Ojou, in English](https://ojou.ch/llms/en/activities.txt)
-- [Cantons on Ojou, in English](https://ojou.ch/llms/en/cantons.txt)
 - [Activités sur Ojou, en français](https://ojou.ch/llms/fr/activities.txt)
-- [Cantons sur Ojou, en français](https://ojou.ch/llms/fr/cantons.txt)
 - [Aktivitäten auf Ojou, auf Deutsch](https://ojou.ch/llms/de/activities.txt)
-- [Kantone auf Ojou, auf Deutsch](https://ojou.ch/llms/de/cantons.txt)
 - [Attività su Ojou, in italiano](https://ojou.ch/llms/it/activities.txt)
-- [Cantoni su Ojou, in italiano](https://ojou.ch/llms/it/cantons.txt)
 
 ## Kinds of listing
 

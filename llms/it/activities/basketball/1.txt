@@ -504,11 +504,6 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bulle/2897/3664
 - Su Ojou: https://ojou.ch/it/scheda/?id=eQAoG36DzQwjaNlnE3V_2g
 
-### Jorat Basket (società o organizzazione)
-- Indirizzo: Mézières
-- Descrizione: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
-- Su Ojou: https://ojou.ch/it/scheda/?id=BcfMpr2tJKPJ3N12l2Q_Nw
-
 ### Romont Basket (società o organizzazione)
 - Indirizzo: Romont (FR)
 - Su Ojou: https://ojou.ch/it/scheda/?id=zmWcukr81O3YM7vlP5ohmg
@@ -517,6 +512,11 @@
 - Indirizzo: Romont (FR)
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/4716
 - Su Ojou: https://ojou.ch/it/scheda/?id=X1yh9Y5OwY3tUHdvX1TaPQ
+
+### Jorat Basket (società o organizzazione)
+- Indirizzo: Mézières
+- Descrizione: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Su Ojou: https://ojou.ch/it/scheda/?id=BcfMpr2tJKPJ3N12l2Q_Nw
 
 ### Courtepin-Courtaman BBC (società o organizzazione)
 - Indirizzo: Fribourg
