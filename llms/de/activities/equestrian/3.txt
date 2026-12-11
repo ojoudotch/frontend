@@ -1,6 +1,6 @@
 # Reiten auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Reiten auf Ojou](https://ojou.ch/llms/de/activities/equestrian.txt). 47 Einträge, nach Postleitzahl sortiert.
+> Teil von [Reiten auf Ojou](https://ojou.ch/llms/de/activities/equestrian.txt). 84 Einträge, nach Postleitzahl sortiert.
 
 ### Kavallerie Bereitermusik Bern (Verein oder Organisation)
 - Aktivitäten: Musik, Reiten
@@ -14,17 +14,24 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OXXq5ca_6j9Y4P89ekPdCQ
 
 ### Reitclub Heimenhaus, Kirchlindach (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Allwetterplatz, Bern
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WYZsCw2LZAPTM-lufu2zkg
 
 ### Reiterinteressengemeinschaft Forst (RIG-Forst) (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Allwetterplatz, Bern
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=19i7zAAAxokd-iRWbs8LQg
 
+### Reitverein Uettligen (Verein oder Organisation)
+- Adresse: Wohlen bei Bern
+- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AqUek-26t0wI0F9WiEn9gg
+
+### Reiter Interessen Gemeinschaft Frienisberg Süd (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kirchlindach/789/13460
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8fjIKx3EY2gaVwwPcXHHJA
+
 ### Reitverein Uettligen und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Meikirch
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Jf4hTY9QR05pznvxWrl9dg
 
@@ -35,7 +42,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=G0CN4TTvCgdsyfxD6T4Hng
 
 ### Kavallerie Reitverein Bolligen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Ittigen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/ittigen/857/14512
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DobgQCYCSvq60FtBgULHdA
@@ -46,62 +52,100 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w4P_Jhn3gAxxZjFWlrqXQw
 
 ### Kavallerie-Reitverein Bolligen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Bolligen
 - Beschreibung: Sources: https://www.bolligen.ch/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L-nijj_dMMFG-qnswmPMeA
 
 ### Reitverein Muri-Worb (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Worb
 - Website: http://www.rv-muriworb.com/
 - Beschreibung: Sources: https://www.worb.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yEpWr7Kg3gVAwyJUWO9QoQ
 
-### Kavallerie Reitverein Konolfingen (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Konolfingen
-- Beschreibung: Sources: https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_5cv1qq843So_ASYmsJzrw
+### Pferdesportfreunde Rüeggisberg (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Beschreibung: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=e2pejXDEYJJI9hoBTdz1ww
 
 ### Reitsportzentrum Eldorado Köniz (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Eldorado, Köniztalstrasse 23, Köniz
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/16632
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lDIAchbDBpuFbLPw3rCUIA
 
-### Reitverein Belp (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Reitsportzentrum Münsingen, Dammweg 1f, Belp
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6QYPZvLteuRcd5AQbSosNw
+### Reitverein Aaretal-Münsingen RVAM (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZonQo2GQAq4a69lvvTWhbg
 
 ### Reiter-Interessen-Gruppe Gerzensee (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Gerzensee
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U-dl8HzQdh1lz_2nTEFhIA
 
 ### Reitverein Seftigen (Kirchdorf (BE)) (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Kirchdorf (BE)
 - Website: http://www.reitverein.ch/
 - Beschreibung: Sources: https://www.kirchdorf-be.ch/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VPbih5TKQz0CbL9Qwmo8gA
 
+### Reitverein Belp (Verein oder Organisation)
+- Adresse: Reitsportzentrum Münsingen, Dammweg 1f, Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6QYPZvLteuRcd5AQbSosNw
+
+### Kavallerie Reitverein Gürbetal (Verein oder Organisation)
+- Adressen: Schwarzenburg; Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=v_GHe2oQlFwjEjWAL7QWTA
+
+### Kavallerie-Reitverein Lyssbachtal (Schwarzenburg) (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cTOLKM6lYBle7CiGUwxpGQ
+
+### Kavallerie-Reitverein Niederscherli (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18748
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8VYsDmo-LAI5nPPe3m7tmQ
+
+### Reitverein Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fl_x8HKCY2ggXiI2E-bmbA
+
+### Kavallerie Reitverein Neuenegg (Verein oder Organisation)
+- Adresse: Neuenegg
+- Beschreibung: Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=i8qW7r2N33LoSKovaf7RFg
+
+### Reitclub Forst Neuenegg (Verein oder Organisation)
+- Adresse: Neuenegg
+- Website: http://www.rcforst.ch/
+- Beschreibung: Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6mcbA3zTLdZM0F-n-dvVlA
+
 ### Kavallerie-Reitverein Laupen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Laupen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kDAhlJxUK_zcHZiyu62jTw
 
 ### Reitclub Saane Laupen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Laupen
 - Beschreibung: Sources: https://laupen.ch/leben/freizeit/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9-otTrg-7PL1hOLg0d3h9A
 
 ### Reitclub Forst (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitanlage Steinlera Düdingen, Bösingen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gLPBdgvk-6X13czFUPg7dw
+
+### Reitverein Mühleberg (Verein oder Organisation)
+- Adresse: Mühleberg
+- Beschreibung: Sources: https://www.muehleberg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k6wMobXie9wI_roULCvFTQ
+
+### Reitverein Center Etter Müntschemier (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3hTcQOYbg90ZBMImrdLXDA
+
+### RAE Reitverein Amt Erlach (Verein oder Organisation)
+- Adresse: Tschugg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3wLn9NOmTuvdwBOMMzDqRQ
 
 ### Pontonier-Fahrverein Ligerz (Verein oder Organisation)
 - Aktivitäten: Pontoniers, Reiten
@@ -110,125 +154,192 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-MYxMZdqyZol6QfTx6U-bA
 
 ### Kavallerie-Reitverein Lyssbachtal (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Lyss
 - Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IwLlY2Csf-hsE-_i1fF9Cw
 
-### Reitverein Team Häberli (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Aarberg
-- Beschreibung: Sources: https://www.aarberg.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=F4ox_GnyugleJwWYIzjU8Q
-
 ### Kavallerie Reitverein Münchenbuchsee und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reithalle, Wierezwil-Rüberi 275a, Rapperswil (BE)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14172
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JsMVVjMQZJ__zz6ABFTFyQ
 
+### Reitverein Amt Büren (Verein oder Organisation)
+- Adresse: Diessbach bei Büren
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6OFlB69IedDYFkFtg3UwnQ
+
+### Reitverein Team Häberli (Verein oder Organisation)
+- Adresse: Aarberg
+- Beschreibung: Sources: https://www.aarberg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F4ox_GnyugleJwWYIzjU8Q
+
+### Verein «Glücksreiter» (Verein oder Organisation)
+- Adresse: Merzligen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XQN3NL1if9mEA2Ho5-Nv5w
+
+### Reitverein Freib. Seebezirk (Verein oder Organisation)
+- Adresse: Greng
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/greng/3085/22472
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1KvB3fxbSH3P45ys797RGw
+
+### Reitverein Freib. Seebezirk RVS (Verein oder Organisation)
+- Adresse: Greng
+- Website: https://www.rv-seebezirk.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/greng/3085/22472
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sXJUARReOGvuQ92BG6RDLg
+
 ### Voltige Gruppe Beluga (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Dotzigen
 - Beschreibung: Sources: https://www.dotzigen.ch/de/dorf/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iKnWlNNo2Iiwkga-aLUr7w
 
 ### Kavallerie-Reitverein Hindelbank (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Kernenried
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uNlYPhULK8TceXywPaHPYw
 
-### Reitsportverein Thörigen (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Thörigen
-- Beschreibung: Sources: https://www.thoerigen.ch/leben/kultur-freizeit.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ekjl2TI-zJ9C80bh99zchA
-
-### Reitverein Wangen und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adressen: Walliswil bei Niederbipp; Wangen an der Aare
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=FOgFfMf39p5RKRV2pZK_sw
-
-### Reitbahngesellschaft Burgdorf (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=OiuXWODOBfZ9a6zt5c2B5Q
-
-### Reitschule Burgdorf (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
-- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EGijARoqd2hAcRQ1Zbx3gw
-
-### Reitverein Untere Emme (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adressen: Reithalle, Wynigenstrasse 3, Burgdorf; Oberburg
-- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=a4vae8g_Uv_7lYoJw_tStQ
-
-### Voltige Team Emme (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
-- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GS7azXmXaTsv6UK8jYLpkA
-
-### Reitverein Heimiswil und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Heimiswil
-- Beschreibung: Sources: https://www.heimiswil.ch/de/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=k7geWskdIaVhixWja-p9NQ
-
-### Reitclub Burgdorf (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Rüdtligen-Alchenflüh
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-AhPmdc0NN5BGLJ8iHJU8A
-
-### Reitverein Untere Emme | Sport (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Ersigen
-- Beschreibung: Sources: https://www.ersigen.ch/directories/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dtAoRJCdbEuxSfUu9edgug
-
 ### Pferdesportfreunde Wolfwil & Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Fraubrunnen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/fraubrunnen/1117/23780
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FplwoUYwqAJm_18VOVwUkg
 
 ### Pferdezucht- und Pferdesportverein Burgdorf (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Fraubrunnen
 - Beschreibung: Sources: https://www.fraubrunnen.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NZHwEsJ7hY2gHEJwbc1Dgw
 
 ### Reitverein Alchenstorf und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Fraubrunnen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/fraubrunnen/1117/23988
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Uv0VEpbgEFx52bOdEZIsUw
 
+### Reitverein Ponyhof Bätterkinden (Verein oder Organisation)
+- Adresse: Bätterkinden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/23888 https://www.baetterkinden.ch/de/freizeit-kultur/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pukI5vv0-Swwy45KXNlBxg
+
+### Kavallerie-Reitverein Hindelbank und Umgebung (Verein oder Organisation)
+- Adresse: Hindelbank
+- Beschreibung: Sources: https://www.hindelbank.ch/de/vereinsverzeichnis/Vereine.php
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AD8YPz5uxwdf1VQ6vMuznA
+
+### Reitverein Herzogenbuchsee und Umgebung (Verein oder Organisation)
+- Adresse: Herzogenbuchsee
+- Beschreibung: Sources: https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aB1WEbVGHhIMJOjEMF2Jtw
+
+### Reitsportverein Thörigen (Verein oder Organisation)
+- Adresse: Thörigen
+- Beschreibung: Sources: https://www.thoerigen.ch/leben/kultur-freizeit.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ekjl2TI-zJ9C80bh99zchA
+
+### Reitverein Ochlenberg (Verein oder Organisation)
+- Adresse: Ochlenberg
+- Beschreibung: Sources: https://www.ochlenberg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=35Qfaf91APBm8BBrf7dlKA
+
+### Kavallerie-Reitverein Wangen an der Aare (Verein oder Organisation)
+- Adresse: Wangen an der Aare
+- Beschreibung: Sources: https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cS6MpoaqOMHOkvLf9GFZXA
+
+### Reitverein Wangen und Umgebung (Verein oder Organisation)
+- Adressen: Walliswil bei Niederbipp; Wangen an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FOgFfMf39p5RKRV2pZK_sw
+
+### Reitbahngesellschaft Burgdorf (Verein oder Organisation)
+- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OiuXWODOBfZ9a6zt5c2B5Q
+
+### Reitschule Burgdorf (Verein oder Organisation)
+- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
+- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EGijARoqd2hAcRQ1Zbx3gw
+
+### Reitverein Untere Emme (Verein oder Organisation)
+- Adressen: Reithalle, Wynigenstrasse 3, Burgdorf; Oberburg
+- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=a4vae8g_Uv_7lYoJw_tStQ
+
+### Voltige Team Emme (Verein oder Organisation)
+- Adresse: Reithalle, Wynigenstrasse 3, Burgdorf
+- Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GS7azXmXaTsv6UK8jYLpkA
+
+### Reitverein Heimiswil und Umgebung (Verein oder Organisation)
+- Adresse: Heimiswil
+- Beschreibung: Sources: https://www.heimiswil.ch/de/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k7geWskdIaVhixWja-p9NQ
+
+### Kavallerie Reitverein Brandis (Verein oder Organisation)
+- Adresse: Hasle bei Burgdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FYqMdslcN-XMYve-fTe5fg
+
+### Reitclub Burgdorf (Verein oder Organisation)
+- Adresse: Rüdtligen-Alchenflüh
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-AhPmdc0NN5BGLJ8iHJU8A
+
+### Reitverein Untere Emme | Sport (Verein oder Organisation)
+- Adresse: Ersigen
+- Beschreibung: Sources: https://www.ersigen.ch/directories/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dtAoRJCdbEuxSfUu9edgug
+
+### Reitverein Willadingen und Umgebung (Verein oder Organisation)
+- Adresse: Koppigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NSlHaE6VfyXd8aj1aA5Z8Q
+
+### Reitverein Fraubrunnen (Verein oder Organisation)
+- Adresse: Utzenstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SDAzZeCc3cZOcvRA13NZbg
+
+### Reitverein Sumiswald (Verein oder Organisation)
+- Adresse: Sumiswald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/sumiswald/2009/27948 https://www.sumiswald.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fd861PgRy47BHz3N_eJ9cQ
+
+### Kavallerie-Reitverein Dürrenroth (Verein oder Organisation)
+- Adresse: Dürrenroth
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4QqaCIf0iBBjIOFREs8k_g
+
+### Kavallerie Reitverein Konolfingen (Verein oder Organisation)
+- Adresse: Konolfingen
+- Beschreibung: Sources: https://www.konolfingen.ch/leben-in-konolfingen/freizeit-kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_5cv1qq843So_ASYmsJzrw
+
+### Reitverein Aaretal-Münsingen (Verein oder Organisation)
+- Adresse: Freimettigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28840
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9nZDZfkF7qlfLHA6-KTVdw
+
+### Oberemmentalischer Reitverein Langnau (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Pqql-JZaxCwEn08_kzn5qQ
+
+### Reitverein Oberemmental, Langnau i.E. (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z0S1ycO2TYTVvq9IZF6TjA
+
+### Rösslifahrverein Trubschachen (Verein oder Organisation)
+- Adresse: Trub
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aqpnPBCdMevnYyRM8OgJvQ
+
 ### Kavallerie Reitverein Thun und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Thun
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qu6ia_7yfL-kg24TSooLBQ
 
 ### Pferdesportverein Thun (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Thun
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fatnC0fA5EFI3IV5uI_gzg
 
-### Reitverein Seftigen (Burgistein) (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Burgistein
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgistein/1705/33016
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wd-IfcNxtOAklI0I0WmVNw
-
 ### Reitverein Seftigen und Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Seftigen
 - Website: https://www.reitverein.ch/
 - Beschreibung: Sources: https://seftigen.ch/dorfleben/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=91zio3ZeIzY3LefcsfBSKQ
+
+### Reitverein Seftigen (Burgistein) (Verein oder Organisation)
+- Adresse: Burgistein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgistein/1705/33016
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wd-IfcNxtOAklI0I0WmVNw
 
 ### Pontonierfahrverein Worblaufen (PFVW) (Verein oder Organisation)
 - Aktivitäten: Pontoniers, Reiten
@@ -236,37 +347,60 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5uY-o0dFODbjtuCFEL9kCQ
 
 ### Reit- und Fahrverein Spiez-Wimmis (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adressen: Spiez; Wimmis
 - Beschreibung: Sources: https://www.spiez.ch/de/vereinsverzeichnis/ https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kUhaub_KfedEpinxga-XMw
 
+### Ponyranch Little-Billy Sunnhalte, Ried (Verein oder Organisation)
+- Adresse: Frutigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LBE7nTzlYBwUAMmhP2eeAw
+
+### Reitverein Kandersteg (Verein oder Organisation)
+- Adresse: Kandersteg
+- Website: http://www.reitverein-kandersteg.ch/
+- Beschreibung: Sources: https://www.gemeindekandersteg.ch/freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P1M9tiMxDFKMlgGKLUoApA
+
 ### Reitverein Niedersimmental (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Erlenbach im Simmental
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AMGBFvGs58t3PxQ2_OXBCg
 
-### Kavallerie Reitverein Interlaken (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Beatenberg
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uwz3_FRCJ9ptSmjOIb9k0A
-
-### PferdeSport-Verein Wyden, Unterseen (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Pferdesportanlage Wyden, Beatenberg
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36216
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=S4r0FbAkQtU2K1Idx4wdTw
+### Reit- und Fahrverein Lenk (Verein oder Organisation)
+- Adresse: Lenk
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aCXey7CRkyvzYf3SVCtZgw
 
 ### Reitschule Voegeli (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Pferdesportanlage Wyden, Unterseen
 - Website: https://reitschulevoegeli.ch/68/home
 - Beschreibung: Sources: https://www.unterseen.ch/informationen/freizeitangebote_unterseen.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7jC_xcr58n1Ybs4F_GTCRA
 
+### Kavallerie Reitverein Interlaken (Verein oder Organisation)
+- Adresse: Beatenberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uwz3_FRCJ9ptSmjOIb9k0A
+
+### PferdeSport-Verein Wyden, Unterseen (Verein oder Organisation)
+- Adresse: Pferdesportanlage Wyden, Beatenberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36216
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S4r0FbAkQtU2K1Idx4wdTw
+
+### Petra Zuber Reitsportverein Oberwallis (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RuyCOWhTkJHjVKmWJGc3bg
+
+### Reitsportverein Oberwallis (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Website: https://www.rsvo.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5Ga0MtNDPWQq5_DPAvISRA
+
 ### Reitverein Cavallo (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Baltschieder
 - Website: http://www.reitsportanlage-cavallo.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/baltschieder/8329/40080 https://www.baltschieder.ch/leben-und-freizeit/freizeit-tourismus/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vUSFCw32e-gaUVgPcU5T8w
+
+### Gebirgsreiter (Verein oder Organisation)
+- Adresse: Riederalp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/riederalp/8157/41088
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gKf35ipGrCD-5VF_KdvHxA

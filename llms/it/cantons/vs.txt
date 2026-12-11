@@ -1,0 +1,81 @@
+# Vallese (VS, Valais, Wallis) su Ojou
+
+> Le attività con annunci su Ojou in questo cantone, e quanti ne ha ognuna. Ognuna porta ai suoi annunci qui. Annunci pubblicati al 2026-12-11.
+
+- [Acquagym](https://ojou.ch/llms/it/cantons/vs/aqua-fitness.txt): 12 annunci
+- [Adaptive sports](https://ojou.ch/llms/it/cantons/vs/adaptive-sports.txt): 6 annunci
+- [Aikido](https://ojou.ch/llms/it/cantons/vs/aikido.txt): 4 annunci
+- [Alpinismo](https://ojou.ch/llms/it/cantons/vs/mountaineering.txt): 23 annunci
+- [Arrampicata](https://ojou.ch/llms/it/cantons/vs/climbing.txt): 4 annunci
+- [Atletica leggera](https://ojou.ch/llms/it/cantons/vs/athletics.txt): 9 annunci
+- [Badminton](https://ojou.ch/llms/it/cantons/vs/badminton.txt): 21 annunci
+- [Baseball](https://ojou.ch/llms/it/cantons/vs/baseball.txt): 2 annunci
+- [Biliardo](https://ojou.ch/llms/it/cantons/vs/billiards.txt): 5 annunci
+- [Bowling](https://ojou.ch/llms/it/cantons/vs/bowling.txt): 19 annunci
+- [Calcio](https://ojou.ch/llms/it/cantons/vs/football.txt): 97 annunci
+- [Canottaggio](https://ojou.ch/llms/it/cantons/vs/rowing.txt): 7 annunci
+- [Ciclismo](https://ojou.ch/llms/it/cantons/vs/cycling.txt): 19 annunci
+- [Circus](https://ojou.ch/llms/it/cantons/vs/circus.txt): 1 annuncio
+- [Corsa](https://ojou.ch/llms/it/cantons/vs/running.txt): 7 annunci
+- [Curling](https://ojou.ch/llms/it/cantons/vs/curling.txt): 26 annunci
+- [Danza](https://ojou.ch/llms/it/cantons/vs/dance.txt): 59 annunci
+- [Equitazione](https://ojou.ch/llms/it/cantons/vs/equestrian.txt): 5 annunci
+- [Escursionismo](https://ojou.ch/llms/it/cantons/vs/hiking.txt): 4 annunci
+- [Faustball](https://ojou.ch/llms/it/cantons/vs/fistball.txt): 2 annunci
+- [Fitness](https://ojou.ch/llms/it/cantons/vs/fitness.txt): 3 annunci
+- [Football americano](https://ojou.ch/llms/it/cantons/vs/american-football.txt): 2 annunci
+- [Fotografia](https://ojou.ch/llms/it/cantons/vs/photography.txt): 3 annunci
+- [Freccette](https://ojou.ch/llms/it/cantons/vs/darts.txt): 6 annunci
+- [Ginnastica](https://ojou.ch/llms/it/cantons/vs/gymnastics.txt): 206 annunci
+- [Golf](https://ojou.ch/llms/it/cantons/vs/golf.txt): 8 annunci
+- [Hockey in-line](https://ojou.ch/llms/it/cantons/vs/inline-hockey.txt): 5 annunci
+- [Hockey su ghiaccio](https://ojou.ch/llms/it/cantons/vs/ice-hockey.txt): 67 annunci
+- [Hunting](https://ojou.ch/llms/it/cantons/vs/hunting.txt): 33 annunci
+- [Immersione subacquea](https://ojou.ch/llms/it/cantons/vs/scuba-diving.txt): 1 annuncio
+- [Judo](https://ojou.ch/llms/it/cantons/vs/judo.txt): 12 annunci
+- [Karate](https://ojou.ch/llms/it/cantons/vs/karate.txt): 34 annunci
+- [Kickboxing](https://ojou.ch/llms/it/cantons/vs/kickboxing.txt): 1 annuncio
+- [Lotta](https://ojou.ch/llms/it/cantons/vs/wrestling.txt): 8 annunci
+- [Martial arts](https://ojou.ch/llms/it/cantons/vs/martial-arts.txt): 3 annunci
+- [Minigolf](https://ojou.ch/llms/it/cantons/vs/minigolf.txt): 4 annunci
+- [Motocross](https://ojou.ch/llms/it/cantons/vs/motocross.txt): 2 annunci
+- [Mountain bike](https://ojou.ch/llms/it/cantons/vs/mountain-biking.txt): 8 annunci
+- [Musica](https://ojou.ch/llms/it/cantons/vs/music.txt): 686 annunci
+- [Nuoto](https://ojou.ch/llms/it/cantons/vs/swimming.txt): 59 annunci
+- [Nuoto artistico](https://ojou.ch/llms/it/cantons/vs/artistic-swimming.txt): 1 annuncio
+- [Orientamento](https://ojou.ch/llms/it/cantons/vs/orienteering.txt): 1 annuncio
+- [Palestra all'aperto](https://ojou.ch/llms/it/cantons/vs/outdoor-gym.txt): 20 annunci
+- [Pallacanestro](https://ojou.ch/llms/it/cantons/vs/basketball.txt): 26 annunci
+- [Pallamano](https://ojou.ch/llms/it/cantons/vs/handball.txt): 6 annunci
+- [Pallanuoto](https://ojou.ch/llms/it/cantons/vs/water-polo.txt): 1 annuncio
+- [Pallavolo](https://ojou.ch/llms/it/cantons/vs/volleyball.txt): 51 annunci
+- [Pattinaggio](https://ojou.ch/llms/it/cantons/vs/ice-skating.txt): 24 annunci
+- [Percorso fitness](https://ojou.ch/llms/it/cantons/vs/health-parcours.txt): 6 annunci
+- [Pesca](https://ojou.ch/llms/it/cantons/vs/fishing.txt): 26 annunci
+- [Petanque](https://ojou.ch/llms/it/cantons/vs/petanque.txt): 23 annunci
+- [Pista di ghiaccio](https://ojou.ch/llms/it/cantons/vs/ice-rink.txt): 21 annunci
+- [Pugilato](https://ojou.ch/llms/it/cantons/vs/boxing.txt): 2 annunci
+- [Pumptrack](https://ojou.ch/llms/it/cantons/vs/pump-track.txt): 6 annunci
+- [Roller sports](https://ojou.ch/llms/it/cantons/vs/roller-sports.txt): 1 annuncio
+- [Rugby](https://ojou.ch/llms/it/cantons/vs/rugby.txt): 2 annunci
+- [Scacchi](https://ojou.ch/llms/it/cantons/vs/chess.txt): 11 annunci
+- [Scherma](https://ojou.ch/llms/it/cantons/vs/fencing.txt): 2 annunci
+- [Sci](https://ojou.ch/llms/it/cantons/vs/skiing.txt): 189 annunci
+- [Sci di fondo](https://ojou.ch/llms/it/cantons/vs/cross-country-skiing.txt): 2 annunci
+- [Scout](https://ojou.ch/llms/it/cantons/vs/scouts.txt): 60 annunci
+- [Skatepark](https://ojou.ch/llms/it/cantons/vs/skate-park.txt): 9 annunci
+- [Snowboard](https://ojou.ch/llms/it/cantons/vs/snowboarding.txt): 11 annunci
+- [Società giovanile](https://ojou.ch/llms/it/cantons/vs/youth-society.txt): 45 annunci
+- [Sport aerei](https://ojou.ch/llms/it/cantons/vs/air-sports.txt): 8 annunci
+- [Squash and padel](https://ojou.ch/llms/it/cantons/vs/squash-and-padel.txt): 3 annunci
+- [Taekwondo](https://ojou.ch/llms/it/cantons/vs/taekwondo.txt): 1 annuncio
+- [Teatro](https://ojou.ch/llms/it/cantons/vs/theatre.txt): 31 annunci
+- [Tennis](https://ojou.ch/llms/it/cantons/vs/tennis.txt): 86 annunci
+- [Tennis da tavolo](https://ojou.ch/llms/it/cantons/vs/table-tennis.txt): 24 annunci
+- [Tiro](https://ojou.ch/llms/it/cantons/vs/shooting.txt): 159 annunci
+- [Tiro con l'arco](https://ojou.ch/llms/it/cantons/vs/archery.txt): 8 annunci
+- [Triathlon](https://ojou.ch/llms/it/cantons/vs/triathlon.txt): 2 annunci
+- [Tuffi](https://ojou.ch/llms/it/cantons/vs/diving.txt): 3 annunci
+- [Unihockey](https://ojou.ch/llms/it/cantons/vs/floorball.txt): 30 annunci
+- [Water sports](https://ojou.ch/llms/it/cantons/vs/water-sports.txt): 3 annunci
+- [Yoga](https://ojou.ch/llms/it/cantons/vs/yoga.txt): 1 annuncio

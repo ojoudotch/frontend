@@ -1,0 +1,81 @@
+# Turgovia (TG, Thurgau, Thurgovie) su Ojou
+
+> Le attività con annunci su Ojou in questo cantone, e quanti ne ha ognuna. Ognuna porta ai suoi annunci qui. Annunci pubblicati al 2026-12-11.
+
+- [Acquagym](https://ojou.ch/llms/it/cantons/tg/aqua-fitness.txt): 4 annunci
+- [Adaptive sports](https://ojou.ch/llms/it/cantons/tg/adaptive-sports.txt): 8 annunci
+- [Aikido](https://ojou.ch/llms/it/cantons/tg/aikido.txt): 3 annunci
+- [Alpinismo](https://ojou.ch/llms/it/cantons/tg/mountaineering.txt): 8 annunci
+- [Arrampicata](https://ojou.ch/llms/it/cantons/tg/climbing.txt): 1 annuncio
+- [Art](https://ojou.ch/llms/it/cantons/tg/art.txt): 2 annunci
+- [Atletica leggera](https://ojou.ch/llms/it/cantons/tg/athletics.txt): 13 annunci
+- [Badminton](https://ojou.ch/llms/it/cantons/tg/badminton.txt): 20 annunci
+- [Baseball](https://ojou.ch/llms/it/cantons/tg/baseball.txt): 1 annuncio
+- [Biliardo](https://ojou.ch/llms/it/cantons/tg/billiards.txt): 3 annunci
+- [Bowling](https://ojou.ch/llms/it/cantons/tg/bowling.txt): 4 annunci
+- [Calcio](https://ojou.ch/llms/it/cantons/tg/football.txt): 64 annunci
+- [Canoa](https://ojou.ch/llms/it/cantons/tg/canoeing.txt): 3 annunci
+- [Canottaggio](https://ojou.ch/llms/it/cantons/tg/rowing.txt): 5 annunci
+- [Ciclismo](https://ojou.ch/llms/it/cantons/tg/cycling.txt): 29 annunci
+- [Circus](https://ojou.ch/llms/it/cantons/tg/circus.txt): 5 annunci
+- [Corsa](https://ojou.ch/llms/it/cantons/tg/running.txt): 3 annunci
+- [Curling](https://ojou.ch/llms/it/cantons/tg/curling.txt): 9 annunci
+- [Danza](https://ojou.ch/llms/it/cantons/tg/dance.txt): 66 annunci
+- [Equitazione](https://ojou.ch/llms/it/cantons/tg/equestrian.txt): 26 annunci
+- [Escursionismo](https://ojou.ch/llms/it/cantons/tg/hiking.txt): 14 annunci
+- [Faustball](https://ojou.ch/llms/it/cantons/tg/fistball.txt): 12 annunci
+- [Fitness](https://ojou.ch/llms/it/cantons/tg/fitness.txt): 9 annunci
+- [Freccette](https://ojou.ch/llms/it/cantons/tg/darts.txt): 9 annunci
+- [Ginnastica](https://ojou.ch/llms/it/cantons/tg/gymnastics.txt): 801 annunci
+- [Golf](https://ojou.ch/llms/it/cantons/tg/golf.txt): 2 annunci
+- [Hockey su ghiaccio](https://ojou.ch/llms/it/cantons/tg/ice-hockey.txt): 40 annunci
+- [Hornussen](https://ojou.ch/llms/it/cantons/tg/hornussen.txt): 2 annunci
+- [Hunting](https://ojou.ch/llms/it/cantons/tg/hunting.txt): 20 annunci
+- [Judo](https://ojou.ch/llms/it/cantons/tg/judo.txt): 11 annunci
+- [Karate](https://ojou.ch/llms/it/cantons/tg/karate.txt): 29 annunci
+- [Kickboxing](https://ojou.ch/llms/it/cantons/tg/kickboxing.txt): 2 annunci
+- [Korbball](https://ojou.ch/llms/it/cantons/tg/korbball.txt): 1 annuncio
+- [Lacrosse](https://ojou.ch/llms/it/cantons/tg/lacrosse.txt): 1 annuncio
+- [Lotta](https://ojou.ch/llms/it/cantons/tg/wrestling.txt): 13 annunci
+- [Martial arts](https://ojou.ch/llms/it/cantons/tg/martial-arts.txt): 23 annunci
+- [Minigolf](https://ojou.ch/llms/it/cantons/tg/minigolf.txt): 5 annunci
+- [Motocross](https://ojou.ch/llms/it/cantons/tg/motocross.txt): 2 annunci
+- [Mountain bike](https://ojou.ch/llms/it/cantons/tg/mountain-biking.txt): 10 annunci
+- [Musica](https://ojou.ch/llms/it/cantons/tg/music.txt): 493 annunci
+- [Nordic walking](https://ojou.ch/llms/it/cantons/tg/nordic-walking.txt): 1 annuncio
+- [Nuoto](https://ojou.ch/llms/it/cantons/tg/swimming.txt): 40 annunci
+- [Orientamento](https://ojou.ch/llms/it/cantons/tg/orienteering.txt): 4 annunci
+- [Palestra all'aperto](https://ojou.ch/llms/it/cantons/tg/outdoor-gym.txt): 5 annunci
+- [Pallacanestro](https://ojou.ch/llms/it/cantons/tg/basketball.txt): 14 annunci
+- [Pallamano](https://ojou.ch/llms/it/cantons/tg/handball.txt): 13 annunci
+- [Pallanuoto](https://ojou.ch/llms/it/cantons/tg/water-polo.txt): 2 annunci
+- [Pallavolo](https://ojou.ch/llms/it/cantons/tg/volleyball.txt): 64 annunci
+- [Pattinaggio](https://ojou.ch/llms/it/cantons/tg/ice-skating.txt): 9 annunci
+- [Percorso fitness](https://ojou.ch/llms/it/cantons/tg/health-parcours.txt): 5 annunci
+- [Pesca](https://ojou.ch/llms/it/cantons/tg/fishing.txt): 27 annunci
+- [Petanque](https://ojou.ch/llms/it/cantons/tg/petanque.txt): 6 annunci
+- [Pista di ghiaccio](https://ojou.ch/llms/it/cantons/tg/ice-rink.txt): 3 annunci
+- [Pontoniers](https://ojou.ch/llms/it/cantons/tg/pontoniers.txt): 2 annunci
+- [Pugilato](https://ojou.ch/llms/it/cantons/tg/boxing.txt): 8 annunci
+- [Pumptrack](https://ojou.ch/llms/it/cantons/tg/pump-track.txt): 7 annunci
+- [Roller sports](https://ojou.ch/llms/it/cantons/tg/roller-sports.txt): 3 annunci
+- [Rugby](https://ojou.ch/llms/it/cantons/tg/rugby.txt): 1 annuncio
+- [Scacchi](https://ojou.ch/llms/it/cantons/tg/chess.txt): 9 annunci
+- [Scherma](https://ojou.ch/llms/it/cantons/tg/fencing.txt): 2 annunci
+- [Sci](https://ojou.ch/llms/it/cantons/tg/skiing.txt): 17 annunci
+- [Sci di fondo](https://ojou.ch/llms/it/cantons/tg/cross-country-skiing.txt): 3 annunci
+- [Scout](https://ojou.ch/llms/it/cantons/tg/scouts.txt): 121 annunci
+- [Skatepark](https://ojou.ch/llms/it/cantons/tg/skate-park.txt): 6 annunci
+- [Sport aerei](https://ojou.ch/llms/it/cantons/tg/air-sports.txt): 5 annunci
+- [Squash and padel](https://ojou.ch/llms/it/cantons/tg/squash-and-padel.txt): 4 annunci
+- [Taekwondo](https://ojou.ch/llms/it/cantons/tg/taekwondo.txt): 2 annunci
+- [Teatro](https://ojou.ch/llms/it/cantons/tg/theatre.txt): 36 annunci
+- [Tennis](https://ojou.ch/llms/it/cantons/tg/tennis.txt): 62 annunci
+- [Tennis da tavolo](https://ojou.ch/llms/it/cantons/tg/table-tennis.txt): 23 annunci
+- [Tiro](https://ojou.ch/llms/it/cantons/tg/shooting.txt): 298 annunci
+- [Tiro con l'arco](https://ojou.ch/llms/it/cantons/tg/archery.txt): 3 annunci
+- [Triathlon](https://ojou.ch/llms/it/cantons/tg/triathlon.txt): 2 annunci
+- [Tuffi](https://ojou.ch/llms/it/cantons/tg/diving.txt): 9 annunci
+- [Unihockey](https://ojou.ch/llms/it/cantons/tg/floorball.txt): 35 annunci
+- [Vela](https://ojou.ch/llms/it/cantons/tg/sailing.txt): 17 annunci
+- [Water sports](https://ojou.ch/llms/it/cantons/tg/water-sports.txt): 7 annunci

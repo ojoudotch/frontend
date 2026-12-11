@@ -6,52 +6,6 @@ Sport di squadra con la palla, giocato in piscina.
 
 Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 
-### Aquastar Wasserballclub Küsnacht/Zollikon (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Küsnacht (ZH)
-- Su Ojou: https://ojou.ch/it/scheda/?id=3Wm7UKWHz1uUiNEcruXQJw
-
-### Riviera Barracudas Water-Polo (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Riviera
-- Su Ojou: https://ojou.ch/it/scheda/?id=LP9nXpzdSqdroWYva1UfKw
-
-### Studenten Wasserball Zürich (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Zürich
-- Su Ojou: https://ojou.ch/it/scheda/?id=KRtTkDIaLvTIArWpOZ8L6Q
-
-### Wasserball Senioren Thun (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Thun
-- Su Ojou: https://ojou.ch/it/scheda/?id=xeaM6NqSjKFevwiHQXub1g
-
-### Wasserballclub Poseidon Richterswil (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Richterswil
-- Su Ojou: https://ojou.ch/it/scheda/?id=Vjnrku5sI6LeO6G1iB8dKQ
-
-### Wasserballclub Seuzach (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Seuzach
-- Su Ojou: https://ojou.ch/it/scheda/?id=nGoqQcPnGkswagTkHar5MA
-
-### Wasserballklub Stadtmannschaft Zürich (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Zürich
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278657
-- Su Ojou: https://ojou.ch/it/scheda/?id=B9d9ymUyG0YoX7yni6wuRQ
-
-### Wasserballklub Thun (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Thun
-- Su Ojou: https://ojou.ch/it/scheda/?id=TOXCDZnc3jdHz_h-qetgjA
-
-### Wasserballklub Uri, Altdorf (società o organizzazione)
-- Attività: Pallanuoto
-- Indirizzo: Altdorf (UR)
-- Su Ojou: https://ojou.ch/it/scheda/?id=fTUDr5otCCyUnnDuy30xSg
-
 ### Lausanne Natation - section water-polo (società o organizzazione)
 - Attività: Nuoto, Pallanuoto
 - Indirizzo: Piscine de Montétan, Route de Prilly 1, Lausanne
@@ -99,6 +53,14 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: 17 m non-swimmer pool Outdoor: paddling pool Outdoor: 17 m pool Classes mentioned: swimming lessons, aqua fitness, scuba diving, and water polo. Sources: https://www.badi-info.ch/a/martigny-freibad.html https://www.badi...
 - Su Ojou: https://ojou.ch/it/scheda/?id=2Ek56ZzWv5vYGu9PhFiveA
 
+### Wasserball Senioren Thun (società o organizzazione)
+- Indirizzo: Thun
+- Su Ojou: https://ojou.ch/it/scheda/?id=xeaM6NqSjKFevwiHQXub1g
+
+### Wasserballklub Thun (società o organizzazione)
+- Indirizzo: Thun
+- Su Ojou: https://ojou.ch/it/scheda/?id=TOXCDZnc3jdHz_h-qetgjA
+
 ### Gartenbad Hallenbad Eglisee (luogo)
 - Attività: Nuoto, Pallanuoto
 - Indirizzo: Egliseestrasse 85, 4058 Basel
@@ -127,6 +89,14 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=kfQp1ZNx2Q8OwGxnNadfXQ
 
+### Wasserballklub Uri, Altdorf (società o organizzazione)
+- Indirizzo: Altdorf (UR)
+- Su Ojou: https://ojou.ch/it/scheda/?id=fTUDr5otCCyUnnDuy30xSg
+
+### Riviera Barracudas Water-Polo (società o organizzazione)
+- Indirizzo: Riviera
+- Su Ojou: https://ojou.ch/it/scheda/?id=LP9nXpzdSqdroWYva1UfKw
+
 ### Schwimmbad im Nationalen Jugendsportzentrum Tenero CST (luogo)
 - Attività: Nuoto, Pallanuoto, Triathlon, Immersione subacquea
 - Indirizzo: Via Brere, 6598 Tenero
@@ -153,6 +123,15 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Indirizzo: Piscina comunale Lugano, Viale Castagnola 4, Lugano
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124040
 - Su Ojou: https://ojou.ch/it/scheda/?id=A8iGV67CdyyZDyURt4EJXg
+
+### Studenten Wasserball Zürich (società o organizzazione)
+- Indirizzo: Zürich
+- Su Ojou: https://ojou.ch/it/scheda/?id=KRtTkDIaLvTIArWpOZ8L6Q
+
+### Wasserballklub Stadtmannschaft Zürich (società o organizzazione)
+- Indirizzo: Zürich
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278657
+- Su Ojou: https://ojou.ch/it/scheda/?id=B9d9ymUyG0YoX7yni6wuRQ
 
 ### Hallenbad Leimbach, Zürich (luogo)
 - Attività: Nuoto, Acquagym, Pallanuoto
@@ -189,7 +168,19 @@ Vedi anche: [Nuoto](https://ojou.ch/llms/it/activities/swimming.txt).
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=ohwSayY8iGMdRY1SXFiMSw
 
+### Wasserballclub Seuzach (società o organizzazione)
+- Indirizzo: Seuzach
+- Su Ojou: https://ojou.ch/it/scheda/?id=nGoqQcPnGkswagTkHar5MA
+
 ### Schwimmclub Frauenfeld - Wasserball (società o organizzazione)
 - Attività: Nuoto, Pallanuoto
 - Indirizzo: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
 - Su Ojou: https://ojou.ch/it/scheda/?id=LislaP8CA_DcnoWjuqHzvA
+
+### Aquastar Wasserballclub Küsnacht/Zollikon (società o organizzazione)
+- Indirizzo: Küsnacht (ZH)
+- Su Ojou: https://ojou.ch/it/scheda/?id=3Wm7UKWHz1uUiNEcruXQJw
+
+### Wasserballclub Poseidon Richterswil (società o organizzazione)
+- Indirizzo: Richterswil
+- Su Ojou: https://ojou.ch/it/scheda/?id=Vjnrku5sI6LeO6G1iB8dKQ

@@ -1,0 +1,57 @@
+# Obwalden (OW, Obwald, Obvaldo) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/ow/adaptive-sports.txt): 1 Eintrag
+- [Aikido](https://ojou.ch/llms/de/cantons/ow/aikido.txt): 1 Eintrag
+- [Aquafit](https://ojou.ch/llms/de/cantons/ow/aqua-fitness.txt): 2 Einträge
+- [Badminton](https://ojou.ch/llms/de/cantons/ow/badminton.txt): 2 Einträge
+- [Basketball](https://ojou.ch/llms/de/cantons/ow/basketball.txt): 1 Eintrag
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/ow/mountaineering.txt): 3 Einträge
+- [Billard](https://ojou.ch/llms/de/cantons/ow/billiards.txt): 3 Einträge
+- [Bob und Rodeln](https://ojou.ch/llms/de/cantons/ow/bobsleigh.txt): 1 Eintrag
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/ow/archery.txt): 1 Eintrag
+- [Bowling](https://ojou.ch/llms/de/cantons/ow/bowling.txt): 4 Einträge
+- [Curling](https://ojou.ch/llms/de/cantons/ow/curling.txt): 2 Einträge
+- [Darts](https://ojou.ch/llms/de/cantons/ow/darts.txt): 1 Eintrag
+- [Eisbahn](https://ojou.ch/llms/de/cantons/ow/ice-rink.txt): 1 Eintrag
+- [Eishockey](https://ojou.ch/llms/de/cantons/ow/ice-hockey.txt): 5 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/ow/ice-skating.txt): 1 Eintrag
+- [Faustball](https://ojou.ch/llms/de/cantons/ow/fistball.txt): 3 Einträge
+- [Fischen](https://ojou.ch/llms/de/cantons/ow/fishing.txt): 2 Einträge
+- [Fitness](https://ojou.ch/llms/de/cantons/ow/fitness.txt): 1 Eintrag
+- [Fitnessparcours](https://ojou.ch/llms/de/cantons/ow/health-parcours.txt): 3 Einträge
+- [Flugsport](https://ojou.ch/llms/de/cantons/ow/air-sports.txt): 4 Einträge
+- [Fussball](https://ojou.ch/llms/de/cantons/ow/football.txt): 6 Einträge
+- [Golf](https://ojou.ch/llms/de/cantons/ow/golf.txt): 1 Eintrag
+- [Handball](https://ojou.ch/llms/de/cantons/ow/handball.txt): 1 Eintrag
+- [Hornussen](https://ojou.ch/llms/de/cantons/ow/hornussen.txt): 1 Eintrag
+- [Judo](https://ojou.ch/llms/de/cantons/ow/judo.txt): 2 Einträge
+- [Kanu](https://ojou.ch/llms/de/cantons/ow/canoeing.txt): 2 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/ow/karate.txt): 6 Einträge
+- [Langlauf](https://ojou.ch/llms/de/cantons/ow/cross-country-skiing.txt): 1 Eintrag
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/ow/athletics.txt): 6 Einträge
+- [Martial arts](https://ojou.ch/llms/de/cantons/ow/martial-arts.txt): 1 Eintrag
+- [Mountainbike](https://ojou.ch/llms/de/cantons/ow/mountain-biking.txt): 3 Einträge
+- [Musik](https://ojou.ch/llms/de/cantons/ow/music.txt): 73 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/ow/scouts.txt): 16 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/ow/pump-track.txt): 2 Einträge
+- [Radsport](https://ojou.ch/llms/de/cantons/ow/cycling.txt): 5 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/ow/equestrian.txt): 1 Eintrag
+- [Ringen](https://ojou.ch/llms/de/cantons/ow/wrestling.txt): 9 Einträge
+- [Roller sports](https://ojou.ch/llms/de/cantons/ow/roller-sports.txt): 1 Eintrag
+- [Rudern](https://ojou.ch/llms/de/cantons/ow/rowing.txt): 9 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/ow/shooting.txt): 34 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/ow/swimming.txt): 6 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/ow/skate-park.txt): 1 Eintrag
+- [Ski](https://ojou.ch/llms/de/cantons/ow/skiing.txt): 23 Einträge
+- [Tanz](https://ojou.ch/llms/de/cantons/ow/dance.txt): 10 Einträge
+- [Tennis](https://ojou.ch/llms/de/cantons/ow/tennis.txt): 14 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/ow/theatre.txt): 9 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/ow/table-tennis.txt): 4 Einträge
+- [Triathlon](https://ojou.ch/llms/de/cantons/ow/triathlon.txt): 1 Eintrag
+- [Turnen](https://ojou.ch/llms/de/cantons/ow/gymnastics.txt): 57 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/ow/floorball.txt): 6 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/ow/volleyball.txt): 5 Einträge
+- [Wandern](https://ojou.ch/llms/de/cantons/ow/hiking.txt): 5 Einträge
+- [Water sports](https://ojou.ch/llms/de/cantons/ow/water-sports.txt): 1 Eintrag

@@ -8,13 +8,12 @@ Horse riding, riding schools, stables, and pony clubs.
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/equestrian/1.txt): 18 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/equestrian/2.txt): 7 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/equestrian/3.txt): 47 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/equestrian/4.txt): 27 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/equestrian/5.txt): 34 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/equestrian/6.txt): 31 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/equestrian/7.txt): 7 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/equestrian/8.txt): 71 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/equestrian/9.txt): 29 listings
-- [No address](https://ojou.ch/llms/en/activities/equestrian/no-address.txt): 117 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/equestrian/1.txt): 23 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/equestrian/2.txt): 12 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/equestrian/3.txt): 84 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/equestrian/4.txt): 36 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/equestrian/5.txt): 48 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/equestrian/6.txt): 45 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/equestrian/7.txt): 12 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/equestrian/8.txt): 91 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/equestrian/9.txt): 37 listings

@@ -8,38 +8,36 @@ Società e poligoni di tiro, soprattutto fucile e pistola, a volte arco.
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 1 di 2)](https://ojou.ch/llms/it/activities/shooting/1-1.txt): 144 annunci
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 2 di 2)](https://ojou.ch/llms/it/activities/shooting/1-2.txt): 57 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/shooting/2.txt): 74 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese (parte 1 di 2)](https://ojou.ch/llms/it/activities/shooting/3-1.txt): 130 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese (parte 2 di 2)](https://ojou.ch/llms/it/activities/shooting/3-2.txt): 14 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/shooting/4.txt): 71 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/shooting/5.txt): 58 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/shooting/6.txt): 85 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/shooting/7.txt): 38 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 1 di 3)](https://ojou.ch/llms/it/activities/shooting/8-1.txt): 121 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 3)](https://ojou.ch/llms/it/activities/shooting/8-2.txt): 117 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 3 di 3)](https://ojou.ch/llms/it/activities/shooting/8-3.txt): 68 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/shooting/9.txt): 53 annunci
-- [Senza indirizzo (parte 1 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-1.txt): 225 annunci
-- [Senza indirizzo (parte 2 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-2.txt): 231 annunci
-- [Senza indirizzo (parte 3 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-3.txt): 236 annunci
-- [Senza indirizzo (parte 4 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-4.txt): 235 annunci
-- [Senza indirizzo (parte 5 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-5.txt): 226 annunci
-- [Senza indirizzo (parte 6 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-6.txt): 230 annunci
-- [Senza indirizzo (parte 7 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-7.txt): 237 annunci
-- [Senza indirizzo (parte 8 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-8.txt): 239 annunci
-- [Senza indirizzo (parte 9 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-9.txt): 243 annunci
-- [Senza indirizzo (parte 10 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-10.txt): 247 annunci
-- [Senza indirizzo (parte 11 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-11.txt): 224 annunci
-- [Senza indirizzo (parte 12 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-12.txt): 235 annunci
-- [Senza indirizzo (parte 13 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-13.txt): 222 annunci
-- [Senza indirizzo (parte 14 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-14.txt): 228 annunci
-- [Senza indirizzo (parte 15 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-15.txt): 225 annunci
-- [Senza indirizzo (parte 16 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-16.txt): 226 annunci
-- [Senza indirizzo (parte 17 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-17.txt): 230 annunci
-- [Senza indirizzo (parte 18 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-18.txt): 210 annunci
-- [Senza indirizzo (parte 19 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-19.txt): 227 annunci
-- [Senza indirizzo (parte 20 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-20.txt): 229 annunci
-- [Senza indirizzo (parte 21 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-21.txt): 234 annunci
-- [Senza indirizzo (parte 22 di 22)](https://ojou.ch/llms/it/activities/shooting/no-address-22.txt): 217 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 1 di 4)](https://ojou.ch/llms/it/activities/shooting/1-1.txt): 199 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 2 di 4)](https://ojou.ch/llms/it/activities/shooting/1-2.txt): 193 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 3 di 4)](https://ojou.ch/llms/it/activities/shooting/1-3.txt): 209 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese (parte 4 di 4)](https://ojou.ch/llms/it/activities/shooting/1-4.txt): 63 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne (parte 1 di 2)](https://ojou.ch/llms/it/activities/shooting/2-1.txt): 197 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne (parte 2 di 2)](https://ojou.ch/llms/it/activities/shooting/2-2.txt): 54 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 1 di 5)](https://ojou.ch/llms/it/activities/shooting/3-1.txt): 216 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 2 di 5)](https://ojou.ch/llms/it/activities/shooting/3-2.txt): 218 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 3 di 5)](https://ojou.ch/llms/it/activities/shooting/3-3.txt): 228 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 4 di 5)](https://ojou.ch/llms/it/activities/shooting/3-4.txt): 225 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 5 di 5)](https://ojou.ch/llms/it/activities/shooting/3-5.txt): 244 annunci
+- [Codici postali 4000-4999: Basilea e Soletta (parte 1 di 4)](https://ojou.ch/llms/it/activities/shooting/4-1.txt): 227 annunci
+- [Codici postali 4000-4999: Basilea e Soletta (parte 2 di 4)](https://ojou.ch/llms/it/activities/shooting/4-2.txt): 236 annunci
+- [Codici postali 4000-4999: Basilea e Soletta (parte 3 di 4)](https://ojou.ch/llms/it/activities/shooting/4-3.txt): 246 annunci
+- [Codici postali 4000-4999: Basilea e Soletta (parte 4 di 4)](https://ojou.ch/llms/it/activities/shooting/4-4.txt): 33 annunci
+- [Codici postali 5000-5999: Argovia (parte 1 di 3)](https://ojou.ch/llms/it/activities/shooting/5-1.txt): 231 annunci
+- [Codici postali 5000-5999: Argovia (parte 2 di 3)](https://ojou.ch/llms/it/activities/shooting/5-2.txt): 215 annunci
+- [Codici postali 5000-5999: Argovia (parte 3 di 3)](https://ojou.ch/llms/it/activities/shooting/5-3.txt): 32 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino (parte 1 di 3)](https://ojou.ch/llms/it/activities/shooting/6-1.txt): 231 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino (parte 2 di 3)](https://ojou.ch/llms/it/activities/shooting/6-2.txt): 239 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino (parte 3 di 3)](https://ojou.ch/llms/it/activities/shooting/6-3.txt): 188 annunci
+- [Codici postali 7000-7999: Grigioni (parte 1 di 2)](https://ojou.ch/llms/it/activities/shooting/7-1.txt): 256 annunci
+- [Codici postali 7000-7999: Grigioni (parte 2 di 2)](https://ojou.ch/llms/it/activities/shooting/7-2.txt): 4 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 1 di 7)](https://ojou.ch/llms/it/activities/shooting/8-1.txt): 202 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 7)](https://ojou.ch/llms/it/activities/shooting/8-2.txt): 214 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 3 di 7)](https://ojou.ch/llms/it/activities/shooting/8-3.txt): 205 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 4 di 7)](https://ojou.ch/llms/it/activities/shooting/8-4.txt): 208 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 5 di 7)](https://ojou.ch/llms/it/activities/shooting/8-5.txt): 193 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 6 di 7)](https://ojou.ch/llms/it/activities/shooting/8-6.txt): 234 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 7 di 7)](https://ojou.ch/llms/it/activities/shooting/8-7.txt): 130 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale (parte 1 di 2)](https://ojou.ch/llms/it/activities/shooting/9-1.txt): 227 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale (parte 2 di 2)](https://ojou.ch/llms/it/activities/shooting/9-2.txt): 203 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/shooting/no-address.txt): 86 annunci

@@ -1,28 +1,50 @@
 # Handball on Ojou: Postal codes 4000-4999: Basel and Solothurn
 
-> Part of [Handball on Ojou](https://ojou.ch/llms/en/activities/handball.txt). 11 listings, sorted by postal code.
+> Part of [Handball on Ojou](https://ojou.ch/llms/en/activities/handball.txt). 40 listings, sorted by postal code.
+
+### Handball Blau Boys Binningen (club or organization)
+- Address: Binningen
+- About: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- On Ojou: https://ojou.ch/en/listing/?id=CEJmMO0uiAH9STdowpnNYQ
+
+### Handball-Club /(Veteranen) (club or organization)
+- Address: Binningen
+- About: Sources: https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
+- On Ojou: https://ojou.ch/en/listing/?id=gic3941oWlR4vxgJTvg1uw
+
+### Handballclub Oberwil (club or organization)
+- Address: Oberwil (BL)
+- About: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43456
+- On Ojou: https://ojou.ch/en/listing/?id=u0ISYAHZY51pYBRuoDr2oQ
+
+### Handballclub Therwil (club or organization)
+- Address: Therwil
+- About: Sources: https://www.localcities.ch/fr/associations/therwil/3757/43744
+- On Ojou: https://ojou.ch/en/listing/?id=vu2sjr0yQ1D7Y3eeEFEl2w
+
+### HSG Leimental (club or organization)
+- Addresses: 99er-Sporthalle, Schulgasse 1c, 4106 Therwil; Sporthalle Thomasgarten, Oberwil (BL); Spiegelfeld, Bottmingen
+- Website: https://hsg-leimental.ch/
+- About: Sources: https://www.handball.ch/de/matchcenter/vereine/345252
+- On Ojou: https://ojou.ch/en/listing/?id=egKCCd8z615K7OPKH_wLEQ
 
 ### Handballclub HC Allschwil (club or organization)
 - Activities: Handball, Ice hockey
 - Address: Allschwil
 - On Ojou: https://ojou.ch/en/listing/?id=4sR2SeSTjW_2bV1b_auX8A
 
-### HSG Leimental (club or organization)
-- Activities: Handball
-- Addresses: 99er-Sporthalle, Schulgasse 1c, 4106 Therwil; Sporthalle Thomasgarten, Oberwil (BL); Spiegelfeld, Bottmingen
-- Website: https://hsg-leimental.ch/
-- About: Sources: https://www.handball.ch/de/matchcenter/vereine/345252
-- On Ojou: https://ojou.ch/en/listing/?id=egKCCd8z615K7OPKH_wLEQ
+### Handball Riehen (club or organization)
+- Address: Riehen
+- About: Sources: https://www.riehen.ch/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=w5Ej4NjDMfJJ2BGIfi-pcA
 
 ### Copaca Bâle (club or organization)
-- Activities: Handball
 - Address: Sporthalle Birsfelden, 4132 Muttenz
 - Website: https://www.copaca-bale.ch/
 - About: Sources: https://www.handball.ch/de/matchcenter/vereine/339634
 - On Ojou: https://ojou.ch/en/listing/?id=G21-REs2XlfRZFwmBKB5OA
 
 ### Handball Nordwest (club or organization)
-- Activities: Handball
 - Address: Sporthalle Birsfelden, 4132 Muttenz
 - Website: https://www.handball-nordwest.com/
 - About: Sources: https://www.handball.ch/de/matchcenter/vereine/353541
@@ -52,11 +74,9 @@
 - About: Sources: https://www.handball.ch/de/matchcenter/vereine/140349 https://www.volleyball.ch/de/game-center/club/909530 https://www.volleyball.ch/de/game-center/club/999075
 - On Ojou: https://ojou.ch/en/listing/?id=LsMw1Bsepcisxd1R7bmWHA
 
-### Handballclub Therwil (club or organization)
-- Activities: Handball
-- Address: Therwil
-- About: Sources: https://www.localcities.ch/fr/associations/therwil/3757/43744
-- On Ojou: https://ojou.ch/en/listing/?id=vu2sjr0yQ1D7Y3eeEFEl2w
+### Ballspielverein BSVM - Handball (club or organization)
+- Address: Münchenstein
+- On Ojou: https://ojou.ch/en/listing/?id=qraTYDxT4LocLQSB1d-nOg
 
 ### Reinach Turnverein (club or organization)
 - Activities: Gymnastics, Handball
@@ -65,9 +85,125 @@
 - About: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=82&cHash=9b473b8e5142cfab27a010e42ddf89eb ht...
 - On Ojou: https://ojou.ch/en/listing/?id=sIhzQ9OE_yYasLKM_y9QJA
 
+### Handballclub Gymnasium Laufen (club or organization)
+- Address: Büsserach
+- On Ojou: https://ojou.ch/en/listing/?id=bOhgwfAXHBUo7EMkeAZ_9Q
+
 ### Wahlen Turn- und Sportverein (club or organization)
 - Activities: Gymnastics, Handball
 - Address: Laufen Gymnasium, Steinackerweg 7, 4242 Laufen
 - Website: https://tsvwahlen.ch/de/
 - About: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=118&cHash=d6898a3b58cf2f32846063730eb7c73f h...
 - On Ojou: https://ojou.ch/en/listing/?id=4T3bQulBcdQuXBp497akUA
+
+### Handball Wegenstetten - Junioren gross (club or organization)
+- Address: Wegenstetten
+- On Ojou: https://ojou.ch/en/listing/?id=Oxmrs8RKBJFivVfHmOZb-g
+
+### Handball Wegenstetten - Junioren klein (club or organization)
+- Address: Wegenstetten
+- On Ojou: https://ojou.ch/en/listing/?id=dvmBYmIV7A2SwaQpKxpRPA
+
+### Handballclub Wegenstetten (club or organization)
+- Address: Wegenstetten
+- On Ojou: https://ojou.ch/en/listing/?id=kzd49p4mHOr-FOgoVx9cwQ
+
+### STV Wegenstetten Handball (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Wegenstetten
+- On Ojou: https://ojou.ch/en/listing/?id=jiHZe5bltPcB1ONzHXrS8A
+
+### Turnverein Obermumpf - Handball-Club (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Obermumpf
+- About: Sources: https://www.localcities.ch/fr/associations/obermumpf/5637/51332
+- On Ojou: https://ojou.ch/en/listing/?id=0ppzK_sKH_m95u8M5myaIw
+
+### Turnverein Sissach, Handballriege (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Sissach
+- About: Sources: https://www.localcities.ch/fr/associations/sissach/3957/55136
+- On Ojou: https://ojou.ch/en/listing/?id=4MISYjUnN--gwTHHbS-h7w
+
+### FSS Aeschi Handball (club or organization)
+- Address: Aeschi (SO)
+- About: Sources: https://www.handball.ch/de/matchcenter/vereine/307679
+- On Ojou: https://ojou.ch/en/listing/?id=ShTfPFUWycdUUbzXLMHnUA
+
+### HSV Halten (club or organization)
+- Address: Kriegstetten
+- About: Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/60320
+- On Ojou: https://ojou.ch/en/listing/?id=PJ7A4Vbs86ELjkNuPF3j4A
+
+### Handball-Verein Olten (club or organization)
+- Address: Olten
+- Website: http://www.hvolten.ch/
+- About: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- On Ojou: https://ojou.ch/en/listing/?id=qj5aajTva6qN0CWx6oyK4Q
+
+### Handballverein Olten (club or organization)
+- Address: Olten
+- On Ojou: https://ojou.ch/en/listing/?id=1RGS10Z094O9lfKUL2MTIQ
+
+### Schweizerischer Handballverband (club or organization)
+- Address: Olten
+- On Ojou: https://ojou.ch/en/listing/?id=VPKePUoGro_nw1MmtL4W-A
+
+### Handballklub Kerzers (club or organization)
+- Address: Hägendorf
+- On Ojou: https://ojou.ch/en/listing/?id=0pEuVcMrdjkR3Z8zZ4GDCw
+
+### Handball Trimbach (club or organization)
+- Address: Dulliken
+- About: Sources: https://www.localcities.ch/fr/associations/dulliken/3585/63376
+- On Ojou: https://ojou.ch/en/listing/?id=-apXUsKWMdPxq8LzRTNIAA
+
+### Handball Spielgemeinschaft Aarburg/Oftringen/Rothrist (club or organization)
+- Address: Aarburg
+- On Ojou: https://ojou.ch/en/listing/?id=J_xYOKAn2Ig_M4ftXuCf6A
+
+### Spielgemeinschaft Handball Aarburg-Oftringen-Rothrist (club or organization)
+- Address: Aarburg
+- About: Sources: https://www.localcities.ch/fr/associations/aarburg/5697/63648
+- On Ojou: https://ojou.ch/en/listing/?id=Wfcq_U31W6Ef_F2QjrK5xQ
+
+### Handballverein WISU (club or organization)
+- Address: Oftringen
+- On Ojou: https://ojou.ch/en/listing/?id=FhutBYcCmMu2BDxWzCWltQ
+
+### Handball TV Balsthal (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Balsthal
+- About: Sources: https://www.localcities.ch/fr/associations/balsthal/3305/64616
+- On Ojou: https://ojou.ch/en/listing/?id=zdL9Y62O7BWZ5iI5Eg9lDg
+
+### TV Zofingen Handball (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Zofingen
+- About: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65876
+- On Ojou: https://ojou.ch/en/listing/?id=km3k8BUu1GRpl-LP7zvVUA
+
+### TV Zofingen Handball Frauen (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Zofingen
+- On Ojou: https://ojou.ch/en/listing/?id=BJE0zj4WmJtiHcOV1h_b4w
+
+### TV Zofingen Handball Herren (club or organization)
+- Activities: Gymnastics, Handball
+- Address: Zofingen
+- About: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65860
+- On Ojou: https://ojou.ch/en/listing/?id=9AWBbfmmyhCnHGP3IAXNiA
+
+### HV Rothrist (Handballverein) (club or organization)
+- Address: Rothrist
+- About: Sources: https://www.localcities.ch/fr/associations/rothrist/5721/66668
+- On Ojou: https://ojou.ch/en/listing/?id=-OjMjNjc75FjC7igrv6O2A
+
+### Handballverein Langenthal (club or organization)
+- Address: Langenthal
+- About: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67052
+- On Ojou: https://ojou.ch/en/listing/?id=gy7D6IIqTClToutRjUAIVA
+
+### Handballverein Huttwil (club or organization)
+- Address: Wyssachen
+- On Ojou: https://ojou.ch/en/listing/?id=D6PwglkVC5UJlHQc6IK7mA

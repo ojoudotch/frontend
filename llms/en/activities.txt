@@ -6,142 +6,142 @@ A listing can have several activities, and appears in the file of each. The acti
 
 ## Activities
 
-- [Aikido](https://ojou.ch/llms/en/activities/aikido.txt) (83 listings): Japanese martial art of throws and joint locks, without competition. In other languages: Aïkido (fr), Aikido (de), Aikido (it). Also: Judo, Karate.
-- [Air sports](https://ojou.ch/llms/en/activities/air-sports.txt) (114 listings): Paragliding, gliding, and model flying clubs. In other languages: Sports aériens (fr), Flugsport (de), Sport aerei (it).
-- [American football](https://ojou.ch/llms/en/activities/american-football.txt) (18 listings): Contact team sport with an oval ball, including its flag football form. In other languages: Football américain (fr), American Football (de), Football americano (it). Also: Rugby.
-- [Aqua fitness](https://ojou.ch/llms/en/activities/aqua-fitness.txt) (158 listings): Exercise classes in a swimming pool, set to music. In other languages: Aquagym (fr), Aquafit (de), Acquagym (it). Also: Swimming.
-- [Archery](https://ojou.ch/llms/en/activities/archery.txt) (157 listings): Shooting arrows at targets, indoors or on outdoor ranges. In other languages: Tir à l'arc (fr), Bogenschiessen (de), Tiro con l'arco (it). Also: Shooting.
-- [Artistic swimming](https://ojou.ch/llms/en/activities/artistic-swimming.txt) (12 listings): Swimming routines to music, in teams or solo. In other languages: Natation artistique (fr), Synchronschwimmen (de), Nuoto artistico (it). Also: Swimming, Diving.
-- [Athletics](https://ojou.ch/llms/en/activities/athletics.txt) (258 listings): Running, jumping, and throwing, usually in a club. In other languages: Athlétisme (fr), Leichtathletik (de), Atletica leggera (it). Also: Running, Triathlon.
-- [Badminton](https://ojou.ch/llms/en/activities/badminton.txt) (459 listings): Racket sport with a shuttlecock, played indoors. In other languages: Badminton (fr), Badminton (de), Badminton (it). Also: Tennis, Table tennis.
+- [Aikido](https://ojou.ch/llms/en/activities/aikido.txt): Japanese martial art of throws and joint locks, without competition. In other languages: Aïkido (fr), Aikido (de), Aikido (it). Also: Judo, Karate.
+- [Air sports](https://ojou.ch/llms/en/activities/air-sports.txt): Paragliding, gliding, and model flying clubs. In other languages: Sports aériens (fr), Flugsport (de), Sport aerei (it).
+- [American football](https://ojou.ch/llms/en/activities/american-football.txt): Contact team sport with an oval ball, including its flag football form. In other languages: Football américain (fr), American Football (de), Football americano (it). Also: Rugby.
+- [Aqua fitness](https://ojou.ch/llms/en/activities/aqua-fitness.txt): Exercise classes in a swimming pool, set to music. In other languages: Aquagym (fr), Aquafit (de), Acquagym (it). Also: Swimming.
+- [Archery](https://ojou.ch/llms/en/activities/archery.txt): Shooting arrows at targets, indoors or on outdoor ranges. In other languages: Tir à l'arc (fr), Bogenschiessen (de), Tiro con l'arco (it). Also: Shooting.
+- [Artistic swimming](https://ojou.ch/llms/en/activities/artistic-swimming.txt): Swimming routines to music, in teams or solo. In other languages: Natation artistique (fr), Synchronschwimmen (de), Nuoto artistico (it). Also: Swimming, Diving.
+- [Athletics](https://ojou.ch/llms/en/activities/athletics.txt): Running, jumping, and throwing, usually in a club. In other languages: Athlétisme (fr), Leichtathletik (de), Atletica leggera (it). Also: Running, Triathlon.
+- [Badminton](https://ojou.ch/llms/en/activities/badminton.txt): Racket sport with a shuttlecock, played indoors. In other languages: Badminton (fr), Badminton (de), Badminton (it). Also: Tennis, Table tennis.
 - Baseball and softball (no listings yet): Bat-and-ball team sports played on a diamond. In other languages: Baseball et softball (fr), Baseball und Softball (de), Baseball e softball (it). Also: Cricket.
-- [Basketball](https://ojou.ch/llms/en/activities/basketball.txt) (380 listings): Team ball sport played indoors or on outdoor courts. In other languages: Basketball (fr), Basketball (de), Pallacanestro (it). Also: Volleyball, Handball.
+- [Basketball](https://ojou.ch/llms/en/activities/basketball.txt): Team ball sport played indoors or on outdoor courts. In other languages: Basketball (fr), Basketball (de), Pallacanestro (it). Also: Volleyball, Handball.
 - Beach volleyball (no listings yet): Volleyball in pairs on sand courts. In other languages: Beach-volley (fr), Beachvolleyball (de), Beach volley (it). Also: Volleyball.
 - Biathlon (no listings yet): Cross-country skiing combined with rifle shooting. In other languages: Biathlon (fr), Biathlon (de), Biathlon (it). Also: Cross-country skiing, Shooting.
-- [Billiards](https://ojou.ch/llms/en/activities/billiards.txt) (100 listings): Pool, snooker, and carom clubs. In other languages: Billard (fr), Billard (de), Biliardo (it). Also: Darts.
-- [Birthday parties](https://ojou.ch/llms/en/activities/birthday-parties.txt) (1 listing): Places and organizers that host children's birthday parties. In other languages: Fêtes d'anniversaire (fr), Geburtstagsfeiern (de), Feste di compleanno (it). Also: Escape room, Magic.
-- [Bobsleigh and luge](https://ojou.ch/llms/en/activities/bobsleigh.txt) (11 listings): Racing down ice tracks on bobsleds, luges, and skeleton sleds. In other languages: Bob et luge (fr), Bob und Rodeln (de), Bob e slittino (it). Also: Skiing.
-- [Bowling](https://ojou.ch/llms/en/activities/bowling.txt) (198 listings): Ten-pin bowling and nine-pin skittles clubs. In other languages: Bowling (fr), Bowling (de), Bowling (it). Also: Pétanque.
-- [Boxing](https://ojou.ch/llms/en/activities/boxing.txt) (110 listings): Combat sport with punches, including fitness boxing. In other languages: Boxe (fr), Boxen (de), Pugilato (it). Also: Wrestling, Karate.
-- [Canoeing](https://ojou.ch/llms/en/activities/canoeing.txt) (58 listings): Paddling a canoe or kayak on lakes and rivers. In other languages: Canoë (fr), Kanu (de), Canoa (it). Also: Rowing, Sailing.
+- [Billiards](https://ojou.ch/llms/en/activities/billiards.txt): Pool, snooker, and carom clubs. In other languages: Billard (fr), Billard (de), Biliardo (it). Also: Darts.
+- [Birthday parties](https://ojou.ch/llms/en/activities/birthday-parties.txt): Places and organizers that host children's birthday parties. In other languages: Fêtes d'anniversaire (fr), Geburtstagsfeiern (de), Feste di compleanno (it). Also: Escape room, Magic.
+- [Bobsleigh and luge](https://ojou.ch/llms/en/activities/bobsleigh.txt): Racing down ice tracks on bobsleds, luges, and skeleton sleds. In other languages: Bob et luge (fr), Bob und Rodeln (de), Bob e slittino (it). Also: Skiing.
+- [Bowling](https://ojou.ch/llms/en/activities/bowling.txt): Ten-pin bowling and nine-pin skittles clubs. In other languages: Bowling (fr), Bowling (de), Bowling (it). Also: Pétanque.
+- [Boxing](https://ojou.ch/llms/en/activities/boxing.txt): Combat sport with punches, including fitness boxing. In other languages: Boxe (fr), Boxen (de), Pugilato (it). Also: Wrestling, Karate.
+- [Canoeing](https://ojou.ch/llms/en/activities/canoeing.txt): Paddling a canoe or kayak on lakes and rivers. In other languages: Canoë (fr), Kanu (de), Canoa (it). Also: Rowing, Sailing.
 - Cheerleading (no listings yet): Team routines of stunts, jumps, and dance. In other languages: Cheerleading (fr), Cheerleading (de), Cheerleading (it). Also: Dance, Gymnastics.
-- [Chess](https://ojou.ch/llms/en/activities/chess.txt) (275 listings): Chess clubs and lessons. In other languages: Échecs (fr), Schach (de), Scacchi (it).
-- [Circus arts](https://ojou.ch/llms/en/activities/circus.txt) (1 listing): Circus schools teaching juggling, acrobatics, trapeze, and clowning. In other languages: Arts du cirque (fr), Zirkus (de), Arti circensi (it). Also: Gymnastics, Unicycling.
-- [Climbing](https://ojou.ch/llms/en/activities/climbing.txt) (29 listings): Climbing walls and bouldering halls, and outdoor climbing. In other languages: Escalade (fr), Klettern (de), Arrampicata (it). Also: Mountaineering.
-- [Cricket](https://ojou.ch/llms/en/activities/cricket.txt) (32 listings): Bat and ball team sport. In other languages: Cricket (fr), Cricket (de), Cricket (it).
-- [Cross-country skiing](https://ojou.ch/llms/en/activities/cross-country-skiing.txt) (47 listings): Nordic skiing on prepared trails. In other languages: Ski de fond (fr), Langlauf (de), Sci di fondo (it). Also: Skiing.
-- [Curling](https://ojou.ch/llms/en/activities/curling.txt) (282 listings): Sliding stones on ice towards a target. Played in curling halls, often part of an ice rink. In other languages: Curling (fr), Curling (de), Curling (it). Also: Ice rink.
+- [Chess](https://ojou.ch/llms/en/activities/chess.txt): Chess clubs and lessons. In other languages: Échecs (fr), Schach (de), Scacchi (it).
+- [Circus arts](https://ojou.ch/llms/en/activities/circus.txt): Circus schools teaching juggling, acrobatics, trapeze, and clowning. In other languages: Arts du cirque (fr), Zirkus (de), Arti circensi (it). Also: Gymnastics, Unicycling.
+- [Climbing](https://ojou.ch/llms/en/activities/climbing.txt): Climbing walls and bouldering halls, and outdoor climbing. In other languages: Escalade (fr), Klettern (de), Arrampicata (it). Also: Mountaineering.
+- [Cricket](https://ojou.ch/llms/en/activities/cricket.txt): Bat and ball team sport. In other languages: Cricket (fr), Cricket (de), Cricket (it).
+- [Cross-country skiing](https://ojou.ch/llms/en/activities/cross-country-skiing.txt): Nordic skiing on prepared trails. In other languages: Ski de fond (fr), Langlauf (de), Sci di fondo (it). Also: Skiing.
+- [Curling](https://ojou.ch/llms/en/activities/curling.txt): Sliding stones on ice towards a target. Played in curling halls, often part of an ice rink. In other languages: Curling (fr), Curling (de), Curling (it). Also: Ice rink.
 - Cycleball (no listings yet): Football played on bicycles, two a side, in a hall. In other languages: Cycle-balle (fr), Radball (de), Ciclopalla (it). Also: Cycling.
-- [Cycling](https://ojou.ch/llms/en/activities/cycling.txt) (733 listings): Road cycling and cycling clubs. In other languages: Cyclisme (fr), Radsport (de), Ciclismo (it). Also: Mountain biking, Pump track, Triathlon.
-- [Dance](https://ojou.ch/llms/en/activities/dance.txt) (1059 listings): Dance classes and clubs of every style. In other languages: Danse (fr), Tanz (de), Danza (it). Also: Gymnastics, Music, Theatre.
-- [Darts](https://ojou.ch/llms/en/activities/darts.txt) (135 listings): Steel-tip and soft-tip darts clubs. In other languages: Fléchettes (fr), Darts (de), Freccette (it). Also: Billiards.
-- [Diving](https://ojou.ch/llms/en/activities/diving.txt) (171 listings): Springboard and platform diving into a pool. In other languages: Plongeon (fr), Wasserspringen (de), Tuffi (it). Also: Swimming, Artistic swimming.
+- [Cycling](https://ojou.ch/llms/en/activities/cycling.txt): Road cycling and cycling clubs. In other languages: Cyclisme (fr), Radsport (de), Ciclismo (it). Also: Mountain biking, Pump track, Triathlon.
+- [Dance](https://ojou.ch/llms/en/activities/dance.txt): Dance classes and clubs of every style. In other languages: Danse (fr), Tanz (de), Danza (it). Also: Gymnastics, Music, Theatre.
+- [Darts](https://ojou.ch/llms/en/activities/darts.txt): Steel-tip and soft-tip darts clubs. In other languages: Fléchettes (fr), Darts (de), Freccette (it). Also: Billiards.
+- [Diving](https://ojou.ch/llms/en/activities/diving.txt): Springboard and platform diving into a pool. In other languages: Plongeon (fr), Wasserspringen (de), Tuffi (it). Also: Swimming, Artistic swimming.
 - Dog sports (no listings yet): Dog training clubs, agility, and puppy classes. In other languages: Cynologie (fr), Hundesport (de), Cinofilia (it).
-- [Drawing and painting](https://ojou.ch/llms/en/activities/art.txt) (18 listings): Drawing and painting classes and studios, for children and adults. In other languages: Dessin et peinture (fr), Zeichnen und Malen (de), Disegno e pittura (it). Also: Pottery, Photography.
-- [Drop-in ice hockey](https://ojou.ch/llms/en/activities/drop-in-hockey.txt) (5 listings): Ice reserved for anybody to turn up and play ice hockey, without a team. In other languages: Hockey sur glace libre (fr), Freies Eishockey (de), Hockey libero (it). Also: Ice hockey, Ice rink, Ice skating.
-- [Escape room](https://ojou.ch/llms/en/activities/escape-room.txt) (1 listing): Puzzle games played in a group (escape rooms). In other languages: Escape game (fr), Escape Room (de), Escape room (it). Also: Birthday parties.
-- [Fencing](https://ojou.ch/llms/en/activities/fencing.txt) (48 listings): Fencing with foil, épée, and saber. In other languages: Escrime (fr), Fechten (de), Scherma (it).
-- [Field hockey](https://ojou.ch/llms/en/activities/field-hockey.txt) (15 listings): Hockey with sticks and a ball on grass or turf, and indoors in winter. In other languages: Hockey sur gazon (fr), Landhockey (de), Hockey su prato (it). Also: Ice hockey, Lacrosse.
-- [Fishing](https://ojou.ch/llms/en/activities/fishing.txt) (421 listings): Angling clubs and fishing courses, including the SaNa course for a permit. In other languages: Pêche (fr), Fischen (de), Pesca (it).
-- [Fistball](https://ojou.ch/llms/en/activities/fistball.txt) (90 listings): Team ball sport of hitting the ball over a line with the fist or arm. In other languages: Balle au poing (fr), Faustball (de), Faustball (it). Also: Volleyball, Indiaca.
-- [Floorball](https://ojou.ch/llms/en/activities/floorball.txt) (744 listings): Indoor hockey with a plastic ball and light sticks (unihockey). In other languages: Unihockey (fr), Unihockey (de), Unihockey (it). Also: Ice hockey.
-- [Football](https://ojou.ch/llms/en/activities/football.txt) (1559 listings): Football (soccer) clubs, teams, and pitches. In other languages: Football (fr), Fussball (de), Calcio (it).
-- [Golf](https://ojou.ch/llms/en/activities/golf.txt) (129 listings): Golf courses, driving ranges, and lessons. In other languages: Golf (fr), Golf (de), Golf (it).
-- [Gymnastics](https://ojou.ch/llms/en/activities/gymnastics.txt) (9519 listings): Artistic gymnastics and gym clubs (Turnverein). In other languages: Gymnastique (fr), Turnen (de), Ginnastica (it). Also: Dance, Athletics.
-- [Handball](https://ojou.ch/llms/en/activities/handball.txt) (295 listings): Indoor team sport played with the hands. In other languages: Handball (fr), Handball (de), Pallamano (it). Also: Basketball, Volleyball.
-- [Health Parcours](https://ojou.ch/llms/en/activities/health-parcours.txt) (611 listings): Free outdoor fitness trails with exercise stations along a forest path (vita parcours). In other languages: Parcours Santé (fr), Fitnessparcours (de), Percorso fitness (it). Also: Outdoor gym, Running, Hiking.
-- [Hiking](https://ojou.ch/llms/en/activities/hiking.txt) (175 listings): Hiking groups and outings. In other languages: Randonnée (fr), Wandern (de), Escursionismo (it). Also: Mountaineering, Health Parcours, Orienteering.
-- [Hornussen](https://ojou.ch/llms/en/activities/hornussen.txt) (423 listings): Swiss team game in which one side strikes a puck down a field and the other stops it with wooden boards. In other languages: Hornuss (fr), Hornussen (de), Hornussen (it). Also: Swiss wrestling.
-- [Horse riding](https://ojou.ch/llms/en/activities/equestrian.txt) (388 listings): Horse riding, riding schools, stables, and pony clubs. In other languages: Équitation (fr), Reiten (de), Equitazione (it).
-- [Ice hockey](https://ojou.ch/llms/en/activities/ice-hockey.txt) (1074 listings): Ice hockey clubs and teams. To play without a team, see drop-in ice hockey. The rinks are under ice rink. In other languages: Hockey sur glace (fr), Eishockey (de), Hockey su ghiaccio (it). Also: Drop-in ice hockey, Ice rink, Ice skating.
-- [Ice rink](https://ojou.ch/llms/en/activities/ice-rink.txt) (168 listings): Ice rinks themselves, public or not. Most offer public skating and host ice hockey. In other languages: Patinoire (fr), Eisbahn (de), Pista di ghiaccio (it). Also: Ice skating, Ice hockey, Drop-in ice hockey, Curling.
-- [Ice skating](https://ojou.ch/llms/en/activities/ice-skating.txt) (282 listings): Public skating, figure skating, and lessons. In other languages: Patinage (fr), Eislaufen (de), Pattinaggio (it). Also: Ice rink, Ice hockey.
-- [Indiaca](https://ojou.ch/llms/en/activities/indiaca.txt) (11 listings): Volleyball-like game played with a feathered shuttle hit by hand. In other languages: Indiaca (fr), Indiaca (de), Indiaca (it). Also: Volleyball, Fistball.
+- [Drawing and painting](https://ojou.ch/llms/en/activities/art.txt): Drawing and painting classes and studios, for children and adults. In other languages: Dessin et peinture (fr), Zeichnen und Malen (de), Disegno e pittura (it). Also: Pottery, Photography.
+- [Drop-in ice hockey](https://ojou.ch/llms/en/activities/drop-in-hockey.txt): Ice reserved for anybody to turn up and play ice hockey, without a team. In other languages: Hockey sur glace libre (fr), Freies Eishockey (de), Hockey libero (it). Also: Ice hockey, Ice rink, Ice skating.
+- [Escape room](https://ojou.ch/llms/en/activities/escape-room.txt): Puzzle games played in a group (escape rooms). In other languages: Escape game (fr), Escape Room (de), Escape room (it). Also: Birthday parties.
+- [Fencing](https://ojou.ch/llms/en/activities/fencing.txt): Fencing with foil, épée, and saber. In other languages: Escrime (fr), Fechten (de), Scherma (it).
+- [Field hockey](https://ojou.ch/llms/en/activities/field-hockey.txt): Hockey with sticks and a ball on grass or turf, and indoors in winter. In other languages: Hockey sur gazon (fr), Landhockey (de), Hockey su prato (it). Also: Ice hockey, Lacrosse.
+- [Fishing](https://ojou.ch/llms/en/activities/fishing.txt): Angling clubs and fishing courses, including the SaNa course for a permit. In other languages: Pêche (fr), Fischen (de), Pesca (it).
+- [Fistball](https://ojou.ch/llms/en/activities/fistball.txt): Team ball sport of hitting the ball over a line with the fist or arm. In other languages: Balle au poing (fr), Faustball (de), Faustball (it). Also: Volleyball, Indiaca.
+- [Floorball](https://ojou.ch/llms/en/activities/floorball.txt): Indoor hockey with a plastic ball and light sticks (unihockey). In other languages: Unihockey (fr), Unihockey (de), Unihockey (it). Also: Ice hockey.
+- [Football](https://ojou.ch/llms/en/activities/football.txt): Football (soccer) clubs, teams, and pitches. In other languages: Football (fr), Fussball (de), Calcio (it).
+- [Golf](https://ojou.ch/llms/en/activities/golf.txt): Golf courses, driving ranges, and lessons. In other languages: Golf (fr), Golf (de), Golf (it).
+- [Gymnastics](https://ojou.ch/llms/en/activities/gymnastics.txt): Artistic gymnastics and gym clubs (Turnverein). In other languages: Gymnastique (fr), Turnen (de), Ginnastica (it). Also: Dance, Athletics.
+- [Handball](https://ojou.ch/llms/en/activities/handball.txt): Indoor team sport played with the hands. In other languages: Handball (fr), Handball (de), Pallamano (it). Also: Basketball, Volleyball.
+- [Health Parcours](https://ojou.ch/llms/en/activities/health-parcours.txt): Free outdoor fitness trails with exercise stations along a forest path (vita parcours). In other languages: Parcours Santé (fr), Fitnessparcours (de), Percorso fitness (it). Also: Outdoor gym, Running, Hiking.
+- [Hiking](https://ojou.ch/llms/en/activities/hiking.txt): Hiking groups and outings. In other languages: Randonnée (fr), Wandern (de), Escursionismo (it). Also: Mountaineering, Health Parcours, Orienteering.
+- [Hornussen](https://ojou.ch/llms/en/activities/hornussen.txt): Swiss team game in which one side strikes a puck down a field and the other stops it with wooden boards. In other languages: Hornuss (fr), Hornussen (de), Hornussen (it). Also: Swiss wrestling.
+- [Horse riding](https://ojou.ch/llms/en/activities/equestrian.txt): Horse riding, riding schools, stables, and pony clubs. In other languages: Équitation (fr), Reiten (de), Equitazione (it).
+- [Ice hockey](https://ojou.ch/llms/en/activities/ice-hockey.txt): Ice hockey clubs and teams. To play without a team, see drop-in ice hockey. The rinks are under ice rink. In other languages: Hockey sur glace (fr), Eishockey (de), Hockey su ghiaccio (it). Also: Drop-in ice hockey, Ice rink, Ice skating.
+- [Ice rink](https://ojou.ch/llms/en/activities/ice-rink.txt): Ice rinks themselves, public or not. Most offer public skating and host ice hockey. In other languages: Patinoire (fr), Eisbahn (de), Pista di ghiaccio (it). Also: Ice skating, Ice hockey, Drop-in ice hockey, Curling.
+- [Ice skating](https://ojou.ch/llms/en/activities/ice-skating.txt): Public skating, figure skating, and lessons. In other languages: Patinage (fr), Eislaufen (de), Pattinaggio (it). Also: Ice rink, Ice hockey.
+- [Indiaca](https://ojou.ch/llms/en/activities/indiaca.txt): Volleyball-like game played with a feathered shuttle hit by hand. In other languages: Indiaca (fr), Indiaca (de), Indiaca (it). Also: Volleyball, Fistball.
 - Indoor swimming pool (no listings yet): Indoor swimming pools themselves, open all year. Clubs and lessons are under swimming. In other languages: Piscine couverte (fr), Hallenbad (de), Piscina coperta (it). Also: Swimming, Aqua fitness, Diving, Water polo.
-- [Inline hockey](https://ojou.ch/llms/en/activities/inline-hockey.txt) (125 listings): Hockey on inline skates with a puck, indoors or outdoors. In other languages: Hockey inline (fr), Inlinehockey (de), Hockey in-line (it). Also: Ice hockey, Rink hockey, Street hockey.
-- [Ju-jitsu](https://ojou.ch/llms/en/activities/ju-jitsu.txt) (1 listing): Japanese self-defense art of throws, holds, and strikes. In other languages: Ju-jitsu (fr), Ju-Jitsu (de), Ju-jitsu (it). Also: Judo, Aikido.
-- [Judo](https://ojou.ch/llms/en/activities/judo.txt) (302 listings): Japanese martial art of throws and holds. In other languages: Judo (fr), Judo (de), Judo (it). Also: Aikido, Karate, Wrestling.
-- [Karate](https://ojou.ch/llms/en/activities/karate.txt) (593 listings): Japanese martial art of strikes and kicks. In other languages: Karaté (fr), Karate (de), Karate (it). Also: Taekwondo, Judo, Aikido.
-- [Kickboxing](https://ojou.ch/llms/en/activities/kickboxing.txt) (31 listings): Combat sport of punches and kicks, including Muay Thai. In other languages: Kick-boxing (fr), Kickboxen (de), Kickboxing (it). Also: Boxing, Karate.
+- [Inline hockey](https://ojou.ch/llms/en/activities/inline-hockey.txt): Hockey on inline skates with a puck, indoors or outdoors. In other languages: Hockey inline (fr), Inlinehockey (de), Hockey in-line (it). Also: Ice hockey, Rink hockey, Street hockey.
+- [Ju-jitsu](https://ojou.ch/llms/en/activities/ju-jitsu.txt): Japanese self-defense art of throws, holds, and strikes. In other languages: Ju-jitsu (fr), Ju-Jitsu (de), Ju-jitsu (it). Also: Judo, Aikido.
+- [Judo](https://ojou.ch/llms/en/activities/judo.txt): Japanese martial art of throws and holds. In other languages: Judo (fr), Judo (de), Judo (it). Also: Aikido, Karate, Wrestling.
+- [Karate](https://ojou.ch/llms/en/activities/karate.txt): Japanese martial art of strikes and kicks. In other languages: Karaté (fr), Karate (de), Karate (it). Also: Taekwondo, Judo, Aikido.
+- [Kickboxing](https://ojou.ch/llms/en/activities/kickboxing.txt): Combat sport of punches and kicks, including Muay Thai. In other languages: Kick-boxing (fr), Kickboxen (de), Kickboxing (it). Also: Boxing, Karate.
 - Kitesurfing (no listings yet): Riding a board pulled by a kite, on lakes and in winter on snow. In other languages: Kitesurf (fr), Kitesurfen (de), Kitesurf (it). Also: Windsurfing.
-- [Korbball](https://ojou.ch/llms/en/activities/korbball.txt) (31 listings): Swiss team ball game of throwing into a basket on a pole. In other languages: Balle à la corbeille (fr), Korbball (de), Korbball (it). Also: Basketball, Netball.
+- [Korbball](https://ojou.ch/llms/en/activities/korbball.txt): Swiss team ball game of throwing into a basket on a pole. In other languages: Balle à la corbeille (fr), Korbball (de), Korbball (it). Also: Basketball, Netball.
 - Krav maga (no listings yet): Self-defense system from Israel, taught as ways out of real attacks rather than as a sport. In other languages: Krav-maga (fr), Krav Maga (de), Krav maga (it). Also: Kickboxing, Ju-jitsu, Boxing.
 - Kung fu (no listings yet): Chinese martial arts (wushu), with forms and sparring. In other languages: Kung-fu (fr), Kung Fu (de), Kung fu (it). Also: Tai chi, Karate.
-- [Lacrosse](https://ojou.ch/llms/en/activities/lacrosse.txt) (9 listings): Team sport with a netted stick and a rubber ball. In other languages: Lacrosse (fr), Lacrosse (de), Lacrosse (it). Also: Field hockey.
+- [Lacrosse](https://ojou.ch/llms/en/activities/lacrosse.txt): Team sport with a netted stick and a rubber ball. In other languages: Lacrosse (fr), Lacrosse (de), Lacrosse (it). Also: Field hockey.
 - Lifesaving (no listings yet): Water rescue training and lifeguard courses, such as those of the local SLRG sections. In other languages: Sauvetage (fr), Rettungsschwimmen (de), Salvataggio (it). Also: Swimming.
-- [Magic](https://ojou.ch/llms/en/activities/magic.txt) (1 listing): Magic and conjuring, shows, clubs, and lessons. In other languages: Magie (fr), Zauberei (de), Magia (it). Also: Theatre, Birthday parties.
-- [Minigolf](https://ojou.ch/llms/en/activities/minigolf.txt) (73 listings): Minigolf courses and the clubs that play on them. In other languages: Minigolf (fr), Minigolf (de), Minigolf (it). Also: Golf.
+- [Magic](https://ojou.ch/llms/en/activities/magic.txt): Magic and conjuring, shows, clubs, and lessons. In other languages: Magie (fr), Zauberei (de), Magia (it). Also: Theatre, Birthday parties.
+- [Minigolf](https://ojou.ch/llms/en/activities/minigolf.txt): Minigolf courses and the clubs that play on them. In other languages: Minigolf (fr), Minigolf (de), Minigolf (it). Also: Golf.
 - Modern pentathlon (no listings yet): Fencing, swimming, obstacles, running, and laser shooting in one event. In other languages: Pentathlon moderne (fr), Moderner Fünfkampf (de), Pentathlon moderno (it). Also: Fencing, Triathlon.
-- [Motocross](https://ojou.ch/llms/en/activities/motocross.txt) (33 listings): Off-road motorcycle racing on dirt tracks, and the clubs that run them. In other languages: Motocross (fr), Motocross (de), Motocross (it). Also: Mountain biking.
-- [Mountain biking](https://ojou.ch/llms/en/activities/mountain-biking.txt) (171 listings): Riding off road on trails, and mountain bike clubs. In other languages: VTT (fr), Mountainbike (de), Mountain bike (it). Also: Cycling, Pump track.
-- [Mountaineering](https://ojou.ch/llms/en/activities/mountaineering.txt) (283 listings): Alpine outings and clubs, such as the Swiss Alpine Club. In other languages: Alpinisme (fr), Bergsteigen (de), Alpinismo (it). Also: Climbing, Hiking.
-- [Music](https://ojou.ch/llms/en/activities/music.txt) (10069 listings): Music schools, lessons, choirs, and bands. In other languages: Musique (fr), Musik (de), Musica (it). Also: Dance, Theatre.
-- [Netball](https://ojou.ch/llms/en/activities/netball.txt) (5 listings): Team ball sport of passing and shooting into a high hoop, without dribbling. In other languages: Netball (fr), Netball (de), Netball (it). Also: Basketball, Korbball.
-- [Nordic walking](https://ojou.ch/llms/en/activities/nordic-walking.txt) (50 listings): Brisk walking with poles, mostly in groups. In other languages: Marche nordique (fr), Nordic Walking (de), Nordic walking (it). Also: Hiking, Running.
-- [Orienteering](https://ojou.ch/llms/en/activities/orienteering.txt) (62 listings): Finding a way between checkpoints with a map and compass, on foot. In other languages: Course d'orientation (fr), Orientierungslauf (de), Orientamento (it). Also: Running, Hiking.
-- [Outdoor gym](https://ojou.ch/llms/en/activities/outdoor-gym.txt) (266 listings): Free outdoor fitness equipment in parks, bars and machines for body-weight training. In other languages: Fitness en plein air (fr), Outdoor-Fitness (de), Palestra all'aperto (it). Also: Health Parcours.
-- [Padel](https://ojou.ch/llms/en/activities/padel.txt) (6 listings): Racket sport for pairs, on a small court with walls. In other languages: Padel (fr), Padel (de), Padel (it). Also: Tennis.
-- [Parkour](https://ojou.ch/llms/en/activities/parkour.txt) (1 listing): Moving through a space by running, jumping, and climbing over obstacles. In other languages: Parkour (fr), Parkour (de), Parkour (it). Also: Gymnastics, Climbing.
-- [Pétanque](https://ojou.ch/llms/en/activities/petanque.txt) (259 listings): Pétanque (boules) clubs and courts. In other languages: Pétanque (fr), Boccia (de), Petanque (it).
-- [Photography](https://ojou.ch/llms/en/activities/photography.txt) (11 listings): Photo clubs and photography courses. In other languages: Photographie (fr), Fotografie (de), Fotografia (it). Also: Drawing and painting.
-- [Pilates](https://ojou.ch/llms/en/activities/pilates.txt) (12 listings): Pilates classes. In other languages: Pilates (fr), Pilates (de), Pilates (it). Also: Yoga.
-- [Pontoon rowing](https://ojou.ch/llms/en/activities/pontoniers.txt) (2 listings): Swiss river sport of steering flat-bottomed boats with oars and poles. In other languages: Pontonniers (fr), Pontonierfahren (de), Pontonieri (it). Also: Rowing, Canoeing.
+- [Motocross](https://ojou.ch/llms/en/activities/motocross.txt): Off-road motorcycle racing on dirt tracks, and the clubs that run them. In other languages: Motocross (fr), Motocross (de), Motocross (it). Also: Mountain biking.
+- [Mountain biking](https://ojou.ch/llms/en/activities/mountain-biking.txt): Riding off road on trails, and mountain bike clubs. In other languages: VTT (fr), Mountainbike (de), Mountain bike (it). Also: Cycling, Pump track.
+- [Mountaineering](https://ojou.ch/llms/en/activities/mountaineering.txt): Alpine outings and clubs, such as the Swiss Alpine Club. In other languages: Alpinisme (fr), Bergsteigen (de), Alpinismo (it). Also: Climbing, Hiking.
+- [Music](https://ojou.ch/llms/en/activities/music.txt): Music schools, lessons, choirs, and bands. In other languages: Musique (fr), Musik (de), Musica (it). Also: Dance, Theatre.
+- [Netball](https://ojou.ch/llms/en/activities/netball.txt): Team ball sport of passing and shooting into a high hoop, without dribbling. In other languages: Netball (fr), Netball (de), Netball (it). Also: Basketball, Korbball.
+- [Nordic walking](https://ojou.ch/llms/en/activities/nordic-walking.txt): Brisk walking with poles, mostly in groups. In other languages: Marche nordique (fr), Nordic Walking (de), Nordic walking (it). Also: Hiking, Running.
+- [Orienteering](https://ojou.ch/llms/en/activities/orienteering.txt): Finding a way between checkpoints with a map and compass, on foot. In other languages: Course d'orientation (fr), Orientierungslauf (de), Orientamento (it). Also: Running, Hiking.
+- [Outdoor gym](https://ojou.ch/llms/en/activities/outdoor-gym.txt): Free outdoor fitness equipment in parks, bars and machines for body-weight training. In other languages: Fitness en plein air (fr), Outdoor-Fitness (de), Palestra all'aperto (it). Also: Health Parcours.
+- [Padel](https://ojou.ch/llms/en/activities/padel.txt): Racket sport for pairs, on a small court with walls. In other languages: Padel (fr), Padel (de), Padel (it). Also: Tennis.
+- [Parkour](https://ojou.ch/llms/en/activities/parkour.txt): Moving through a space by running, jumping, and climbing over obstacles. In other languages: Parkour (fr), Parkour (de), Parkour (it). Also: Gymnastics, Climbing.
+- [Pétanque](https://ojou.ch/llms/en/activities/petanque.txt): Pétanque (boules) clubs and courts. In other languages: Pétanque (fr), Boccia (de), Petanque (it).
+- [Photography](https://ojou.ch/llms/en/activities/photography.txt): Photo clubs and photography courses. In other languages: Photographie (fr), Fotografie (de), Fotografia (it). Also: Drawing and painting.
+- [Pilates](https://ojou.ch/llms/en/activities/pilates.txt): Pilates classes. In other languages: Pilates (fr), Pilates (de), Pilates (it). Also: Yoga.
+- [Pontoon rowing](https://ojou.ch/llms/en/activities/pontoniers.txt): Swiss river sport of steering flat-bottomed boats with oars and poles. In other languages: Pontonniers (fr), Pontonierfahren (de), Pontonieri (it). Also: Rowing, Canoeing.
 - Pottery (no listings yet): Pottery and ceramics workshops, on the wheel or by hand. In other languages: Poterie (fr), Töpfern (de), Ceramica (it). Also: Drawing and painting.
-- [Pump track](https://ojou.ch/llms/en/activities/pump-track.txt) (162 listings): Looped tracks of bumps and banked turns for bikes, scooters, and skateboards. In other languages: Pumptrack (fr), Pumptrack (de), Pumptrack (it). Also: Skate park, Mountain biking, Cycling.
-- [Rink hockey](https://ojou.ch/llms/en/activities/rink-hockey.txt) (2 listings): Hockey on quad roller skates, with a ball. In other languages: Rink-hockey (fr), Rollhockey (de), Hockey su pista (it). Also: Inline hockey.
-- [Roller skating](https://ojou.ch/llms/en/activities/roller-sports.txt) (1 listing): Artistic and speed skating on roller skates and inline skates. In other languages: Patin à roulettes (fr), Rollsport (de), Pattinaggio a rotelle (it). Also: Ice skating, Inline hockey.
-- [Rowing](https://ojou.ch/llms/en/activities/rowing.txt) (163 listings): Rowing clubs on lakes and rivers. In other languages: Aviron (fr), Rudern (de), Canottaggio (it). Also: Canoeing, Sailing.
-- [Rugby](https://ojou.ch/llms/en/activities/rugby.txt) (62 listings): Rugby clubs and teams. In other languages: Rugby (fr), Rugby (de), Rugby (it).
-- [Running](https://ojou.ch/llms/en/activities/running.txt) (111 listings): Running clubs and groups. In other languages: Course à pied (fr), Laufen (de), Corsa (it). Also: Athletics, Orienteering, Triathlon, Health Parcours.
-- [Sailing](https://ojou.ch/llms/en/activities/sailing.txt) (197 listings): Sailing clubs and schools. In other languages: Voile (fr), Segeln (de), Vela (it). Also: Rowing, Canoeing.
-- [Scouts](https://ojou.ch/llms/en/activities/scouts.txt) (1952 listings): Scout and youth groups for children and young people, such as Pfadi, Cevi, and Jungwacht Blauring (Jubla), with outdoor activities, camps, and weekly meetings. In other languages: Scouts (fr), Pfadi (de), Scout (it). Also: Hiking.
-- [Scuba diving](https://ojou.ch/llms/en/activities/scuba-diving.txt) (29 listings): Diving clubs and courses with breathing apparatus, in lakes and pools. In other languages: Plongée (fr), Tauchen (de), Immersione subacquea (it). Also: Swimming.
-- [Shooting](https://ojou.ch/llms/en/activities/shooting.txt) (6086 listings): Shooting clubs and ranges, mostly rifle and pistol, some archery. In other languages: Tir (fr), Schiessen (de), Tiro (it).
-- [Skate park](https://ojou.ch/llms/en/activities/skate-park.txt) (230 listings): Skate parks with ramps and bowls for skateboards, scooters, and BMX. In other languages: Skatepark (fr), Skatepark (de), Skatepark (it). Also: Pump track.
+- [Pump track](https://ojou.ch/llms/en/activities/pump-track.txt): Looped tracks of bumps and banked turns for bikes, scooters, and skateboards. In other languages: Pumptrack (fr), Pumptrack (de), Pumptrack (it). Also: Skate park, Mountain biking, Cycling.
+- [Rink hockey](https://ojou.ch/llms/en/activities/rink-hockey.txt): Hockey on quad roller skates, with a ball. In other languages: Rink-hockey (fr), Rollhockey (de), Hockey su pista (it). Also: Inline hockey.
+- [Roller skating](https://ojou.ch/llms/en/activities/roller-sports.txt): Artistic and speed skating on roller skates and inline skates. In other languages: Patin à roulettes (fr), Rollsport (de), Pattinaggio a rotelle (it). Also: Ice skating, Inline hockey.
+- [Rowing](https://ojou.ch/llms/en/activities/rowing.txt): Rowing clubs on lakes and rivers. In other languages: Aviron (fr), Rudern (de), Canottaggio (it). Also: Canoeing, Sailing.
+- [Rugby](https://ojou.ch/llms/en/activities/rugby.txt): Rugby clubs and teams. In other languages: Rugby (fr), Rugby (de), Rugby (it).
+- [Running](https://ojou.ch/llms/en/activities/running.txt): Running clubs and groups. In other languages: Course à pied (fr), Laufen (de), Corsa (it). Also: Athletics, Orienteering, Triathlon, Health Parcours.
+- [Sailing](https://ojou.ch/llms/en/activities/sailing.txt): Sailing clubs and schools. In other languages: Voile (fr), Segeln (de), Vela (it). Also: Rowing, Canoeing.
+- [Scouts](https://ojou.ch/llms/en/activities/scouts.txt): Scout and youth groups for children and young people, such as Pfadi, Cevi, and Jungwacht Blauring (Jubla), with outdoor activities, camps, and weekly meetings. In other languages: Scouts (fr), Pfadi (de), Scout (it). Also: Hiking.
+- [Scuba diving](https://ojou.ch/llms/en/activities/scuba-diving.txt): Diving clubs and courses with breathing apparatus, in lakes and pools. In other languages: Plongée (fr), Tauchen (de), Immersione subacquea (it). Also: Swimming.
+- [Shooting](https://ojou.ch/llms/en/activities/shooting.txt): Shooting clubs and ranges, mostly rifle and pistol, some archery. In other languages: Tir (fr), Schiessen (de), Tiro (it).
+- [Skate park](https://ojou.ch/llms/en/activities/skate-park.txt): Skate parks with ramps and bowls for skateboards, scooters, and BMX. In other languages: Skatepark (fr), Skatepark (de), Skatepark (it). Also: Pump track.
 - Skateboarding (no listings yet): Skateboarding clubs and lessons. The parks themselves are under Skate park. In other languages: Skateboard (fr), Skateboard (de), Skateboard (it). Also: Skate park.
 - Ski jumping (no listings yet): Jumping on skis from hills of every size, often with Nordic combined. In other languages: Saut à skis (fr), Skispringen (de), Salto con gli sci (it). Also: Skiing, Cross-country skiing.
 - Ski touring (no listings yet): Climbing up mountains on skis with skins and skiing down, including racing. In other languages: Ski de randonnée (fr), Skitouren (de), Scialpinismo (it). Also: Mountaineering, Skiing.
-- [Skiing](https://ojou.ch/llms/en/activities/skiing.txt) (1423 listings): Alpine skiing, ski clubs, schools, and camps. In other languages: Ski (fr), Ski (de), Sci (it). Also: Snowboarding, Cross-country skiing.
-- [Snowboarding](https://ojou.ch/llms/en/activities/snowboarding.txt) (90 listings): Snowboarding clubs, schools, and camps. In other languages: Snowboard (fr), Snowboard (de), Snowboard (it). Also: Skiing.
-- [Squash](https://ojou.ch/llms/en/activities/squash.txt) (8 listings): Racket sport played against the walls of an indoor court. In other languages: Squash (fr), Squash (de), Squash (it). Also: Badminton.
-- [Stand-up paddle](https://ojou.ch/llms/en/activities/stand-up-paddle.txt) (2 listings): Standing on a board and paddling on lakes and rivers. In other languages: Stand up paddle (fr), Stand-up-Paddling (de), Stand up paddle (it). Also: Canoeing, Surfing.
+- [Skiing](https://ojou.ch/llms/en/activities/skiing.txt): Alpine skiing, ski clubs, schools, and camps. In other languages: Ski (fr), Ski (de), Sci (it). Also: Snowboarding, Cross-country skiing.
+- [Snowboarding](https://ojou.ch/llms/en/activities/snowboarding.txt): Snowboarding clubs, schools, and camps. In other languages: Snowboard (fr), Snowboard (de), Snowboard (it). Also: Skiing.
+- [Squash](https://ojou.ch/llms/en/activities/squash.txt): Racket sport played against the walls of an indoor court. In other languages: Squash (fr), Squash (de), Squash (it). Also: Badminton.
+- [Stand-up paddle](https://ojou.ch/llms/en/activities/stand-up-paddle.txt): Standing on a board and paddling on lakes and rivers. In other languages: Stand up paddle (fr), Stand-up-Paddling (de), Stand up paddle (it). Also: Canoeing, Surfing.
 - Street hockey (no listings yet): Hockey with a ball, in shoes, on a hard outdoor court. In other languages: Street-hockey (fr), Streethockey (de), Street hockey (it). Also: Inline hockey, Floorball.
 - Surfing (no listings yet): Surfing on river waves, standing waves, and in surf pools. In other languages: Surf (fr), Surfen (de), Surf (it). Also: Windsurfing, Stand-up paddle.
-- [Swimming](https://ojou.ch/llms/en/activities/swimming.txt) (1165 listings): Swimming pools, swimming clubs, and lessons. Pools under a roof are under indoor swimming pool. In other languages: Natation (fr), Schwimmen (de), Nuoto (it). Also: Indoor swimming pool, Water polo, Triathlon.
+- [Swimming](https://ojou.ch/llms/en/activities/swimming.txt): Swimming pools, swimming clubs, and lessons. Pools under a roof are under indoor swimming pool. In other languages: Natation (fr), Schwimmen (de), Nuoto (it). Also: Indoor swimming pool, Water polo, Triathlon.
 - Swiss wrestling (no listings yet): Wrestling in a ring of sawdust, gripping the opponent's shorts. In other languages: Lutte suisse (fr), Schwingen (de), Lotta svizzera (it). Also: Wrestling, Hornussen.
-- [Table tennis](https://ojou.ch/llms/en/activities/table-tennis.txt) (536 listings): Table tennis (ping-pong) clubs and public tables. In other languages: Tennis de table (fr), Tischtennis (de), Tennis da tavolo (it). Also: Badminton, Tennis.
-- [Taekwondo](https://ojou.ch/llms/en/activities/taekwondo.txt) (48 listings): Korean martial art of kicks and strikes. In other languages: Taekwondo (fr), Taekwondo (de), Taekwondo (it). Also: Karate.
-- [Tai chi](https://ojou.ch/llms/en/activities/tai-chi.txt) (21 listings): Slow Chinese movement practice, including qigong. In other languages: Tai-chi (fr), Tai Chi (de), Tai chi (it). Also: Yoga, Kung fu.
-- [Tchoukball](https://ojou.ch/llms/en/activities/tchoukball.txt) (1 listing): Team ball sport without contact, played by rebounding the ball off a framed net. Invented in Switzerland. In other languages: Tchoukball (fr), Tchoukball (de), Tchoukball (it). Also: Handball, Volleyball.
-- [Tennis](https://ojou.ch/llms/en/activities/tennis.txt) (1651 listings): Tennis clubs, courts, and lessons. In other languages: Tennis (fr), Tennis (de), Tennis (it). Also: Badminton, Table tennis.
-- [Theatre](https://ojou.ch/llms/en/activities/theatre.txt) (878 listings): Theater groups and drama classes. In other languages: Théâtre (fr), Theater (de), Teatro (it). Also: Music, Dance, Magic.
-- [Trampoline](https://ojou.ch/llms/en/activities/trampoline.txt) (4 listings): Jumps and somersaults on a trampoline, in a club or a trampoline park. In other languages: Trampoline (fr), Trampolin (de), Trampolino (it). Also: Gymnastics.
-- [Triathlon](https://ojou.ch/llms/en/activities/triathlon.txt) (44 listings): Swimming, cycling, and running, one after the other. In other languages: Triathlon (fr), Triathlon (de), Triathlon (it). Also: Swimming, Cycling, Running.
-- [Ultimate frisbee](https://ojou.ch/llms/en/activities/ultimate.txt) (1 listing): Team sport with a flying disc, played without referees. In other languages: Ultimate (fr), Ultimate Frisbee (de), Ultimate frisbee (it).
+- [Table tennis](https://ojou.ch/llms/en/activities/table-tennis.txt): Table tennis (ping-pong) clubs and public tables. In other languages: Tennis de table (fr), Tischtennis (de), Tennis da tavolo (it). Also: Badminton, Tennis.
+- [Taekwondo](https://ojou.ch/llms/en/activities/taekwondo.txt): Korean martial art of kicks and strikes. In other languages: Taekwondo (fr), Taekwondo (de), Taekwondo (it). Also: Karate.
+- [Tai chi](https://ojou.ch/llms/en/activities/tai-chi.txt): Slow Chinese movement practice, including qigong. In other languages: Tai-chi (fr), Tai Chi (de), Tai chi (it). Also: Yoga, Kung fu.
+- [Tchoukball](https://ojou.ch/llms/en/activities/tchoukball.txt): Team ball sport without contact, played by rebounding the ball off a framed net. Invented in Switzerland. In other languages: Tchoukball (fr), Tchoukball (de), Tchoukball (it). Also: Handball, Volleyball.
+- [Tennis](https://ojou.ch/llms/en/activities/tennis.txt): Tennis clubs, courts, and lessons. In other languages: Tennis (fr), Tennis (de), Tennis (it). Also: Badminton, Table tennis.
+- [Theatre](https://ojou.ch/llms/en/activities/theatre.txt): Theater groups and drama classes. In other languages: Théâtre (fr), Theater (de), Teatro (it). Also: Music, Dance, Magic.
+- [Trampoline](https://ojou.ch/llms/en/activities/trampoline.txt): Jumps and somersaults on a trampoline, in a club or a trampoline park. In other languages: Trampoline (fr), Trampolin (de), Trampolino (it). Also: Gymnastics.
+- [Triathlon](https://ojou.ch/llms/en/activities/triathlon.txt): Swimming, cycling, and running, one after the other. In other languages: Triathlon (fr), Triathlon (de), Triathlon (it). Also: Swimming, Cycling, Running.
+- [Ultimate frisbee](https://ojou.ch/llms/en/activities/ultimate.txt): Team sport with a flying disc, played without referees. In other languages: Ultimate (fr), Ultimate Frisbee (de), Ultimate frisbee (it).
 - Unicycling (no listings yet): Riding a one-wheeled cycle, for tricks, hockey, or off-road. In other languages: Monocycle (fr), Einradfahren (de), Monociclo (it). Also: Circus arts, Cycling.
-- [Volleyball](https://ojou.ch/llms/en/activities/volleyball.txt) (1472 listings): Volleyball, indoors and on the beach. In other languages: Volleyball (fr), Volleyball (de), Pallavolo (it). Also: Basketball, Handball.
-- [Water polo](https://ojou.ch/llms/en/activities/water-polo.txt) (30 listings): Ball team sport played in a swimming pool. In other languages: Water-polo (fr), Wasserball (de), Pallanuoto (it). Also: Swimming.
-- [Water skiing](https://ojou.ch/llms/en/activities/water-skiing.txt) (2 listings): Water skiing and wakeboarding, behind a boat or on a cable. In other languages: Ski nautique (fr), Wasserski (de), Sci nautico (it). Also: Surfing, Kitesurfing.
+- [Volleyball](https://ojou.ch/llms/en/activities/volleyball.txt): Volleyball, indoors and on the beach. In other languages: Volleyball (fr), Volleyball (de), Pallavolo (it). Also: Basketball, Handball.
+- [Water polo](https://ojou.ch/llms/en/activities/water-polo.txt): Ball team sport played in a swimming pool. In other languages: Water-polo (fr), Wasserball (de), Pallanuoto (it). Also: Swimming.
+- [Water skiing](https://ojou.ch/llms/en/activities/water-skiing.txt): Water skiing and wakeboarding, behind a boat or on a cable. In other languages: Ski nautique (fr), Wasserski (de), Sci nautico (it). Also: Surfing, Kitesurfing.
 - Weightlifting (no listings yet): Olympic lifting and powerlifting with a barbell. In other languages: Haltérophilie (fr), Gewichtheben (de), Sollevamento pesi (it). Also: Athletics.
-- [Wheel gymnastics](https://ojou.ch/llms/en/activities/wheel-gymnastics.txt) (6 listings): Gymnastics inside a large rolling wheel. In other languages: Rhönrad (fr), Rhönrad (de), Ruota tedesca (it). Also: Gymnastics.
+- [Wheel gymnastics](https://ojou.ch/llms/en/activities/wheel-gymnastics.txt): Gymnastics inside a large rolling wheel. In other languages: Rhönrad (fr), Rhönrad (de), Ruota tedesca (it). Also: Gymnastics.
 - Windsurfing (no listings yet): Sailing a board with a hand-held rig, on lakes. In other languages: Planche à voile (fr), Windsurfen (de), Windsurf (it). Also: Sailing, Kitesurfing.
-- [Wrestling](https://ojou.ch/llms/en/activities/wrestling.txt) (316 listings): Wrestling, including Swiss wrestling (Schwingen). In other languages: Lutte (fr), Ringen (de), Lotta (it). Also: Judo, Boxing.
-- [Yoga](https://ojou.ch/llms/en/activities/yoga.txt) (51 listings): Yoga classes. In other languages: Yoga (fr), Yoga (de), Yoga (it). Also: Pilates.
-- [Youth society](https://ojou.ch/llms/en/activities/youth-society.txt) (381 listings): Village youth societies of French-speaking Switzerland, which run local fêtes and sports. In other languages: Jeunesse (fr), Jugendverein (de), Società giovanile (it). Also: Scouts.
+- [Wrestling](https://ojou.ch/llms/en/activities/wrestling.txt): Wrestling, including Swiss wrestling (Schwingen). In other languages: Lutte (fr), Ringen (de), Lotta (it). Also: Judo, Boxing.
+- [Yoga](https://ojou.ch/llms/en/activities/yoga.txt): Yoga classes. In other languages: Yoga (fr), Yoga (de), Yoga (it). Also: Pilates.
+- [Youth society](https://ojou.ch/llms/en/activities/youth-society.txt): Village youth societies of French-speaking Switzerland, which run local fêtes and sports. In other languages: Jeunesse (fr), Jugendverein (de), Società giovanile (it). Also: Scouts.
 
 ## Named by contributors
 
 Activities a contributor wrote in their own words, which the list above does not have yet.
 
-- [Adaptive sports](https://ojou.ch/llms/en/activities/adaptive-sports.txt) (90 listings)
-- [Art](https://ojou.ch/llms/en/activities/art.txt) (30 listings)
-- [Baseball](https://ojou.ch/llms/en/activities/baseball.txt) (27 listings)
-- [Circus](https://ojou.ch/llms/en/activities/circus.txt) (111 listings)
-- [Fitness](https://ojou.ch/llms/en/activities/fitness.txt) (181 listings)
-- [Hunting](https://ojou.ch/llms/en/activities/hunting.txt) (455 listings)
-- [Knitting](https://ojou.ch/llms/en/activities/knitting.txt) (1 listing)
-- [Martial arts](https://ojou.ch/llms/en/activities/martial-arts.txt) (366 listings)
-- [Pontoniers](https://ojou.ch/llms/en/activities/pontoniers.txt) (78 listings)
-- [Roller sports](https://ojou.ch/llms/en/activities/roller-sports.txt) (37 listings)
-- [Squash and padel](https://ojou.ch/llms/en/activities/squash-and-padel.txt) (102 listings)
-- [Water sports](https://ojou.ch/llms/en/activities/water-sports.txt) (75 listings)
+- [Adaptive sports](https://ojou.ch/llms/en/activities/adaptive-sports.txt)
+- [Art](https://ojou.ch/llms/en/activities/art.txt)
+- [Baseball](https://ojou.ch/llms/en/activities/baseball.txt)
+- [Circus](https://ojou.ch/llms/en/activities/circus.txt)
+- [Fitness](https://ojou.ch/llms/en/activities/fitness.txt)
+- [Hunting](https://ojou.ch/llms/en/activities/hunting.txt)
+- [Knitting](https://ojou.ch/llms/en/activities/knitting.txt)
+- [Martial arts](https://ojou.ch/llms/en/activities/martial-arts.txt)
+- [Pontoniers](https://ojou.ch/llms/en/activities/pontoniers.txt)
+- [Roller sports](https://ojou.ch/llms/en/activities/roller-sports.txt)
+- [Squash and padel](https://ojou.ch/llms/en/activities/squash-and-padel.txt)
+- [Water sports](https://ojou.ch/llms/en/activities/water-sports.txt)

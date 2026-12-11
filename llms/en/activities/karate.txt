@@ -8,13 +8,13 @@ Also look at: [Taekwondo](https://ojou.ch/llms/en/activities/taekwondo.txt), [Ju
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/karate/1.txt): 23 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/karate/2.txt): 12 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/karate/3.txt): 32 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/karate/4.txt): 18 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/karate/5.txt): 3 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/karate/6.txt): 16 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/karate/8.txt): 89 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/karate/9.txt): 13 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/karate/no-address-1.txt): 235 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/karate/no-address-2.txt): 152 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/karate/1.txt): 70 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/karate/2.txt): 23 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/karate/3.txt): 81 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/karate/4.txt): 58 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/karate/5.txt): 52 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/karate/6.txt): 56 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/karate/7.txt): 10 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/karate/8.txt): 186 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/karate/9.txt): 48 listings
+- [No address](https://ojou.ch/llms/en/activities/karate/no-address.txt): 9 listings

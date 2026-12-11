@@ -1,0 +1,55 @@
+# Appenzell Ausserrhoden (AR, Appenzell Rhodes-Extérieures, Appenzello Esterno) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/ar/adaptive-sports.txt): 9 Einträge
+- [Aikido](https://ojou.ch/llms/de/cantons/ar/aikido.txt): 3 Einträge
+- [Aquafit](https://ojou.ch/llms/de/cantons/ar/aqua-fitness.txt): 3 Einträge
+- [Badminton](https://ojou.ch/llms/de/cantons/ar/badminton.txt): 2 Einträge
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/ar/mountaineering.txt): 2 Einträge
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/ar/archery.txt): 3 Einträge
+- [Bowling](https://ojou.ch/llms/de/cantons/ar/bowling.txt): 2 Einträge
+- [Boxen](https://ojou.ch/llms/de/cantons/ar/boxing.txt): 1 Eintrag
+- [Curling](https://ojou.ch/llms/de/cantons/ar/curling.txt): 1 Eintrag
+- [Darts](https://ojou.ch/llms/de/cantons/ar/darts.txt): 2 Einträge
+- [Eisbahn](https://ojou.ch/llms/de/cantons/ar/ice-rink.txt): 1 Eintrag
+- [Eishockey](https://ojou.ch/llms/de/cantons/ar/ice-hockey.txt): 10 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/ar/ice-skating.txt): 2 Einträge
+- [Faustball](https://ojou.ch/llms/de/cantons/ar/fistball.txt): 1 Eintrag
+- [Fischen](https://ojou.ch/llms/de/cantons/ar/fishing.txt): 1 Eintrag
+- [Fitness](https://ojou.ch/llms/de/cantons/ar/fitness.txt): 4 Einträge
+- [Fussball](https://ojou.ch/llms/de/cantons/ar/football.txt): 8 Einträge
+- [Handball](https://ojou.ch/llms/de/cantons/ar/handball.txt): 2 Einträge
+- [Hunting](https://ojou.ch/llms/de/cantons/ar/hunting.txt): 1 Eintrag
+- [Judo](https://ojou.ch/llms/de/cantons/ar/judo.txt): 4 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/ar/karate.txt): 1 Eintrag
+- [Langlauf](https://ojou.ch/llms/de/cantons/ar/cross-country-skiing.txt): 1 Eintrag
+- [Laufen](https://ojou.ch/llms/de/cantons/ar/running.txt): 2 Einträge
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/ar/athletics.txt): 1 Eintrag
+- [Martial arts](https://ojou.ch/llms/de/cantons/ar/martial-arts.txt): 2 Einträge
+- [Minigolf](https://ojou.ch/llms/de/cantons/ar/minigolf.txt): 1 Eintrag
+- [Musik](https://ojou.ch/llms/de/cantons/ar/music.txt): 112 Einträge
+- [Nordic Walking](https://ojou.ch/llms/de/cantons/ar/nordic-walking.txt): 1 Eintrag
+- [Outdoor-Fitness](https://ojou.ch/llms/de/cantons/ar/outdoor-gym.txt): 2 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/ar/scouts.txt): 24 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/ar/pump-track.txt): 1 Eintrag
+- [Radsport](https://ojou.ch/llms/de/cantons/ar/cycling.txt): 9 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/ar/equestrian.txt): 1 Eintrag
+- [Rhönrad](https://ojou.ch/llms/de/cantons/ar/wheel-gymnastics.txt): 1 Eintrag
+- [Ringen](https://ojou.ch/llms/de/cantons/ar/wrestling.txt): 5 Einträge
+- [Schach](https://ojou.ch/llms/de/cantons/ar/chess.txt): 2 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/ar/shooting.txt): 64 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/ar/swimming.txt): 19 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/ar/skate-park.txt): 2 Einträge
+- [Ski](https://ojou.ch/llms/de/cantons/ar/skiing.txt): 14 Einträge
+- [Squash and padel](https://ojou.ch/llms/de/cantons/ar/squash-and-padel.txt): 2 Einträge
+- [Tanz](https://ojou.ch/llms/de/cantons/ar/dance.txt): 7 Einträge
+- [Tauchen](https://ojou.ch/llms/de/cantons/ar/scuba-diving.txt): 1 Eintrag
+- [Tennis](https://ojou.ch/llms/de/cantons/ar/tennis.txt): 10 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/ar/theatre.txt): 8 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/ar/table-tennis.txt): 5 Einträge
+- [Turnen](https://ojou.ch/llms/de/cantons/ar/gymnastics.txt): 141 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/ar/floorball.txt): 12 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/ar/volleyball.txt): 18 Einträge
+- [Wandern](https://ojou.ch/llms/de/cantons/ar/hiking.txt): 6 Einträge
+- [Yoga](https://ojou.ch/llms/de/cantons/ar/yoga.txt): 1 Eintrag

@@ -1,6 +1,50 @@
 {
-  "_preload-helper-Cj0OolxF.js": {
-    "file": "assets/preload-helper-Cj0OolxF.js",
+  "_main-Bn8foYEs.js": {
+    "file": "assets/main-Bn8foYEs.js",
+    "name": "main",
+    "imports": [
+      "_preload-helper-DzN0TfWN.js"
+    ],
+    "dynamicImports": [
+      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
+      "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
+      "shared/qr_bill.ts"
+    ],
+    "assets": [
+      "assets/aikido-BJgGcCcW.svg",
+      "assets/athletics-uN4HDv1O.svg",
+      "assets/badminton-DwTMZomv.svg",
+      "assets/basketball-B4epJ1NG.svg",
+      "assets/boxing-0QJHhpWz.svg",
+      "assets/chess-BCKl6W1k.svg",
+      "assets/cricket-DEp8TROB.svg",
+      "assets/cycling-CXu0zn2N.svg",
+      "assets/dance-D8JojcEb.svg",
+      "assets/football-Dk2f20Nj.svg",
+      "assets/gymnastics-GviBUlOR.svg",
+      "assets/handball-D9dojJFh.svg",
+      "assets/outdoor-gym-DcBxglFh.svg",
+      "assets/ice-hockey-C7SnMKix.svg",
+      "assets/ice-skating-BnM7vSE7.svg",
+      "assets/indoor-swimming-pool-DI_hTNjk.svg",
+      "assets/judo-E4b_hNDq.svg",
+      "assets/krav-maga-BT2dtfQV.svg",
+      "assets/martial-arts-BGmqK6X6.svg",
+      "assets/music-Do5q1sax.svg",
+      "assets/petanque-DhHHWHFt.svg",
+      "assets/shooting-Bb7ghY8G.svg",
+      "assets/skate-park-BsJaCtj4.svg",
+      "assets/skiing-CpPEoOHw.svg",
+      "assets/squash-Bep5pqg9.svg",
+      "assets/swimming-CSAcqv-K.svg",
+      "assets/table-tennis-Ckfb0xCd.svg",
+      "assets/tennis-BcFEkgLt.svg",
+      "assets/volleyball-DWg6caRg.svg",
+      "assets/yoga-BFzg9ZBH.svg"
+    ]
+  },
+  "_preload-helper-DzN0TfWN.js": {
+    "file": "assets/preload-helper-DzN0TfWN.js",
     "name": "preload-helper"
   },
   "client/activities/aikido.svg": {
@@ -160,64 +204,30 @@
     "src": "client/icon.svg"
   },
   "client/listing-page.ts": {
-    "file": "assets/listing-page-BeLGewSz.js",
+    "file": "assets/listing-page-CVWUhuxo.js",
     "name": "listing-page",
     "src": "client/listing-page.ts",
     "isEntry": true,
     "imports": [
-      "_preload-helper-Cj0OolxF.js"
+      "_preload-helper-DzN0TfWN.js"
     ],
     "dynamicImports": [
-      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js"
+      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
+      "_main-Bn8foYEs.js"
     ]
   },
   "index.html": {
-    "file": "assets/index-DFQZjru1.js",
+    "file": "assets/index-Dmv6FiU6.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
-      "_preload-helper-Cj0OolxF.js"
-    ],
-    "dynamicImports": [
-      "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
-      "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
-      "shared/qr_bill.ts"
+      "_main-Bn8foYEs.js"
     ],
     "css": [
-      "assets/index-DQY0jkAI.css"
+      "assets/index-B-GoVzHK.css"
     ],
     "assets": [
-      "assets/aikido-BJgGcCcW.svg",
-      "assets/athletics-uN4HDv1O.svg",
-      "assets/badminton-DwTMZomv.svg",
-      "assets/basketball-B4epJ1NG.svg",
-      "assets/boxing-0QJHhpWz.svg",
-      "assets/chess-BCKl6W1k.svg",
-      "assets/cricket-DEp8TROB.svg",
-      "assets/cycling-CXu0zn2N.svg",
-      "assets/dance-D8JojcEb.svg",
-      "assets/football-Dk2f20Nj.svg",
-      "assets/gymnastics-GviBUlOR.svg",
-      "assets/handball-D9dojJFh.svg",
-      "assets/outdoor-gym-DcBxglFh.svg",
-      "assets/ice-hockey-C7SnMKix.svg",
-      "assets/ice-skating-BnM7vSE7.svg",
-      "assets/indoor-swimming-pool-DI_hTNjk.svg",
-      "assets/judo-E4b_hNDq.svg",
-      "assets/krav-maga-BT2dtfQV.svg",
-      "assets/martial-arts-BGmqK6X6.svg",
-      "assets/music-Do5q1sax.svg",
-      "assets/petanque-DhHHWHFt.svg",
-      "assets/shooting-Bb7ghY8G.svg",
-      "assets/skate-park-BsJaCtj4.svg",
-      "assets/skiing-CpPEoOHw.svg",
-      "assets/squash-Bep5pqg9.svg",
-      "assets/swimming-CSAcqv-K.svg",
-      "assets/table-tennis-Ckfb0xCd.svg",
-      "assets/tennis-BcFEkgLt.svg",
-      "assets/volleyball-DWg6caRg.svg",
-      "assets/yoga-BFzg9ZBH.svg",
       "assets/commissioner-normal-ext-CkQ52iWu.woff2",
       "assets/commissioner-normal-latin-DH9EmWm8.woff2",
       "assets/inter-italic-ext-D6ke0lXJ.woff2",
@@ -233,21 +243,21 @@
     "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/MarkerCluster.css"
   },
   "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js": {
-    "file": "assets/leaflet.markercluster-src-DGrUeepP.js",
+    "file": "assets/leaflet.markercluster-src-DX42jExy.js",
     "name": "leaflet.markercluster-src",
     "src": "node_modules/.pnpm/leaflet.markercluster@1.5.3_leaflet@1.9.4/node_modules/leaflet.markercluster/dist/leaflet.markercluster-src.js",
     "isDynamicEntry": true,
     "imports": [
-      "_preload-helper-Cj0OolxF.js"
+      "_preload-helper-DzN0TfWN.js"
     ]
   },
   "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js": {
-    "file": "assets/leaflet-src-BFX__dgZ.js",
+    "file": "assets/leaflet-src-BSTPaLep.js",
     "name": "leaflet-src",
     "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet-src.js",
     "isDynamicEntry": true,
     "imports": [
-      "_preload-helper-Cj0OolxF.js"
+      "_preload-helper-DzN0TfWN.js"
     ]
   },
   "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css": {
@@ -255,12 +265,12 @@
     "src": "node_modules/.pnpm/leaflet@1.9.4/node_modules/leaflet/dist/leaflet.css"
   },
   "shared/qr_bill.ts": {
-    "file": "assets/qr_bill-C-bV2W1J.js",
+    "file": "assets/qr_bill-DPjdpvY5.js",
     "name": "qr_bill",
     "src": "shared/qr_bill.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_preload-helper-Cj0OolxF.js"
+      "_preload-helper-DzN0TfWN.js"
     ]
   }
 }

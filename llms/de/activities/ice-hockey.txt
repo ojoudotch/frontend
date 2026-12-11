@@ -8,15 +8,15 @@ Siehe auch: [Freies Eishockey](https://ojou.ch/llms/de/activities/drop-in-hockey
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/ice-hockey/1.txt): 96 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/ice-hockey/2.txt): 38 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/ice-hockey/3.txt): 107 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/ice-hockey/4.txt): 54 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/ice-hockey/5.txt): 11 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/ice-hockey/6.txt): 53 Einträge
-- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/ice-hockey/7.txt): 63 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/ice-hockey/8.txt): 118 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/ice-hockey/9.txt): 18 Einträge
-- [Ohne Adresse (Teil 1 von 3)](https://ojou.ch/llms/de/activities/ice-hockey/no-address-1.txt): 239 Einträge
-- [Ohne Adresse (Teil 2 von 3)](https://ojou.ch/llms/de/activities/ice-hockey/no-address-2.txt): 215 Einträge
-- [Ohne Adresse (Teil 3 von 3)](https://ojou.ch/llms/de/activities/ice-hockey/no-address-3.txt): 62 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/ice-hockey/1.txt): 153 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/ice-hockey/2.txt): 85 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/ice-hockey/3-1.txt): 193 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/ice-hockey/3-2.txt): 24 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/ice-hockey/4.txt): 89 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/ice-hockey/5.txt): 44 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/ice-hockey/6.txt): 113 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/ice-hockey/7.txt): 91 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 2)](https://ojou.ch/llms/de/activities/ice-hockey/8-1.txt): 199 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 2)](https://ojou.ch/llms/de/activities/ice-hockey/8-2.txt): 28 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/ice-hockey/9.txt): 53 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/ice-hockey/no-address.txt): 2 Einträge

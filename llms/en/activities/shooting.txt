@@ -8,38 +8,35 @@ Shooting clubs and ranges, mostly rifle and pistol, some archery.
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/shooting/1-1.txt): 147 listings
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/shooting/1-2.txt): 54 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/shooting/2.txt): 74 listings
-- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/shooting/3-1.txt): 132 listings
-- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/shooting/3-2.txt): 12 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/shooting/4.txt): 71 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/shooting/5.txt): 58 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/shooting/6.txt): 85 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/shooting/7.txt): 38 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 3)](https://ojou.ch/llms/en/activities/shooting/8-1.txt): 123 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 3)](https://ojou.ch/llms/en/activities/shooting/8-2.txt): 119 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 3)](https://ojou.ch/llms/en/activities/shooting/8-3.txt): 64 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/shooting/9.txt): 53 listings
-- [No address (part 1 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-1.txt): 227 listings
-- [No address (part 2 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-2.txt): 235 listings
-- [No address (part 3 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-3.txt): 238 listings
-- [No address (part 4 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-4.txt): 239 listings
-- [No address (part 5 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-5.txt): 225 listings
-- [No address (part 6 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-6.txt): 233 listings
-- [No address (part 7 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-7.txt): 237 listings
-- [No address (part 8 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-8.txt): 239 listings
-- [No address (part 9 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-9.txt): 245 listings
-- [No address (part 10 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-10.txt): 247 listings
-- [No address (part 11 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-11.txt): 225 listings
-- [No address (part 12 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-12.txt): 238 listings
-- [No address (part 13 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-13.txt): 224 listings
-- [No address (part 14 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-14.txt): 228 listings
-- [No address (part 15 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-15.txt): 226 listings
-- [No address (part 16 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-16.txt): 227 listings
-- [No address (part 17 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-17.txt): 234 listings
-- [No address (part 18 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-18.txt): 209 listings
-- [No address (part 19 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-19.txt): 230 listings
-- [No address (part 20 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-20.txt): 233 listings
-- [No address (part 21 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-21.txt): 236 listings
-- [No address (part 22 of 22)](https://ojou.ch/llms/en/activities/shooting/no-address-22.txt): 181 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 4)](https://ojou.ch/llms/en/activities/shooting/1-1.txt): 208 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 4)](https://ojou.ch/llms/en/activities/shooting/1-2.txt): 201 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 3 of 4)](https://ojou.ch/llms/en/activities/shooting/1-3.txt): 216 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 4 of 4)](https://ojou.ch/llms/en/activities/shooting/1-4.txt): 39 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel (part 1 of 2)](https://ojou.ch/llms/en/activities/shooting/2-1.txt): 205 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel (part 2 of 2)](https://ojou.ch/llms/en/activities/shooting/2-2.txt): 46 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 5)](https://ojou.ch/llms/en/activities/shooting/3-1.txt): 223 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 5)](https://ojou.ch/llms/en/activities/shooting/3-2.txt): 230 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 3 of 5)](https://ojou.ch/llms/en/activities/shooting/3-3.txt): 233 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 4 of 5)](https://ojou.ch/llms/en/activities/shooting/3-4.txt): 241 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 5 of 5)](https://ojou.ch/llms/en/activities/shooting/3-5.txt): 204 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 1 of 4)](https://ojou.ch/llms/en/activities/shooting/4-1.txt): 234 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 2 of 4)](https://ojou.ch/llms/en/activities/shooting/4-2.txt): 249 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 3 of 4)](https://ojou.ch/llms/en/activities/shooting/4-3.txt): 252 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 4 of 4)](https://ojou.ch/llms/en/activities/shooting/4-4.txt): 7 listings
+- [Postal codes 5000-5999: Aargau (part 1 of 3)](https://ojou.ch/llms/en/activities/shooting/5-1.txt): 241 listings
+- [Postal codes 5000-5999: Aargau (part 2 of 3)](https://ojou.ch/llms/en/activities/shooting/5-2.txt): 223 listings
+- [Postal codes 5000-5999: Aargau (part 3 of 3)](https://ojou.ch/llms/en/activities/shooting/5-3.txt): 14 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 3)](https://ojou.ch/llms/en/activities/shooting/6-1.txt): 239 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 3)](https://ojou.ch/llms/en/activities/shooting/6-2.txt): 251 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 3 of 3)](https://ojou.ch/llms/en/activities/shooting/6-3.txt): 168 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/shooting/7.txt): 260 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 7)](https://ojou.ch/llms/en/activities/shooting/8-1.txt): 208 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 7)](https://ojou.ch/llms/en/activities/shooting/8-2.txt): 223 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 7)](https://ojou.ch/llms/en/activities/shooting/8-3.txt): 210 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 4 of 7)](https://ojou.ch/llms/en/activities/shooting/8-4.txt): 219 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 5 of 7)](https://ojou.ch/llms/en/activities/shooting/8-5.txt): 202 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 6 of 7)](https://ojou.ch/llms/en/activities/shooting/8-6.txt): 241 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 7 of 7)](https://ojou.ch/llms/en/activities/shooting/8-7.txt): 83 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 1 of 2)](https://ojou.ch/llms/en/activities/shooting/9-1.txt): 236 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 2 of 2)](https://ojou.ch/llms/en/activities/shooting/9-2.txt): 194 listings
+- [No address](https://ojou.ch/llms/en/activities/shooting/no-address.txt): 86 listings

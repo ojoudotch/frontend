@@ -8,5 +8,12 @@ Angling clubs and fishing courses, including the SaNa course for a permit.
 
 ## By region
 
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/fishing/no-address-1.txt): 234 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/fishing/no-address-2.txt): 187 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/fishing/1.txt): 33 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/fishing/2.txt): 30 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/fishing/3.txt): 70 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/fishing/4.txt): 46 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/fishing/5.txt): 45 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/fishing/6.txt): 41 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/fishing/7.txt): 41 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/fishing/8.txt): 69 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/fishing/9.txt): 46 listings

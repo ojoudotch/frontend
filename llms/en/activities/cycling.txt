@@ -8,15 +8,13 @@ Also look at: [Mountain biking](https://ojou.ch/llms/en/activities/mountain-biki
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/cycling/1.txt): 16 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/cycling/2.txt): 7 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/cycling/3.txt): 13 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/cycling/4.txt): 6 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/cycling/5.txt): 8 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/cycling/6.txt): 10 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/cycling/7.txt): 3 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/cycling/8.txt): 20 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/cycling/9.txt): 5 listings
-- [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/cycling/no-address-1.txt): 224 listings
-- [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/cycling/no-address-2.txt): 243 listings
-- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/cycling/no-address-3.txt): 178 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/cycling/1.txt): 52 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/cycling/2.txt): 22 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/cycling/3.txt): 69 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/cycling/4.txt): 102 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/cycling/5.txt): 103 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/cycling/6.txt): 102 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/cycling/7.txt): 17 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/cycling/8.txt): 193 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/cycling/9.txt): 54 listings
+- [No address](https://ojou.ch/llms/en/activities/cycling/no-address.txt): 19 listings

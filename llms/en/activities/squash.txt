@@ -6,28 +6,7 @@ Racket sport played against the walls of an indoor court.
 
 Also look at: [Badminton](https://ojou.ch/llms/en/activities/badminton.txt).
 
-### Squash Club Aarsports (club or organization)
-- Activities: Squash
-- Address: Birrhard
-- On Ojou: https://ojou.ch/en/listing/?id=g3gWXAAt3cJbWoOC0Z5G2w
-
-### Squash Club Ruderbach (club or organization)
-- Activities: Squash, Rowing
-- Address: Grabs
-- On Ojou: https://ojou.ch/en/listing/?id=-2ktrQ4UFjtsLcV9Hone6A
-
-### Squash Club Sihltal (club or organization)
-- Activities: Squash
-- Address: Adliswil
-- On Ojou: https://ojou.ch/en/listing/?id=__cBOVvRPzYcLWyYfNpZHQ
-
-### Squashclub Rohrdorferberg (club or organization)
-- Activities: Squash
-- Address: Niederrohrdorf
-- On Ojou: https://ojou.ch/en/listing/?id=mgoPpMUY5SuoWbzYOA4NUQ
-
 ### Cours juniors (weekly activity)
-- Activities: Squash
 - Run by: [Squash Lausanne](https://ojou.ch/en/listing/?id=Ig93Ua-71qP-7rdgxFJY8Q)
 - Address: Rue du Chêne 9, 1020 Renens VD
 - When: Monday 16:30-17:30; Tuesday 16:30-17:30; Wednesday 14:15-15:15; Wednesday 15:15-16:15; Wednesday 16:15-17:15
@@ -35,7 +14,6 @@ Also look at: [Badminton](https://ojou.ch/llms/en/activities/badminton.txt).
 - On Ojou: https://ojou.ch/en/listing/?id=BOsAOpBmK7nel3N3YkuwWg
 
 ### Squash Lausanne (club or organization)
-- Activities: Squash
 - Address: Rue du Chêne 9, 1020 Renens VD
 - Website: https://squashlausanne.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=Ig93Ua-71qP-7rdgxFJY8Q
@@ -46,6 +24,23 @@ Also look at: [Badminton](https://ojou.ch/llms/en/activities/badminton.txt).
 - Website: https://www.xn--tcddingen-s9a.ch/start
 - About: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/70/tc-duedingen.html http://www.tcdüdingen.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=afG3EaCTXdF6GPNh7t9Fpg
+
+### Squash Club Aarsports (club or organization)
+- Address: Birrhard
+- On Ojou: https://ojou.ch/en/listing/?id=g3gWXAAt3cJbWoOC0Z5G2w
+
+### Squashclub Rohrdorferberg (club or organization)
+- Address: Niederrohrdorf
+- On Ojou: https://ojou.ch/en/listing/?id=mgoPpMUY5SuoWbzYOA4NUQ
+
+### Squash Club Sihltal (club or organization)
+- Address: Adliswil
+- On Ojou: https://ojou.ch/en/listing/?id=__cBOVvRPzYcLWyYfNpZHQ
+
+### Squash Club Ruderbach (club or organization)
+- Activities: Squash, Rowing
+- Address: Grabs
+- On Ojou: https://ojou.ch/en/listing/?id=-2ktrQ4UFjtsLcV9Hone6A
 
 ### Tennis- und Eventhalle Toggenburg (club or organization)
 - Activities: Tennis, Squash, Badminton

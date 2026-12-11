@@ -8,56 +8,51 @@ Gymnastique artistique et sociétés de gym.
 
 ## Par région
 
-- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/1-1.txt) : 157 annonces
-- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/1-2.txt) : 25 annonces
-- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne](https://ojou.ch/llms/fr/activities/gymnastics/2.txt) : 87 annonces
-- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/3-1.txt) : 159 annonces
-- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/3-2.txt) : 130 annonces
-- [Codes postaux 4000-4999 : Bâle et Soleure (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/4-1.txt) : 140 annonces
-- [Codes postaux 4000-4999 : Bâle et Soleure (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/4-2.txt) : 164 annonces
-- [Codes postaux 4000-4999 : Bâle et Soleure (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/4-3.txt) : 29 annonces
-- [Codes postaux 5000-5999 : Argovie (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/5-1.txt) : 167 annonces
-- [Codes postaux 5000-5999 : Argovie (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/5-2.txt) : 2 annonces
-- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/6-1.txt) : 168 annonces
-- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/6-2.txt) : 110 annonces
-- [Codes postaux 7000-7999 : Grisons](https://ojou.ch/llms/fr/activities/gymnastics/7.txt) : 26 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 1 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/8-1.txt) : 166 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 2 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/8-2.txt) : 159 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 3 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/8-3.txt) : 179 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 4 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/8-4.txt) : 160 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 5 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/8-5.txt) : 22 annonces
-- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/9-1.txt) : 181 annonces
-- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/9-2.txt) : 81 annonces
-- [Sans adresse (partie 1 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-1.txt) : 240 annonces
-- [Sans adresse (partie 2 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-2.txt) : 215 annonces
-- [Sans adresse (partie 3 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-3.txt) : 217 annonces
-- [Sans adresse (partie 4 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-4.txt) : 228 annonces
-- [Sans adresse (partie 5 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-5.txt) : 233 annonces
-- [Sans adresse (partie 6 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-6.txt) : 225 annonces
-- [Sans adresse (partie 7 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-7.txt) : 245 annonces
-- [Sans adresse (partie 8 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-8.txt) : 233 annonces
-- [Sans adresse (partie 9 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-9.txt) : 214 annonces
-- [Sans adresse (partie 10 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-10.txt) : 229 annonces
-- [Sans adresse (partie 11 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-11.txt) : 229 annonces
-- [Sans adresse (partie 12 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-12.txt) : 227 annonces
-- [Sans adresse (partie 13 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-13.txt) : 233 annonces
-- [Sans adresse (partie 14 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-14.txt) : 216 annonces
-- [Sans adresse (partie 15 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-15.txt) : 240 annonces
-- [Sans adresse (partie 16 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-16.txt) : 228 annonces
-- [Sans adresse (partie 17 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-17.txt) : 230 annonces
-- [Sans adresse (partie 18 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-18.txt) : 249 annonces
-- [Sans adresse (partie 19 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-19.txt) : 223 annonces
-- [Sans adresse (partie 20 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-20.txt) : 208 annonces
-- [Sans adresse (partie 21 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-21.txt) : 219 annonces
-- [Sans adresse (partie 22 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-22.txt) : 250 annonces
-- [Sans adresse (partie 23 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-23.txt) : 210 annonces
-- [Sans adresse (partie 24 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-24.txt) : 205 annonces
-- [Sans adresse (partie 25 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-25.txt) : 208 annonces
-- [Sans adresse (partie 26 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-26.txt) : 207 annonces
-- [Sans adresse (partie 27 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-27.txt) : 195 annonces
-- [Sans adresse (partie 28 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-28.txt) : 197 annonces
-- [Sans adresse (partie 29 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-29.txt) : 197 annonces
-- [Sans adresse (partie 30 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-30.txt) : 211 annonces
-- [Sans adresse (partie 31 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-31.txt) : 205 annonces
-- [Sans adresse (partie 32 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-32.txt) : 221 annonces
-- [Sans adresse (partie 33 sur 33)](https://ojou.ch/llms/fr/activities/gymnastics/no-address-33.txt) : 120 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/1-1.txt) : 210 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/1-2.txt) : 211 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/gymnastics/1-3.txt) : 214 annonces
+- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/2-1.txt) : 189 annonces
+- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/2-2.txt) : 113 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 1 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-1.txt) : 204 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 2 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-2.txt) : 214 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 3 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-3.txt) : 207 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 4 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-4.txt) : 209 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 5 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-5.txt) : 218 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais (partie 6 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/3-6.txt) : 30 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 1 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-1.txt) : 192 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 2 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-2.txt) : 231 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 3 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-3.txt) : 220 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 4 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-4.txt) : 227 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 5 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-5.txt) : 225 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 6 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-6.txt) : 242 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure (partie 7 sur 7)](https://ojou.ch/llms/fr/activities/gymnastics/4-7.txt) : 100 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 1 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-1.txt) : 237 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 2 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-2.txt) : 249 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 3 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-3.txt) : 256 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 4 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-4.txt) : 248 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 5 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-5.txt) : 252 annonces
+- [Codes postaux 5000-5999 : Argovie (partie 6 sur 6)](https://ojou.ch/llms/fr/activities/gymnastics/5-6.txt) : 21 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 1 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/6-1.txt) : 242 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 2 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/6-2.txt) : 216 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 3 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/6-3.txt) : 222 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 4 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/6-4.txt) : 213 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin (partie 5 sur 5)](https://ojou.ch/llms/fr/activities/gymnastics/6-5.txt) : 64 annonces
+- [Codes postaux 7000-7999 : Grisons (partie 1 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/7-1.txt) : 213 annonces
+- [Codes postaux 7000-7999 : Grisons (partie 2 sur 2)](https://ojou.ch/llms/fr/activities/gymnastics/7-2.txt) : 139 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 1 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-1.txt) : 244 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 2 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-2.txt) : 233 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 3 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-3.txt) : 215 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 4 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-4.txt) : 233 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 5 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-5.txt) : 244 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 6 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-6.txt) : 241 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 7 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-7.txt) : 203 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 8 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-8.txt) : 225 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 9 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-9.txt) : 217 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 10 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-10.txt) : 204 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 11 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-11.txt) : 243 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 12 sur 12)](https://ojou.ch/llms/fr/activities/gymnastics/8-12.txt) : 80 annonces
+- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 1 sur 4)](https://ojou.ch/llms/fr/activities/gymnastics/9-1.txt) : 239 annonces
+- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 2 sur 4)](https://ojou.ch/llms/fr/activities/gymnastics/9-2.txt) : 239 annonces
+- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 3 sur 4)](https://ojou.ch/llms/fr/activities/gymnastics/9-3.txt) : 235 annonces
+- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale (partie 4 sur 4)](https://ojou.ch/llms/fr/activities/gymnastics/9-4.txt) : 160 annonces
+- [Sans adresse](https://ojou.ch/llms/fr/activities/gymnastics/no-address.txt) : 36 annonces

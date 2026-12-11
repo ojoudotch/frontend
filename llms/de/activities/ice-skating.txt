@@ -8,13 +8,12 @@ Siehe auch: [Eisbahn](https://ojou.ch/llms/de/activities/ice-rink.txt), [Eishock
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/ice-skating/1.txt): 49 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/ice-skating/2.txt): 15 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/ice-skating/3.txt): 35 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/ice-skating/4.txt): 20 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/ice-skating/5.txt): 7 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/ice-skating/6.txt): 22 Einträge
-- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/ice-skating/7.txt): 18 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/ice-skating/8.txt): 41 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/ice-skating/9.txt): 9 Einträge
-- [Ohne Adresse](https://ojou.ch/llms/de/activities/ice-skating/no-address.txt): 66 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/ice-skating/1.txt): 58 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/ice-skating/2.txt): 29 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/ice-skating/3.txt): 43 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/ice-skating/4.txt): 22 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/ice-skating/5.txt): 11 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/ice-skating/6.txt): 29 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/ice-skating/7.txt): 20 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/ice-skating/8.txt): 55 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/ice-skating/9.txt): 15 Einträge

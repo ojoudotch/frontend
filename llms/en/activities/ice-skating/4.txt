@@ -1,16 +1,26 @@
 # Ice skating on Ojou: Postal codes 4000-4999: Basel and Solothurn
 
-> Part of [Ice skating on Ojou](https://ojou.ch/llms/en/activities/ice-skating.txt). 20 listings, sorted by postal code.
+> Part of [Ice skating on Ojou](https://ojou.ch/llms/en/activities/ice-skating.txt). 22 listings, sorted by postal code.
+
+### Eislauf Club beider Basel (club or organization)
+- Address: Basel
+- On Ojou: https://ojou.ch/en/listing/?id=miOv3AtXqmfi0BXTgAuxnQ
 
 ### Eislaufclub St. Jakob Basel (club or organization)
-- Activities: Ice skating
 - Address: St. Jakob Arena, Basel
 - On Ojou: https://ojou.ch/en/listing/?id=WSMFk7YJYJW7pvCAUNcMMw
 
 ### Eislaufclub St.Jakob Basel-Münchenstein (club or organization)
-- Activities: Ice skating
 - Address: St. Jakob Arena, Basel
 - On Ojou: https://ojou.ch/en/listing/?id=aYuLV5gD24oudUQxqAbkiQ
+
+### Eislaufschule Basel (club or organization)
+- Address: Basel
+- On Ojou: https://ojou.ch/en/listing/?id=vb4tLeN8yXHoPN6UPqVedQ
+
+### Glubos Brockenbude Verein Kreislauf (club or organization)
+- Address: Basel
+- On Ojou: https://ojou.ch/en/listing/?id=ikbN0DjKypxgXO-Roy0Adw
 
 ### St. Jakob Arena (place)
 - Activities: Ice rink, Ice skating, Ice hockey
@@ -24,26 +34,16 @@
 - About: Indoor rink. Home rink of Basel Hockey Ladies 2020, EHC Binningen, EHC Uni Basel. Sources: https://www.sihf.ch/de/game-center/club/teams/102007 https://www.openstreetmap.org/way/23980320 https://www.openstreetmap.org/way/23980321 https://skateconnect.ch/patinoires.html https://www.myswitzerland.c...
 - On Ojou: https://ojou.ch/en/listing/?id=swMWG690tWy2NV6MybLXRg
 
-### Eislauf Club beider Basel (club or organization)
-- Activities: Ice skating
-- Address: Basel
-- On Ojou: https://ojou.ch/en/listing/?id=miOv3AtXqmfi0BXTgAuxnQ
-
-### Eislaufschule Basel (club or organization)
-- Activities: Ice skating
-- Address: Basel
-- On Ojou: https://ojou.ch/en/listing/?id=vb4tLeN8yXHoPN6UPqVedQ
-
-### Glubos Brockenbude Verein Kreislauf (club or organization)
-- Activities: Ice skating
-- Address: Basel
-- On Ojou: https://ojou.ch/en/listing/?id=ikbN0DjKypxgXO-Roy0Adw
-
 ### Kunsteisbahn Eglisee (place)
 - Activities: Ice rink, Ice skating
 - Address: Egliseestrasse 85, 4058 Basel
 - About: Sources: https://www.openstreetmap.org/way/93412585 https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-eglisee/
 - On Ojou: https://ojou.ch/en/listing/?id=i_ZM8Ge_-Js1a4kV2FK5ew
+
+### Eislauf Club Laufen (club or organization)
+- Address: Laufen
+- About: Sources: https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
+- On Ojou: https://ojou.ch/en/listing/?id=5vBbZ9qaUnxNR5GxaG9aJg
 
 ### Eissport- und Freizeithalle Laufen (place)
 - Activities: Ice rink, Ice skating, Ice hockey
@@ -52,7 +52,6 @@
 - On Ojou: https://ojou.ch/en/listing/?id=h0IKSYv6hbk9nDKbfV3f1w
 
 ### Eislaufclub Rheinfelden (club or organization)
-- Activities: Ice skating
 - Address: Kunsteisbahn Rheinfelden, Rheinfelden
 - About: Sources: https://www.localcities.ch/fr/associations/rheinfelden/5665/49924 https://www.rheinfelden.ch/de/vereinsverzeichnis/
 - On Ojou: https://ojou.ch/en/listing/?id=b7VRfPSM_65hQ7FU8WJc8g
@@ -64,19 +63,17 @@
 - About: Indoor rink. Home rink of EHC Rheinfelden. Sources: https://www.sihf.ch/de/game-center/club/teams/102069 https://www.openstreetmap.org/way/107254602 https://www.openstreetmap.org/way/107254612 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kuba-freizeitzen...
 - On Ojou: https://ojou.ch/en/listing/?id=qpeTj9VZirXH6r1dh7ys1A
 
-### EIslaufclub Zunzgen-Sissach (club or organization)
-- Activities: Ice skating
-- Address: Kunsteisbahn Sissach, Renggenweg 12, Zunzgen
-- On Ojou: https://ojou.ch/en/listing/?id=8a1QUQE6HOvVOev0LZ5_SQ
-
 ### Kunsteisbahn Sissach (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
 - Address: Renggenweg 12, 4450 Sissach
 - About: Indoor rink. Home rink of EHC Lausen, EHC Zunzgen-Sissach. Sources: https://www.sihf.ch/de/game-center/club/teams/102049 https://www.openstreetmap.org/node/8766022670 https://www.openstreetmap.org/way/428779298 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experience...
 - On Ojou: https://ojou.ch/en/listing/?id=9v2dtoIkpsMG3CIWTCGOpA
 
+### EIslaufclub Zunzgen-Sissach (club or organization)
+- Address: Kunsteisbahn Sissach, Renggenweg 12, Zunzgen
+- On Ojou: https://ojou.ch/en/listing/?id=8a1QUQE6HOvVOev0LZ5_SQ
+
 ### Eislaufclub Solothurn-Zuchwil (club or organization)
-- Activities: Ice skating
 - Address: Sportzentrum Zuchwil, Amselweg 59, Zuchwil
 - About: Sources: https://www.localcities.ch/fr/associations/zuchwil/3525/58016
 - On Ojou: https://ojou.ch/en/listing/?id=qrS38L_dfQ32_Ii2rK1PgA
@@ -89,10 +86,15 @@
 - On Ojou: https://ojou.ch/en/listing/?id=GywvxYs_T_IFJRikjo3h3A
 
 ### Schlittschuhclub Obergerlafingen (club or organization)
-- Activities: Ice skating
 - Address: Obergerlafingen
 - Website: https://scobergerlafingen.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=vDqmDuHQafy9xeatmjH7Jg
+
+### Eislaufclub Olten (club or organization)
+- Address: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Website: http://www.eislaufclubolten.ch/
+- About: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- On Ojou: https://ojou.ch/en/listing/?id=AGaRK3t2K27f_TCNk9LAqA
 
 ### Eisbahn Kleinholz (place)
 - Activities: Ice rink, Ice skating, Ice hockey
@@ -100,19 +102,17 @@
 - About: Indoor rink. Home rink of EHC Olten, SC Altstadt Olten. Sources: https://www.sihf.ch/de/game-center/club/teams/102066 https://www.openstreetmap.org/way/53640834 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/sportpark-olten-ag/
 - On Ojou: https://ojou.ch/en/listing/?id=uoeVIlEGPM5l1tyT2mIRzQ
 
-### Eislaufclub Olten (club or organization)
-- Activities: Ice skating
-- Address: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Website: http://www.eislaufclubolten.ch/
-- About: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
-- On Ojou: https://ojou.ch/en/listing/?id=AGaRK3t2K27f_TCNk9LAqA
-
 ### Kunsteisbahn Langenthal (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
 - Address: Dorfgasse 99, 4900 Langenthal
 - Website: https://www.kunsteisbahn-langenthal.ch/
 - About: Indoor rink. Home rink of EHC Herzogenbuchsee, Ice Bober, SC Langenthal AG. Sources: https://www.sihf.ch/de/game-center/club/teams/102034 https://www.baerner-cup.ch/gruppe-d/tabelle-gruppe-d/team/44-gruppe-d-hockey-saison-2026-2027/68-ice-bober https://www.openstreetmap.org/node/207110412 https:/...
 - On Ojou: https://ojou.ch/en/listing/?id=E0aWNaLOWoBBcrDbwDNfkQ
+
+### Skating Club Huttwil (club or organization)
+- Address: Huttwil
+- About: Sources: https://www.huttwil.ch/freizeit/vereine.html/144
+- On Ojou: https://ojou.ch/en/listing/?id=CTHLVF7zQ8ptO7lQlSsrcA
 
 ### Eishalle Campus Huttwil (place)
 - Activities: Ice rink, Ice skating, Ice hockey

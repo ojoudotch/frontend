@@ -8,15 +8,12 @@ Hockey en salle avec une balle en plastique et des cannes légères (unihockey).
 
 ## Par région
 
-- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/floorball/1.txt) : 13 annonces
-- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne](https://ojou.ch/llms/fr/activities/floorball/2.txt) : 9 annonces
-- [Codes postaux 3000-3999 : Berne et Haut-Valais](https://ojou.ch/llms/fr/activities/floorball/3.txt) : 26 annonces
-- [Codes postaux 4000-4999 : Bâle et Soleure](https://ojou.ch/llms/fr/activities/floorball/4.txt) : 19 annonces
-- [Codes postaux 5000-5999 : Argovie](https://ojou.ch/llms/fr/activities/floorball/5.txt) : 10 annonces
-- [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/floorball/6.txt) : 17 annonces
-- [Codes postaux 7000-7999 : Grisons](https://ojou.ch/llms/fr/activities/floorball/7.txt) : 10 annonces
-- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/floorball/8.txt) : 46 annonces
-- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale](https://ojou.ch/llms/fr/activities/floorball/9.txt) : 12 annonces
-- [Sans adresse (partie 1 sur 3)](https://ojou.ch/llms/fr/activities/floorball/no-address-1.txt) : 220 annonces
-- [Sans adresse (partie 2 sur 3)](https://ojou.ch/llms/fr/activities/floorball/no-address-2.txt) : 233 annonces
-- [Sans adresse (partie 3 sur 3)](https://ojou.ch/llms/fr/activities/floorball/no-address-3.txt) : 129 annonces
+- [Codes postaux 1000-1999 : Genève, Vaud, Fribourg et Valais romand](https://ojou.ch/llms/fr/activities/floorball/1.txt) : 71 annonces
+- [Codes postaux 2000-2999 : Neuchâtel, Jura, Jura bernois et Bienne](https://ojou.ch/llms/fr/activities/floorball/2.txt) : 29 annonces
+- [Codes postaux 3000-3999 : Berne et Haut-Valais](https://ojou.ch/llms/fr/activities/floorball/3.txt) : 127 annonces
+- [Codes postaux 4000-4999 : Bâle et Soleure](https://ojou.ch/llms/fr/activities/floorball/4.txt) : 87 annonces
+- [Codes postaux 5000-5999 : Argovie](https://ojou.ch/llms/fr/activities/floorball/5.txt) : 48 annonces
+- [Codes postaux 6000-6999 : Suisse centrale et Tessin](https://ojou.ch/llms/fr/activities/floorball/6.txt) : 83 annonces
+- [Codes postaux 7000-7999 : Grisons](https://ojou.ch/llms/fr/activities/floorball/7.txt) : 46 annonces
+- [Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie](https://ojou.ch/llms/fr/activities/floorball/8.txt) : 193 annonces
+- [Codes postaux 9000-9999 : Saint-Gall, Appenzell et Suisse orientale](https://ojou.ch/llms/fr/activities/floorball/9.txt) : 60 annonces

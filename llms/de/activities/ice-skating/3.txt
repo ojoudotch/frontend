@@ -1,6 +1,11 @@
 # Eislaufen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 35 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 43 Einträge, nach Postleitzahl sortiert.
+
+### Schlittschuh-Club Bern, Eislauf Sektion (Verein oder Organisation)
+- Adresse: Kunsteisbahn Weyermannshaus, Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12264
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=emE1Jg2cgD8moCQH6Z5zDw
 
 ### Kunsteisbahn Ka-We-De (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -22,12 +27,6 @@
 - Beschreibung: Home rink of EHC Rot-Blau Bern-Bümpliz, EHC Uni Bern. Sources: https://www.sihf.ch/de/game-center/club/teams/102013 https://www.openstreetmap.org/way/36831085 https://www.openstreetmap.org/way/873436967 https://www.openstreetmap.org/way/873436968 https://www.openstreetmap.org/way/873436969 https:...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ohXAexheTK9_sDNRzbS0Ww
 
-### Schlittschuh-Club Bern, Eislauf Sektion (Verein oder Organisation)
-- Aktivitäten: Eislaufen
-- Adresse: Kunsteisbahn Weyermannshaus, Bern
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12264
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=emE1Jg2cgD8moCQH6Z5zDw
-
 ### Eisbahn Hirzenfeld (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Radiostrasse 53, 3053 Münchenbuchsee
@@ -36,15 +35,19 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nNbNJiWXbVMbNCeS8wkNdw
 
 ### Eislauf Club EC Münchenbuchsee (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eisbahn Hirzenfeld, Münchenbuchsee
 - Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dmHcxyiinm_n617cEN1khw
 
 ### Eislaufclub Münchenbuchsee (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eisbahn Hirzenfeld, Münchenbuchsee
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0HA1e6Ip4RGX1i8RI4Ufwg
+
+### Eislaufclub Ischzyt (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Website: http://www.ischzyt.ch/
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=80Cx81EpLdWOQpLZ-mjMqA
 
 ### Eishalle Leimacker (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -54,12 +57,10 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uHv25UT0cbOZoSFiQoKnDA
 
 ### Eislauf-Club Burgdorf (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Localnet-Arena, Burgdorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FOrB7faRW5oJvm7Ck3VKBg
 
 ### Eislaufclub Burgdorf (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Localnet-Arena, Burgdorf
 - Beschreibung: Sources: https://www.burgdorf.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5_0r4ltXYl4YBq3l_S_ytg
@@ -76,6 +77,20 @@
 - Beschreibung: Home rink of Brandis Juniors, EHC Railers, HT Längenberg, Hockeyteam Grasswiler Ice-Tigers. Sources: https://www.sihf.ch/de/game-center/club/teams/102151 https://www.baerner-cup.ch/gruppe-d/tabelle-gruppe-d/team/44-gruppe-d-hockey-saison-2026-2027/20-grasswiler-ice-tigers https://www.railers.ch/k...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oRISXDJnsG2zs3qdeEHGAQ
 
+### Skating Club Huttwil (Rüegsau) (Verein oder Organisation)
+- Adresse: Rüegsau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruegsau/1937/26416
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3rcj5t5OEfeRh7lsJx_Umg
+
+### Schlittschuh Club Konolfingen (Verein oder Organisation)
+- Adresse: Konolfingen
+- Website: https://sckonolfingen.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dfv9whwYrEdIawMDYlpVvQ
+
+### Eislaufklub Langnau i.E. (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=T5CWfkDE2YTDHqjHjfFIYw
+
 ### emmental versicherung arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Güterstrasse 14, 3550 Langnau i. E.
@@ -89,9 +104,12 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S-g-sCpRXJUarwQFben0Vg
 
 ### Eislauf-Club Thun (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Grabengut, Thun
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SvBlD_SBtgwk0sDTfO82ZQ
+
+### Eislaufschule Marina, Oberlangenegg (Verein oder Organisation)
+- Adresse: Unterlangenegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZaLmZsjf99FYkuL21HmQWg
 
 ### Freizeit und Sportarena Adelboden (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -120,7 +138,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7yyfizq1c0Vtd2cEt0CQZg
 
 ### Eislaufclub Jungfrau Interlaken (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eissportzentrum Bödeli, Tellweg 7, Interlaken
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=k8yQts72vTHwWuNNNuI7ZQ
 
@@ -131,7 +148,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zCwQywGXk52c4plUXtW4yA
 
 ### Schlittschuh-Club Bönigen (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eissportzentrum Bödeli, Tellweg 7, Bönigen
 - Website: https://www.scboenigen.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1XQNMHaE-plhLjoRT_HwoA
@@ -155,7 +171,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4qfzJSgU0hUJlnQk3nJ-ww
 
 ### Eiskunstlauf Brig, patinage artistique Brig, iischi arena (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Ischi Arena, Brig-Glis
 - Website: https://www.isc-brig.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ov4y4DgB5qM2qt941P3Kxw
@@ -165,6 +180,11 @@
 - Adresse: Oberer Saltinadamm, 3900 Brig-Glis
 - Beschreibung: Indoor rink. Home rink of EHC Brig Vikings, EHC Saastal. Sources: https://www.sihf.ch/de/game-center/club/teams/103108 https://rems-oberwallis.ch/team/ehc-brig-vikings/ https://www.openstreetmap.org/way/638123336 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experien...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6XN2soTB0JpE04dcJh-NJQ
+
+### Silvia Schnyder Ice Skating Club Brig (ISC-Brig) (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0vIY_0JbF_wE1V9D-2VjxA
 
 ### Natureisbahn Saas-Fee (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -196,6 +216,10 @@
 - Beschreibung: Indoor rink. Sources: https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/sportarena/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ho1jnqsXPQ4JAJnG5ML-ig
 
+### Ice Skating Club (Verein oder Organisation)
+- Adresse: Sierre
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NbSVv-Q8OY3PDYhDWY66JA
+
 ### Patinoire Graben (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Route des Lacs, 3960 Sierre
@@ -207,6 +231,11 @@
 - Adresse: Route des Landoux 22, 3961 Vissoie
 - Beschreibung: Home rink of HC Anniviers. Sources: https://www.sihf.ch/de/game-center/club/teams/103308 https://www.openstreetmap.org/way/317668194 https://www.myswitzerland.com/en-ch/experiences/open-air-and-artificial-ice-rink/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=baR-E_T26F9ZBiYzUEZkHA
+
+### Ice Skating Club Crans Montana Sierre&Région (Verein oder Organisation)
+- Adresse: Crans-Montana
+- Beschreibung: Sources: https://www.commune-cransmontana.ch/pages/societes-locales-1685
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qo0soyLdglGTTzf68VEULg
 
 ### Patinoire d'Ycoor (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling

@@ -1,6 +1,6 @@
 # Reiten auf Ojou: Postleitzahlen 5000-5999: Aargau
 
-> Teil von [Reiten auf Ojou](https://ojou.ch/llms/de/activities/equestrian.txt). 34 Einträge, nach Postleitzahl sortiert.
+> Teil von [Reiten auf Ojou](https://ojou.ch/llms/de/activities/equestrian.txt). 48 Einträge, nach Postleitzahl sortiert.
 
 ### Pontonierfahrverein Aarau (Verein oder Organisation)
 - Aktivitäten: Pontoniers, Reiten
@@ -9,20 +9,27 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7qszz4kUKjKZ-hrUvIWupg
 
 ### Reitverein Aarau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Aarau
 - Beschreibung: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FzhNMBgJX7HNRcvI59-EXw
 
+### Pontonierfahrverein Schönenwerd-Gösgen (Verein oder Organisation)
+- Aktivitäten: Pontoniers, Reiten
+- Adresse: Gretzenbach
+- Beschreibung: Sources: https://www.gretzenbach.ch/leben-freizeit/vereine.html/159
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3CkAGi-hzgXaB1umH6HDvg
+
 ### Reitverein Holziken (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reithalle Holziken, Hauptstrasse 47, Holziken
 - Website: https://www.reitverein-holziken.ch/
 - Beschreibung: Sources: https://www.holziken.ch/de/freizeit/vereinsliste
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hqSjjEmKHx4pFkTieJNMAw
 
+### Reitverein Ruedertal (Verein oder Organisation)
+- Adresse: Kirchleerau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z6ZYsqhjrFMFY3DWw1aFgg
+
 ### BC Reitnau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=f-ap9QryPSiEehP8t2Rgsw
 
@@ -33,7 +40,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fXXCj-uyYsteJ3tPRje1jA
 
 ### Jugendgruppe Reitnau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Beschreibung: Sources: https://www.reitnau.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YWfcsgOSPp1Z4ty3wLeBuQ
@@ -44,13 +50,11 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QRvwe3xb2EOhhV5_PpkoDA
 
 ### Kleintierzüchterverein (KTZ) Reitnau-Triengen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Beschreibung: Sources: https://www.reitnau.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=40JCRhll-7ts_JqmJ7R7Mw
 
 ### Landfrauenverein Reitnau/Attelwil (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Beschreibung: Sources: https://www.reitnau.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=J1YrU-CZ6FKkxZOHg5Uzjw
@@ -62,12 +66,10 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=y7mGlje7oJe_66ekBLfz3Q
 
 ### NVV Reitnau-Attelwil (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3Etl-Ggj9FfjOLo6lLuqAg
 
 ### Reitnau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3NKTcf0p2qrlqFHWHyZF5A
 
@@ -76,13 +78,7 @@
 - Adresse: Reitnau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4HCVswqSTX_h4m68fhQcoA
 
-### Reitverein Ruedertal (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Kirchleerau
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z6ZYsqhjrFMFY3DWw1aFgg
-
 ### Samichlausgesellschaft Reitnau/Attelwil (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitnau
 - Beschreibung: Sources: https://www.reitnau.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CHoA_hyPCKPZowaXCx7Jtg
@@ -93,24 +89,46 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VOog0fQh6OuOKSbR1B4avg
 
 ### Verein Bergrennen Reitnau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: 5057 Reitnau
 - Website: https://www.vereinbergrennenreitnau.ch/home
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FdOFhcy4otPc4pBOgKy_-w
 
-### Reitverein Birchhof (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Reithalle, Gebenstorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gebenstorf/5069/79560
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RHj7PthXNEA9c2KdXoxEhA
+### Fricktalischer Reiterclub (Verein oder Organisation)
+- Adresse: Oeschgen
+- Website: http://www.fricktalischer-reiterclub.ch/index.html
+- Beschreibung: Sources: https://www.oeschgen.ch/leben-gesellschaft/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ToEnjDOvVktmVpDDaylrLQ
+
+### Fricktalischer Reiterclub FRC Eiken (Verein oder Organisation)
+- Adresse: Kaisten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaisten/5421/74572
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NBjVd-T2MwxebISCo-GODA
+
+### Wasserfahrverein Rupperswil - WFVR (Verein oder Organisation)
+- Aktivitäten: Pontoniers, Reiten
+- Adresse: Hummelweg, Rupperswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rupperswil/5525/74796
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oX4Y1PwgtnID5nmaIXGrUQ
+
+### Männerchor Reitnau (Verein oder Organisation)
+- Aktivitäten: Musik, Reiten
+- Adresse: Brugg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SPsadQlOGEVcMcT3UykNsA
 
 ### Reit- und Fahrverein Laubberg, Gansingen (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Mönthal
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ewaaAPUoDduExZ4YgsdPhQ
 
+### Reitverein Klingnau und Umgebung (Verein oder Organisation)
+- Adresse: Mettauertal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qXgz9AcazwX5IeVOonBe-A
+
+### RVLU Reitverein Lengnau und Umgebung (Verein oder Organisation)
+- Adresse: Tegerfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tegerfelden/5825/285087
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=c1O1FUzataj8R9a63SCM3A
+
 ### Reitverein Aare-Surb in Klingnau (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Klingnau
 - Beschreibung: Sources: https://www.klingnau.ch/gesellschaft/vereine-kultur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3Jmoo6xCWuGk_wuf73V0rw
@@ -121,35 +139,53 @@
 - Beschreibung: Sources: https://www.klingnau.ch/gesellschaft/vereine-kultur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gUQZzURVMBXmciwuiRpEuA
 
+### Pontonierfahrverein Zurzach (Verein oder Organisation)
+- Aktivitäten: Pontoniers, Reiten
+- Adresse: Zurzach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dckCCWj2PwDks4MNJ5PxyQ
+
+### Rad- und Motorfahrverein Rekingen (Verein oder Organisation)
+- Adresse: Zurzach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_hwDFrmxFB3Wd7kXUvXX2A
+
+### Pontonier-Fahrverein Schwaderloch (Verein oder Organisation)
+- Aktivitäten: Pontoniers, Reiten
+- Adresse: Schwaderloch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwaderloch/5469/78480
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kBs2c1KhMBMhwm7mSpI5jg
+
+### Reitverein Birchhof (Verein oder Organisation)
+- Adresse: Reithalle, Gebenstorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gebenstorf/5069/79560
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RHj7PthXNEA9c2KdXoxEhA
+
 ### Reitverein Aare-Surb RVAS (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adressen: Obersiggenthal; Würenlingen; Ehrendingen
 - Beschreibung: Sources: https://www.obersiggenthal.ch/freizeit/vereine/ https://www.wuerenlingen.ch/freizeit/vereine/ https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1pIk1aYJXXzriY4vDHdwpA
 
 ### Reitverein Lengnau + Umgebung (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Freienwil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2dtzwHjAL2Lnf6YdcTlLxw
 
+### Reitverein Schneisingen - RVS (Verein oder Organisation)
+- Adresse: Lengnau (AG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zAlWw_gEIDJxC0P076-TBw
+
 ### Reitverein Würenlos und Umgebung (RVW) (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Reitstall Bopp, Würenlos
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81444 https://www.wuerenlos.ch/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MbUG38P1s9cl0Uw5XGqWBg
 
 ### Reitverein Reusstal (Niederrohrdorf) (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Niederrohrdorf
 - Website: https://www.rv-reusstal.ch/
 - Beschreibung: Sources: https://www.niederrohrdorf.ch/de/vereinsverzeichnis/index.php
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=n0_IODghxZoduEcq3fB-jw
 
-### Pontonier-Fahrverein Mellingen (Verein oder Organisation)
-- Aktivitäten: Pontoniers, Reiten
-- Adresse: Wohlenschwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wohlenschwil/5137/83000
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vi8tYl1hqMJy_wo9zj-9IQ
+### Reitverein Hasenberg (Verein oder Organisation)
+- Adresse: Bellikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qdgBORhXFb2aKpf4ZRRcvQ
 
 ### Pontonierfahrverein Mellingen (Verein oder Organisation)
 - Aktivitäten: Pontoniers, Reiten
@@ -157,42 +193,49 @@
 - Beschreibung: Sources: https://www.mellingen.ch/freizeit/vereine-institutionen.html/173
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ejlPWSMvEypdVg4OgF8a_w
 
+### Pontonier-Fahrverein Mellingen (Verein oder Organisation)
+- Aktivitäten: Pontoniers, Reiten
+- Adresse: Wohlenschwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wohlenschwil/5137/83000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vi8tYl1hqMJy_wo9zj-9IQ
+
 ### Reitverein Lenzburg (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Lenzburg
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ebTtPpfgeNlNBkQQRl5Djw
 
-### Wasserfahrverein Rupperswil - WFVR (Verein oder Organisation)
-- Aktivitäten: Pontoniers, Reiten
-- Adresse: Hummelweg, Rupperswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rupperswil/5525/74796
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oX4Y1PwgtnID5nmaIXGrUQ
+### Reitverein KV Bünztal (Verein oder Organisation)
+- Adresse: Wohlen (AG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7tMlb2vw8Y_DWOMSvpG6dg
 
-### Reitverein Hasenberg (Verein oder Organisation)
-- Aktivitäten: Reiten
-- Adresse: Bellikon
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=qdgBORhXFb2aKpf4ZRRcvQ
+### Reitverein Klosterfeld-Muri (Verein oder Organisation)
+- Adresse: Buttwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9YTgfnInXTOGxBdUau51dw
+
+### Reitverein Muri-Bremgarten (Verein oder Organisation)
+- Adressen: Merenschwand; Rottenschwil
+- Beschreibung: Sources: https://www.merenschwand.ch/leben/vereine.html/71 https://www.localcities.ch/fr/associations/rottenschwil/5597/193380
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=g4RS6rrcB-FcBgQlunzuRg
 
 ### Kavallerie- und Reitverein Aarau u.U. (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Seon
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/seon/5513/86892
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zpIIctNCl3tWsjvE_R5ygQ
 
 ### Reitverein Hallwil (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Seon
 - Beschreibung: Sources: https://www.seon.ch/freizeit/vereine.html/25
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wKAjwJQRZ_KHW98B2HrkGA
 
+### Reitverein Wynental und Umgebung (Verein oder Organisation)
+- Adresse: Beinwil am See
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=H7s4ahOkTv-n_bF3TjEyng
+
 ### Ponyhof Schwarzenberg, Gontenschwil (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Gontenschwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/gontenschwil/5333/88280
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=l2nTqDzm3F7D0a_qjYSRSg
 
 ### Reitverein Wynental (Verein oder Organisation)
-- Aktivitäten: Reiten
 - Adresse: Menziken
 - Beschreibung: Sources: https://www.menziken.ch/freizeit-dorfleben/vereine-a-z.html/238
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MO4jdisiY0EjZ6z4GpI3_w

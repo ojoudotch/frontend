@@ -8,9 +8,12 @@ Schachklubs und Schachunterricht.
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/chess/1.txt): 3 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/chess/3.txt): 1 Eintrag
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/chess/4.txt): 1 Eintrag
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/chess/6.txt): 1 Eintrag
-- [Ohne Adresse (Teil 1 von 2)](https://ojou.ch/llms/de/activities/chess/no-address-1.txt): 237 Einträge
-- [Ohne Adresse (Teil 2 von 2)](https://ojou.ch/llms/de/activities/chess/no-address-2.txt): 32 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/chess/1.txt): 28 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/chess/2.txt): 17 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/chess/3.txt): 29 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/chess/4.txt): 36 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/chess/5.txt): 22 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/chess/6.txt): 65 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/chess/7.txt): 9 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/chess/8.txt): 58 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/chess/9.txt): 11 Einträge

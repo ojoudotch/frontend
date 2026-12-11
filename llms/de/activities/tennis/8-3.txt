@@ -1,290 +1,169 @@
 # Tennis auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 3)
 
-> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 80 Einträge, nach Postleitzahl sortiert.
-
-### Tennis Schwanden (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisplatz Schwanden, Glarus Süd
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182908
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rtKYJBWe31mIZ8ChFcJZGw
-
-### Tennisclub Elm (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisplatz Schwanden, Glarus Süd
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/183100
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=paANslK6CzVTqWI0ZQM17w
-
-### TC Thalwil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Buechelweg, 8800 Thalwil
-- Website: https://tc-thalwil.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/331/tc-thalwil.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xm3uGRixArEF182SgtvSpg
-
-### Tennisclub Sportpark Thalwil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: TC Thalwil, Büchelweg 11, Thalwil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/183624
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HvB29ph1Ed3ZK1asEWHv9A
-
-### Tennisclub Thalwil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: TC Thalwil, Büchelweg 11, Thalwil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0ESY_HByvTJIw1grsRQO_g
-
-### TC Kilchberg (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Nidelbadstrasse 30, 8802 Kilchberg
-- Website: https://tckilchberg.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/616/tc-kilchberg.html https://www.kilchberg.ch/themen/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GKgwgm1UYJTvuAay9WAocQ
-
-### Tennisclub Kilchberg (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Kilchberg, Nidelbadstrasse 30, Kilchberg (ZH)
-- Beschreibung: Sources: https://www.kilchberg.ch/themen/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6j55zY2t4mprIIdcpQmh-Q
-
-### TC Rüschlikon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adressen: Postfach 259, 8803 Rüschlikon; Tennisplätze TC Herrliberg, Herrliberg
-- Website: https://www.tcr.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/644/tc-rueschlikon.html https://www.tcr.ch/clubanlage
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=NzdQbYn33opcDBFIJuG2BA
-
-### Tennisclub Rüschlikon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Rüschlikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ruschlikon/381/184108
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=s_sQEUE2Mu2OVWF2tYKjIw
-
-### TC Wädenswil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Alte Landstrasse 27, 8804 Wädenswil
-- Website: https://tc-waedenswil.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/559/tc-waedenswil.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9M7Ou7Bot8F1HetBslgdBg
-
-### TC Burgmoos Richterswil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Burgmoos Richterswil, Richterswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vQJNsLZQHqZyFxce87PyqQ
-
-### Tennisclub Burgmoos Richterswil (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Burgmoos Richterswil, Richterswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ow3MB50WL9HzfOxgTSAqTg
-
-### TC Höfe (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adressen: Bodmerweg, 8807 Freienbach; Tennisclub Burgmoos Richterswil, Richterswil; Sportcenter Grünfeld, Rapperswil-Jona
-- Website: https://tchoefe.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/623/tc-hoefe.html https://tchoefe.ch/club
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=L6-QDCMVK4IT9vnNxEf7QA
-
-### Tennisclub Höfe Freienbach (TCH) (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Freienbach
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=8ZKnhHSzCX5ITIMJP0jzKw
-
-### Tennisclub Russikon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Freienbach
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KHVlMx9t0KUPpNUl_chvKA
-
-### TC Horgen (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Zugerstrasse 162, 8810 Horgen
-- Website: https://tchorgen.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/136/tc-horgen.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hnoX1THKCZXoXlGgK70w5A
-
-### Tennis Zentrum Horgen (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adressen: Waldeggstrasse 7, 8810 Horgen; Tennisplätze TC Herrliberg, Herrliberg
-- Website: https://www.tzh.ch/de/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1127/tennis-zentrum-horgen.html https://www.tzh.ch/de/tzh-more-than-tennis/fixplaetze
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bGHsrsCvOCqQ7A0qubBmtQ
+> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 62 Einträge, nach Postleitzahl sortiert.
 
 ### Tennis-Club Morgenthal Hirzel (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Horgen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xvgdX9l-bdWOWcKtf9dAEw
 
 ### Tennisclub Horgen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Horgen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/horgen/625/185324
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0SY8kFDbi0ZDbzP_4-vRdg
 
 ### TC Neubüel Wädenswil (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Neubüel, Zugerstrasse 204, Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0KsB4_6iBjAz6ZimRRyM9A
 
 ### Tennis Club Neubüel (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Neubüel, Zugerstrasse 204, Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NEpaUJmaGHblq3pl1OT5gg
 
 ### Tennis Club Wädenswil (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Neubüel, Zugerstrasse 204, Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gTD7DEpyPbpYFpJSztRD2A
 
 ### Tennis-Club Wädenswil (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Neubüel, Zugerstrasse 204, Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VquFQfgwfmkgJ18ubGYiIw
 
 ### Tennishalle Wädenswil (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: Industriestrasse 10, 8820 Wädenswil; Tennis Club Neubüel, Zugerstrasse 204, 8820 Wädenswil
 - Website: https://www.boris-tennisschule.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1310/tennishalle-waedenswil.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UkMjXN5hgEfWwknl1SV7Zg
 
 ### TC Ried (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Bachtobelstrasse, 8832 Wollerau
 - Website: https://tcried.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/405/tc-ried.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gRgHGdNFW2ic5LKM87KXxA
 
-### Tennisclub Ried Wollerau (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: TC Ried Wollerau, Bachtobelstrasse 15, Freienbach
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=UmPRLg5ZR9hTHURSoQSRUA
-
 ### TC Einsiedeln (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: Grotzenmühlestrasse, 8840 Einsiedeln; Spiel- und Platzreglement, Grotzenmühlestrasse 11, 8840 Einsiedeln
 - Website: https://www.tceinsiedeln.ch/home
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/608/tc-einsiedeln.html https://www.tceinsiedeln.ch/service/platzreglement
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UjDm39jHQIe7gfQNRcmfmQ
 
 ### Tennisclub Einsiedeln (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Einsiedeln
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E_TQFVYqRWEpak9DCosxLg
 
 ### Tennisclub Ybrig (Einsiedeln) (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Einsiedeln
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JRsVhCTJ19WL_ixK8iaNjg
 
 ### TC Ybrig (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Unteriberg
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zZ1eqrgHJCIoctlD50Bjig
 
+### Tennisclub Ybrig (Oberiberg) (Verein oder Organisation)
+- Adresse: Oberiberg
+- Website: http://www.tc-ybrig.ch/
+- Beschreibung: Sources: https://www.oberiberg.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WtdY8V2to9jk5MeG_X6TgA
+
 ### TC Lachen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Lachen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uv9HoJb9WTMDy4KMsD9Kkg
 
 ### Tennisclub Lachen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Lachen
 - Beschreibung: Sources: https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25 https://www.altendorf.ch/freizeit-kultur/vereine.html/111
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-rHlIAn5r4RNd_xqVF2xUQ
 
 ### Sport& Fitnesscenter Leuholz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Leuholz 2, 8855 Wangen SZ
 - Website: https://sportcenter-leuholz.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1259/sport-fitnesscenter-leuholz.html https://www.wangensz.ch/leben/vereine.html/180 https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/788/tc-leuholz.html https...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SDbso4DFZYXYXpVo7UJDDw
 
 ### TC Leuholz Wangen SZ (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sport-, Fitness- und Gesundheitscenter Leuholz, Leuholz 2, Wangen (SZ)
 - Beschreibung: Sources: https://www.wangensz.ch/leben/vereine.html/180
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=joGZRaR2IJt_imfuaHFjoQ
 
 ### TC Tuggen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Linthstrasse 55, 8856 Tuggen
 - Website: https://www.tennistuggen.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/748/tc-tuggen.html https://www.tennistuggen.ch/kontakt/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_X8i05MAtRKeYriMXL2UIw
 
 ### Tennisclub Tuggen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tuggen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pIn4Ilu6NSG_8lxURxkUtA
 
 ### TC Niederurnen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Linth-Escher-Areal 3, 8867 Niederurnen
 - Website: http://www.tcniederurnen.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/892/tc-niederurnen.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KzOeKyot5mGyDEsCZOrf6Q
 
-### Tennisclub Mollis (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Niederurnen, Glarus Nord
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182300
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_qX1FrdMhggbUo3AF2NchA
-
 ### TC Weesen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: 8872 Weesen
 - Website: https://www.tc-weesen.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1003/tc-weesen.html https://www.tc-weesen.ch/tennisplaetze
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=esiv1kJ90zgBmA-QlvX7QQ
 
+### Tennisclub Weesen (Verein oder Organisation)
+- Adresse: Weesen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/weesen/4445/190168
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qVthIzmxCOLyG6McgJcI3A
+
 ### Tennisclub Arvenbüel (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Amden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nHF6Bo3vhLbIRy9PsGF9Dg
 
 ### TC Walenstadt (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Platzstrasse, 8880 Walenstadt
 - Website: https://www.tc-walenstadt.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/452/tc-walenstadt.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WQdbIw8wCCXlKBN-rhs0sw
 
 ### Tennisclub Walenstadt (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Walenstadt
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=neWGBsr8Oq48Y1s2BQXLsQ
 
+### Tennisclub Terza (Verein oder Organisation)
+- Adresse: Quarten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ScJG7vvZyoPvVt0AF0L0MA
+
 ### TC Terza (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Quartnerstrasse 3a, 8884 Oberterzen
 - Website: https://www.tcterza.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/234/tc-terza.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Csc0vjjeTLk5AyVNg2m1lg
 
-### Tennisclub Terza (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Quarten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ScJG7vvZyoPvVt0AF0L0MA
+### Tennisclub Pizol (Verein oder Organisation)
+- Adresse: Mels
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190816
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-qX3XvvdcSzhXONGb2H30A
+
+### Tennisclub Flumserberg (Verein oder Organisation)
+- Adresse: Flums
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XNVYlI1zLG80jjm4w9i_Dg
 
 ### TC Weihermatt (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Weihermattstrasse, 8902 Urdorf
 - Website: https://www.tcweihermatt.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1215/tc-weihermatt.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4-xMgVfC8iAUm55F3CFNSw
 
-### Tennis-Club Weihermatt Urdorf (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Weihermatt, Dällikon
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dallikon/241/140108
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=S0SAlrSgpKWy8UDooXRALA
-
 ### Sportzentrum Sanapark (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Industriestrasse 6, 8903 Birmensdorf
 - Website: https://www.sanapark.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/824/sportzentrum-sanapark.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-rU0RIgcMQ4m3qfsVXRKXA
 
+### Tennisclub Birmensdorf (TCB) (Verein oder Organisation)
+- Adresse: Birmensdorf (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xy0_BciuvwntDT5ppgN23w
+
+### Top Club Hallen-Tennisclub Birmensdorf (Verein oder Organisation)
+- Adresse: Birmensdorf (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DU6CWWyJ3TS5fkq_oWd2KA
+
 ### Tennishalle Feld (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Eichacherstrasse 14, 8904 Aesch ZH
 - Website: https://www.tennis-pro-schule.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/271/tennishalle-feld.html https://www.tennis-pro-schule.ch/kontakt/
@@ -297,188 +176,139 @@
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/357/tennis-und-padelclub-wettswil.html https://tpcwettswil.ch/kontakt/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9oJVLtr6VJNiJ7rJbg6Gyw
 
-### Tennisclub Birmensdorf (TCB) (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Birmensdorf (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xy0_BciuvwntDT5ppgN23w
-
-### Top Club Hallen-Tennisclub Birmensdorf (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Birmensdorf (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=DU6CWWyJ3TS5fkq_oWd2KA
+### Tennisclub Wettswil a. Albis (Verein oder Organisation)
+- Adresse: Wettswil am Albis
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wettswil-am-albis/33/192204
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tW1FF-Jf_9LtK5XCcYahqA
 
 ### TC Säuliamt (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Giessenstrasse 16, 8910 Affoltern a.A.
 - Website: https://tcsauliamt.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/113/tc-saeuliamt.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FB3RfL9hbOBPIMEYmDZcLw
 
 ### Tennisclub Säuliamt (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Affoltern am Albis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZYzm0pKX500pcQUZU8qe6Q
 
 ### TC Hausen a/A (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Albisbrunnweg 1, 8915 Hausen a/A
 - Website: https://www.tchausen.ch/wordpress/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/364/tc-hausen-a-a.html http://www.tchausen.ch
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CXvTIrDA7YYyYMrqyeCapw
 
 ### Tennisclub Hausen a. Albis (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Hausen am Albis
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/hausen-am-albis/37/193084
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mKvxuD2GCZJUFfCuA3ghRw
 
 ### TC Oberlunkhofen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Rebbergstrasse 347, 8917 Oberlunkhofen
 - Website: https://tennis-oberlunkhofen.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/295/tc-oberlunkhofen.html https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782 https://www.unterlunkhofen.ch/dorfleben/vereine-parteien-kultur-kirche/vereine.html/460
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aqYZFgu0ITfM3fAp0TOOTQ
 
 ### Tennis Club Oberlunkhofen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisclub Oberlunkhofen, Oberlunkhofen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tDCxRCr2m33TEgL6nVT1YQ
 
 ### Tennisclub Oberlunkhofen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisclub Oberlunkhofen, Oberlunkhofen
 - Beschreibung: Sources: https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782 https://www.unterlunkhofen.ch/dorfleben/vereine-parteien-kultur-kirche/vereine.html/460
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8KA0S8bmi1b7Sq45CjLyYg
 
 ### TC Oberrieden (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Feldweg 22, 8942 Oberrieden
 - Website: https://www.tcoberrieden.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/805/tc-oberrieden.html https://www.tcoberrieden.ch/Archiv
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L5ilWLZIwZUt1D1-hY-n0w
 
 ### Tennisclub Oberrieden (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisclub Oberrieden, Oberrieden
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberrieden/385/185724
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=sLUM6Wx08qF_7aExqYW8hg
 
 ### TC Geroldswil (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: In der Dornau, 8951 Fahrweid; Sportplatz Kantonsschule Limmattal, Urdorf
 - Website: https://www.tc-geroldswil.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/593/tc-geroldswil.html https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72 https://www.tc-geroldswil.ch/kontakt
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j-Vyb9uUiQGVk_ojzrycfQ
 
-### Tennisclub Geroldswil (TCG) (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geroldswil/581/194836 https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6SYQSmREQ4AfBuDGGxTQzA
-
-### Tennisclub Oetwil an der Limmat (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=sHtsXhdigVqSvjn4j7IjjQ
-
-### Tennisclub Weiningen (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VU-mA8tk0w66T3P0LujbLw
-
 ### TC Schlieren (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Unterrohrstrasse 6, 8952 Schlieren
 - Website: https://tcschlieren.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/97/tc-schlieren.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Qqz_2o5ecaKHNQco_Vrkng
 
-### Tennisclub Huba (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adressen: Würenlos; Niederrohrdorf
-- Beschreibung: Sources: https://www.wuerenlos.ch/freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wPugpU1xE4tnXaKx0GRYTQ
-
 ### Tennisclub Schlieren (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Schlieren
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BFMuGCZkAgWCID0CxhzZMA
 
-### Tennisclub Würenlos (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Würenlos
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81520 https://www.wuerenlos.ch/freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=K3ReJzUigL6TimnG7pzNqw
-
 ### VITIS Sports AG (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Ifangstrasse 15, 8952 Schlieren
 - Website: https://www.vitis.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1309/vitis-sports-ag.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=W8FCN1V10pZNuztqOxfOjg
 
 ### TC Dietikon (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Badstrasse 18 im Fondli, 8953 Dietikon
 - Website: https://tennisclub-dietikon.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1147/tc-dietikon.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vP7wBISZhN3-XOMvOOpitA
 
 ### TC Langacker (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisanlage Langacker, Langackerstrasse 7, Dietikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=y7e4B-r62pDlIsGj4dy2dw
 
 ### Tennisclub Dietikon (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisanlage Langacker, Langackerstrasse 7, Dietikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hvTYX1eG4ERfg4kntw4Xkg
 
+### Tennisclub Geroldswil (TCG) (Verein oder Organisation)
+- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/geroldswil/581/194836 https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6SYQSmREQ4AfBuDGGxTQzA
+
+### Tennisclub Oetwil an der Limmat (Verein oder Organisation)
+- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sHtsXhdigVqSvjn4j7IjjQ
+
+### Tennisclub Weiningen (Verein oder Organisation)
+- Adresse: Tennisanlage TC Geroldswil, Dornauweg 3, Geroldswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VU-mA8tk0w66T3P0LujbLw
+
+### TC Oetwil-Limmat (Verein oder Organisation)
+- Adresse: Oetwil an der Limmat
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=n-GZEdaZTjXNhSbfRnSZYg
+
 ### Mitglieder des Tennisclubs (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennishalle, Spreitenbach
 - Beschreibung: Sources: https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YoVaKnqmKME-j9VgEovGFQ
 
-### TC Oetwil-Limmat (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Oetwil an der Limmat
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=n-GZEdaZTjXNhSbfRnSZYg
-
 ### TC Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Müslistrasse 10, 8957 Spreitenbach
 - Website: https://tc-spreitenbach.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/157/tc-spreitenbach.html https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-cLj0DfOvGW7mIcjrYgZAQ
 
 ### Tennisclub Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennishalle, Spreitenbach
 - Beschreibung: Sources: https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=H95L1dpuFGTtMO0_IuUvsQ
 
 ### TC Mutschellen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Hasenbergstrasse, 8967 Widen
 - Website: https://tcmutschellen.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/586/tc-mutschellen.html https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-KF1Yy4dnAdhTCWrY4PDJw
 
-### Tennisclub Bellikon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennisclub Mutschellen, Hasenbergstrasse 15, Bellikon
-- Beschreibung: Sources: https://www.bellikon.ch/portraet/vereine.html/25
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=DW-tjQ8qwhz0IHuZiEmGDA
-
 ### Tennisclub Bremgarten (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisclub Mutschellen, Hasenbergstrasse 15, Widen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/widen/5209/195556
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SnfM5cGZ6Onw9D_NDWJf0g
 
 ### Tennisclub Mutschellen (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennisclub Mutschellen, Hasenbergstrasse 15, Widen
 - Beschreibung: Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jp2vxzali1vcyRNHC4MDqA

@@ -1,0 +1,98 @@
+# Zurigo (ZH, Zurich, Zürich) su Ojou
+
+> Le attività con annunci su Ojou in questo cantone, e quanti ne ha ognuna. Ognuna porta ai suoi annunci qui. Annunci pubblicati al 2026-12-11.
+
+- [Acquagym](https://ojou.ch/llms/it/cantons/zh/aqua-fitness.txt): 29 annunci
+- [Adaptive sports](https://ojou.ch/llms/it/cantons/zh/adaptive-sports.txt): 14 annunci
+- [Aikido](https://ojou.ch/llms/it/cantons/zh/aikido.txt): 11 annunci
+- [Alpinismo](https://ojou.ch/llms/it/cantons/zh/mountaineering.txt): 24 annunci
+- [Arrampicata](https://ojou.ch/llms/it/cantons/zh/climbing.txt): 2 annunci
+- [Art](https://ojou.ch/llms/it/cantons/zh/art.txt): 5 annunci
+- [Atletica leggera](https://ojou.ch/llms/it/cantons/zh/athletics.txt): 30 annunci
+- [Badminton](https://ojou.ch/llms/it/cantons/zh/badminton.txt): 45 annunci
+- [Baseball](https://ojou.ch/llms/it/cantons/zh/baseball.txt): 7 annunci
+- [Biliardo](https://ojou.ch/llms/it/cantons/zh/billiards.txt): 16 annunci
+- [Bob e slittino](https://ojou.ch/llms/it/cantons/zh/bobsleigh.txt): 2 annunci
+- [Bowling](https://ojou.ch/llms/it/cantons/zh/bowling.txt): 7 annunci
+- [Calcio](https://ojou.ch/llms/it/cantons/zh/football.txt): 183 annunci
+- [Canoa](https://ojou.ch/llms/it/cantons/zh/canoeing.txt): 8 annunci
+- [Canottaggio](https://ojou.ch/llms/it/cantons/zh/rowing.txt): 28 annunci
+- [Ciclismo](https://ojou.ch/llms/it/cantons/zh/cycling.txt): 120 annunci
+- [Circus](https://ojou.ch/llms/it/cantons/zh/circus.txt): 15 annunci
+- [Corsa](https://ojou.ch/llms/it/cantons/zh/running.txt): 12 annunci
+- [Cricket](https://ojou.ch/llms/it/cantons/zh/cricket.txt): 6 annunci
+- [Curling](https://ojou.ch/llms/it/cantons/zh/curling.txt): 37 annunci
+- [Danza](https://ojou.ch/llms/it/cantons/zh/dance.txt): 135 annunci
+- [Disegno e pittura](https://ojou.ch/llms/it/cantons/zh/art.txt): 1 annuncio
+- [Equitazione](https://ojou.ch/llms/it/cantons/zh/equestrian.txt): 57 annunci
+- [Escursionismo](https://ojou.ch/llms/it/cantons/zh/hiking.txt): 23 annunci
+- [Faustball](https://ojou.ch/llms/it/cantons/zh/fistball.txt): 21 annunci
+- [Fitness](https://ojou.ch/llms/it/cantons/zh/fitness.txt): 27 annunci
+- [Football americano](https://ojou.ch/llms/it/cantons/zh/american-football.txt): 4 annunci
+- [Fotografia](https://ojou.ch/llms/it/cantons/zh/photography.txt): 1 annuncio
+- [Freccette](https://ojou.ch/llms/it/cantons/zh/darts.txt): 15 annunci
+- [Ginnastica](https://ojou.ch/llms/it/cantons/zh/gymnastics.txt): 1349 annunci
+- [Golf](https://ojou.ch/llms/it/cantons/zh/golf.txt): 20 annunci
+- [Hockey in-line](https://ojou.ch/llms/it/cantons/zh/inline-hockey.txt): 24 annunci
+- [Hockey su ghiaccio](https://ojou.ch/llms/it/cantons/zh/ice-hockey.txt): 159 annunci
+- [Hornussen](https://ojou.ch/llms/it/cantons/zh/hornussen.txt): 10 annunci
+- [Hunting](https://ojou.ch/llms/it/cantons/zh/hunting.txt): 22 annunci
+- [Immersione subacquea](https://ojou.ch/llms/it/cantons/zh/scuba-diving.txt): 4 annunci
+- [Judo](https://ojou.ch/llms/it/cantons/zh/judo.txt): 39 annunci
+- [Karate](https://ojou.ch/llms/it/cantons/zh/karate.txt): 132 annunci
+- [Kickboxing](https://ojou.ch/llms/it/cantons/zh/kickboxing.txt): 8 annunci
+- [Korbball](https://ojou.ch/llms/it/cantons/zh/korbball.txt): 3 annunci
+- [Lacrosse](https://ojou.ch/llms/it/cantons/zh/lacrosse.txt): 1 annuncio
+- [Lotta](https://ojou.ch/llms/it/cantons/zh/wrestling.txt): 19 annunci
+- [Martial arts](https://ojou.ch/llms/it/cantons/zh/martial-arts.txt): 64 annunci
+- [Minigolf](https://ojou.ch/llms/it/cantons/zh/minigolf.txt): 8 annunci
+- [Motocross](https://ojou.ch/llms/it/cantons/zh/motocross.txt): 4 annunci
+- [Mountain bike](https://ojou.ch/llms/it/cantons/zh/mountain-biking.txt): 24 annunci
+- [Musica](https://ojou.ch/llms/it/cantons/zh/music.txt): 1073 annunci
+- [Nordic walking](https://ojou.ch/llms/it/cantons/zh/nordic-walking.txt): 10 annunci
+- [Nuoto](https://ojou.ch/llms/it/cantons/zh/swimming.txt): 201 annunci
+- [Nuoto artistico](https://ojou.ch/llms/it/cantons/zh/artistic-swimming.txt): 1 annuncio
+- [Orientamento](https://ojou.ch/llms/it/cantons/zh/orienteering.txt): 15 annunci
+- [Padel](https://ojou.ch/llms/it/cantons/zh/padel.txt): 2 annunci
+- [Palestra all'aperto](https://ojou.ch/llms/it/cantons/zh/outdoor-gym.txt): 33 annunci
+- [Pallacanestro](https://ojou.ch/llms/it/cantons/zh/basketball.txt): 49 annunci
+- [Pallamano](https://ojou.ch/llms/it/cantons/zh/handball.txt): 54 annunci
+- [Pallanuoto](https://ojou.ch/llms/it/cantons/zh/water-polo.txt): 9 annunci
+- [Pallavolo](https://ojou.ch/llms/it/cantons/zh/volleyball.txt): 151 annunci
+- [Pattinaggio](https://ojou.ch/llms/it/cantons/zh/ice-skating.txt): 36 annunci
+- [Pattinaggio a rotelle](https://ojou.ch/llms/it/cantons/zh/roller-sports.txt): 1 annuncio
+- [Percorso fitness](https://ojou.ch/llms/it/cantons/zh/health-parcours.txt): 20 annunci
+- [Pesca](https://ojou.ch/llms/it/cantons/zh/fishing.txt): 27 annunci
+- [Petanque](https://ojou.ch/llms/it/cantons/zh/petanque.txt): 20 annunci
+- [Pilates](https://ojou.ch/llms/it/cantons/zh/pilates.txt): 1 annuncio
+- [Pista di ghiaccio](https://ojou.ch/llms/it/cantons/zh/ice-rink.txt): 18 annunci
+- [Pontoniers](https://ojou.ch/llms/it/cantons/zh/pontoniers.txt): 12 annunci
+- [Pugilato](https://ojou.ch/llms/it/cantons/zh/boxing.txt): 21 annunci
+- [Pumptrack](https://ojou.ch/llms/it/cantons/zh/pump-track.txt): 27 annunci
+- [Roller sports](https://ojou.ch/llms/it/cantons/zh/roller-sports.txt): 11 annunci
+- [Rugby](https://ojou.ch/llms/it/cantons/zh/rugby.txt): 6 annunci
+- [Ruota tedesca](https://ojou.ch/llms/it/cantons/zh/wheel-gymnastics.txt): 1 annuncio
+- [Scacchi](https://ojou.ch/llms/it/cantons/zh/chess.txt): 36 annunci
+- [Scherma](https://ojou.ch/llms/it/cantons/zh/fencing.txt): 14 annunci
+- [Sci](https://ojou.ch/llms/it/cantons/zh/skiing.txt): 82 annunci
+- [Sci di fondo](https://ojou.ch/llms/it/cantons/zh/cross-country-skiing.txt): 3 annunci
+- [Scout](https://ojou.ch/llms/it/cantons/zh/scouts.txt): 287 annunci
+- [Skatepark](https://ojou.ch/llms/it/cantons/zh/skate-park.txt): 47 annunci
+- [Snowboard](https://ojou.ch/llms/it/cantons/zh/snowboarding.txt): 10 annunci
+- [Sport aerei](https://ojou.ch/llms/it/cantons/zh/air-sports.txt): 12 annunci
+- [Squash](https://ojou.ch/llms/it/cantons/zh/squash.txt): 1 annuncio
+- [Squash and padel](https://ojou.ch/llms/it/cantons/zh/squash-and-padel.txt): 25 annunci
+- [Taekwondo](https://ojou.ch/llms/it/cantons/zh/taekwondo.txt): 10 annunci
+- [Tai chi](https://ojou.ch/llms/it/cantons/zh/tai-chi.txt): 4 annunci
+- [Teatro](https://ojou.ch/llms/it/cantons/zh/theatre.txt): 122 annunci
+- [Tennis](https://ojou.ch/llms/it/cantons/zh/tennis.txt): 292 annunci
+- [Tennis da tavolo](https://ojou.ch/llms/it/cantons/zh/table-tennis.txt): 73 annunci
+- [Tiro](https://ojou.ch/llms/it/cantons/zh/shooting.txt): 833 annunci
+- [Tiro con l'arco](https://ojou.ch/llms/it/cantons/zh/archery.txt): 17 annunci
+- [Trampolino](https://ojou.ch/llms/it/cantons/zh/trampoline.txt): 1 annuncio
+- [Triathlon](https://ojou.ch/llms/it/cantons/zh/triathlon.txt): 10 annunci
+- [Tuffi](https://ojou.ch/llms/it/cantons/zh/diving.txt): 27 annunci
+- [Unihockey](https://ojou.ch/llms/it/cantons/zh/floorball.txt): 128 annunci
+- [Vela](https://ojou.ch/llms/it/cantons/zh/sailing.txt): 27 annunci
+- [Water sports](https://ojou.ch/llms/it/cantons/zh/water-sports.txt): 12 annunci
+- [Yoga](https://ojou.ch/llms/it/cantons/zh/yoga.txt): 4 annunci

@@ -8,7 +8,13 @@ Also look at: [Climbing](https://ojou.ch/llms/en/activities/climbing.txt), [Hiki
 
 ## By region
 
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/mountaineering/3.txt): 1 listing
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/mountaineering/8.txt): 2 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/mountaineering/no-address-1.txt): 221 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/mountaineering/no-address-2.txt): 59 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/mountaineering/1.txt): 40 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/mountaineering/2.txt): 16 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/mountaineering/3.txt): 63 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/mountaineering/4.txt): 22 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/mountaineering/5.txt): 22 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/mountaineering/6.txt): 44 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/mountaineering/7.txt): 16 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/mountaineering/8.txt): 40 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/mountaineering/9.txt): 18 listings
+- [No address](https://ojou.ch/llms/en/activities/mountaineering/no-address.txt): 2 listings

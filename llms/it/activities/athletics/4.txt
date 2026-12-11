@@ -1,15 +1,13 @@
 # Atletica leggera su Ojou: Codici postali 4000-4999: Basilea e Soletta
 
-> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 25 annunci, ordinati per codice postale.
+> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 32 annunci, ordinati per codice postale.
 
 ### Leichtathletik Old Boys Basel (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Schützenmatte, Basel
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/basel/3681/41804
 - Su Ojou: https://ojou.ch/it/scheda/?id=R6Rq_g2mEkr3RRfd01CsQg
 
 ### Leichtathletik Club Basel 1929 (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Binningen
 - Su Ojou: https://ojou.ch/it/scheda/?id=jRT7TzUrB9TwnaQiwYga8Q
 
@@ -18,6 +16,17 @@
 - Indirizzo: Binningen
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/binningen/3733/43008 https://www.binningen.ch/de/leben/freizeit-kultur-und-sport/vereine/vereinsliste.html/750
 - Su Ojou: https://ojou.ch/it/scheda/?id=028hQRbL-PcWIWonLBgw6w
+
+### Leichtathletikclub Therwil (società o organizzazione)
+- Indirizzo: Therwil
+- Su Ojou: https://ojou.ch/it/scheda/?id=jCKs_nHmhjI-R9WbsAIxJg
+
+### Ettingen Turnverein (società o organizzazione)
+- Attività: Ginnastica, Pallavolo, Atletica leggera
+- Indirizzo: Ettingen
+- Sito web: https://www.tvettingen.ch/
+- Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=32&cHash=d93bf3e0e85e922c8822e6c43cb85cff ht...
+- Su Ojou: https://ojou.ch/it/scheda/?id=BVgtfP6rMCj1g85PSqxK_w
 
 ### Riehen TV STV (società o organizzazione)
 - Attività: Ginnastica, Faustball, Atletica leggera, Pallavolo
@@ -33,19 +42,15 @@
 - Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=69&cHash=582b6ef25fd90fcc87527c3a1f4ad60d ht...
 - Su Ojou: https://ojou.ch/it/scheda/?id=PMyZbfNP9GlElxkPheV04g
 
-### Ettingen Turnverein (società o organizzazione)
-- Attività: Ginnastica, Pallavolo, Atletica leggera
-- Indirizzo: Ettingen
-- Sito web: https://www.tvettingen.ch/
-- Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=32&cHash=d93bf3e0e85e922c8822e6c43cb85cff ht...
-- Su Ojou: https://ojou.ch/it/scheda/?id=BVgtfP6rMCj1g85PSqxK_w
+### TV Muttenz athletics (società o organizzazione)
+- Attività: Ginnastica, Atletica leggera
+- Indirizzo: Muttenz
+- Su Ojou: https://ojou.ch/it/scheda/?id=By1kzBfolEJehxwTZlC-bw
 
-### Dittingen Turnverein (società o organizzazione)
-- Attività: Ginnastica, Korbball, Atletica leggera, Unihockey
-- Indirizzo: Sprintbahn, Dittingen
-- Sito web: https://www.tvdittingen.ch/
-- Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5c0dba73b ht...
-- Su Ojou: https://ojou.ch/it/scheda/?id=qHLgwiRysJWThgYp9xoVwA
+### Leichtathletikzentrum LZT (società o organizzazione)
+- Indirizzo: Breitenbach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/breitenbach/3669/48376
+- Su Ojou: https://ojou.ch/it/scheda/?id=iwxeWsbohNo_eeeeSEcl-A
 
 ### Laufen Turnverein (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -55,9 +60,15 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=WWLp56Zz2ILSvTHtUv2bJw
 
 ### Laufental Thierstein Athletics (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Sprintbahn, Laufen
 - Su Ojou: https://ojou.ch/it/scheda/?id=I_heqSpqcXVl2Cr3L_ZdwA
+
+### Dittingen Turnverein (società o organizzazione)
+- Attività: Ginnastica, Korbball, Atletica leggera, Unihockey
+- Indirizzo: Sprintbahn, Dittingen
+- Sito web: https://www.tvdittingen.ch/
+- Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5c0dba73b ht...
+- Su Ojou: https://ojou.ch/it/scheda/?id=qHLgwiRysJWThgYp9xoVwA
 
 ### Röschenz Turn- und Sportverein (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -67,27 +78,31 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=lKT_gmgxSJ9dJARt9YbMdQ
 
 ### Trägerverein Regionale Leichtathletikanlage, Stein AG (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Zuzgen
 - Su Ojou: https://ojou.ch/it/scheda/?id=qOxKkw2Wuo1YErY5QB5ahg
 
+### LV Frenke Fortuna (società o organizzazione)
+- Indirizzo: Frenkendorf
+- Su Ojou: https://ojou.ch/it/scheda/?id=kKiM_G5B8DT_LaJcHXzmsA
+
 ### Sportclub Liestal Leichtathletik (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Liestal
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/bubendorf/3813/53120
 - Su Ojou: https://ojou.ch/it/scheda/?id=AI03XgE6ym-7fQZsT1RsiA
 
 ### LV Frenke (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Niederdorf
 - Sito web: https://www.lvfrenke.ch/
 - Descrizione: Sources: https://www.niederdorf.ch/freizeit-kultur/vereine
 - Su Ojou: https://ojou.ch/it/scheda/?id=TxuCe0P5Y1aJf4OwirPMqg
 
 ### LV Frenke Waldenburgertal (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Waldenburg
 - Su Ojou: https://ojou.ch/it/scheda/?id=fkrtJVdbeGjkWLnoQz47cg
+
+### Leichtathletikgruppe OB, Thürnen (società o organizzazione)
+- Indirizzo: Thürnen
+- Su Ojou: https://ojou.ch/it/scheda/?id=YO24Yng-dSZOwaZCxihVuQ
 
 ### Sissach Turnverein (società o organizzazione)
 - Attività: Ginnastica, Faustball, Atletica leggera, Unihockey, Pallavolo
@@ -109,9 +124,14 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=S-BTsVcfwKcssxp_JVpS6w
 
 ### LG Oberbaselbiet (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Gelterkinden
 - Su Ojou: https://ojou.ch/it/scheda/?id=Eot295ApSpOEqW6wJWthfg
+
+### Turnverein Gelterkinden - Leichtathletik (società o organizzazione)
+- Attività: Ginnastica, Atletica leggera
+- Indirizzo: Gelterkinden
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55928
+- Su Ojou: https://ojou.ch/it/scheda/?id=VT33mh7_Dekhc_9JsxSxzQ
 
 ### Ormalingen Turnverein (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -120,16 +140,17 @@
 - Descrizione: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=77&cHash=6fca8afd4bdefde0fee0940b2e447349 ht...
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZgDZhEtlXIBiVajKP3hNOQ
 
-### Turnverein Gelterkinden - Leichtathletik (società o organizzazione)
-- Attività: Ginnastica, Atletica leggera
-- Indirizzo: Gelterkinden
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55928
-- Su Ojou: https://ojou.ch/it/scheda/?id=VT33mh7_Dekhc_9JsxSxzQ
-
 ### Biberist aktiv! Leichtathletik (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Biberist
 - Su Ojou: https://ojou.ch/it/scheda/?id=IdbrVQ1by2yL62uvUbHvng
+
+### Leichtathletikzentrum LZ Lostorf (società o organizzazione)
+- Indirizzo: Lostorf
+- Su Ojou: https://ojou.ch/it/scheda/?id=RWz3E9-_1pnqSknDdbnJjQ
+
+### LG Niederamt (società o organizzazione)
+- Indirizzo: Däniken
+- Su Ojou: https://ojou.ch/it/scheda/?id=vDgIW_xHu1AGw6i0RGsNOA
 
 ### TV Zofingen Leichtathletik (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -138,7 +159,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=bfYUs-PMiZSzoHRvsnF67g
 
 ### Leichtathletikvereinigung Langenthal (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Leichtathletik-Stadion Hard, Langenthal
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67324
 - Su Ojou: https://ojou.ch/it/scheda/?id=Z06HKHA3QT96k2i3iA3aIQ
@@ -151,7 +171,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=1YUGUA0K0m0FE5iao0U8Xw
 
 ### Leichtathletik-Vereinigung Huttwil (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Huttwil
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/huttwil/1925/68904 https://www.huttwil.ch/freizeit/vereine.html/144
 - Su Ojou: https://ojou.ch/it/scheda/?id=qaGoHe2pXA1l9zAkBwcRcg

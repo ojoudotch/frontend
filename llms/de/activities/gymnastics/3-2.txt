@@ -1,156 +1,857 @@
-# Turnen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)
+# Turnen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 6)
 
-> Teil von [Turnen auf Ojou](https://ojou.ch/llms/de/activities/gymnastics.txt). 130 Einträge, nach Postleitzahl sortiert.
+> Teil von [Turnen auf Ojou](https://ojou.ch/llms/de/activities/gymnastics.txt). 211 Einträge, nach Postleitzahl sortiert.
 
-### Turnverein Studen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: discountfit, Steinweg 22, Studen (BE)
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/studen-be/1601/283716
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=67L4lpGDKwY50Jwk1VOfeQ
+### TV Gerzensee (Verein oder Organisation)
+- Adresse: Kirchdorf (BE)
+- Website: http://www.tvgerzensee.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kirchdorf-be/1701/284543 https://www.kirchdorf-be.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uIB9kLFwiac9H38iiRviLQ
+
+### Kehrsatz FR STV (Verein oder Organisation)
+- Adresse: Kehrsatz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=B3lxzPAb3n27h20CY8ao4g
+
+### Kinderturnen (KiTu) Kehrsatz (Verein oder Organisation)
+- Adresse: Kehrsatz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4rCuwtcQoTyK7AMsMRyODA
+
+### Turnverein Kehrsatz (Verein oder Organisation)
+- Adresse: Kehrsatz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R_Y4cuyAujbGVSHoSWAJxw
+
+### TV Kehrsatz (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Kehrsatz
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=51&cHash=0990a5419d5aa73abcfce81455...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yOMaAcbT4wEqA4iluu5-QQ
+
+### Belp Männerriege (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=W7QeTmpWc31GSsxY0gllIA
+
+### Belp SATUS (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-pkYhpBQKiIkCkicKl-fmg
+
+### Belp TV STV (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ok0vX0B6sM7BnscXiwi3Rw
+
+### Damenturnverein Grindelwald (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dRfb7MeFACh1M_K3hfahxg
+
+### MR Belp (Verein oder Organisation)
+- Adresse: Belp
+- Website: https://tvbelp.ch/maennerriege/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=9&cHash=eb33a4a868ebaaea16310a455d6...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jTwqi-ldXVotVqnSK5H2tA
+
+### Seniorenturner Belp (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=x6sF0UxA_XShlmhKwKoZmw
+
+### Seniorenturnerinnen Belp (Verein oder Organisation)
+- Adresse: Belp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FT0jbMWbdseLmiz7hVR37g
+
+### TV Belp (Verein oder Organisation)
+- Aktivitäten: Turnen, Korbball
+- Adresse: Belp
+- Website: https://tvbelp.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=9&cHash=eb33a4a868ebaaea16310a455d6...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HNOL9NCvl1VP1GZg4QdIQA
+
+### Damenturnverein Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yXarHMCo8cxq26Hy57Oy_w
+
+### FR Toffen (Verein oder Organisation)
+- Adresse: Schulhaus Matte, Toffen
+- Website: https://frauenriegetoffen.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.localcities.ch/fr/associations/toffen/1801/17940
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hk-nb_ddXOg7NQyiB1Atfg
+
+### Frauenriege Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KHaevaLk_O_FcI9NZTNWgA
+
+### MR Toffen (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball
+- Adresse: Schulhaus Matte, Toffen
+- Website: http://www.maennerriege-toffen.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f10079b693db2b...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=M291P6nM5WypS7o6M8KkdA
+
+### Seniorenturnen Mühlethurnen (Verein oder Organisation)
+- Adresse: Toffen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aVkXBeVcT9cuHsMws8Gllw
+
+### Toffen FR STV (Verein oder Organisation)
+- Adresse: Toffen
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f10079b693db2b26641e0
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qVCGUd7BpxpixZ3Yi0nIug
+
+### Toffen TV STV (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: 3125 Toffen
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f10079b693db2b26641e0
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YBZysEKwfxyTMYGwfI8tVg
+
+### Turnverein Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/toffen/1801/17940
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sjLqXIXjN78d-nEFHmo_KQ
+
+### TV Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Website: https://tvtoffen.clubdesk.com/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7PxP4KupLQ3MnBUSBblOwg
+
+### Turnverein Kaufdorf (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaufdorf/1741/17984 https://www.kaufdorf.ch/Vereine.htm https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bGNJuPXnYh3mLeOjE-VxcQ
+
+### Frauenturnen Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uqYCCRVm41pEApUcyxOTpg
+
+### Männerriege Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Tzny3nxJmsYFIvMYHHuCgQ
+
+### Riggisberg Frauenturnen STV (Verein oder Organisation)
+- Adresse: Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xfWgbFU_u00_CxJbqv2TKw
+
+### Riggisberg SV STV (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LkW6nFj6YHHy1s5eR8HTSw
+
+### Seniorenturnen Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Llo5Tau4Jr6KLH7NQxvJhw
+
+### SV Riggisberg (Verein oder Organisation)
+- Aktivitäten: Turnen, Korbball
+- Adresse: Riggisberg
+- Website: https://svriggisberg.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=83&cHash=e1103db103eccadb1706e4d2a7...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=N_6Vw8FFyzRuaNxeLjYhXA
+
+### TV Niederscherli (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball
+- Adresse: Käsereistrasse 18, 3145 Niederscherli
+- Website: https://www.tv-niederscherli.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=109&cHash=a1aa46afac42851be9e4acb03...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Fjbn5gE7Ukdm31M1Rs3AYA
+
+### Damenriege Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=moXW71WakEUnqc_rKxWKfg
+
+### Elisabeth Staudenmann, Turngruppenleiterin (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FdJDHuO17mD2M7R_09xOGw
+
+### Frauenturnverein (mit Volleyball-Gruppe) (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rWt9tb_jFbWOkE21R1zXNw
+
+### FTV Schwarzenburg (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball
+- Adresse: Einschlag 21, 3150 Schwarzenburg
+- Website: https://www.ftv-schwarzenburg.ch/willkommen
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=92&cHash=b6628182cd2cdf16ae70a6798a...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LL8TK526T3lVUaTVBPu6DA
+
+### Gymnastikgruppe Riffenmatt (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=An4x7tdbOZC0eBd0mqxk1w
+
+### Schwarzenburg FTV STV (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xVy9PGanz6gvL6S7kKkrZQ
+
+### Schwarzenburg TV Stv (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tc3c7f3WeF89IwWLsQuDqw
+
+### Turngruppe Moos (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KZBl-E517l43mnFRkFIdOw
+
+### Turnverein Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18724 https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zfow5NttxCeKr646ewxRvA
+
+### Turnverein Schwarzenburg - Handballriege (Verein oder Organisation)
+- Aktivitäten: Turnen, Handball
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fPZxk0eEK85-AyIPkIKfpQ
+
+### Turnverein Schwarzenburg - Männerriege (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GPVpWOKKiMw20jEDjSbDZQ
+
+### TV Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/257841
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=szUCY6oIbwC_LBXMyNCuiA
+
+### Frauenverein Guggisberg - Fitnessturnen (Verein oder Organisation)
+- Aktivitäten: Turnen, Fitness
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7xd5PSVycx9ZI0GEMa4jpQ
+
+### MUKI-Turnen Guggisberg (Verein oder Organisation)
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uofjuJeXNPLwldos4O0yMA
+
+### Pro Senectute Ortsvertretung Guggisberg - Altersturnen (Verein oder Organisation)
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=keTULKqFTE6YS9Ic6ztEOw
+
+### Männerriege Wünnewil-Flamatt (Verein oder Organisation)
+- Adresse: Wünnewil-Flamatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3dH3KypMuvR8KZ9kytx3Qg
+
+### TV Flamatt-Neuenegg (Verein oder Organisation)
+- Adresse: Wünnewil-Flamatt
+- Beschreibung: Sources: https://wuennewil-flamatt.ch/leben-freizeit/vereine-freiwilligenarbeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SrxeZPDarKOKEMsdvGYAig
+
+### Wünnewil Kunstturngruppe (Verein oder Organisation)
+- Adresse: Wünnewil-Flamatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=549qCJ6HsAOZY9ioV7G4wQ
+
+### Pro Senectute Ortsvertretung Neuenegg - Altersturnen (Verein oder Organisation)
+- Adresse: Neuenegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mGWHYimKPyQA71tntbSGoA
+
+### Turnverein Flamatt-Neuenegg (TVFN) (Verein oder Organisation)
+- Adresse: Neuenegg
+- Beschreibung: Sources: https://www.neuenegg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dzNtEWGjkQM3bEm7OBKgmA
+
+### Damenturnverein Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19368
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TORY6b1m5Gdds-UQdwwCgA
+
+### Frauenriege Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PtNsnfHVQasyJHviQE0xvg
+
+### Freies Turnen Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pD7soxIXgb3PDd-lyCavog
+
+### Jugendriege Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19452
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UFJef7CeFNG93KY2UM4-YQ
+
+### Kinderturnen Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19464
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AX0sv_QMWjjykxqXqUSsyg
+
+### Laupen TV STV (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/257861
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KMigsUA7yS48chaG7T2aWg
+
+### Laupen zur Zeit der Burgunderkriege 1476 (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://laupen.ch/leben/kultur/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mlVPV_IggF_D4JEddxf7HA
+
+### Männerriege Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://laupen.ch/leben/freizeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RD4XrCQ2Ei2djJ3pIRiovw
+
+### MuKi-Turnen Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19496
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tO4HrpI-6ZcdCgbiS6IPSA
+
+### Turnverein Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://laupen.ch/leben/freizeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DT_PDlB0mNecABnQZvz0-A
+
+### TV Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Website: https://tvlaupen.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=56&cHash=a3138b72fe458406b222a74c35...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vm0ZQocDjgNjpe0pV3IfCw
+
+### Turnverein Bösingen (Verein oder Organisation)
+- Adresse: Bösingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lImVsYznELdZWCe7vcEm-A
+
+### Turnverein FEMINA (Verein oder Organisation)
+- Adresse: Kriechenwil
+- Beschreibung: Sources: https://www.kriechenwil.ch/Kultur-Vereine/Vereine/Vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ufhqsjai7XTlE2QJWpuQ4g
+
+### Männerriege Ueberstorf (Verein oder Organisation)
+- Adresse: Ueberstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YZrLnubHEPT_R7PG0yCa4Q
+
+### Turnerinnen Ueberstorf (Verein oder Organisation)
+- Adresse: Ueberstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mQfL2p3QGdnr40NtsyaxdQ
+
+### Turnverein Flamatt-Neuenegg (TVFN) (Ueberstorf) (Verein oder Organisation)
+- Adressen: Ueberstorf; Wünnewil-Flamatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9_2BSQxKNnDycBj52Uf69w
+
+### Wünnewil TSV (Verein oder Organisation)
+- Adresse: Wünnewil
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=126&cHash=1ed463006336d21e0b4ec7495f2a1b1f
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KCMWj-BTN2rOJ29yoYsQkw
+
+### Altersturnen Schmitten (Verein oder Organisation)
+- Adresse: Schmitten (FR)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0UT3dFPQZGM4YPT6-BQ78A
+
+### Düdingen MTV STV (Verein oder Organisation)
+- Adresse: Düdingen
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=26&cHash=830fac1b7d58d156ecd950742a04126b https://www.localcities.ch/...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VwdLkaH9z4eoJ68NQJwpZg
+
+### Düdingen TSV STV (Verein oder Organisation)
+- Adresse: Düdingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wYvYi0HEqWbTspwAETsi-A
+
+### MTV Düdingen (Verein oder Organisation)
+- Adresse: Düdingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dudingen/3177/258997
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qhbLKWKjY7ANXF7ugVzJcA
+
+### SVKT Turnerinnen (Verein oder Organisation)
+- Adresse: Düdingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lxOyFdntyprP-Pt5Bb5lhA
+
+### TSV Frauenkappelen (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik, Korbball
+- Adresse: 3202 Frauenkappelen
+- Website: https://www.tsvf.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=35&cHash=0259404ba48bf16c71ce2c4b91...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NagX1Vd1_jX0_asH6XdKuA
+
+### Turn- und Sportverein (Verein oder Organisation)
+- Adresse: Frauenkappelen
+- Beschreibung: Sources: https://www.frauenkappelen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RL_gQj8zdgyD67YAp-50Tg
+
+### Fitness (Aerobic, Step & Bodyforming) Mühleberg (Verein oder Organisation)
+- Aktivitäten: Turnen, Fitness
+- Adresse: Mühleberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RsPOSGEvb5aU68uNHzmoyQ
+
+### Männerriege Mühleberg (Verein oder Organisation)
+- Adresse: Mühleberg
+- Beschreibung: Sources: https://www.muehleberg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VpaLUW6bYULGRpfhaLrOlQ
+
+### Mühleberg TV STV (Verein oder Organisation)
+- Adresse: Mühleberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y7-EzNZOSlROIQmG9s4tpA
+
+### Seniorenturnen Ferenbalm (Verein oder Organisation)
+- Adresse: Mühleberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SUiNe5pY-qlwzU87Pu9s9Q
+
+### Turnverein Mühleberg (Verein oder Organisation)
+- Adresse: Mühleberg
+- Beschreibung: Sources: https://www.muehleberg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MhO0u0ibmUcyzdI2c7QBLg
+
+### TV Mühleberg (Verein oder Organisation)
+- Aktivitäten: Turnen, Korbball, Volleyball
+- Adresse: Mühleberg
+- Website: https://www.tv-muehleberg.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=67&cHash=011d59bbd698c0eaa103b96efb...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ccwGxUxvhrch7CR16Nuicg
+
+### Frauenturnverein Ferenbalm (Verein oder Organisation)
+- Adresse: Ferenbalm
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=N9Bv161hEFIm5NvZpxR3Fw
+
+### TSV Ferenbalm (Verein oder Organisation)
+- Aktivitäten: Turnen, Korbball
+- Adresse: Ferenbalm
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=33&cHash=11d610aca0ceca12ecbd83f488...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5P9CU9UQ2dMQ_VmD7klF9w
+
+### Turn- und Sportverein Ferenbalm (Verein oder Organisation)
+- Adresse: Ferenbalm
+- Beschreibung: Sources: https://www.ferenbalm.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=skx-_jP1LAsGwyNsfku0_Q
+
+### FR Kerzers (Verein oder Organisation)
+- Adresse: Kerzers
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=52&cHash=9ce25371d07813f9b267307898...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LDfhUM4viSUVVchH_Dc1-Q
+
+### Frauenriege Kerzers (Verein oder Organisation)
+- Adresse: Kerzers
+- Beschreibung: Sources: https://www.kerzers.ch/leben-in-kerzers/vereine.html/35
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=m5z5hbhFOHiIyBQTT-SApQ
+
+### Kerzers FR STV (Verein oder Organisation)
+- Adresse: Kerzers
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xZnzteAFBUtcuBWKch_MIw
+
+### Kerzers TSV STV (Verein oder Organisation)
+- Adresse: Kerzers
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3sZJdFM1-sbGxbmG9UbSKQ
+
+### Kerzers VBC (Verein oder Organisation)
+- Adresse: Kerzers
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=52&cHash=9ce25371d07813f9b2673078989e379b
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TSflHg7Hc_Nzgryv7ijeQg
+
+### Knabenriege Ried bei Kerzers (Verein oder Organisation)
+- Adresse: Kerzers
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pkx7d1bMQiOnBAd8_95UMA
+
+### TSV Kerzers (Verein oder Organisation)
+- Adresse: Turnhalle Schmittengässli, Schulhausstrasse 7, 3210 Kerzers
+- Website: https://tsv-kerzers.clubdesk.com/willkommen
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=52&cHash=9ce25371d07813f9b267307898...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CsNCN8jilL0ngEexl7VJPQ
+
+### Turnverein FEMINA Liebistorf–Kriechenwil (Verein oder Organisation)
+- Adresse: Gurmels
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SCusfEiE6r-N7GPZifICZQ
+
+### DTV Damenturnverein Müntschemier (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lvpdMROiS6ROA5gz5WOEFA
+
+### FTV Frauenturnverein Müntschemier (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K2J-_EfAM-_zVqQLtYRGkA
+
+### Müntschemier MTV STV (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MtjzOEkBRIwdFts7HnMXog
+
+### Müntschemier TV STV (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eBE4IEqKdaZJsoAlG8KkGw
+
+### Ins Trampolinsportclub (Verein oder Organisation)
+- Adresse: Ins
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2yq9mScm15U9QeppEpy6kA
+
+### Ins TV STV (Verein oder Organisation)
+- Adresse: Ins
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5bEl_wmzZeLEOZ52gVY-8A
+
+### Turnverein Ins (Verein oder Organisation)
+- Adresse: Ins
+- Beschreibung: Sources: https://www.ins.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7uXikXr93A3YhwP_zfsWng
+
+### Turnverein Vinelz (Verein oder Organisation)
+- Adresse: Vinelz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UYx0c84vYHbcAcb5KJ8ZuA
+
+### Vinelz TV STV (Verein oder Organisation)
+- Adresse: Vinelz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2LElZ-01HmKw4nOI2MNVFQ
+
+### Erlach TV STV (Verein oder Organisation)
+- Adresse: Erlach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rDkkB3VRKkzRgwDB2UJFGg
+
+### Turnverein Erlach (Verein oder Organisation)
+- Adresse: Erlach
+- Beschreibung: Sources: https://www.erlach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QqTtMnpy1DHm54kITtOCiA
+
+### Frauenturngruppe Gampelen (Verein oder Organisation)
+- Adresse: Gampelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WWGJ46ytcYiSHw043fTd5g
+
+### Gampelen TV STV (Verein oder Organisation)
+- Adresse: Gampelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JWyf42vKrEulyzpoYjf3dA
+
+### Jazzgymnastik Gampelen (Verein oder Organisation)
+- Adresse: Gampelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WfTo5ZUDAp8TUpBIHA_Kxw
+
+### Männerturner Gampelen (Verein oder Organisation)
+- Adresse: Gampelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Kk1rruzDwMrYYDYh5nEklA
+
+### Brüttelen FTV STV (Verein oder Organisation)
+- Adresse: Brüttelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-A6fXQDTXQfDIr11TxXM9A
+
+### Brüttelen TV STV (Verein oder Organisation)
+- Adresse: Brüttelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KgnaU_U6BvPMJeYrl2CFug
+
+### Gals Jugendriege STV (Verein oder Organisation)
+- Adresse: Gals
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=casCCdjqz7uhuPZMBKWypQ
+
+### Busswil DR STV (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ekNJIeL0m_iL0GcAMLh_PA
+
+### Busswil DTV STV (Lyss) (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_MhZ4FNjdJUWo-TmNshT-Q
+
+### Busswil TV STV (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ywF8sYsrG373OydQDa8HQQ
+
+### Damenriege Busswil (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Website: https://www.damenriegebusswil.ch/
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gb-MG3PezFwaFkb1i1POMg
+
+### Damenturnverein Busswil (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HzfnrVHF-uBRJbCCgoraXA
+
+### Damenturnverein Lyss (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kVR_cAf8W8VYmAqoZG1O4A
+
+### FitGym Busswil (Turnen), Pro Senectute (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Website: https://be.kurse.prosenectute.ch/kursdetail/fitgym-busswil/26-BBS-14103-14/
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bNQu_Le4O22WLI0H54UCgA
+
+### Frauenturnverein Lyss (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KSu0obnQ8ho6MBdla7_9gA
+
+### Freies Frauenturnen Busswil b. Büren (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XE93bH22Ow8UdNzeix3DNg
+
+### Lyss DTV (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UxskCdPKhAVDJdYGFeBDTw
+
+### Lyss TV STV (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/258617
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5pmqCMMBFe40P1jH_6GEzA
+
+### Männerturnverein Lyss (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q9I-NCP62ksLy9fOP8KtjQ
+
+### Turntablism Lyss (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SAcP2TcC0hxdt-Zma7lSqQ
+
+### Turnverein Ammerzwil-Weingarten (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/21348
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D3YRXJpZ1RqbV5SrGEnlaA
+
+### Turnverein Busswil (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Website: http://www.tvbusswil.ch/
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Pce_rfAm1TX-5c7QtcKT0w
+
+### Turnverein Lyss 1881 (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jV_8uYkt6dDOVjkq9asc6Q
+
+### TV Lyss (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RLBA83-Iva3qcw8yI8PLgA
+
+### Damenturnverein Worben (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Worben
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worben/1649/21496 https://www.worben.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZHR2ThgBHz2ayhBTER-vOw
 
 ### Turnverein Worben (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: discountfit, Steinweg 22, Worben
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/21376 https://www.worben.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uMAtRvYj3L9jYxyzGdCKpg
 
-### TV Lyss (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: discountfit, Steinweg 22, Lyss
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RLBA83-Iva3qcw8yI8PLgA
-
 ### Worben DTV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: discountfit, Steinweg 22, Worben
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=128lXgyajwmFvX4eD-AvCg
 
 ### Worben TV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: discountfit, Steinweg 22, Worben
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-mQhIZS1I8zc5UXoa-fXZQ
 
+### Schnottwil TV STV (Verein oder Organisation)
+- Adresse: Schnottwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KHaje0qtmmN5AydKZeJvAg
+
+### Damenturnverein Messen (Verein oder Organisation)
+- Adresse: Messen
+- Website: https://turnen-messen.ch/damenturnverein/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/messen/3293/21632 https://www.messen.ch/ueber-messen/sport-und-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2FWT0HFmBkeX8NFTGUXz6w
+
+### Frauenturnverein Messen (Verein oder Organisation)
+- Adresse: Messen
+- Website: https://turnen-messen.ch/frauenturnverein/
+- Beschreibung: Sources: https://www.messen.ch/ueber-messen/sport-und-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PQJGfoIxvQrdWixFmt8SZA
+
+### Männerriege Messen (Verein oder Organisation)
+- Adresse: Messen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/messen/3293/21648 https://www.messen.ch/ueber-messen/sport-und-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yi6LjoQeyzcAVZ6rYeTTpg
+
+### Messen DTV STV (Verein oder Organisation)
+- Adresse: Messen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z7Z4p4ya4ePFO5bRjBnetA
+
+### Messen TV STV (Verein oder Organisation)
+- Adresse: Messen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4YtB1ZECg85t8m62ABJeag
+
+### Turnverein Messen (Verein oder Organisation)
+- Adresse: Messen
+- Website: http://www.turnen-messen.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/messen/3293/21656 https://www.messen.ch/ueber-messen/sport-und-freizeit/vereine https://www.unterramsern.ch/freizeit-und-kultur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=liGa3bIs8oV0MvqudCBLFg
+
 ### TV Messen (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Messen
 - Website: https://turnen-messen.ch/turnverein/
 - Beschreibung: Sources: https://www.sotv.ch/de/sotv/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=64&cHash=cedbd7ea04a25d6c3471a1a7...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Blm28917k-uIXezJVNxVIA
 
+### Berg- und Skiriege Zollikofen (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14084
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7B1Zm8Antv0GHY4tVZs69w
+
+### Frauenturnverein Münchenbuchsee (Rapperswil (BE)) (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3yILJtUQbH0KikWZoSpWug
+
 ### Rapperswil Chräje Volley TV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Rapperswil BE
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=81&cHash=390d14d107e2d565ccb72bd194f09586
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tiUnEZQRAc24KAZzVNkCwQ
 
-### Altersturnen Sutz-Lattrigen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Mörigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=A3euQ5gePCcyJ1WRXOZ0kQ
+### Rapperswil DTV STV (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qd2f3EXqP_Ujsunbx7Z9BQ
+
+### Rapperswil TV STV (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WM7MAGje3b0r69HANFASxg
+
+### SATUS Turnverein Münchenbuchsee (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9x94EnRtZyoSUUTdoMtDBg
+
+### Turnverein Rapperswil (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Beschreibung: Sources: https://www.rapperswil-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HW071k_A4tt7N-6PN6Ru_A
+
+### Turnverein Schnottwil (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uFdjLZ8FFP34q0DCvINikg
+
+### Turnverein STV Münchenbuchsee - Aktive (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14252
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=00qD5r6kSg28LDxE6JtOIQ
+
+### Turnverein STV Münchenbuchsee - Damenriege (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/14288
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7c7PuOK7ecWecQJan8hTmw
+
+### Turnverein STV Münchenbuchsee - Männerriege (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MOfiqhfs-sT4KYgouJNqsA
+
+### Ammerzwil-Weingarten TV STV (Verein oder Organisation)
+- Adresse: Grossaffoltern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FiJ4dj5h2N97ve4slpxPkg
+
+### Grossaffoltern DR STV (Verein oder Organisation)
+- Adresse: Grossaffoltern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xvbuEs9_ZopAON8y-XMicQ
+
+### Grossaffoltern FTV STV (Verein oder Organisation)
+- Adresse: Grossaffoltern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BhMRWVyzPDXUn31F8jhwcg
+
+### Grossaffoltern-Vorimholz TV STV (Verein oder Organisation)
+- Adresse: Grossaffoltern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_vkmrDUPSJM1LCNQBaGESA
+
+### Männerriege Diessbach b. Büren (Verein oder Organisation)
+- Adresse: Diessbach bei Büren
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ts4qDMpoQaiYNRZlcjPvQA
+
+### Männerriege Seedorf BE (Verein oder Organisation)
+- Adresse: Seedorf (BE)
+- Beschreibung: Sources: https://www.seedorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LvUeGVrnzCVMsXEVXsbC0Q
+
+### Seedorf TV (Verein oder Organisation)
+- Adresse: Seedorf (BE)
+- Website: https://www.tvseedorf.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=93&cHash=b6b6aadc39ce444a04b068d0cc5f844b https://www.localcities.ch/...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tLTzW67zQQjD3vNkdB9FDQ
+
+### TV Seedorf (Verein oder Organisation)
+- Adresse: Seedorf (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seedorf-be/681/258681 https://www.seedorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DOQ0DgHcDq4U5H9te00E3w
+
+### TV Wohlen b. Bern - Unihockey-Team (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Seedorf (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I5JWx0BCSNuEJn8p9QKewQ
+
+### Aarberg TV STV (Verein oder Organisation)
+- Adresse: Aarberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zLF_713I6HCZVu1wTWVj9g
+
+### Turnverein Aarberg (Verein oder Organisation)
+- Adresse: Aarberg
+- Beschreibung: Sources: https://www.aarberg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1BxY-zlmuKAa2X4aiEoc1w
+
+### TV Aarberg (Verein oder Organisation)
+- Adresse: Aarberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3NwBdLU7VdA9Q-zFuVFTRQ
+
+### Damenturnverein Radelfingen (Verein oder Organisation)
+- Adresse: Radelfingen
+- Beschreibung: Sources: https://www.radelfingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JwUBtBJopJ2LalZhNquviQ
+
+### Frauenriege Radelfingen (Verein oder Organisation)
+- Adresse: Radelfingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zr9znTXrCB0Dz7xMW--rew
+
+### Muki / Vaki Verein Radelfingen (Verein oder Organisation)
+- Adresse: Radelfingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t9JJ20rpbknMKB1SvsxemQ
+
+### TV Stüperberg (Verein oder Organisation)
+- Adresse: Radelfingen
+- Beschreibung: Sources: https://www.radelfingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7MVhGeh8b7OVuX1CyKn_lg
 
 ### Altersturnen Walperswil (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Epsach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MzmuEzfY9l7QBk0OWfTRgw
 
-### Damenturnverein Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=y3ruP7S6wImAhMd6Zfkyiw
-
-### Frauen- und Gesundheitsturnen Sutz-Lattrigen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Mörigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jmjFHJDZXGxMTCF4Hof86g
-
 ### Frauenriege Walperswil (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Epsach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=p777k98Vg5JdGlEeXzFgcg
 
-### Frauenturnen Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ONz7wLbB2l9No1itLrCiAw
-
 ### Frauenturnverein MuKi, KITU, Jugend + Frauen, Walperswil (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Epsach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wBPhn60o54jV1G8h3EoEbA
 
 ### FTV Walperswil (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Walperswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=adOlNFHKWVz5hm-fSws0qg
 
-### Jugendriege Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11228
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cvJoBZyaOy13KVJe95w0KA
-
-### Mädchenriege Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_8WQbJ-n13DRsPFkAUfGSg
-
-### Männerriege Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11300
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0n-2GbCbquIQi5BhXzJH8w
-
-### MUKI-Turnen Jens (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Mörigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rGKGnjrN5vSQGcGkzflgyQ
-
-### Seniorenturnen (FitGym) Lüscherz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Lüscherz
-- Beschreibung: Sources: https://www.luescherz.ch/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HcXC3xPDmp5sViAtuqewGA
-
-### Seniorenturnen Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=b9pNS0oJxx8FxTJbsnk0yg
-
-### Täuffelen DTV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Täuffelen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gObzDuzMHUIl4Z4UeK1y6Q
-
-### Täuffelen TV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Täuffelen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagneck/1553/258557 https://www.localcities.ch/fr/associations/tauffelen/1589/258557
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ww1aHssc0UXb0EtxOdGTGg
-
-### Turnen für Seniorinnen, Bellmund (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Mörigen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=XwNUMOI6FEoZOBc9yyjiYg
-
-### Turnverein Täuffelen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Hagneck
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hagneck/1553/11308
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bxtBANxmHuBtk5SLAWDM4w
-
 ### TV Walperswil (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Walperswil
 - Beschreibung: Sources: https://www.walperswil.ch/de/vereinsverzeichnis/?navid=782857782857
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0WS8_47uHb2j-yRW5r_gGw
 
 ### Walperswil FTV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Walperswil
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=119&cHash=4a773e127a1e8e7f9fbf7e7a00a09796 https://www.walperswil.ch/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=v_22W9HXUC9UadJq9IpUxw
 
+### Damenturnverein Kappelen (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Kappelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nuDZFNKuHxrZsiXiaGal8Q
+
+### Männerriege Kappelen-Werdt (Verein oder Organisation)
+- Adresse: discountfit, Steinweg 22, Kappelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wOe_Md0UlPZPhtiqpEjdJw
+
+### Bühler Turnerinnen (Verein oder Organisation)
+- Adresse: Bühl
+- Beschreibung: Sources: https://www.buehl.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IT-eb2a5nLyjNXTX0okWMg
+
+### Frauen-Morgenturnen Jens (Verein oder Organisation)
+- Adresse: Bühl
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=za1DEnCbnPqqJ1z64iN7hw
+
+### Frauenturnen Hermrigen-Merzligen (Verein oder Organisation)
+- Adresse: Bühl
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8NOTUKaUm7UCdFDvUntn_w
+
+### KITU-Kinderturnen Hermrigen-Merzligen (Verein oder Organisation)
+- Adresse: Bühl
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8i_lsNJqeR_3Ru3RnDYlFQ
+
+### Muki-Turnen Hermrigen-Merzligen (Verein oder Organisation)
+- Adresse: Bühl
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=InSghrAhq26dmdLFO4Znwg
+
+### Naturnetz Biel – Seeland – Berner Jura (Verein oder Organisation)
+- Adresse: Hermrigen
+- Website: https://www.naturnetz-reseau-nature.ch/de/naturnetz
+- Beschreibung: Sources: https://hermrigen.ch/freizeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kLswlwX58xZyktH88jR0MQ
+
+### Damenriege Murten (Verein oder Organisation)
+- Adresse: Greng
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/greng/3085/22432
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IU7YcZ1f5Ivlv3OuJdLL8w
+
+### Männer- und Seniorenriege Murten (Verein oder Organisation)
+- Adresse: Murten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7NVUQc7Y6DUFLMNrBuFgrw
+
+### Murten FR STV (Verein oder Organisation)
+- Adresse: Murten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fC1DfqHMVXcGUJxdyVU7IQ
+
 ### Murten MR+SR STV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Murten
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=69&cHash=582b6ef25fd90fcc87527c3a1f4ad60d
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EG2SLtPpAQmXEolzPem02A
@@ -162,630 +863,126 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=69&cHash=582b6ef25fd90fcc87527c3a1f4ad60d
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=V71fpIOY9au6IHyqY2Akfg
 
+### Pro Senectute Ortsgruppe Gampelen - Seniorenturnen (Verein oder Organisation)
+- Adresse: Greng
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A3OlTlNrh-GuQ30Pa47sxQ
+
+### Turnverein Muntelier (Verein oder Organisation)
+- Adresse: Murten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/murten/3125/22732
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8xrIjkz2k5DrUIf0D-W9gA
+
+### TV Murten (Verein oder Organisation)
+- Adresse: Murten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dUUwh1g0nypY9a0nHmf00Q
+
+### TV Murten Volleyball (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball
+- Adresse: Murten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/murten/3125/246010
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iX1fYhZKZ_Ar_p-r9GlMSg
+
+### Frauenturnen Bargen BE (Verein oder Organisation)
+- Adresse: Bargen (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cTvhHT-gg-Jq5jnUS_pvgg
+
+### Männerturnen (Verein oder Organisation)
+- Adresse: Bargen (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Tl3PVefSsgjSLW3HIq9IBQ
+
+### Altersturnen Wileroltigen (Verein oder Organisation)
+- Adresse: Kallnach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ok-L7pK1ocN6bNvZoE_qbA
+
+### Damenturnverein Kallnach (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=g1n9vSLU0lTNuw1bY9ePVQ
+
+### Der Damenturnverein organisiert die Mädchenriege und das Kinderturnen (KiTu) (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t7sbVCqM8XxIqE9SjyiyBQ
+
+### Frauenriege Kallnach (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=V6v4ilMgDw-NyLs0n5LR3Q
+
+### Frauenturngruppe Wileroltigen (Verein oder Organisation)
+- Adresse: Kallnach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vUAlUVLaHTpdPmCi7hukfw
+
+### Kallnach DTV STV (Verein oder Organisation)
+- Adresse: Kallnach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SDVzmRoMkL_5i-o6J2oJ-A
+
+### Kallnach FR STV (Verein oder Organisation)
+- Adresse: Kallnach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Up12E3VWM0ybH5hIufGyFg
+
+### Kallnach TV STV (Verein oder Organisation)
+- Adresse: Kallnach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mlT4xK8vHZ0y7gA_avyqjw
+
+### Polysport TV Kallnach (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kallnach/665/22668 https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IXAJb2reycbx-5jsYb3ONA
+
+### Seniorenturnen Golaten (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xBtjA9u7B0SwEF98lgrVEQ
+
+### Turnverein Kallnach (Verein oder Organisation)
+- Adresse: Kallnach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kallnach/665/22640 https://kallnach.ch/leben-in-kallnach/wirtschaft-freizeit/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FXdJc4NaJEGdwjO8ugTDaw
+
+### Muntelier TV (Verein oder Organisation)
+- Adresse: Muntelier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zRmCWpFtPkP6jrzEBXUxSg
+
+### Damenturnverein Dotzigen (Verein oder Organisation)
+- Adresse: Dotzigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MUD6vwK_PVLt1Cu3X98nKw
+
+### Frauenriege Dotzigen (Verein oder Organisation)
+- Adresse: Dotzigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jHL1snayD613upUtur5LWg
+
+### Turnverein Dotzigen (Verein oder Organisation)
+- Adresse: Dotzigen
+- Website: https://www.turnverein-dotzigen.ch/
+- Beschreibung: Sources: https://www.dotzigen.ch/de/dorf/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0Kfklki_oOhanGnM5XPs6g
+
 ### Büren an der Aare Sportverein (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Büren a.A.
 - Website: https://www.sgvbueren.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=17&cHash=525fc9fee14dd58aede661829716a2f1
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9mMiYg05mNF9Ou4SsgG-gQ
 
 ### Büren an der Aare TV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
 - Adresse: Büren an der Aare
 - Website: https://tvbueren.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=17&cHash=525fc9fee14dd58aede661829716a2f1
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=B1-qLIdjqBa_3cYzkCUhLA
 
-### Arch TV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Arch
-- Website: https://stv-arch.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=5&cHash=f5cd8c5548c8dee5ea41e76e12a14bf7 https://www.arch-be.ch/de/ve...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wKsL5zk-YplTY1sKOOQr9Q
-
-### TV Jegenstorf (Verein oder Organisation)
-- Aktivitäten: Handball, Turnen
-- Adressen: Jegenstorf Gyrisberg, Brüggackerstrasse 34 a, 3303 Jegenstorf; Säget, Jegenstorf; Turnhallen, Schulhausstrasse 34, 3052 Zollikofen
-- Website: https://www.tvjegenstorf.ch/
-- Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/140296
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LfdesxHJnSYz6_qmI7hM3g
-
-### TV Urtenen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Urtenen-Schönbühl
-- Website: https://tvurtenen.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zKrgyC1-ow8o-7PfZjutDg
-
-### Turnverein Moosseedorf - Volleyball (Verein oder Organisation)
-- Aktivitäten: Turnen, Volleyball
-- Adresse: Moosseedorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/moosseedorf/1125/23392 https://www.moosseedorf.ch/de/vereinsverzeichnis/?navid=909965909965 https://www.moosseedorf.ch/de/vereinsverzeichnis/?navid=782857782857 https://www.moosseedorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=tKZh3HHVtPDEFdkHhkyWJA
-
-### Hindelbank TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Korbball, Volleyball
-- Adresse: J.A. Nahl-Weg 5, 3324 Hindelbank
-- Website: https://www.tvhindelbank.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=47&cHash=decc76fa4039c6de92bfe63e07723984 https://www.hindelbank.ch/d...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=C0tYQ3UXLXvUue4lCGxskQ
-
-### Altersturnen Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Niederönz
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=K4LSIdc1TibpFtqWwQNF2g
-
-### ELKI-Turnen + Kinderturnen Nieder- und Oberönz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ssm1kHp_8JGo7Gxb3SWQ1A
-
-### Frauenturnverein Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SQDv2PX3IXdHvNMBxdwcMg
-
-### Frauenturnverein Inkwil (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=sn0kmUyRVJJo2DARcxiNmQ
-
-### Gesundheitsturnen Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6mZ7S0A-UmXYd08LgNYEyg
-
-### Gesundheitsturnen Niederönz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cqltDWY44IvJKpA4lOPsJg
-
-### Herzogenbuchsee MTV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GSxbod3U73CozgB2WLdv4g
-
-### Herzogenbuchsee TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GShPnX0KKs-nyg7Z2qExMA
-
-### Männerriege Inkwil (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herzogenbuchsee/1973/24516
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Iq1WsNMVSxoE5ewufbTnjA
-
-### Männerriege Oenz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Niederönz
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lOPdXLchygWrywqDY0fmig
-
-### Männerturnen Niederönz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Niederönz
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MiwzjMApioc-EVjD2wxFLA
-
-### Männerturnverein Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Beschreibung: Sources: https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=g3f4pVmdIALjHnV8oZWttA
-
-### Männerturnverein Kreuzfeld Heimenhausen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Heimenhausen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Fh8olV1Z8h1qUZCGcjIGWg
-
-### Satus Männerturnverein Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Niederönz
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=XVZfSYGJESsmPPUADc5D1Q
-
-### Satus Sportverein Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=x1hNtmFFjorvIAV1hkVVVg
-
-### Turnen für "Jederfrau" Niederönz (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Beschreibung: Sources: https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dZTWLcn8DF-jqYUe0MCgOA
-
-### Turnverein Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Beschreibung: Sources: https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WoPhnT1zuN0egGSyRk3-hg
-
-### Turnvereine Inkwil (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herzogenbuchsee/1973/24644
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oLVPyemQeuqvHwlQO5TMjQ
-
-### TV Herzogenbuchsee (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: 3-fach Sporthalle, Mittelholzstrasse 2, Herzogenbuchsee
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JPhLxUkrcM-2D1rG42Sj7A
-
-### Bleienbach TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Bleienbach
-- Website: https://tvbleienbach.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=13&cHash=9df46a4fdd567aa6638282c49ce8933d https://www.localcities.ch/...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=M_DUk0jfWWm9hcQXUv6rzA
-
-### Walliswil b/Wangen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen, Turnen
-- Adressen: Schiessanlage Walliswil b. Wangen, Walliswil b. Wangen, 3377 Walliswil b. Wangen; Sporthalle (einfach), Rapperswilerstrasse 18, 8733 Eschenbach SG; Schule Walliswil-Wangen, Walliswil bei Wangen
-- Website: https://fsg-walliswil-wg.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/walliswil-bei-wangen/2037/25172
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RrDjEKmfoo-iKA5MDgZMZw
-
-### Wangen a/A TSV (Verein oder Organisation)
-- Aktivitäten: Volleyball, Turnen, Leichtathletik
-- Adresse: 3380 Wangen an der Aare
-- Website: https://tsvwangen.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=119&cHash=4a773e127a1e8e7f9fbf7e7a00a09796 https://www.volleyball.ch/...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vftJh36Lws1P_IyQkRkNOQ
-
-### Burgdorf-Technikum Alt-Corona TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Burgdorf-Technikum
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=17&cHash=525fc9fee14dd58aede661829716a2f1
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zvht0U0lu6M35bdkVf5DFA
-
-### Hasle b. Burgdorf TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Schulhaus Preisegg, Eichholzstrasse 39, 3415 Hasle bei Burgdorf
-- Website: https://tvhasle.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=44&cHash=f61944151565fe855c9c0e7e5ad75765
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jXlOJ-xPylU9vMEMtnJAvA
-
-### Affoltern-Weier SV (Verein oder Organisation)
-- Aktivitäten: Unihockey, Turnen
-- Adresse: Affoltern-Weier
-- Website: https://www.svaffoltern-weier.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=2&cHash=7e1cd0f4785f3a11b72d134afc2e5db0
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=067fQxZotVu5IvKnDOq2Pw
-
-### Lyssach TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Unihockey
-- Adresse: Schulhausstrasse 15, 3421 Lyssach
-- Website: https://www.tvlyssach.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=60&cHash=8820bfa1d031d88fce598d9507a3fa57 https://www.localcities.ch/...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bdMPJSe1iZLdb-5_34UTIw
-
-### Kirchberg TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Faustball
-- Adresse: Sporthalle Grossmatt, Neuhofstrasse 32, 3422 Kirchberg BE
-- Website: https://www.tvkirchberg.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=52&cHash=9ce25371d07813f9b2673078989e379b
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ry6joeBwphnwr-3ulDaI-A
-
-### Bätterkinden TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/257965
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Nz1hmPXM1syv6Z4_Z99D9Q
-
-### Damenturnverein Riedholz (Utzenstorf) (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Utzenstorf
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/utzenstorf/1129/27052
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RvnWjKOxaizMWqVTNnZGLQ
-
-### Frauenturnverein Bätterkinden (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=d1choMPasY-7CRItkHrAcg
-
-### Frauenturnverein Ersigen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Utzenstorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5jwGU-im820ygWIJdTdSzA
-
-### Frauenturnverein Wiler b. Utzenstorf (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Wiler bei Utzenstorf
-- Beschreibung: Sources: https://www.wiler.ch/leben-freizeit/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nuG2XZT5zNLyHVeCBDOTaA
-
-### Gym Center Emme Utzensdorf (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-Z2GnnZ8Ik7scKxL19YExQ
-
-### Männerriege Bätterkinden (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Beschreibung: Sources: https://www.baetterkinden.ch/de/freizeit-kultur/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=XscTnt8HDuThduoIDSAf8Q
-
-### Männerriege Fraubrunnen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Wiler bei Utzenstorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KeiEco_5c-7_s3YThYibgQ
-
-### Männerriege Wiler b. Utzenstorf (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Wiler bei Utzenstorf
-- Beschreibung: Sources: https://www.wiler.ch/leben-freizeit/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=del1kphATOQ4V4R_0EWaDw
-
-### Turnverein Bätterkinden (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Beschreibung: Sources: https://www.baetterkinden.ch/de/freizeit-kultur/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xbfMgVnwaiurrgc6rUj8qw
-
-### Turnverein Jegenstorf - Damenriege (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=70C6zrnySMdFF5AuqYpEJg
-
-### Turnverein Lützelflüh-Goldbach (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/23948
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4p2xo2d2EmlVgfBF2_RwJQ
-
-### Turnverein STV Welschenrohr (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/batterkinden/1081/23920
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=47ZlcyaO-2B5t3XXWvaNcA
-
-### TV Welschenrohr (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Bätterkinden
-- Website: https://www.tvwelschenrohr.ch/
-- Beschreibung: Sources: https://www.sotv.ch/de/sotv/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=121&cHash=5c99d958c1bdceaceecc5a8...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jwGkcioWbUhiIeno6iG06w
-
-### Utzenstorf Gym Center Emme (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Utzenstorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1kV2vGrwXeshB1_NOW38-w
-
-### Utzenstorf TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Emmenhalle, Utzenstorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pMiS_ID5vvfpEL33ZM_KMw
-
-### Lützelflüh Athletics TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Lützelflüh
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mjIpr_kR_zdToC3dagXfhg
-
-### Turnverein Lützelflüh Athletics (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Lützelflüh
-- Beschreibung: Sources: https://www.luetzelflueh.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JojbrhWnoyCygZE5hOFo9A
-
-### Langnau im Emmental STV (Verein oder Organisation)
-- Aktivitäten: Turnen, Korbball, Leichtathletik, Unihockey
-- Adressen: Emmental Curling, Lauperswil; Schule Oberfeld, Langnau im Emmental
-- Website: https://www.tv-langnau.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=55&cHash=c3ec9722dd11433c3da975327240b253 https://www.langnau-ie.ch/f...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pdYvMu71fcZ-G2vhTNkcoA
-
-### Zollbrück SV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Zollbrück
-- Website: https://www.svzollbrueck.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=128&cHash=cd177d7a717543aa237664fe2b04135d
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jxW9Gf-Nbxc579zHnrKawA
-
-### Sumiswald Sport- und Turnverein (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Sumiswald
-- Website: https://www.stvsumiswald.ch/aktuell.html
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=104&cHash=41c3c4337fc451652dada15a5299ab68 https://www.localcities.ch...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9no-FfRoAUrgKiZEX9jb_Q
-
-### Dürrenroth SV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Chipfhalle, Dorfstrasse 34, 3465 Dürrenroth
-- Website: https://www.svduerrenroth.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=26&cHash=830fac1b7d58d156ecd950742a04126b https://www.svduerrenroth.c...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nkR6-a-GgaBWCFUHAoxxmw
-
-### TV Biglen (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Volleyball
-- Adresse: 3507 Biglen
-- Website: http://tvbiglen.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=12&cHash=379296b90afadcc88dee779d9d...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EIZFXME5Zzcu_sQ_RxTM1g
-
-### TV Konolfingen (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Unihockey, Korbball
-- Adresse: 3510 Konolfingen
-- Website: https://www.tvkonolfingen.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=53&cHash=c209341106678f530f2d05fe19...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SDb3ZCaNcUjFSZpF2uAl_Q
-
-### DTV Walkringen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Walkringen
-- Website: https://www.dtvw.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=119&cHash=4a773e127a1e8e7f9fbf7e7a0...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yu7I9smg1tWMcKTQ6yXhfA
-
-### Korbballteam Zäziwil (Verein oder Organisation)
-- Aktivitäten: Turnen, Korbball
-- Adresse: Turnhalle Zäziwil, Zelgweg 2, 3532 Zäziwil
-- Website: http://www.korbball-zaeziwil.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=127&cHash=6f038aeab25582109ba5055b9...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RhYvrT93GwSehwi3NStjog
-
-### TV Zäziwil (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Zäziwil
-- Website: https://www.tv-zaeziwil.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=127&cHash=6f038aeab25582109ba5055b9...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=c2zDhsiWmpA6jYfvfS07HA
-
-### TV Bowil (Verein oder Organisation)
-- Aktivitäten: Turnen, Volleyball
-- Adresse: Bowil
-- Website: https://tvbowil.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=14&cHash=c8a5b020770033a44bad8fb1cf...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bSdLHxGNGciiVZEqaSK_uA
-
-### Thun-Strättligen SV (Verein oder Organisation)
-- Aktivitäten: Turnen, Volleyball
-- Adresse: Schulanlage Dürrenast, Thun
-- Website: http://www.svthun-straettligen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-MIM6XVL96IP3BO6RESKnQ
-
-### Steffisburg TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Volleyball
-- Adresse: Steffisburg
-- Website: https://www.tvsteffisburg.ch/de/index.html
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=101&cHash=f51ecdf9a8fa6...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_Va2OnC-DzRkr8h84TGyPg
-
-### Uetendorf TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Untere Au, Uetendorf
-- Website: http://tvuetendorf.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=113&cHash=759476f3c1d78...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VRba0Zos15bWx0_VaHY4hw
-
-### Thierachern Turnen (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Thierachern
-- Website: https://www.turnenthierachern.com/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KmEiOmDHvjJbca6oycmXNQ
-
-### FELDSCHÜTZEN UEBESCHI (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Uebeschi
-- Website: https://fsg-uebeschi.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=E5QRtPS7axQn3P09o1XrKg
-
-### Gym Berner Oberland (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Uetendorf
-- Website: https://gymbeo.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.uetendorf.ch/dorfleben/kultur-freizeit/vereine.html/374 https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=59LpZ8qn6lSEbPKbs0HpGg
-
-### Burgistein TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Schulhaus Burgiwil, Burgistein
-- Website: https://tvburgistein.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=18&cHash=a6ec11cb2a607c...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gOkGO3BCI5B_OhF3ApJ_Yw
-
-### Spiez TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Volleyball
-- Adressen: Turnhalle Dürrenbühl, Dürrenbühlweg 19, 3700 Spiez; Turnhalle Seematte, Asylstrasse 5, 3700 Spiez; Sportplatz Schulhaus Spiezwiler, Spiez
-- Website: https://www.turnenspiez.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=98&cHash=e2dad3490b41ce...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=APhZ-UcbS9iHdzz0XnPNKA
-
-### Wimmis TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Reutigen
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=56fNgo1BsMT1R_rAcuR13g
-
-### Leissigen TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Leissigen
-- Website: https://www.tvleissigen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=57&cHash=b4b51e56af2a6f...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=UlJLqTyT5N6Qghq2BvRIxw
-
-### Frutigen TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Sporthalle Widi, Untere Bahnhofstrasse 11, 3714 Frutigen
-- Website: https://www.tvfrutigen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=35&cHash=0259404ba48bf1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dUkVaQ-6J6nakb6mKARW5w
-
-### Reichenbach TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Unihockey, Volleyball
-- Adresse: Schulhaus Kien, Reichenbach im Kandertal
-- Website: https://www.tvreichenbach.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=81&cHash=390d14d107e2d5...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=CnrJFXmHtKf2Dv8VmrSIRQ
-
-### Adelboden TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Adelboden
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.3715.ch/freizeit-kultur/vereine.html/62
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RhRio9dGDgCpLzNY_SSAeg
-
-### Turnverein Adelboden (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Adelboden
-- Beschreibung: Sources: https://www.3715.ch/freizeit-kultur/vereine.html/62
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=g8o4nTaCVEzm2VWNau4NlA
-
-### Turnverein Reichenbach (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adressen: Adelboden; Reichenbach im Kandertal
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/adelboden/1137/34528 https://www.reichenbach.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=N6sR1bYRyAh_A6dvcQMsZQ
-
-### TV Adelboden (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Adelboden
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/adelboden/1137/258245 https://www.localcities.ch/fr/associations/frutigen/1173/258245 https://www.localcities.ch/fr/associations/kandersteg/1213/258245 https://www.localcities.ch/fr/associations/reichenbach-im-kandertal/1193/258245 https://www.l...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=U59tcS1cvjUntz1X18CRhw
-
-### Zweisimmen TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Zweisimmen
-- Website: https://www.tvzweisimmen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=129&cHash=fd9fdf06cf91f...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GEd6r2u7dz9MFGEOp59AHA
-
-### Damenturnverein Lenk (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Feldenkrais Lenk, Lenk
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bc4EfFFBfUH0XiO6M4l40Q
-
-### Jugiturnen Lenk (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Feldenkrais Lenk, Lenk
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fx96LzcvadZcuYgvDUkftA
-
-### Lenk TSV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Feldenkrais Lenk, Lenk
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1Fbh3p6aLYPT-2ANS21pOA
-
-### Lenk TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Feldenkrais Lenk, Lenk
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=57&cHash=b4b51e56af2a6f...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=gaIhFSGhJ0KSlsK2POZ2UQ
-
-### TV Lenk (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Feldenkrais Lenk, Lenk
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=BWAvsaFcPQeXY0IDZy81vg
-
-### Matten TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Matten b. Interlaken
-- Website: https://www.tvmatten.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=62&cHash=e41770eb985e23...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lR6UXUZLxJZ81EpHrjyP4g
-
-### Unterseen Männerturnverein (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Unterseen
-- Website: https://mtvunterseen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=114&cHash=2c20713689dcd...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kb3KA967gng1DwbttqwWIQ
-
-### Unterseen TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Interlaken
-- Website: http://www.tvunterseen.ch/startseite.html
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=114&cHash=2c20713689dcd...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lBhgu3Iy9QNeQKriwkS2YQ
-
-### Interlaken TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Matte 31a, 3807 Iseltwald
-- Website: https://tv-interlaken.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=50&cHash=65def1c7f30ef5...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PzDvZirF387xWTAwWyPF4w
-
-### Wilderswil DTV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Wilderswil
-- Website: https://www.turnvereinewilderswil.ch/de/index.html
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zg_twP9wVsBeDNGEO-Riaw
-
-### Wilderswil DTV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Wilderswil
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab162b5ae1b3cc1afb6f9c
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MPGjEc_wTuX3sWdFxQz7Tw
-
-### Grindelwald TV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Turnhalle, Schulgässli 2, 3818 Grindelwald
-- Website: https://www.tvgrindelwald.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=41&cHash=fb7fcc096a3e2c...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bTYBD_egqlgf9a3ksQngGA
-
-### Brienz TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Unihockey
-- Adresse: Turnhalle Kienholz, Lauenenstrasse 20a, 3855 Brienz BE
-- Website: https://www.tvbrienz.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=15&cHash=d6275b3f8477f4...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=a84JYkAV1W-qL5oQk10c2A
-
-### Interlaken DTV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Brienz
-- Website: https://www.dtv-interlaken.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=50&cHash=65def1c7f30ef5...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=qS_3uvO_RWJrxYaQq4n1gw
-
-### Meiringen GETU (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Meiringen
-- Website: https://getumeiringen.ch/
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=63&cHash=a28ee2fd220b93...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4ZWCiz2i6F7EwGnG6sLVBQ
-
-### Naters MR STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Naters
-- Website: https://new2025.tv-naters.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=69&cHash=582b6ef25fd90fcc87527c3a1f4ad60d
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=eJGHximmzgwFP2Tr2ORVNg
-
-### Stalden TV STV (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Stalden
-- Website: https://www.stvstalden.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=100&cHash=0526f9f61a7ad9bd869d54279e60c92d
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kdwAognSiNtXR4qg7A0YHQ
-
-### Homepage STV Baltschieder (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Baltschieder
-- Website: https://www.stvbaltschieder.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=mvPzbKj6NtuZNW5yHnwIlg
-
-### Gampel STV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik, Volleyball
-- Adresse: 3945 Gampel
-- Website: https://www.stvgampel.ch/
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=38&cHash=1fb157205abc9ab32155fcaf4a818af4
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4BtV8zDV6SYQO_ofVOkNYg
-
-### Guttet-Feschel KiTu (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Guttet-Feschel
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=42&cHash=58eb216316017aa2887a7e3a66e7fe14
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Kv8ZFRvqw7FfgLA4IEFIXA
-
-### Sierre Gym-Hommes FSG (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Sierre
-- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=96&cHash=b7658ffbfe9c40e723fd15ce98cf8e45
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xVyViNVKkd81xbHcf2Mvgg
-
-### Gym Chippis (Verein oder Organisation)
-- Aktivitäten: Turnen
-- Adresse: Chippis
-- Website: https://www.gym-chippis.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Si1zJIraJ4zHRXNDmgPuDA
+### Maennerriege Büren an der Aare (Verein oder Organisation)
+- Adresse: Büren an der Aare
+- Beschreibung: Sources: https://www.bueren.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z-Z5VNNo57McX8GVVpCjcw
+
+### Männerriege Büren an der Aare (Verein oder Organisation)
+- Adresse: Büren an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rlQUjoNEt2bthOW4rTqGjQ
+
+### Muki-Treff Büren a.A. (Verein oder Organisation)
+- Adresse: Büren an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wu-aJAuXFQIi1vxDb8kEWQ
+
+### Sport- und Geräteturnverein Büren a.A. (Verein oder Organisation)
+- Adresse: Büren an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SkEiWnxoFfLhx2JRStfdiw

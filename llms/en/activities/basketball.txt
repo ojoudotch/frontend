@@ -8,13 +8,13 @@ Also look at: [Volleyball](https://ojou.ch/llms/en/activities/volleyball.txt), [
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/basketball/1.txt): 122 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/basketball/2.txt): 11 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/basketball/3.txt): 9 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/basketball/4.txt): 13 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/basketball/5.txt): 9 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/basketball/6.txt): 31 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/basketball/1.txt): 156 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/basketball/2.txt): 17 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/basketball/3.txt): 19 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/basketball/4.txt): 23 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/basketball/5.txt): 17 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/basketball/6.txt): 54 listings
 - [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/basketball/7.txt): 5 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/basketball/8.txt): 53 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/basketball/9.txt): 9 listings
-- [No address](https://ojou.ch/llms/en/activities/basketball/no-address.txt): 118 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/basketball/8.txt): 68 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/basketball/9.txt): 14 listings
+- [No address](https://ojou.ch/llms/en/activities/basketball/no-address.txt): 7 listings

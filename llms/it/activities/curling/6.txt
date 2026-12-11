@@ -1,72 +1,38 @@
 # Curling su Ojou: Codici postali 6000-6999: Svizzera centrale e Ticino
 
-> Parte di [Curling su Ojou](https://ojou.ch/llms/it/activities/curling.txt). 19 annunci, ordinati per codice postale.
+> Parte di [Curling su Ojou](https://ojou.ch/llms/it/activities/curling.txt). 37 annunci, ordinati per codice postale.
 
 ### Curling Club Blauweiss Luzern (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=EkWqRR77fZCgsR3HVrC7vw
 
 ### Curling Club Luzern (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=c3Cd1SvhvWOtNMQKzlr_Bw
 
-### Curling Club Luzern (Horw) (società o organizzazione)
-- Attività: Curling
-- Indirizzo: Horw
-- Su Ojou: https://ojou.ch/it/scheda/?id=hYDF-pn2PemRkq9rH3Hmbw
-
 ### Curling Club Luzern City (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=M9MDiw0w1fwJbFssK0mQQQ
 
-### Curling Club Luzern City (Horw) (società o organizzazione)
-- Attività: Curling
-- Indirizzo: Horw
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90512
-- Su Ojou: https://ojou.ch/it/scheda/?id=JmieSV7NY1ELco9fgoba7Q
-
 ### Curling Club Luzern Musegg (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=eWmxpz8BY_K8rrcXScFdXg
 
 ### Curling Club Luzern Palace (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=YpGtFuK_AQ6GaFx5qIf6HA
 
-### Curling Club Luzern Pilatus (società o organizzazione)
-- Attività: Curling
-- Indirizzo: Horw
-- Su Ojou: https://ojou.ch/it/scheda/?id=s_U8bNunqmVtw4j1hVdVKw
-
-### Curling Club Luzern Pilatus (Horw) (società o organizzazione)
-- Attività: Curling
-- Indirizzo: Horw
-- Su Ojou: https://ojou.ch/it/scheda/?id=ysQl6yEkS5Riz4vgQRNJrA
-
 ### Curling Club Pilatus Luzern (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=4oP6Mi-BWFTbYwVGyGKxcg
 
 ### Curling Club Veteranen Luzern (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=FMSv1NoaT_BsEUUGV9SoUQ
 
 ### Curling Club Wasserturm Luzern (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Luzern
 - Su Ojou: https://ojou.ch/it/scheda/?id=78CYIxx9AQvBfs20w9oBgQ
-
-### Curling Club Wasserturm Luzern (Horw) (società o organizzazione)
-- Attività: Curling
-- Indirizzo: Horw
-- Su Ojou: https://ojou.ch/it/scheda/?id=2qKR6tLn7gCqqSZ-FTYiDg
 
 ### Eiszentrum Luzern (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -75,14 +41,77 @@
 - Descrizione: Indoor rink. Home rink of HC Luzern. Sources: https://www.sihf.ch/de/game-center/club/teams/101142 https://www.openstreetmap.org/way/95551558 https://www.openstreetmap.org/way/95551580 https://www.openstreetmap.org/way/104279008 https://skateconnect.ch/patinoires.html https://www.myswitzerland.co...
 - Su Ojou: https://ojou.ch/it/scheda/?id=--PJgvUVMxZ2v_h1K3jpCg
 
+### Curling Club Blauweiss Luzern (Alpnach) (società o organizzazione)
+- Indirizzo: Alpnach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/alpnach/2533/96696
+- Su Ojou: https://ojou.ch/it/scheda/?id=hgM4FeUdEPFBM5LIwAtNpQ
+
+### Curling Veteranen Luzern (società o organizzazione)
+- Indirizzo: Ebikon
+- Su Ojou: https://ojou.ch/it/scheda/?id=SQdDRWdhf2dKGz4uHlfyXQ
+
+### Curling Club Luzern (Horw) (società o organizzazione)
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=hYDF-pn2PemRkq9rH3Hmbw
+
+### Curling Club Luzern City (Horw) (società o organizzazione)
+- Indirizzo: Horw
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/horw/2197/90512
+- Su Ojou: https://ojou.ch/it/scheda/?id=JmieSV7NY1ELco9fgoba7Q
+
+### Curling Club Luzern Pilatus (società o organizzazione)
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=s_U8bNunqmVtw4j1hVdVKw
+
+### Curling Club Luzern Pilatus (Horw) (società o organizzazione)
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=ysQl6yEkS5Riz4vgQRNJrA
+
+### Curling Club Wasserturm Luzern (Horw) (società o organizzazione)
+- Indirizzo: Horw
+- Su Ojou: https://ojou.ch/it/scheda/?id=2qKR6tLn7gCqqSZ-FTYiDg
+
+### Vereinigung Luzerner Curling Clubs VLCC (società o organizzazione)
+- Indirizzo: Sempach
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/sempach/2281/102708
+- Su Ojou: https://ojou.ch/it/scheda/?id=OerkWlpYozpAGe94pGnzuQ
+
+### Curling Club Zug (società o organizzazione)
+- Indirizzo: Zug
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/zug/2677/108364
+- Su Ojou: https://ojou.ch/it/scheda/?id=MkgdWSQhZJ4f8HQ9_W8g7A
+
+### Curling Club Rigi-Kaltenbad (società o organizzazione)
+- Indirizzo: Vitznau
+- Su Ojou: https://ojou.ch/it/scheda/?id=0-BWew8sr5LEsYTSplr6yQ
+
+### Curling Club Rigi-Kaltenbad (Vitznau) (società o organizzazione)
+- Indirizzo: Vitznau
+- Su Ojou: https://ojou.ch/it/scheda/?id=n0SaLqRMqbk332r3Y6ZLSQ
+
+### Curling Club Luzern Pilatus (Oberdorf (NW)) (società o organizzazione)
+- Indirizzo: Oberdorf (NW)
+- Su Ojou: https://ojou.ch/it/scheda/?id=ofcZplLHX94Qt5Gn81Cecg
+
+### Curling Club Engelberg-Titlis (società o organizzazione)
+- Indirizzo: Wolfenschiessen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wolfenschiessen/2641/113100
+- Su Ojou: https://ojou.ch/it/scheda/?id=9YiT5bc5Qb7nUYoPienBZw
+
+### Curling Club Stans (CCStans) (società o organizzazione)
+- Indirizzo: Wolfenschiessen
+- Su Ojou: https://ojou.ch/it/scheda/?id=5rgUKQ1CYcev4G0WGRhuXw
+
+### Curling Club Engelberg (società o organizzazione)
+- Indirizzo: Engelberg
+- Su Ojou: https://ojou.ch/it/scheda/?id=Os4ysow6x8C6mRh9WsmTMg
+
 ### Curling Ckub Küssnacht am Rigi (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Curlinghalle, Ebnetweg 3, Küssnacht (SZ)
 - Descrizione: Sources: https://www.kuessnacht.ch/freizeit/vereine/vereinsverzeichnis.html/43
 - Su Ojou: https://ojou.ch/it/scheda/?id=7vRjS2YfWHiUExgltQvVBQ
 
 ### Curling Club Küssnacht am Rigi (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Curlinghalle, Ebnetweg 3, Küssnacht (SZ)
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/kussnacht-sz/2493/113608
 - Su Ojou: https://ojou.ch/it/scheda/?id=YGmJ1RfBFyWZGyukVhBvrQ
@@ -93,8 +122,19 @@
 - Descrizione: Indoor rink. Home rink of EHC Uri, HC Allenwinden Lumberjacks, HC Türlersee Haie, KSC Küssnacht am Rigi. Sources: https://www.sihf.ch/de/game-center/club/teams/101003 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=4 https://www.openstreetmap.org/way/154831391 https://www....
 - Su Ojou: https://ojou.ch/it/scheda/?id=7NiQfo8KdB82JGhXOhRusg
 
+### Curling Club Rigi-Kaltenbad (Arth) (società o organizzazione)
+- Indirizzo: Arth
+- Su Ojou: https://ojou.ch/it/scheda/?id=CtNF_AnKGbrLuvRqkt34qg
+
+### IG Curling Seewen (società o organizzazione)
+- Indirizzo: Schwyz
+- Su Ojou: https://ojou.ch/it/scheda/?id=F8boS4dteNB9G2OWpN9wUA
+
+### Curling Club Stoos (società o organizzazione)
+- Indirizzo: Morschach
+- Su Ojou: https://ojou.ch/it/scheda/?id=4VMk_E74irWOhPsYF6FlqA
+
 ### Curling Club Ascona (società o organizzazione)
-- Attività: Curling
 - Indirizzo: Ascona
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/ascona/6221/120732
 - Su Ojou: https://ojou.ch/it/scheda/?id=Zcba3orE1weXqhXI-lljZw
@@ -104,3 +144,27 @@
 - Indirizzo: Via Losone 14, 6612 Ascona
 - Descrizione: Home rink of HC Ascona Rivers, HC Rivers, Hockey Club Vallemaggia. Sources: https://www.sihf.ch/de/game-center/club/teams/101103 https://www.openstreetmap.org/way/552008821 https://www.myswitzerland.com/en-ch/experiences/pista-siberia-ascona/
 - Su Ojou: https://ojou.ch/it/scheda/?id=hNc3BH_qGvMg6TxJrrtlMA
+
+### Curling Club Ronco s/A (società o organizzazione)
+- Indirizzo: Ronco sopra Ascona
+- Su Ojou: https://ojou.ch/it/scheda/?id=mczKBtVh6kclCSReoFmKqA
+
+### Golf & Curling Club Faido (società o organizzazione)
+- Attività: Curling, Golf
+- Indirizzo: Faido
+- Su Ojou: https://ojou.ch/it/scheda/?id=WgDiF6piy51VoJCyxiXkEQ
+
+### Curling Club Chiasso (società o organizzazione)
+- Indirizzo: Chiasso
+- Sito web: http://www.curlingclubchiasso.ch/
+- Descrizione: Sources: https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
+- Su Ojou: https://ojou.ch/it/scheda/?id=kBBy305TZK9yqnLYc5s04A
+
+### Curling Club Lugano (società o organizzazione)
+- Indirizzo: Lugano
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/ponte-capriasca/6461/125040
+- Su Ojou: https://ojou.ch/it/scheda/?id=65ztkHyv7x2_Kft153ZPGg
+
+### Curling Club Ticino (società o organizzazione)
+- Indirizzo: Porza
+- Su Ojou: https://ojou.ch/it/scheda/?id=Vh8WRc1f9WPmSNb59LFbWw

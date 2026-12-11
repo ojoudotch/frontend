@@ -8,56 +8,52 @@ Siehe auch: [Tanz](https://ojou.ch/llms/de/activities/dance.txt), [Leichtathleti
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/1-1.txt): 157 Einträge
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/1-2.txt): 25 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/gymnastics/2.txt): 87 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/3-1.txt): 159 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/3-2.txt): 130 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 1 von 3)](https://ojou.ch/llms/de/activities/gymnastics/4-1.txt): 141 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 2 von 3)](https://ojou.ch/llms/de/activities/gymnastics/4-2.txt): 165 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 3 von 3)](https://ojou.ch/llms/de/activities/gymnastics/4-3.txt): 27 Einträge
-- [Postleitzahlen 5000-5999: Aargau (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/5-1.txt): 167 Einträge
-- [Postleitzahlen 5000-5999: Aargau (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/5-2.txt): 2 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/6-1.txt): 169 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/6-2.txt): 109 Einträge
-- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/gymnastics/7.txt): 26 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 5)](https://ojou.ch/llms/de/activities/gymnastics/8-1.txt): 167 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 5)](https://ojou.ch/llms/de/activities/gymnastics/8-2.txt): 159 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 5)](https://ojou.ch/llms/de/activities/gymnastics/8-3.txt): 180 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 4 von 5)](https://ojou.ch/llms/de/activities/gymnastics/8-4.txt): 160 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 5 von 5)](https://ojou.ch/llms/de/activities/gymnastics/8-5.txt): 20 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/9-1.txt): 181 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/9-2.txt): 81 Einträge
-- [Ohne Adresse (Teil 1 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-1.txt): 240 Einträge
-- [Ohne Adresse (Teil 2 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-2.txt): 216 Einträge
-- [Ohne Adresse (Teil 3 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-3.txt): 218 Einträge
-- [Ohne Adresse (Teil 4 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-4.txt): 228 Einträge
-- [Ohne Adresse (Teil 5 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-5.txt): 233 Einträge
-- [Ohne Adresse (Teil 6 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-6.txt): 225 Einträge
-- [Ohne Adresse (Teil 7 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-7.txt): 244 Einträge
-- [Ohne Adresse (Teil 8 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-8.txt): 232 Einträge
-- [Ohne Adresse (Teil 9 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-9.txt): 214 Einträge
-- [Ohne Adresse (Teil 10 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-10.txt): 229 Einträge
-- [Ohne Adresse (Teil 11 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-11.txt): 229 Einträge
-- [Ohne Adresse (Teil 12 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-12.txt): 227 Einträge
-- [Ohne Adresse (Teil 13 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-13.txt): 234 Einträge
-- [Ohne Adresse (Teil 14 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-14.txt): 216 Einträge
-- [Ohne Adresse (Teil 15 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-15.txt): 240 Einträge
-- [Ohne Adresse (Teil 16 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-16.txt): 228 Einträge
-- [Ohne Adresse (Teil 17 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-17.txt): 229 Einträge
-- [Ohne Adresse (Teil 18 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-18.txt): 249 Einträge
-- [Ohne Adresse (Teil 19 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-19.txt): 223 Einträge
-- [Ohne Adresse (Teil 20 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-20.txt): 208 Einträge
-- [Ohne Adresse (Teil 21 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-21.txt): 219 Einträge
-- [Ohne Adresse (Teil 22 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-22.txt): 250 Einträge
-- [Ohne Adresse (Teil 23 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-23.txt): 210 Einträge
-- [Ohne Adresse (Teil 24 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-24.txt): 205 Einträge
-- [Ohne Adresse (Teil 25 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-25.txt): 208 Einträge
-- [Ohne Adresse (Teil 26 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-26.txt): 207 Einträge
-- [Ohne Adresse (Teil 27 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-27.txt): 195 Einträge
-- [Ohne Adresse (Teil 28 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-28.txt): 197 Einträge
-- [Ohne Adresse (Teil 29 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-29.txt): 197 Einträge
-- [Ohne Adresse (Teil 30 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-30.txt): 211 Einträge
-- [Ohne Adresse (Teil 31 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-31.txt): 205 Einträge
-- [Ohne Adresse (Teil 32 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-32.txt): 221 Einträge
-- [Ohne Adresse (Teil 33 von 33)](https://ojou.ch/llms/de/activities/gymnastics/no-address-33.txt): 120 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 1 von 4)](https://ojou.ch/llms/de/activities/gymnastics/1-1.txt): 205 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 2 von 4)](https://ojou.ch/llms/de/activities/gymnastics/1-2.txt): 211 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 3 von 4)](https://ojou.ch/llms/de/activities/gymnastics/1-3.txt): 212 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 4 von 4)](https://ojou.ch/llms/de/activities/gymnastics/1-4.txt): 7 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/2-1.txt): 184 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/2-2.txt): 118 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-1.txt): 200 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-2.txt): 211 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 3 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-3.txt): 207 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 4 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-4.txt): 205 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 5 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-5.txt): 212 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 6 von 6)](https://ojou.ch/llms/de/activities/gymnastics/3-6.txt): 47 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 1 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-1.txt): 189 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 2 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-2.txt): 225 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 3 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-3.txt): 218 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 4 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-4.txt): 222 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 5 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-5.txt): 222 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 6 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-6.txt): 236 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 7 von 7)](https://ojou.ch/llms/de/activities/gymnastics/4-7.txt): 125 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 1 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-1.txt): 234 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 2 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-2.txt): 243 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 3 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-3.txt): 255 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 4 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-4.txt): 237 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 5 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-5.txt): 244 Einträge
+- [Postleitzahlen 5000-5999: Aargau (Teil 6 von 6)](https://ojou.ch/llms/de/activities/gymnastics/5-6.txt): 50 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 1 von 5)](https://ojou.ch/llms/de/activities/gymnastics/6-1.txt): 237 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 5)](https://ojou.ch/llms/de/activities/gymnastics/6-2.txt): 215 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 3 von 5)](https://ojou.ch/llms/de/activities/gymnastics/6-3.txt): 216 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 4 von 5)](https://ojou.ch/llms/de/activities/gymnastics/6-4.txt): 214 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 5 von 5)](https://ojou.ch/llms/de/activities/gymnastics/6-5.txt): 75 Einträge
+- [Postleitzahlen 7000-7999: Graubünden (Teil 1 von 2)](https://ojou.ch/llms/de/activities/gymnastics/7-1.txt): 211 Einträge
+- [Postleitzahlen 7000-7999: Graubünden (Teil 2 von 2)](https://ojou.ch/llms/de/activities/gymnastics/7-2.txt): 141 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-1.txt): 241 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-2.txt): 229 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-3.txt): 210 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 4 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-4.txt): 234 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 5 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-5.txt): 235 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 6 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-6.txt): 236 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 7 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-7.txt): 205 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 8 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-8.txt): 215 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 9 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-9.txt): 214 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 10 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-10.txt): 200 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 11 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-11.txt): 229 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 12 von 12)](https://ojou.ch/llms/de/activities/gymnastics/8-12.txt): 134 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 1 von 4)](https://ojou.ch/llms/de/activities/gymnastics/9-1.txt): 235 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 2 von 4)](https://ojou.ch/llms/de/activities/gymnastics/9-2.txt): 233 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 3 von 4)](https://ojou.ch/llms/de/activities/gymnastics/9-3.txt): 230 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz (Teil 4 von 4)](https://ojou.ch/llms/de/activities/gymnastics/9-4.txt): 175 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/gymnastics/no-address.txt): 36 Einträge

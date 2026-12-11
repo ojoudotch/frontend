@@ -1,14 +1,12 @@
 # Eislaufen auf Ojou: Postleitzahlen 7000-7999: Graubünden
 
-> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 18 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 20 Einträge, nach Postleitzahl sortiert.
 
 ### Eisclub Chur (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Kunsteisbahn Obere Au, Chur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5woPh0Cwx5c1b6JyMMp91g
 
 ### Eislaufverein Dreibünden Chur (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Kunsteisbahn Obere Au, Chur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=z2Cos_AXceTcPJyLFC-6oQ
 
@@ -19,17 +17,16 @@
 - Beschreibung: Indoor rink. Home rink of EHC Barracuda, EHC Chur, EHC Sils i.D.. Sources: https://www.sihf.ch/de/game-center/club/teams/101337 https://www.openstreetmap.org/way/263665016 https://www.openstreetmap.org/way/570762711 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/exper...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VUqy00n_iVJXceBo586m9w
 
+### Eislaufclub Flims-Surselva (Verein oder Organisation)
+- Adresse: Sportzentrum Prau la Selva, Via Prau la Selva 6, Flims
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8QGXYdnixbRhuhtIs6R8Bg
+
 ### Arena Flims (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Via Prau la Selva 6, 7018 Flims Waldhaus
 - Website: https://sportzentrum-flims.ch/
 - Beschreibung: Indoor rink. Home rink of EHC Flims. Sources: https://www.sihf.ch/de/game-center/team/heimarena/18-2-103187 https://www.openstreetmap.org/way/1031608545 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_yTFuxYDcnZJvDwxEnT4eQ
-
-### Eislaufclub Flims-Surselva (Verein oder Organisation)
-- Aktivitäten: Eislaufen
-- Adresse: Sportzentrum Prau la Selva, Via Prau la Selva 6, Flims
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=8QGXYdnixbRhuhtIs6R8Bg
 
 ### Eisbahn Arosa (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -42,6 +39,16 @@
 - Adresse: Dieschen sot 4, 7078 Lenzerheide/Lai
 - Beschreibung: Outdoor rink. Home rink of EHC Lenzerheide-Valbella. Sources: https://www.sihf.ch/de/game-center/club/teams/101049 https://www.openstreetmap.org/node/9556778900 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eisfeld-lenzerheide/ https://www.myswitzerland.c...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Scw3l9LIVlPKasXJHZBfkw
+
+### Eislaufclub Lenzerheide-Valbella (Verein oder Organisation)
+- Adresse: Vaz/Obervaz
+- Beschreibung: Sources: https://www.vazobervaz.ch/sport-and-freizeit/vereine/sportvereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X9BqF7xny3gXVExRB2SB7g
+
+### Eislaufclub Flims-Surselva (Ilanz/Glion) (Verein oder Organisation)
+- Adresse: Ilanz/Glion
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129076
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_7ex_SxFlkRuntrxdtLhhA
 
 ### Kunsteisfeld Vella (Ort)
 - Aktivitäten: Eisbahn, Eislaufen

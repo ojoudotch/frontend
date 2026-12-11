@@ -1,18 +1,20 @@
 # Unihockey auf Ojou: Postleitzahlen 4000-4999: Basel und Solothurn
 
-> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 19 Einträge, nach Postleitzahl sortiert.
+> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 87 Einträge, nach Postleitzahl sortiert.
 
 ### Bällelibeschleuniger Basel (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Margarethen, Basel
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KeA8J6uPfu8h6cmrN9Agrw
 
 ### Schatrine Bellach (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Margarethen, Basel
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs https://www.bellach.ch/freizeit-kultur/vereine.html/58
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gDt1kplsO2esX-nNh4JjtA
+
+### UHC Basel United (Verein oder Organisation)
+- Adresse: Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8sO2rNjmmY0PM0yWCIzXiw
 
 ### Unihockey Club Riehen (Verein oder Organisation)
 - Aktivitäten: Unihockey, Eishockey
@@ -27,6 +29,29 @@
 - Beschreibung: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=76&cHash=ae37316e55b7d58f075032f380ba2d8b ht...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZGuAHOyYnt4fJyZagMxUuw
 
+### Unihockey Basel Regio (Verein oder Organisation)
+- Adresse: Oberwil (BL)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=upY02Z5YlFiu6Hcpe4RhTA
+
+### Unihockey Leimental (Verein oder Organisation)
+- Adresse: Oberwil (BL)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RiE2wrBSlZ4cgKdE3wCu5A
+
+### Unihockey Oberwil (Verein oder Organisation)
+- Adresse: Oberwil (BL)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-bl/3737/43592
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ie645XkQkvyzEsO5wyh5nQ
+
+### Unihockey TV Flüh-Hofstetten (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Bättwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OLKZR6Sw3LkSRbh3GkEbSQ
+
+### UHC Riehen (Verein oder Organisation)
+- Adresse: Riehen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/riehen/3705/45100 https://www.riehen.ch/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Se4iZYFdMaaYWoAi_pel6A
+
 ### Sharks Münchenstein (Verein oder Organisation)
 - Aktivitäten: Unihockey, Eishockey
 - Adressen: KUSPO Bruckfeld, 4142 Münchenstein; Primarschule Lange Heid, Münchenstein
@@ -34,11 +59,33 @@
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs https://www.localcities.ch/fr/associations/munchenstein/3741/46344 https://www.uhc-sharks-muenchenstein.ch/index.php/turnhallen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E-mJ7NfJMU8hRgj87RJN4g
 
+### Unihockey Club Sharks Münchenstein (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Münchenstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46344
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UBUzOB9IXlMBCs9P75UZ6A
+
+### TV Dornach (Verein oder Organisation)
+- Aktivitäten: Turnen, Volleyball, Radsport, Unihockey
+- Adresse: Dornach
+- Website: https://www.tvdornach.ch/
+- Beschreibung: Sources: https://www.sotv.ch/de/sotv/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=C67SuJ2npUfgILXJL4oQfA
+
 ### Reinacher Sportverein (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Fiechten, 4153 Reinach BL
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bX47kOfdDmJjbVV309uhiA
+
+### TV Nunningen Unihockey (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Nunningen
+- Beschreibung: Sources: https://www.nunningen.swiss/leben/vereine.html/28
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WcOfog94SGtRw91ZKlpD0w
+
+### TVN Unihockey Nunningen (Verein oder Organisation)
+- Adresse: Nunningen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5ZUKkhRpuesMX453ArxcIQ
 
 ### Dittingen Turnverein (Verein oder Organisation)
 - Aktivitäten: Turnen, Korbball, Leichtathletik, Unihockey
@@ -47,11 +94,47 @@
 - Beschreibung: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=25&cHash=6ed6038083b935d07c8a83a5c0dba73b ht...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qHLgwiRysJWThgYp9xoVwA
 
+### Unihockey Fricktal (Verein oder Organisation)
+- Adresse: Kaiseraugst
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pQ6RrUbTJem4bLtj4rU0Cw
+
+### Unihockey Kaiseraugst (Verein oder Organisation)
+- Adresse: Kaiseraugst
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zizASK2Z_ZiSCy4pPqmoPw
+
 ### Bohrmaschine Zeiningen (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Turnhalle Brugglismatt, 4314 Zeiningen
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Iakofd5F2gCFNgCJjfKS4Q
+
+### Unihockey-Club Frenkendorf-Füllinsdorf (Verein oder Organisation)
+- Adresse: Frenkendorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/frenkendorf/3821/51820
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ksrLpSnxnDMsw7Oi5nvJvA
+
+### Black Scorpions Floorball Liestal (Verein oder Organisation)
+- Adresse: Liestal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/liestal/3833/51940
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lkipiOqt-FxK2EhgKOe1gw
+
+### UHC Nuglar United (Nuglar-St. Pantaleon) (Verein oder Organisation)
+- Adresse: Nuglar-St. Pantaleon
+- Website: http://www.nuglar-united.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nuglar-st-pantaleon/3369/53892 https://www.nuglar.ch/freizeit-kultur-gewerbe/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BfcrX5IHedB2JLwPB9Fh-A
+
+### UHC Frenkendorf-Füllinsdorf (Verein oder Organisation)
+- Adresse: Hersberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_HXV_97DFRX-u1wh_KYEtg
+
+### Unihockey Burning Fighters Ziefen (Verein oder Organisation)
+- Adresse: Titterten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PXdtqoxAhH_BgkZ0R6oKxg
+
+### UHC Nuglar United (Hölstein) (Verein oder Organisation)
+- Adresse: Hölstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/holstein/4005/53892
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AA1yoXAaXH-vfddeZoIwIQ
 
 ### STV Kappel (Verein oder Organisation)
 - Aktivitäten: Turnen, Unihockey
@@ -60,8 +143,22 @@
 - Beschreibung: Sources: https://www.sotv.ch/de/sotv/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=51&cHash=0990a5419d5aa73abcfce814...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=m7UgOySdCrDMZsKWINi7Bw
 
+### Unihockey Torpedo Rümlingen (Verein oder Organisation)
+- Adresse: Rümlingen
+- Website: http://unihockey-torpedo-ruemlingen.ch/
+- Beschreibung: Sources: https://www.ruemlingen.ch/bildung-und-kultur/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=foZTGRwI0jSWYaq7BdyQzA
+
+### Floorballcrew Känerkinden (Verein oder Organisation)
+- Adresse: Känerkinden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kanerkinden/3893/54716 https://www.kaenerkinden.ch/leben-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R-3OyjOsjHs06NR_RfJYzg
+
+### Floorballcrew Känerkinden 03 (Verein oder Organisation)
+- Adresse: Känerkinden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3M1-HJfkgUvECd8164SN1g
+
 ### Kestenholz-Niederbuchsiten (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Tannenbrunn, Sissach
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=sBr5ND4t4RrPNXYSnkHU9g
@@ -73,8 +170,16 @@
 - Beschreibung: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=97&cHash=cba9fe12d5c92d7c97f55675ef702736 ht...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FXS_BVbmRCcDo_J04gKcyg
 
+### Turnverein Sissach, Unihockeyriege Wilddogs (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Sissach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I20X4gDHdVWND79l0kkD1g
+
+### UHC Wilddogs Sissach (Verein oder Organisation)
+- Adresse: Sissach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y7Nk9C4mkKpkYniKX0YY-Q
+
 ### Wild Dogs Sissach (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Dorf, 4450 Sissach
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hNmLiGY9P1i4e_dAbpV8Dw
@@ -86,29 +191,229 @@
 - Beschreibung: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=128&cHash=cd177d7a717543aa237664fe2b04135d
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=S-BTsVcfwKcssxp_JVpS6w
 
+### Turnverein Gelterkinden - Unihockey (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Gelterkinden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gelterkinden/3869/55984
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1d_WK-P8IajhCHOOC7BcSg
+
+### Unihockey-Club UHC Sissach (Verein oder Organisation)
+- Adresse: Böckten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fB_2kx_sgqC_QlByQRdI7Q
+
+### Rickenbach Turnverein (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Rickenbach (BL)
+- Website: https://www.tvrickenbach-bl.ch/
+- Beschreibung: Sources: https://bltv.ch/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=83&cHash=e1103db103eccadb1706e4d2a72a8e69 ht...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=C6iHUvdq3HV-9hFlSd3jdA
+
+### UHC Dragons Mumpf (Verein oder Organisation)
+- Adresse: Tecknau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UqJ154dVuPp-SkjFw2quhA
+
 ### SATUS Unihockey Derendingen (Verein oder Organisation)
 - Aktivitäten: Turnen, Unihockey
 - Adresse: Kieser, Solothurn
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/solothurn/3625/57188
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Wa5rfgBQHD6Zapa99Df4Pw
 
+### UHC Juravipers (Verein oder Organisation)
+- Adresse: Solothurn
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mtJIo5hQxCLFYeisD_2w2Q
+
+### Schatrine Unihockey (Verein oder Organisation)
+- Adresse: Bellach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellach/3513/284927
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mrBkPXT1je01eDOjzGYlyQ
+
+### UHC Juravipers Bellach-Günsberg (Verein oder Organisation)
+- Adressen: Bellach; Günsberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bellach/3513/284919 https://www.bellach.ch/freizeit-kultur/vereine.html/58 https://www.localcities.ch/fr/associations/gunsberg/3537/284919
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qCzT0X_GtbbnIVLYF01zMQ
+
+### Unihockey Schatrine Bellach (Verein oder Organisation)
+- Adresse: Bellach
+- Beschreibung: Sources: https://www.bellach.ch/freizeit-kultur/vereine.html/58
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DVJNEsZvRAA6DPEYHsf_1A
+
+### Floorball Lommiswil Lambs (Verein oder Organisation)
+- Adresse: Lommiswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wZjSLU4_6fC1RWb-xWlVgQ
+
+### Förderung des Unihockey-Sports und des Vereinslebens (Verein oder Organisation)
+- Adresse: Lommiswil
+- Beschreibung: Sources: https://www.lommiswil.ch/vereine.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mZRpRlet5moihPwftfxmzQ
+
+### UHC Lommiswil (Verein oder Organisation)
+- Adresse: Lommiswil
+- Beschreibung: Sources: https://www.lommiswil.ch/vereine.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NLc6NDqsWM4nUw8FgK9uKg
+
+### TSV Unihockey Deitingen (Verein oder Organisation)
+- Adresse: Deitingen
+- Website: https://unihockey-deitingen.ch/
+- Beschreibung: Sources: https://www.deitingen.ch/leben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y10FqwZgScFMuUOz8XbJsQ
+
+### Unihockey Derendingen (Verein oder Organisation)
+- Adresse: Deitingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p9PNFEO7V5p93l1Nb2Y3cg
+
+### Derendingen SATUS (Verein oder Organisation)
+- Aktivitäten: Turnen, Indiaca, Unihockey
+- Adresse: Derendingen
+- Website: https://satus-derendingen.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=23&cHash=d87cdbdfaa03169a2c3db9af69e09f52 https://derendingen.ch/uebe...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7iIopaDtSvR8Q_sj1ioBag
+
 ### Unihockey Derendingen – Satus (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Turnhalle, Friedhofstrasse 35, 4552 Derendingen
 - Website: https://www.uniho.ch/
 - Beschreibung: Sources: https://www.uniho.ch/kontakt/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1y7-TQOAsjTp43pJcpR6WA
+
+### UHC Oekingen (Verein oder Organisation)
+- Adresse: Kriegstetten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gWWALPOW-2ScNAqAafBwnw
+
+### Unihockey-Club Dragons Kriegstetten (Verein oder Organisation)
+- Adresse: Kriegstetten
+- Beschreibung: Sources: https://www.kriegstetten.ch/freizeit-kultur/vereine-und-institutionen.html/80
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZH2toxrwvCIRL_wasXReSg
+
+### Unihockeyclub Oekingen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Kriegstetten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/60388
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9aMR3RAJPc0swZ4GjRPFMA
+
+### Unihockey (Turnverein) (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey
+- Adresse: Lüterkofen-Ichertswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wfs1L9g8PQH4JmodtEoHmQ
+
+### Unihockey Club Lohn-Ammannsegg (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Lohn-Ammannsegg
+- Beschreibung: Sources: https://www.lohn-ammannsegg.ch/freizeit/vereine.html/129
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QlYuXm3co9ry_0GFyuzung
+
+### Unihockey Lohn (Verein oder Organisation)
+- Adresse: Lohn-Ammannsegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8r_reSwAdL8XZV-GRy-hMw
+
+### ESV Unihockey (Verein oder Organisation)
+- Adresse: Olten
+- Website: http://www.esvolten.ch/unihockey
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gLFATMrrYmDJX9j0SvGf_Q
+
+### UHC Black Ants Hägendorf-Rickenbach (Verein oder Organisation)
+- Adresse: Olten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lWlsvv1vh4NlC7_tIzWkhw
+
+### UHC Olten Falcons (Verein oder Organisation)
+- Adresse: Olten
+- Website: http://www.oltenfalcons.ch/
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s12GyAEIK4UnzyD6Pm56bg
+
+### Unihockey Mittelland - Region Olten Zofingen (Verein oder Organisation)
+- Adresse: Olten
+- Website: http://www.unihockey-mittelland.ch/
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZUYNece_tAg_RTdabudb1w
+
+### Unihockey Mittelland (Verein oder Organisation)
+- Adresse: Wangen bei Olten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangen-bei-olten/3629/307863
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ESLN_AAKyAhHR-ZPiBcw-Q
+
+### Unihockey Wangen bei Olten (Verein oder Organisation)
+- Adresse: Wangen bei Olten
+- Website: http://www.unihockey-wangen.ch/
+- Beschreibung: Sources: https://www.wangenbo.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6i8vdoZWjnb0d1fZ9zzRdg
+
+### UHC Tigers Härkingen-Trimbach (Rickenbach (SO)) (Verein oder Organisation)
+- Adresse: Rickenbach (SO)
+- Beschreibung: Sources: https://www.rickenbachso.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3F3EpKb-qUEJRzKJqnEUgQ
+
+### UHC Tigers H.-T. (Verein oder Organisation)
+- Adresse: Hägendorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sQVsX_WNtLIdSmzHItdUrA
+
+### UHC B.A. Hägendorf-Rickenbach (Verein oder Organisation)
+- Adresse: Boningen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IVbPYaC_sNPpVZElPR9TOg
+
+### UHC Oldstars Boningen (Verein oder Organisation)
+- Adresse: Boningen
+- Beschreibung: Sources: https://www.boningen.ch/freizeit/vereine.html/50
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VyTlqvwdMsjcXrPI19sZhg
+
+### UHC Tigers Härkingen-Trimbach (Härkingen SO) (Verein oder Organisation)
+- Adresse: Härkingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/harkingen/3249/62320 https://www.haerkingen.ch/freizeit/vereine-in-haerkingen.html/71
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y_3MReJGUSH9N5bSCfPAiA
+
+### UHC Trimbach (Verein oder Organisation)
+- Adresse: Oberbuchsiten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kBd2UiUmHS6lLiTcFfzxyQ
+
+### Dorfchilbi (Schützenverein / Turnverein / Musikgesellschaft / Unihockey) (Verein oder Organisation)
+- Aktivitäten: Musik, Turnen, Unihockey, Schiessen
+- Adresse: Niederbuchsiten
+- Beschreibung: Sources: https://www.niederbuchsiten.ch/kuko
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3neI2aLPaVCWsMJk3smbww
+
+### Unihockey Jugend (Verein oder Organisation)
+- Adresse: Niederbuchsiten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K1RWqqRJG__nFweyimQsQg
+
+### UHC Tigers Härkingen-Trimbach (Trimbach SO) (Verein oder Organisation)
+- Adresse: Trimbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/trimbach/3401/62320
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2X3UrWL0gHa-8_NpmYu29Q
 
 ### Unihockey Club Trimbach (UHC Trimbach) (Verein oder Organisation)
 - Aktivitäten: Unihockey, Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Trimbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Zvu5BuIK-5y2IH6dNOVkoA
 
+### UHC Eagles Aarburg (Verein oder Organisation)
+- Adresse: Aarburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X0CdRrkpFuCLlQc4SZ3avQ
+
+### UHC Scorpions Oftringen (Verein oder Organisation)
+- Adresse: Oftringen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0r41nWJHpL38hIN0ln4Gcw
+
 ### TSV Bubendorf (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Lehnfluh, Niederbipp
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=erP54VhXL-suO168gZ-ZMQ
+
+### Unihockey Mümliswil (Verein oder Organisation)
+- Adresse: Mümliswil-Ramiswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hGhKrDhvO7cSdsReZZkIjQ
+
+### Fun UHC Oberaargau (Verein oder Organisation)
+- Adresse: Langenthal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6bYn3UirQy-Oit6lWIx77A
+
+### ULA Unihockey Langenthal-Aarwangen (Verein oder Organisation)
+- Adresse: Langenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/67320
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K-wGGXquOvzPvi3yY-wlsw
+
+### Unihockey Langenthal Aarwangen (Verein oder Organisation)
+- Adresse: Langenthal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langenthal/733/307859
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=suv9b89BcL0OOaGY6n9prQ
 
 ### Roggwil TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Unihockey, Korbball, Volleyball
@@ -117,8 +422,25 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=84&cHash=e8219123e1529a6e02520b9e5e795d23 https://www.localcities.ch/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1YUGUA0K0m0FE5iao0U8Xw
 
+### Donnerstags-Unihockeygruppe (Verein oder Organisation)
+- Adresse: Walterswil (BE)
+- Beschreibung: Sources: https://walterswil-be.ch/dorfleben/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S1HJC6FeTIHncmBmTQzBzg
+
 ### Black Creek Schwarzenbach (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Campus Perspektiven (Naspo), Huttwil
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jRn5nKqIMEIEB_a7jbazAg
+
+### UHC Black Creek Schwarzenbach BE (Verein oder Organisation)
+- Adresse: Huttwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rMFqer4h2kKtKmYFvdy-Ng
+
+### UHC emotion Huttwil (Verein oder Organisation)
+- Adresse: Huttwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pfW5pw5Zuh-QbwD5gQZqIg
+
+### UHC Wygorazzi Wyssachen (Verein oder Organisation)
+- Adresse: Wyssachen
+- Beschreibung: Sources: https://www.wyssachen.ch/freizeit-tourismus/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mHJ-lHrm5KmNhSZancx3-w

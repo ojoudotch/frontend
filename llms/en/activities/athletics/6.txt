@@ -1,9 +1,8 @@
 # Athletics on Ojou: Postal codes 6000-6999: Central Switzerland and Ticino
 
-> Part of [Athletics on Ojou](https://ojou.ch/llms/en/activities/athletics.txt). 28 listings, sorted by postal code.
+> Part of [Athletics on Ojou](https://ojou.ch/llms/en/activities/athletics.txt). 43 listings, sorted by postal code.
 
 ### Leichtathletik Club Luzern (club or organization)
-- Activities: Athletics
 - Address: Luzern
 - About: Sources: https://www.localcities.ch/fr/associations/luzern/2181/89796
 - On Ojou: https://ojou.ch/en/listing/?id=9DMymi5F-s7c_s8D9a80LA
@@ -12,6 +11,10 @@
 - Activities: Gymnastics, Athletics
 - Address: Luzern
 - On Ojou: https://ojou.ch/en/listing/?id=BTUHVT5MjqQSLTRvne_rMg
+
+### Leichtathletik Alpnach (club or organization)
+- Address: Alpnach
+- On Ojou: https://ojou.ch/en/listing/?id=iNPcJSyJgiaJWoXhegywkw
 
 ### Turnverein Reussbühl Leichtathletik (club or organization)
 - Activities: Gymnastics, Athletics
@@ -22,6 +25,16 @@
 - Activities: Gymnastics, Athletics
 - Address: Ebikon
 - On Ojou: https://ojou.ch/en/listing/?id=IUMqo5gnqjusOfgRQ9c6fA
+
+### Leichtathletik-Vereinigung Horw (club or organization)
+- Address: Horw
+- About: Sources: https://www.localcities.ch/fr/associations/horw/2197/280531
+- On Ojou: https://ojou.ch/en/listing/?id=ZVjcwMup_49N_FAmwbW4gw
+
+### LV Horw (club or organization)
+- Address: Horw
+- About: Sources: https://www.localcities.ch/fr/associations/horw/2197/96132
+- On Ojou: https://ojou.ch/en/listing/?id=HvKkesFuGthZUNEMTQD9Mw
 
 ### LG-Schützen Sarneraatal (club or organization)
 - Activities: Athletics, Shooting
@@ -38,8 +51,12 @@
 - Address: Sarnen
 - On Ojou: https://ojou.ch/en/listing/?id=bAptJ447Bw9BhdBlot-h9w
 
+### Leichtathletik Kerns (club or organization)
+- Address: Kerns
+- About: Sources: https://www.localcities.ch/fr/associations/kerns/2629/97632
+- On Ojou: https://ojou.ch/en/listing/?id=c0tBZfIalKvSayGsXwTh0g
+
 ### Leichtathletikclub Sachseln (club or organization)
-- Activities: Athletics
 - Address: Sachseln
 - On Ojou: https://ojou.ch/en/listing/?id=1bnwSqXOtyuGJgLVJa-SZw
 
@@ -50,6 +67,14 @@
 - About: Sources: https://www.turnverband.ch/verband/vereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab162...
 - On Ojou: https://ojou.ch/en/listing/?id=_1wfTVzWPaIiRtsUNI0biQ
 
+### Leichtathletik Schüpfheim (club or organization)
+- Address: Schüpfheim
+- On Ojou: https://ojou.ch/en/listing/?id=XKE1sqw3Adv-K9UTuwBDDQ
+
+### Leichtathletik Club Luzern LCL (club or organization)
+- Address: Neuenkirch
+- On Ojou: https://ojou.ch/en/listing/?id=DZHL6d1NpBNSuvP519Fspw
+
 ### Dagmersellen TV AKTIVE (club or organization)
 - Activities: Gymnastics, Athletics
 - Address: Schulhaus St. Erhard, Knutwil
@@ -58,18 +83,15 @@
 - On Ojou: https://ojou.ch/en/listing/?id=xwRpmgFe5s9YlTkFBInTqg
 
 ### Audacia Leichtathletik (club or organization)
-- Activities: Athletics
 - Address: Hochdorf
 - About: Sources: https://www.hochdorf.ch/freizeit/vereine.html/249
 - On Ojou: https://ojou.ch/en/listing/?id=yhakVkkCJTMY_BVp_0-kDQ
 
 ### Hochwacht Zug Leichtathletik (club or organization)
-- Activities: Athletics
 - Address: Zug
 - On Ojou: https://ojou.ch/en/listing/?id=TydAvUp1-M-RTADHwh44kw
 
 ### Leichtathletik Klub Zug (club or organization)
-- Activities: Athletics
 - Address: Zug
 - On Ojou: https://ojou.ch/en/listing/?id=YkphuAVQ8knfG6bFTqSaVg
 
@@ -81,13 +103,11 @@
 - On Ojou: https://ojou.ch/en/listing/?id=RA0yI4u8DOkn4O-8ZloHIA
 
 ### LK Zug Leichtathletik (club or organization)
-- Activities: Athletics
 - Address: Hünenberg
 - About: Sources: https://www.localcities.ch/fr/associations/hunenberg/2697/109852
 - On Ojou: https://ojou.ch/en/listing/?id=c--cpP19gYjcmfbOrD-jkQ
 
 ### Leichtathletikverein LA Nidwalden (club or organization)
-- Activities: Athletics
 - Address: Oberdorf (NW)
 - About: Sources: https://www.localcities.ch/fr/associations/oberdorf-nw/2637/111584
 - On Ojou: https://ojou.ch/en/listing/?id=CiDc2asBcxr-2ZmwCNST3g
@@ -99,6 +119,11 @@
 - About: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - On Ojou: https://ojou.ch/en/listing/?id=B_UFwlOtIPihooa5l_35Gg
 
+### Beckenried Nidwalden LG-Schützen (club or organization)
+- Activities: Athletics, Shooting
+- Address: Beckenried
+- On Ojou: https://ojou.ch/en/listing/?id=pXWmC77n9kUHrkysmPzsZw
+
 ### TV Küssnacht am Rigi (club or organization)
 - Activities: Gymnastics, Korbball, Athletics
 - Address: Schule Seematt 1, Seemattweg 16, 6403 Küssnacht am Rigi
@@ -107,10 +132,15 @@
 - On Ojou: https://ojou.ch/en/listing/?id=9yTK5fSnUD41hT696AL22A
 
 ### Leichtathletik Arth (club or organization)
-- Activities: Athletics
 - Address: Arth
 - About: Sources: https://www.localcities.ch/fr/associations/arth/2521/240274
 - On Ojou: https://ojou.ch/en/listing/?id=mXrhKxLxLV9vjo8nsa5QNg
+
+### Leichtathletik-Club Altdorf (club or organization)
+- Address: Altdorf (UR)
+- Website: https://www.leichtathletikclubaltdorf.ch/
+- About: Sources: https://altdorf.ch/themen/kultur-sport-freizeit/vereine
+- On Ojou: https://ojou.ch/en/listing/?id=S563ypyr5qnS0Dj1n4Tg1A
 
 ### Leichtathletik Turnverein Erstfeld (club or organization)
 - Activities: Gymnastics, Athletics
@@ -118,18 +148,17 @@
 - About: Sources: https://www.localcities.ch/fr/associations/schattdorf/2529/118304
 - On Ojou: https://ojou.ch/en/listing/?id=0ARylOUMWW9J3D_h-whcCw
 
-### Leichtathletik-Club Altdorf (club or organization)
-- Activities: Athletics
-- Address: Altdorf (UR)
-- Website: https://www.leichtathletikclubaltdorf.ch/
-- About: Sources: https://altdorf.ch/themen/kultur-sport-freizeit/vereine
-- On Ojou: https://ojou.ch/en/listing/?id=S563ypyr5qnS0Dj1n4Tg1A
+### Società Atletica Vis Nova (club or organization)
+- Address: Bellinzona
+- On Ojou: https://ojou.ch/en/listing/?id=Q-WJVhbO3LkEezTcDQFm0Q
 
-### Atletica Tenero 90 (club or organization)
-- Activities: Athletics
-- Address: Tenero-Contra
-- About: Sources: https://www.localcities.ch/fr/associations/tenero-contra/6277/120476
-- On Ojou: https://ojou.ch/en/listing/?id=5bRumMc88im5jztXugv4cA
+### Società Atletica Vis Nova (Bellinzona) (club or organization)
+- Address: Bellinzona
+- On Ojou: https://ojou.ch/en/listing/?id=_TWKQrRRAr6IP6kXYpFyrw
+
+### Società Atletica VIS NOVA (Gambarogno) (club or organization)
+- Address: Gambarogno
+- On Ojou: https://ojou.ch/en/listing/?id=WvU0czbTrHPiWKaFZ7Ba1g
 
 ### Società atletica e ginnastica SAG Gordola (club or organization)
 - Activities: Gymnastics, Athletics
@@ -137,8 +166,12 @@
 - About: Sources: https://www.localcities.ch/fr/associations/gordola/6237/120400
 - On Ojou: https://ojou.ch/en/listing/?id=_5qBx1Hh-wTB1hvbUP_Pag
 
+### Atletica Tenero 90 (club or organization)
+- Address: Tenero-Contra
+- About: Sources: https://www.localcities.ch/fr/associations/tenero-contra/6277/120476
+- On Ojou: https://ojou.ch/en/listing/?id=5bRumMc88im5jztXugv4cA
+
 ### Virtus società atletica (club or organization)
-- Activities: Athletics
 - Address: Locarno
 - About: Sources: https://www.localcities.ch/fr/associations/locarno/6265/120612
 - On Ojou: https://ojou.ch/en/listing/?id=zHnF-iymPOfT-oIjCwFL-A
@@ -150,20 +183,42 @@
 - About: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=95&cHash=7c85c110ff06767fd3e2ac9a38096ed0 https://www.comuneairolo.ch...
 - On Ojou: https://ojou.ch/en/listing/?id=YV54g9o0kX4lyl1kDzfkNg
 
+### Associazione sportiva Monteceneri (ASM) - Atletica (club or organization)
+- Address: Monteceneri
+- Website: https://www.asmonteceneri.com/home
+- On Ojou: https://ojou.ch/en/listing/?id=_inK53Wx8NJc6KwZp_wG-g
+
 ### Società Atletica Isone-Medeglia (SAIM) (club or organization)
-- Activities: Athletics
 - Address: Isone
 - Website: http://www.saim.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=aVwkf6xMBRFYaiIL9ekPtg
 
-### SAV - Società Atletica Vacallo (club or organization)
-- Activities: Athletics
-- Address: Stadio Comunale di Chiasso, Vacallo
-- On Ojou: https://ojou.ch/en/listing/?id=OtPkpvCIb3tUg8piK_iC7A
+### Societa' Atletica Isone-Medeglia (club or organization)
+- Address: Isone
+- About: Sources: https://www.localcities.ch/fr/associations/isone/6157/121856
+- On Ojou: https://ojou.ch/en/listing/?id=IRu7-iCye36Xj_H-KDvl6Q
 
 ### SAV VACALLO – Sezione atletica (club or organization)
-- Activities: Athletics
 - Address: Stadio Comunale di Chiasso, Chiasso
 - Website: https://www.atleticasav.ch/home
 - About: Sources: https://www.chiasso.ch/cultura-sport-tempo-libero/ufficio-sport-tempo-libero/associazioni-sportive/
 - On Ojou: https://ojou.ch/en/listing/?id=4V_4_CeA0499s5PtfLVJ3Q
+
+### SAV - Società Atletica Vacallo (club or organization)
+- Address: Stadio Comunale di Chiasso, Vacallo
+- On Ojou: https://ojou.ch/en/listing/?id=OtPkpvCIb3tUg8piK_iC7A
+
+### SAM Società Atletica Massagno (club or organization)
+- Address: Lugano
+- Website: https://sammassagno.ch/
+- On Ojou: https://ojou.ch/en/listing/?id=HQ_8GvHJZjbTx-1eZ3yxew
+
+### Società atletica Lugano (club or organization)
+- Address: Lugano
+- About: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124280
+- On Ojou: https://ojou.ch/en/listing/?id=BzIJAf9H9s2hVHTCYnEQbQ
+
+### Società Atletica Massagno (club or organization)
+- Address: Lugano
+- About: Sources: https://www.localcities.ch/fr/associations/lugano/6413/124252
+- On Ojou: https://ojou.ch/en/listing/?id=KEhnsB0ukS9LGIYIiRV2RA

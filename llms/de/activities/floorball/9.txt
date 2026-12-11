@@ -1,15 +1,34 @@
 # Unihockey auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 12 Einträge, nach Postleitzahl sortiert.
+> Teil von [Unihockey auf Ojou](https://ojou.ch/llms/de/activities/floorball.txt). 60 Einträge, nach Postleitzahl sortiert.
 
 ### Spiders St. Margrethen (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Turnhalle Uni St. Gallen, St. Gallen
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rEz5WtKCia8bLzvea4iUVA
 
+### UHC Degersheimer All-Stars (St. Gallen) (Verein oder Organisation)
+- Adresse: St. Gallen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DH6ZVrcMN-DPYyqjI4dcCg
+
+### UHC Speicher Bears (Verein oder Organisation)
+- Adresse: Speicher
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cTOFkzTjMXlZGrdgoCJZ7Q
+
+### Unihockey Appenzell (Verein oder Organisation)
+- Adresse: Schwende-Rüte
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwende-rute/8961/198604
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rlqK8fNTeKWYxnDhcwCPwA
+
+### UHC Teufen Legend (Verein oder Organisation)
+- Adresse: Teufen (AR)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G4GHiLCMqb-q7m3wKerMjQ
+
+### Unihockey-Club Teufen (Verein oder Organisation)
+- Adresse: Teufen (AR)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7WeMCOrXD3jpWAJCOM6ZOA
+
 ### UH Gais (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Oberstufenzentrum OSZ Gais, Gais AR
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AgBEuEEteweilD-UnmP5Lw
@@ -19,47 +38,215 @@
 - Adresse: Eisbahn, Bühler
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tmQaMIUbXfdOpK4BaZlReA
 
+### Unihockey Gais (Verein oder Organisation)
+- Adresse: Gais
+- Website: https://www.unihockey-gais.ch/
+- Beschreibung: Sources: https://www.gais.ch/kultur-freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CvxhDwzjBK5_BlFpQatzEg
+
+### SC Knatterton, Unihockey (Verein oder Organisation)
+- Adresse: Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mMsphLrp2smC5uWL_eXmHQ
+
+### UHC Herisau (Verein oder Organisation)
+- Adresse: Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-waSvmwL7c_8XJgq8c1pHg
+
+### Unihockey - CVJM (Verein oder Organisation)
+- Adresse: Herisau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200040
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HV5wu4ClyRQ-9Gl99hzmKw
+
 ### Unihockeyclub Herisau (Verein oder Organisation)
 - Aktivitäten: Unihockey, Eishockey
 - Adresse: Eishalle herisau, Herisau
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/200188
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cXDViAkivJ9wgVESxUQuGA
 
+### TV Waldstatt (Verein oder Organisation)
+- Aktivitäten: Turnen, Unihockey, Rhönrad
+- Adresse: Waldstatt
+- Website: https://tvwaldstatt.ch/
+- Beschreibung: Sources: https://www.app-tv.ch/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=118&cHash=d6898a3b58cf2f32846063730eb7c...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Cih5UAA2VxXI-8vDxUdHSQ
+
 ### Degersheimer All-Stars (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: MZA Steinegg, 9113 Degersheim
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FQRLSBcbuyNulnmZF6iC1w
 
+### UHC Degersheimer All-Stars (Verein oder Organisation)
+- Adresse: Degersheim
+- Beschreibung: Sources: https://www.degersheim.ch/DE/53/Vereine.htm
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9id3z7Z0vB16iMCfzl-wQA
+
+### TSV Fortitudo Gossau SG - Unihockey (Verein oder Organisation)
+- Adresse: Gossau (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gossau-sg/4573/201836
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4AzsSCS_HDJFvdv0slSgfQ
+
+### TSV Fortitudo Unihockey (Verein oder Organisation)
+- Adresse: Gossau (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zw3N0CnaaTeJIBH-Cofilw
+
+### UHC F.P. Niederwil (Verein oder Organisation)
+- Adresse: Andwil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b3UdVw4qDOC2vZ3Y5HY5nQ
+
+### UHC Flying Penguins Niederwil (Andwil (SG)) (Verein oder Organisation)
+- Adresse: Andwil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tIukZJ0eiEI9Q9nh-yGpNw
+
+### UHC Waldkirch-St. Gallen (Verein oder Organisation)
+- Adresse: Waldkirch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I05gX_Hv_wNYR0BS9DkEHA
+
+### WASA St. Gallen Unihockey (Verein oder Organisation)
+- Adresse: Waldkirch
+- Website: http://www.wasa.sg/
+- Beschreibung: Sources: https://www.waldkirch.ch/DE/35/Vereinsliste.htm
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=74EIL8ZbCfyNSq2UISZNeg
+
+### Unihockey Wölfe Bischofszell (Verein oder Organisation)
+- Adresse: Bischofszell
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oASweY2jT82gQ_SMxkY3wQ
+
+### Unihockey Club Uzwil (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Uzwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HpqWNfz6MAbmzdUmr7I8DQ
+
+### UHC Jonschwil Vipers (Verein oder Organisation)
+- Adresse: Jonschwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=abXmiEgrV_xW1HfLfrx5Mw
+
+### UHC Flying Penguins Niederwil (Oberbüren) (Verein oder Organisation)
+- Adresse: Oberbüren
+- Beschreibung: Sources: https://www.oberbueren.ch/gesellschaft/vereine.html/65
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wDb3xsYtbSVSQLeyGlJ_zQ
+
 ### Barracudas Oberthurgau (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Arbon, Arbon
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-YvNqyulyNY7eqFKN0MIiA
 
 ### Jungschar Romanshorn (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Arbon, Arbon
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xPxnjOntqNSRiyo5hIWODg
 
 ### UHC Pirates Steckborn (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Arbon, Arbon
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7_EMq94Vb5PtpfpNTYkGqw
 
+### Unihockey Mörschwil Dragons (Verein oder Organisation)
+- Adresse: Tübach
+- Website: https://moerschwil-dragons.ch/
+- Beschreibung: Sources: https://www.tuebach.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hh-qYm6I9B26RMze5z8sHQ
+
+### Unihockey Gruppe Rorschach (Verein oder Organisation)
+- Adresse: Rorschach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vJ-Yxh4oDPCTmkBGe9Pjfg
+
+### Floorball Heiden (Verein oder Organisation)
+- Adresse: Heiden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nb9fhBEodt7Q8QLe-WcSAQ
+
+### Floorball / Unihockey Heiden (Verein oder Organisation)
+- Adresse: Wolfhalden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wolfhalden/4225/208156
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CjlB6WUyszSMm8UaLrrZZA
+
+### UHC Spiders St. Margrethen SG (Verein oder Organisation)
+- Adresse: St. Margrethen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ftgzZMBp7oI_UVwLz6GgFw
+
 ### R. D. Valendas (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Wyden, Widnau
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-A69sps0JioB2dCzlpDEow
 
+### UHC Buffalo Rheintal Berneck (Verein oder Organisation)
+- Adresse: Widnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VwIGoosK-nPnbQfdO3eVqQ
+
+### UHC Flyers Widnau (Verein oder Organisation)
+- Adresse: Widnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=srAM_2x_5-Bq6xnQtAhzQA
+
+### Unihockey Rheintal Gators (Verein oder Organisation)
+- Adresse: Widnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PCM4yD-7QgwW6M7-L_Z28A
+
+### Unihockey Rheintal Gators Widnau (Verein oder Organisation)
+- Adresse: Widnau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/widnau/4333/209724
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zrUg1R_K_-fYmhCPGcOwcA
+
 ### EFS United (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adresse: Sporthalle Bildstöckli, Oberriet
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-758CLORYTq4LAvSYp_jQQ
+
+### UHC R. Grabs-Werdenberg (Verein oder Organisation)
+- Adresse: Sennwald
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8g-GQwwDjGikb-ChedGShQ
+
+### UHC Schaan (Verein oder Organisation)
+- Adresse: Sennwald
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TsrnIEOInh13dUWThGYvcA
+
+### UHC Rangers Grabs-Werdenberg (Verein oder Organisation)
+- Adresse: Grabs
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=keHoM48XErenquJjBt0qSQ
+
+### UHC Black Barons Wil SG (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xw09p4yprm8LxHIZH1rhmw
+
+### UHC Hurricane Unihockey-Club (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4c6h3X5eFvdHYEvfYHDNvQ
+
+### UHC Wil SG (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZDZ2u80t5EDBHmC2wfMBUg
+
+### UHC Löwen Bürglen (Verein oder Organisation)
+- Adresse: Wuppenau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FEUbLNkzG41PH3EIylyQOw
+
+### UHC Löwen Bürglen TG (Verein oder Organisation)
+- Adresse: Wuppenau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dGJNbvsKeqXTaceMarXVaw
+
+### UHC White Sharks Sulgen (Verein oder Organisation)
+- Adressen: Wuppenau; Weinfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167860
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GXlZLQuHs1x35RKWqWtIRw
+
+### UHC Zuzwil-Wuppenau (Verein oder Organisation)
+- Adressen: Niederhelfenschwil; Zuzwil (SG)
+- Beschreibung: Sources: https://www.zuzwil.ch/freizeit/vereine.html/84
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lKx9qdIwopRads8zEWhxSA
+
+### Unihockeyclub Zuzwil-Wuppenau (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Niederhelfenschwil
+- Beschreibung: Sources: https://www.niederhelfenschwil.ch/de/Leben-in-Niederhelfenschwil/Freizeit-und-Kultur/Vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bsig6D4sDcNmMsIi0zpllQ
+
+### UHC Wängi (Verein oder Organisation)
+- Adresse: Wängi
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nwFOFN6FgcC1s4Ycyiw6bQ
+
+### Unihockeyclub UHC Wängi (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Wängi
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wangi/6077/215676 https://www.waengi.ch/leben/freizeit/vereine.html/64
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vPBQDKeoglXu4pDWeU917Q
 
 ### United Toggenburg Bazenheid (Verein oder Organisation)
 - Aktivitäten: Unihockey, Eishockey
@@ -68,9 +255,31 @@
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs https://www.kirchberg.ch/freizeit/vereine.html/40 https://www.unitedtoggenburg.ch/wp/category/hallen/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=v6rB02t8gsCQ4Z34eppZKw
 
+### UHC Lütisburg (Verein oder Organisation)
+- Adresse: Lütisburg
+- Beschreibung: Sources: https://www.luetisburg.ch/freizeit-tourismus/vereine/vereine.html/190
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bM-yASqr270doJJiHOqKNA
+
+### UHC Moslig (Verein oder Organisation)
+- Adresse: Mosnang
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bhh3IkuXKCaI2VZBoyNyJw
+
+### UHC Nesslau Sharks (Verein oder Organisation)
+- Adresse: Wattwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tEOMLaSdocABVSHXLrQXqQ
+
 ### Nesslau Sharks (Verein oder Organisation)
-- Aktivitäten: Unihockey
 - Adressen: Sporthalle Büelen, 9650 Nesslau; Wier C, Ebnat-Kappel
 - Website: https://nesslausharks.ch/
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Gsni45-uTxqZLeQr67aAvQ
+
+### UHC United Toggenburg (Verein oder Organisation)
+- Adresse: Nesslau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=n7Qrb-IsoFo8EGEh49LNpg
+
+### Unihockeyclub United Toggenburg (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adressen: Nesslau; Kirchberg (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/nesslau/4429/218340 https://www.kirchberg.ch/freizeit/vereine.html/40
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8u0_2yDmhBBcELgtSw1g-A

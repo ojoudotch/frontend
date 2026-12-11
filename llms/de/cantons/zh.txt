@@ -1,0 +1,98 @@
+# Zürich (ZH, Zurich, Zurigo) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/zh/adaptive-sports.txt): 14 Einträge
+- [Aikido](https://ojou.ch/llms/de/cantons/zh/aikido.txt): 11 Einträge
+- [American Football](https://ojou.ch/llms/de/cantons/zh/american-football.txt): 4 Einträge
+- [Aquafit](https://ojou.ch/llms/de/cantons/zh/aqua-fitness.txt): 29 Einträge
+- [Art](https://ojou.ch/llms/de/cantons/zh/art.txt): 5 Einträge
+- [Badminton](https://ojou.ch/llms/de/cantons/zh/badminton.txt): 45 Einträge
+- [Baseball](https://ojou.ch/llms/de/cantons/zh/baseball.txt): 7 Einträge
+- [Basketball](https://ojou.ch/llms/de/cantons/zh/basketball.txt): 49 Einträge
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/zh/mountaineering.txt): 24 Einträge
+- [Billard](https://ojou.ch/llms/de/cantons/zh/billiards.txt): 16 Einträge
+- [Bob und Rodeln](https://ojou.ch/llms/de/cantons/zh/bobsleigh.txt): 2 Einträge
+- [Boccia](https://ojou.ch/llms/de/cantons/zh/petanque.txt): 20 Einträge
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/zh/archery.txt): 17 Einträge
+- [Bowling](https://ojou.ch/llms/de/cantons/zh/bowling.txt): 7 Einträge
+- [Boxen](https://ojou.ch/llms/de/cantons/zh/boxing.txt): 21 Einträge
+- [Circus](https://ojou.ch/llms/de/cantons/zh/circus.txt): 15 Einträge
+- [Cricket](https://ojou.ch/llms/de/cantons/zh/cricket.txt): 6 Einträge
+- [Curling](https://ojou.ch/llms/de/cantons/zh/curling.txt): 37 Einträge
+- [Darts](https://ojou.ch/llms/de/cantons/zh/darts.txt): 15 Einträge
+- [Eisbahn](https://ojou.ch/llms/de/cantons/zh/ice-rink.txt): 18 Einträge
+- [Eishockey](https://ojou.ch/llms/de/cantons/zh/ice-hockey.txt): 159 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/zh/ice-skating.txt): 36 Einträge
+- [Faustball](https://ojou.ch/llms/de/cantons/zh/fistball.txt): 21 Einträge
+- [Fechten](https://ojou.ch/llms/de/cantons/zh/fencing.txt): 14 Einträge
+- [Fischen](https://ojou.ch/llms/de/cantons/zh/fishing.txt): 27 Einträge
+- [Fitness](https://ojou.ch/llms/de/cantons/zh/fitness.txt): 27 Einträge
+- [Fitnessparcours](https://ojou.ch/llms/de/cantons/zh/health-parcours.txt): 20 Einträge
+- [Flugsport](https://ojou.ch/llms/de/cantons/zh/air-sports.txt): 12 Einträge
+- [Fotografie](https://ojou.ch/llms/de/cantons/zh/photography.txt): 1 Eintrag
+- [Fussball](https://ojou.ch/llms/de/cantons/zh/football.txt): 183 Einträge
+- [Golf](https://ojou.ch/llms/de/cantons/zh/golf.txt): 20 Einträge
+- [Handball](https://ojou.ch/llms/de/cantons/zh/handball.txt): 54 Einträge
+- [Hornussen](https://ojou.ch/llms/de/cantons/zh/hornussen.txt): 10 Einträge
+- [Hunting](https://ojou.ch/llms/de/cantons/zh/hunting.txt): 22 Einträge
+- [Inlinehockey](https://ojou.ch/llms/de/cantons/zh/inline-hockey.txt): 24 Einträge
+- [Judo](https://ojou.ch/llms/de/cantons/zh/judo.txt): 39 Einträge
+- [Kanu](https://ojou.ch/llms/de/cantons/zh/canoeing.txt): 8 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/zh/karate.txt): 132 Einträge
+- [Kickboxen](https://ojou.ch/llms/de/cantons/zh/kickboxing.txt): 8 Einträge
+- [Klettern](https://ojou.ch/llms/de/cantons/zh/climbing.txt): 2 Einträge
+- [Korbball](https://ojou.ch/llms/de/cantons/zh/korbball.txt): 3 Einträge
+- [Lacrosse](https://ojou.ch/llms/de/cantons/zh/lacrosse.txt): 1 Eintrag
+- [Langlauf](https://ojou.ch/llms/de/cantons/zh/cross-country-skiing.txt): 3 Einträge
+- [Laufen](https://ojou.ch/llms/de/cantons/zh/running.txt): 12 Einträge
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/zh/athletics.txt): 30 Einträge
+- [Martial arts](https://ojou.ch/llms/de/cantons/zh/martial-arts.txt): 64 Einträge
+- [Minigolf](https://ojou.ch/llms/de/cantons/zh/minigolf.txt): 8 Einträge
+- [Motocross](https://ojou.ch/llms/de/cantons/zh/motocross.txt): 4 Einträge
+- [Mountainbike](https://ojou.ch/llms/de/cantons/zh/mountain-biking.txt): 24 Einträge
+- [Musik](https://ojou.ch/llms/de/cantons/zh/music.txt): 1073 Einträge
+- [Nordic Walking](https://ojou.ch/llms/de/cantons/zh/nordic-walking.txt): 10 Einträge
+- [Orientierungslauf](https://ojou.ch/llms/de/cantons/zh/orienteering.txt): 15 Einträge
+- [Outdoor-Fitness](https://ojou.ch/llms/de/cantons/zh/outdoor-gym.txt): 33 Einträge
+- [Padel](https://ojou.ch/llms/de/cantons/zh/padel.txt): 2 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/zh/scouts.txt): 287 Einträge
+- [Pilates](https://ojou.ch/llms/de/cantons/zh/pilates.txt): 1 Eintrag
+- [Pontoniers](https://ojou.ch/llms/de/cantons/zh/pontoniers.txt): 12 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/zh/pump-track.txt): 27 Einträge
+- [Radsport](https://ojou.ch/llms/de/cantons/zh/cycling.txt): 120 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/zh/equestrian.txt): 57 Einträge
+- [Rhönrad](https://ojou.ch/llms/de/cantons/zh/wheel-gymnastics.txt): 1 Eintrag
+- [Ringen](https://ojou.ch/llms/de/cantons/zh/wrestling.txt): 19 Einträge
+- [Roller sports](https://ojou.ch/llms/de/cantons/zh/roller-sports.txt): 11 Einträge
+- [Rollsport](https://ojou.ch/llms/de/cantons/zh/roller-sports.txt): 1 Eintrag
+- [Rudern](https://ojou.ch/llms/de/cantons/zh/rowing.txt): 28 Einträge
+- [Rugby](https://ojou.ch/llms/de/cantons/zh/rugby.txt): 6 Einträge
+- [Schach](https://ojou.ch/llms/de/cantons/zh/chess.txt): 36 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/zh/shooting.txt): 833 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/zh/swimming.txt): 201 Einträge
+- [Segeln](https://ojou.ch/llms/de/cantons/zh/sailing.txt): 27 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/zh/skate-park.txt): 47 Einträge
+- [Ski](https://ojou.ch/llms/de/cantons/zh/skiing.txt): 82 Einträge
+- [Snowboard](https://ojou.ch/llms/de/cantons/zh/snowboarding.txt): 10 Einträge
+- [Squash](https://ojou.ch/llms/de/cantons/zh/squash.txt): 1 Eintrag
+- [Squash and padel](https://ojou.ch/llms/de/cantons/zh/squash-and-padel.txt): 25 Einträge
+- [Synchronschwimmen](https://ojou.ch/llms/de/cantons/zh/artistic-swimming.txt): 1 Eintrag
+- [Taekwondo](https://ojou.ch/llms/de/cantons/zh/taekwondo.txt): 10 Einträge
+- [Tai Chi](https://ojou.ch/llms/de/cantons/zh/tai-chi.txt): 4 Einträge
+- [Tanz](https://ojou.ch/llms/de/cantons/zh/dance.txt): 135 Einträge
+- [Tauchen](https://ojou.ch/llms/de/cantons/zh/scuba-diving.txt): 4 Einträge
+- [Tennis](https://ojou.ch/llms/de/cantons/zh/tennis.txt): 292 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/zh/theatre.txt): 122 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/zh/table-tennis.txt): 73 Einträge
+- [Trampolin](https://ojou.ch/llms/de/cantons/zh/trampoline.txt): 1 Eintrag
+- [Triathlon](https://ojou.ch/llms/de/cantons/zh/triathlon.txt): 10 Einträge
+- [Turnen](https://ojou.ch/llms/de/cantons/zh/gymnastics.txt): 1349 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/zh/floorball.txt): 128 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/zh/volleyball.txt): 151 Einträge
+- [Wandern](https://ojou.ch/llms/de/cantons/zh/hiking.txt): 23 Einträge
+- [Wasserball](https://ojou.ch/llms/de/cantons/zh/water-polo.txt): 9 Einträge
+- [Wasserspringen](https://ojou.ch/llms/de/cantons/zh/diving.txt): 27 Einträge
+- [Water sports](https://ojou.ch/llms/de/cantons/zh/water-sports.txt): 12 Einträge
+- [Yoga](https://ojou.ch/llms/de/cantons/zh/yoga.txt): 4 Einträge
+- [Zeichnen und Malen](https://ojou.ch/llms/de/cantons/zh/art.txt): 1 Eintrag

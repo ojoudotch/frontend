@@ -8,17 +8,15 @@ Also look at: [Basketball](https://ojou.ch/llms/en/activities/basketball.txt), [
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/volleyball/1.txt): 58 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/volleyball/2.txt): 23 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/volleyball/3.txt): 117 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/volleyball/4.txt): 34 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/volleyball/5.txt): 60 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/volleyball/6.txt): 53 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/volleyball/7.txt): 13 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/volleyball/8.txt): 114 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/volleyball/9.txt): 28 listings
-- [No address (part 1 of 5)](https://ojou.ch/llms/en/activities/volleyball/no-address-1.txt): 212 listings
-- [No address (part 2 of 5)](https://ojou.ch/llms/en/activities/volleyball/no-address-2.txt): 225 listings
-- [No address (part 3 of 5)](https://ojou.ch/llms/en/activities/volleyball/no-address-3.txt): 243 listings
-- [No address (part 4 of 5)](https://ojou.ch/llms/en/activities/volleyball/no-address-4.txt): 224 listings
-- [No address (part 5 of 5)](https://ojou.ch/llms/en/activities/volleyball/no-address-5.txt): 68 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/volleyball/1.txt): 171 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/volleyball/2.txt): 55 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/volleyball/3-1.txt): 212 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/volleyball/3-2.txt): 26 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/volleyball/4.txt): 141 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/volleyball/5.txt): 152 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/volleyball/6.txt): 150 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/volleyball/7.txt): 49 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 2)](https://ojou.ch/llms/en/activities/volleyball/8-1.txt): 214 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 2)](https://ojou.ch/llms/en/activities/volleyball/8-2.txt): 58 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/volleyball/9.txt): 93 listings
+- [No address](https://ojou.ch/llms/en/activities/volleyball/no-address.txt): 151 listings

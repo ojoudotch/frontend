@@ -1,9 +1,12 @@
 # Pattinaggio su Ojou: Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia
 
-> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 41 annunci, ordinati per codice postale.
+> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 55 annunci, ordinati per codice postale.
+
+### Eislauf Club Heuried Zürich (società o organizzazione)
+- Indirizzo: Eishalle Heuried, Wasserschöpfi 71, Zürich
+- Su Ojou: https://ojou.ch/it/scheda/?id=wtFBir8kFSgo9Lmwc5W32Q
 
 ### Eislauf Club Zürich (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn Dolder, Zürich
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/zurich/609/278853
 - Su Ojou: https://ojou.ch/it/scheda/?id=bjpsBcUt-Bl9-R5ih9Harg
@@ -29,22 +32,12 @@
 - Descrizione: Indoor rink. Home rink of Zürcher SC. Sources: https://www.sihf.ch/de/game-center/club/teams/101334 https://www.openstreetmap.org/way/185571761 https://www.openstreetmap.org/way/185581142 https://www.openstreetmap.org/way/769641739 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=eyl9fsPtySsH-SAqYWQ0Ew
 
-### Eislauf Club Heuried Zürich (società o organizzazione)
-- Attività: Pattinaggio
-- Indirizzo: Eishalle Heuried, Wasserschöpfi 71, Zürich
-- Su Ojou: https://ojou.ch/it/scheda/?id=wtFBir8kFSgo9Lmwc5W32Q
-
 ### Kunsteisbahn Heuried (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Wasserschöpfi 71, 8055 Zürich
 - Sito web: https://www.stadt-zuerich.ch/ssd/de/index/sport/eislaufen/heuried.html
 - Descrizione: Indoor rink. Home rink of Absolut Zürich, Die Toten Hosen, HC Condors, Kloten Sharks. Sources: https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=22 https://www.openstreetmap.org/way/96846092 https://www.openstreetmap.org/way/383620585 https://www.openstreetmap.org/way/383620...
 - Su Ojou: https://ojou.ch/it/scheda/?id=wDrjb_O1TSJl5KkX8PI6rQ
-
-### Bülacher Eislaufclub BEC (società o organizzazione)
-- Attività: Pattinaggio
-- Indirizzo: Eishalle Erlen, Niederhaslistrasse 20, Niederglatt
-- Su Ojou: https://ojou.ch/it/scheda/?id=BNxm_DBn8hAp2NrncozDdA
 
 ### Eishalle Erlen (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -53,17 +46,18 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=gYoAjsRaUdgknViJj4uGYQ
 
 ### Eislaufclub Dielsdorf (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Eishalle Erlen, Niederhaslistrasse 20, Dielsdorf
 - Su Ojou: https://ojou.ch/it/scheda/?id=ai4ucOgjUSmuPqZGLALX_Q
 
+### Bülacher Eislaufclub BEC (società o organizzazione)
+- Indirizzo: Eishalle Erlen, Niederhaslistrasse 20, Niederglatt
+- Su Ojou: https://ojou.ch/it/scheda/?id=BNxm_DBn8hAp2NrncozDdA
+
 ### Bülacher Eislaufclub - BEC (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Hirslen, Bülach
 - Su Ojou: https://ojou.ch/it/scheda/?id=xyp4Owf4rbhRUy_nSDy15A
 
 ### Bülacher Eislaufclub BEC Externer Link wird in einem neuen Fenster geöffnet. (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Hirslen, 8180 Bülach
 - Sito web: https://buelacher-eislaufclub.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=vw_xlb_tXoo6fu6-jyZLxg
@@ -81,10 +75,27 @@
 - Descrizione: Indoor rink. Home rink of EHC Gipfelstürmer, EHC Schaffhausen, HC Winti Lions. Sources: https://www.sihf.ch/de/game-center/club/teams/101065 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=18 https://www.openstreetmap.org/way/25787339 https://www.openstreetmap.org/way/2578...
 - Su Ojou: https://ojou.ch/it/scheda/?id=SekWrm7qNiAvisEQAwcnQw
 
+### Eislaufgemeinschaft Schaffhausen (società o organizzazione)
+- Indirizzo: Wagenhausen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wagenhausen/6121/148576
+- Su Ojou: https://ojou.ch/it/scheda/?id=7i--LmWp3fgJC4btfN71hg
+
+### Eisclub Steckborn (società o organizzazione)
+- Indirizzo: Steckborn
+- Su Ojou: https://ojou.ch/it/scheda/?id=oeuQZM_RxnUe4mG1p8T2XQ
+
 ### Eisclub Kreuzlingen (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Bodensee Arena, Seestrasse 11b, Kreuzlingen
 - Su Ojou: https://ojou.ch/it/scheda/?id=cZVZjFMDt0Jp5mEPbdAhqg
+
+### Eislauf Club Kloten (società o organizzazione)
+- Indirizzo: Kloten
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/kloten/189/151328
+- Su Ojou: https://ojou.ch/it/scheda/?id=fx2nvh0G8H0sQgk-j1DrQA
+
+### Eislauf-Club Kloten (società o organizzazione)
+- Indirizzo: Kloten
+- Su Ojou: https://ojou.ch/it/scheda/?id=8ckwc9CLXebP5UumbaKD5A
 
 ### SWISS Arena (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -100,21 +111,23 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=uXNh_nrpQf5VG_bQUb0VTg
 
 ### Eislaufclub Illnau-Effretikon ECIE (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Illnau-Effretikon
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/illnau-effretikon/677/152348
 - Su Ojou: https://ojou.ch/it/scheda/?id=_YfEGR3gxFHWQP-hJPrJ5g
-
-### Eislaufschule Wallisellen (società o organizzazione)
-- Attività: Pattinaggio
-- Indirizzo: Volketswil
-- Su Ojou: https://ojou.ch/it/scheda/?id=j19uL-4mGLZRynuXQFdjYg
 
 ### Kunsteisbahn im Sportzentrum Eselriet (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Sportplatzstrasse 4, 8307 Effretikon
 - Descrizione: Indoor rink. Home rink of EHC Illnau-Effretikon, Red Devils, Snus Brothers, Sportclub Nänikon, Team Grafstal. Sources: https://www.sihf.ch/de/game-center/club/teams/101039 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=7 https://www.openstreetmap.org/way/87923048 https://...
 - Su Ojou: https://ojou.ch/it/scheda/?id=AGAhDTGPTRKWIYdhBTDE_g
+
+### Eislauf-Club Bäretswil (Hittnau) (società o organizzazione)
+- Indirizzo: Hittnau
+- Su Ojou: https://ojou.ch/it/scheda/?id=FVjFv6yQtRPtAYG72oBZ9g
+
+### Eislauf-Club Bäretswil (società o organizzazione)
+- Indirizzo: Bäretswil
+- Su Ojou: https://ojou.ch/it/scheda/?id=rgCzw_FyAMOa1gtBYqxClA
 
 ### Eishalle Deutweg (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -137,10 +150,17 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=mNb4MBonuoDKk-IF44OT7A
 
 ### Eislaufclub Weinfelden (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Skating und Sport gmbh, Amriswilerstrasse 59, Weinfelden
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/weinfelden/6149/167344
 - Su Ojou: https://ojou.ch/it/scheda/?id=sxY1Nlc4rxpeCeXzK6E-7w
+
+### Eislaufclub (società o organizzazione)
+- Indirizzo: Langrickenbach
+- Su Ojou: https://ojou.ch/it/scheda/?id=NpqXXL4HyYZqKh8-4lInLQ
+
+### Eislaufclub Kreuzlingen (società o organizzazione)
+- Indirizzo: Langrickenbach
+- Su Ojou: https://ojou.ch/it/scheda/?id=3S6IbD7dmH4eah8v57sgjQ
 
 ### Eisbahn Romanshorn (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -149,7 +169,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=l0t2j79vBIV3kkSi9jETfg
 
 ### Dübendorfer Eislaufclub (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn Im Chreis (Aussenfeld), Dübendorf
 - Su Ojou: https://ojou.ch/it/scheda/?id=XfLy-FBlJpZmlH2I3bxbXg
 
@@ -160,12 +179,25 @@
 - Descrizione: Indoor rink. Home rink of Cargo Ducks, EHC Blau-Weiss Dübendorf, EHC Dübendorf, EHC Gletscherspalter. Sources: https://www.sihf.ch/de/game-center/club/teams/101021 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=44 https://www.openstreetmap.org/way/21404982 https://www.ope...
 - Su Ojou: https://ojou.ch/it/scheda/?id=2N2JmVzcOT9psYNMrc2KBQ
 
+### Eislaufschule Wallisellen (società o organizzazione)
+- Indirizzo: Volketswil
+- Su Ojou: https://ojou.ch/it/scheda/?id=j19uL-4mGLZRynuXQFdjYg
+
+### Elzo Eislaufclub Zürcher Oberland (società o organizzazione)
+- Indirizzo: Wetzikon (ZH)
+- Descrizione: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Su Ojou: https://ojou.ch/it/scheda/?id=LiJcmbNUei5aMGoTW5lv-A
+
 ### Kunsteisbahn Wetzikon (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Rapperswilerstrasse 63, 8620 Wetzikon
 - Sito web: https://www.wetzikon.ch/stadtleben/sport/sf/kunsteisbahn
 - Descrizione: Indoor rink. Home rink of Cat Lake City Flyers, EHC Uster, EHC Wetzikon, EHC Züri Devils, EHC Züri Wolves, HC Sihltalrangers, SC Blue Eagles. Sources: https://www.sihf.ch/de/game-center/club/teams/101077 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=46 https://www.openst...
 - Su Ojou: https://ojou.ch/it/scheda/?id=xhKPvaDU5G9HelnF2DvANQ
+
+### Eislaufclub Rapperswil-Jona (società o organizzazione)
+- Indirizzo: Rapperswil-Jona
+- Su Ojou: https://ojou.ch/it/scheda/?id=HJCZOGhSFknkpzWx00Uafg
 
 ### St.Galler Kantonalbank Arena (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
@@ -174,7 +206,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=X4f_bfFXjdd4sWLEHAnylQ
 
 ### Eislauf-Club Küsnacht (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn Seehotel Sonne, Küsnacht (ZH)
 - Su Ojou: https://ojou.ch/it/scheda/?id=pwapF6eXBhbizACLBxnBHQ
 
@@ -197,12 +228,10 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=svuxiQbzjZJvFyevZB08Sw
 
 ### Glarner Eislauf-Club (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn, Glarus
 - Su Ojou: https://ojou.ch/it/scheda/?id=JPHbXwBCGGNMo41ot-xiOA
 
 ### Glarner Eislaufclub (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn, Glarus
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/glarus/2661/181568
 - Su Ojou: https://ojou.ch/it/scheda/?id=KWy3cHdY_54luJ1OXC5XHA
@@ -214,9 +243,12 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=5LB7fkS59SKMH3DX9BfzCg
 
 ### Eislauf−Club Thalwil (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Eisbahn Brand, Thalwil
 - Su Ojou: https://ojou.ch/it/scheda/?id=5gxD7uprl_om6IE1jutbCA
+
+### CP-Workout (società o organizzazione)
+- Indirizzo: Horgen
+- Su Ojou: https://ojou.ch/it/scheda/?id=GFPznjde5GkBmeJcRiYKIQ
 
 ### Eisbahn Wädi (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -226,7 +258,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=hD-M8jU_l10LCN02lSISTA
 
 ### Eislaufclub Wollerau (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: FARFAR ICE CAMP, Erlenmoosweg 15, Wollerau
 - Su Ojou: https://ojou.ch/it/scheda/?id=MQ-P3qXueZbuobGt4im6xQ
 
@@ -242,9 +273,24 @@
 - Descrizione: Outdoor rink. Sources: https://www.openstreetmap.org/way/193024252 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eispark-brueel-einsiedeln/
 - Su Ojou: https://ojou.ch/it/scheda/?id=5JFWJ9sQo1lK6LZ8EQeJlg
 
+### Eislaufgemeinschaft SEG Eishockey (società o organizzazione)
+- Attività: Hockey su ghiaccio, Pattinaggio
+- Indirizzo: Mels
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/mels/4389/190644
+- Su Ojou: https://ojou.ch/it/scheda/?id=NJQggWBoL6Y_SJU3-IDC4w
+
+### Eislauf-Club Urdorf (società o organizzazione)
+- Indirizzo: Urdorf
+- Su Ojou: https://ojou.ch/it/scheda/?id=MPg7QYGwxRQ6Vik4-gI6qQ
+
 ### Kunsteisbahn Weihermatt (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
 - Indirizzo: Weihermattstrasse 60, 8902 Urdorf
 - Sito web: https://www.cclimmattal.ch/
 - Descrizione: Indoor rink. Home rink of EHC Urdorf, The Pinguins. Sources: https://www.sihf.ch/de/game-center/club/teams/101076 https://www.zep.ch/index.php?target=saison&subtarget=teamdetails&teamid=12 https://www.openstreetmap.org/way/163641244 https://www.openstreetmap.org/way/240500273 https://skateconnect...
 - Su Ojou: https://ojou.ch/it/scheda/?id=8Bcv_l8vYM7nxAcuCpgrnA
+
+### Eislauf Club Urdorf (società o organizzazione)
+- Indirizzo: Aeugst am Albis
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aeugst-am-albis/25/192848
+- Su Ojou: https://ojou.ch/it/scheda/?id=zR8yAyHrrQywV0u63QTsKw

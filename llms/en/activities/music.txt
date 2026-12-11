@@ -8,55 +8,50 @@ Also look at: [Dance](https://ojou.ch/llms/en/activities/dance.txt), [Theatre](h
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/music/1-1.txt): 149 listings
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/music/1-2.txt): 141 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/music/2.txt): 26 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/music/3.txt): 115 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/music/4.txt): 74 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/music/5.txt): 39 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/music/6.txt): 99 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/music/7.txt): 53 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/music/8.txt): 124 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/music/9.txt): 37 listings
-- [No address (part 1 of 42)](https://ojou.ch/llms/en/activities/music/no-address-1.txt): 221 listings
-- [No address (part 2 of 42)](https://ojou.ch/llms/en/activities/music/no-address-2.txt): 221 listings
-- [No address (part 3 of 42)](https://ojou.ch/llms/en/activities/music/no-address-3.txt): 216 listings
-- [No address (part 4 of 42)](https://ojou.ch/llms/en/activities/music/no-address-4.txt): 209 listings
-- [No address (part 5 of 42)](https://ojou.ch/llms/en/activities/music/no-address-5.txt): 204 listings
-- [No address (part 6 of 42)](https://ojou.ch/llms/en/activities/music/no-address-6.txt): 226 listings
-- [No address (part 7 of 42)](https://ojou.ch/llms/en/activities/music/no-address-7.txt): 223 listings
-- [No address (part 8 of 42)](https://ojou.ch/llms/en/activities/music/no-address-8.txt): 212 listings
-- [No address (part 9 of 42)](https://ojou.ch/llms/en/activities/music/no-address-9.txt): 214 listings
-- [No address (part 10 of 42)](https://ojou.ch/llms/en/activities/music/no-address-10.txt): 209 listings
-- [No address (part 11 of 42)](https://ojou.ch/llms/en/activities/music/no-address-11.txt): 236 listings
-- [No address (part 12 of 42)](https://ojou.ch/llms/en/activities/music/no-address-12.txt): 235 listings
-- [No address (part 13 of 42)](https://ojou.ch/llms/en/activities/music/no-address-13.txt): 241 listings
-- [No address (part 14 of 42)](https://ojou.ch/llms/en/activities/music/no-address-14.txt): 225 listings
-- [No address (part 15 of 42)](https://ojou.ch/llms/en/activities/music/no-address-15.txt): 213 listings
-- [No address (part 16 of 42)](https://ojou.ch/llms/en/activities/music/no-address-16.txt): 216 listings
-- [No address (part 17 of 42)](https://ojou.ch/llms/en/activities/music/no-address-17.txt): 213 listings
-- [No address (part 18 of 42)](https://ojou.ch/llms/en/activities/music/no-address-18.txt): 240 listings
-- [No address (part 19 of 42)](https://ojou.ch/llms/en/activities/music/no-address-19.txt): 229 listings
-- [No address (part 20 of 42)](https://ojou.ch/llms/en/activities/music/no-address-20.txt): 213 listings
-- [No address (part 21 of 42)](https://ojou.ch/llms/en/activities/music/no-address-21.txt): 214 listings
-- [No address (part 22 of 42)](https://ojou.ch/llms/en/activities/music/no-address-22.txt): 229 listings
-- [No address (part 23 of 42)](https://ojou.ch/llms/en/activities/music/no-address-23.txt): 245 listings
-- [No address (part 24 of 42)](https://ojou.ch/llms/en/activities/music/no-address-24.txt): 246 listings
-- [No address (part 25 of 42)](https://ojou.ch/llms/en/activities/music/no-address-25.txt): 246 listings
-- [No address (part 26 of 42)](https://ojou.ch/llms/en/activities/music/no-address-26.txt): 224 listings
-- [No address (part 27 of 42)](https://ojou.ch/llms/en/activities/music/no-address-27.txt): 249 listings
-- [No address (part 28 of 42)](https://ojou.ch/llms/en/activities/music/no-address-28.txt): 249 listings
-- [No address (part 29 of 42)](https://ojou.ch/llms/en/activities/music/no-address-29.txt): 232 listings
-- [No address (part 30 of 42)](https://ojou.ch/llms/en/activities/music/no-address-30.txt): 207 listings
-- [No address (part 31 of 42)](https://ojou.ch/llms/en/activities/music/no-address-31.txt): 212 listings
-- [No address (part 32 of 42)](https://ojou.ch/llms/en/activities/music/no-address-32.txt): 209 listings
-- [No address (part 33 of 42)](https://ojou.ch/llms/en/activities/music/no-address-33.txt): 230 listings
-- [No address (part 34 of 42)](https://ojou.ch/llms/en/activities/music/no-address-34.txt): 230 listings
-- [No address (part 35 of 42)](https://ojou.ch/llms/en/activities/music/no-address-35.txt): 213 listings
-- [No address (part 36 of 42)](https://ojou.ch/llms/en/activities/music/no-address-36.txt): 218 listings
-- [No address (part 37 of 42)](https://ojou.ch/llms/en/activities/music/no-address-37.txt): 231 listings
-- [No address (part 38 of 42)](https://ojou.ch/llms/en/activities/music/no-address-38.txt): 228 listings
-- [No address (part 39 of 42)](https://ojou.ch/llms/en/activities/music/no-address-39.txt): 213 listings
-- [No address (part 40 of 42)](https://ojou.ch/llms/en/activities/music/no-address-40.txt): 222 listings
-- [No address (part 41 of 42)](https://ojou.ch/llms/en/activities/music/no-address-41.txt): 223 listings
-- [No address (part 42 of 42)](https://ojou.ch/llms/en/activities/music/no-address-42.txt): 26 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 7)](https://ojou.ch/llms/en/activities/music/1-1.txt): 192 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 7)](https://ojou.ch/llms/en/activities/music/1-2.txt): 206 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 3 of 7)](https://ojou.ch/llms/en/activities/music/1-3.txt): 201 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 4 of 7)](https://ojou.ch/llms/en/activities/music/1-4.txt): 202 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 5 of 7)](https://ojou.ch/llms/en/activities/music/1-5.txt): 196 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 6 of 7)](https://ojou.ch/llms/en/activities/music/1-6.txt): 204 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 7 of 7)](https://ojou.ch/llms/en/activities/music/1-7.txt): 28 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel (part 1 of 2)](https://ojou.ch/llms/en/activities/music/2-1.txt): 230 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel (part 2 of 2)](https://ojou.ch/llms/en/activities/music/2-2.txt): 86 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 7)](https://ojou.ch/llms/en/activities/music/3-1.txt): 239 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 7)](https://ojou.ch/llms/en/activities/music/3-2.txt): 224 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 3 of 7)](https://ojou.ch/llms/en/activities/music/3-3.txt): 230 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 4 of 7)](https://ojou.ch/llms/en/activities/music/3-4.txt): 230 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 5 of 7)](https://ojou.ch/llms/en/activities/music/3-5.txt): 243 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 6 of 7)](https://ojou.ch/llms/en/activities/music/3-6.txt): 229 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 7 of 7)](https://ojou.ch/llms/en/activities/music/3-7.txt): 190 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 1 of 5)](https://ojou.ch/llms/en/activities/music/4-1.txt): 225 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 2 of 5)](https://ojou.ch/llms/en/activities/music/4-2.txt): 243 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 3 of 5)](https://ojou.ch/llms/en/activities/music/4-3.txt): 246 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 4 of 5)](https://ojou.ch/llms/en/activities/music/4-4.txt): 259 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 5 of 5)](https://ojou.ch/llms/en/activities/music/4-5.txt): 147 listings
+- [Postal codes 5000-5999: Aargau (part 1 of 4)](https://ojou.ch/llms/en/activities/music/5-1.txt): 241 listings
+- [Postal codes 5000-5999: Aargau (part 2 of 4)](https://ojou.ch/llms/en/activities/music/5-2.txt): 248 listings
+- [Postal codes 5000-5999: Aargau (part 3 of 4)](https://ojou.ch/llms/en/activities/music/5-3.txt): 243 listings
+- [Postal codes 5000-5999: Aargau (part 4 of 4)](https://ojou.ch/llms/en/activities/music/5-4.txt): 56 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 7)](https://ojou.ch/llms/en/activities/music/6-1.txt): 264 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 7)](https://ojou.ch/llms/en/activities/music/6-2.txt): 244 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 3 of 7)](https://ojou.ch/llms/en/activities/music/6-3.txt): 220 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 4 of 7)](https://ojou.ch/llms/en/activities/music/6-4.txt): 245 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 5 of 7)](https://ojou.ch/llms/en/activities/music/6-5.txt): 262 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 6 of 7)](https://ojou.ch/llms/en/activities/music/6-6.txt): 237 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 7 of 7)](https://ojou.ch/llms/en/activities/music/6-7.txt): 91 listings
+- [Postal codes 7000-7999: Graubünden (part 1 of 2)](https://ojou.ch/llms/en/activities/music/7-1.txt): 271 listings
+- [Postal codes 7000-7999: Graubünden (part 2 of 2)](https://ojou.ch/llms/en/activities/music/7-2.txt): 224 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 8)](https://ojou.ch/llms/en/activities/music/8-1.txt): 252 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 8)](https://ojou.ch/llms/en/activities/music/8-2.txt): 238 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 8)](https://ojou.ch/llms/en/activities/music/8-3.txt): 253 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 4 of 8)](https://ojou.ch/llms/en/activities/music/8-4.txt): 246 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 5 of 8)](https://ojou.ch/llms/en/activities/music/8-5.txt): 241 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 6 of 8)](https://ojou.ch/llms/en/activities/music/8-6.txt): 244 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 7 of 8)](https://ojou.ch/llms/en/activities/music/8-7.txt): 263 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 8 of 8)](https://ojou.ch/llms/en/activities/music/8-8.txt): 237 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 1 of 4)](https://ojou.ch/llms/en/activities/music/9-1.txt): 266 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 2 of 4)](https://ojou.ch/llms/en/activities/music/9-2.txt): 257 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 3 of 4)](https://ojou.ch/llms/en/activities/music/9-3.txt): 260 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland (part 4 of 4)](https://ojou.ch/llms/en/activities/music/9-4.txt): 92 listings
+- [No address](https://ojou.ch/llms/en/activities/music/no-address.txt): 124 listings

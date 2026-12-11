@@ -8,18 +8,16 @@ Also look at: [Snowboarding](https://ojou.ch/llms/en/activities/snowboarding.txt
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/skiing/1.txt): 82 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/skiing/2.txt): 12 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/skiing/3.txt): 64 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/skiing/4.txt): 15 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/skiing/5.txt): 5 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/skiing/6.txt): 54 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/skiing/7.txt): 33 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/skiing/8.txt): 46 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/skiing/9.txt): 22 listings
-- [No address (part 1 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-1.txt): 205 listings
-- [No address (part 2 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-2.txt): 205 listings
-- [No address (part 3 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-3.txt): 196 listings
-- [No address (part 4 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-4.txt): 215 listings
-- [No address (part 5 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-5.txt): 220 listings
-- [No address (part 6 of 6)](https://ojou.ch/llms/en/activities/skiing/no-address-6.txt): 49 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/skiing/1-1.txt): 211 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/skiing/1-2.txt): 78 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/skiing/2.txt): 64 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/skiing/3-1.txt): 214 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/skiing/3-2.txt): 61 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/skiing/4.txt): 68 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/skiing/5.txt): 43 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 2)](https://ojou.ch/llms/en/activities/skiing/6-1.txt): 220 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 2)](https://ojou.ch/llms/en/activities/skiing/6-2.txt): 41 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/skiing/7.txt): 147 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/skiing/8.txt): 177 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/skiing/9.txt): 98 listings
+- [No address](https://ojou.ch/llms/en/activities/skiing/no-address.txt): 1 listing

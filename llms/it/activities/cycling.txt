@@ -8,15 +8,13 @@ Vedi anche: [Mountain bike](https://ojou.ch/llms/it/activities/mountain-biking.t
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/cycling/1.txt): 16 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/cycling/2.txt): 7 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/cycling/3.txt): 13 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/cycling/4.txt): 6 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/cycling/5.txt): 8 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/cycling/6.txt): 10 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/cycling/7.txt): 3 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/cycling/8.txt): 20 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/cycling/9.txt): 5 annunci
-- [Senza indirizzo (parte 1 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-1.txt): 215 annunci
-- [Senza indirizzo (parte 2 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-2.txt): 238 annunci
-- [Senza indirizzo (parte 3 di 3)](https://ojou.ch/llms/it/activities/cycling/no-address-3.txt): 192 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/cycling/1.txt): 52 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/cycling/2.txt): 22 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/cycling/3.txt): 69 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/cycling/4.txt): 102 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/cycling/5.txt): 103 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/cycling/6.txt): 102 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/cycling/7.txt): 17 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/cycling/8.txt): 193 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/cycling/9.txt): 54 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/cycling/no-address.txt): 19 annunci

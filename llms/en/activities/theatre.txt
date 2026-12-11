@@ -8,14 +8,12 @@ Also look at: [Music](https://ojou.ch/llms/en/activities/music.txt), [Dance](htt
 
 ## By region
 
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/theatre/3.txt): 4 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/theatre/4.txt): 1 listing
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/theatre/5.txt): 2 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/theatre/6.txt): 3 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/theatre/8.txt): 3 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/theatre/9.txt): 1 listing
-- [No address (part 1 of 5)](https://ojou.ch/llms/en/activities/theatre/no-address-1.txt): 213 listings
-- [No address (part 2 of 5)](https://ojou.ch/llms/en/activities/theatre/no-address-2.txt): 217 listings
-- [No address (part 3 of 5)](https://ojou.ch/llms/en/activities/theatre/no-address-3.txt): 219 listings
-- [No address (part 4 of 5)](https://ojou.ch/llms/en/activities/theatre/no-address-4.txt): 210 listings
-- [No address (part 5 of 5)](https://ojou.ch/llms/en/activities/theatre/no-address-5.txt): 5 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/theatre/1.txt): 75 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/theatre/2.txt): 24 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/theatre/3.txt): 120 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/theatre/4.txt): 97 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/theatre/5.txt): 76 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/theatre/6.txt): 166 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/theatre/7.txt): 53 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/theatre/8.txt): 198 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/theatre/9.txt): 69 listings

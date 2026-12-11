@@ -1,40 +1,33 @@
 # Ice hockey on Ojou: Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel
 
-> Part of [Ice hockey on Ojou](https://ojou.ch/llms/en/activities/ice-hockey.txt). 38 listings, sorted by postal code.
+> Part of [Ice hockey on Ojou](https://ojou.ch/llms/en/activities/ice-hockey.txt). 85 listings, sorted by postal code.
 
 ### HC Neuchâtel Université (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Littoral, Neuchâtel
 - On Ojou: https://ojou.ch/en/listing/?id=UXE658xIb4EBkVdtfZ2cbg
 
 ### HC Neuchâtel Université Sàrl (club or organization)
-- Activities: Ice hockey
 - Address: Patinoires du Littoral (ancien), Quai Robert-Comtesse 4, 2000 Neuchâtel
 - About: Sources: https://www.sihf.ch/de/game-center/club/103051
 - On Ojou: https://ojou.ch/en/listing/?id=TgWGziRrSBSOe8Hlto-rKw
 
 ### HC Star Chaux-de-Fonds (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Littoral, Neuchâtel
 - On Ojou: https://ojou.ch/en/listing/?id=FaHtiqipE2Xr8P8pjcvmtw
 
 ### HC Université Neuchâtel (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Littoral, Neuchâtel
 - On Ojou: https://ojou.ch/en/listing/?id=f91-1Qm2J4VfH3-qHcqNcQ
 
 ### HC Val de Ruz (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Littoral, Neuchâtel
 - On Ojou: https://ojou.ch/en/listing/?id=qF5HGkMj1SNzdK5rPWC2Ng
 
 ### Neuchâtel Hockey Academy (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Littoral, Neuchâtel
 - On Ojou: https://ojou.ch/en/listing/?id=jXR3GJuUxnqZ6bbaHzEZkA
 
 ### Neuchâtel Young Sprinters (club or organization)
-- Activities: Ice hockey
 - Address: Patinoires du Littoral (ancien), Quai Robert-Comtesse 4, 2000 Neuchâtel
 - About: Sources: https://www.sihf.ch/de/game-center/club/103159
 - On Ojou: https://ojou.ch/en/listing/?id=Yp0z8Gi-p5shdmBHS_Vagg
@@ -45,6 +38,10 @@
 - About: Indoor rink. Home rink of EHC Ins, HC Neuchâtel Université, HC Val de Ruz, Neuchâtel Hockey Academy, Neuchâtel Young Sprinters. Sources: https://www.sihf.ch/de/game-center/club/teams/103022 https://www.sihf.ch/de/game-center/club/teams/103301 https://www.openstreetmap.org/node/11303970422 https:/...
 - On Ojou: https://ojou.ch/en/listing/?id=hwQ6BKVQZ_plFsRRN3iQDQ
 
+### HC Val-de-Ruz (club or organization)
+- Address: Val-de-Ruz
+- On Ojou: https://ojou.ch/en/listing/?id=EvpTqvNr7OwcY9QEKfkYug
+
 ### Fleurier Unihockey Club (club or organization)
 - Activities: Floorball, Ice hockey
 - Address: Patinoire de Fleurier, Val-de-Travers
@@ -52,13 +49,11 @@
 - On Ojou: https://ojou.ch/en/listing/?id=UD2eaY_vJ9Xag_0852XR9Q
 
 ### Hockey-Club Môtiers (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire de Fleurier, Val-de-Travers
 - About: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
 - On Ojou: https://ojou.ch/en/listing/?id=TCsWVGGPyeASlkSvAcTcAg
 
 ### Hockey-Club Noiraigue (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire de Fleurier, Val-de-Travers
 - About: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
 - On Ojou: https://ojou.ch/en/listing/?id=0zAl2PUGt490ccFxCGqrkw
@@ -70,6 +65,18 @@
 - About: Indoor rink. Home rink of CP Fleurier. Sources: https://www.sihf.ch/de/game-center/club/teams/103025 https://www.openstreetmap.org/way/41201647 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=VxDxlwpr7X1xpwaC9v5pww
 
+### HC Fém 74 Chamexpress Rebelles (club or organization)
+- Address: La Chaux-de-Fonds
+- On Ojou: https://ojou.ch/en/listing/?id=7l9HsolllUtkPLutY6H3iw
+
+### HC La Chaux-de-Fonds (club or organization)
+- Address: La Chaux-de-Fonds
+- On Ojou: https://ojou.ch/en/listing/?id=--xG0y6sP4fX894XaL9qtA
+
+### HC La Chaux-de-Fonds (LN) (club or organization)
+- Address: La Chaux-de-Fonds
+- On Ojou: https://ojou.ch/en/listing/?id=_RIs8cLiMpGWxwL5a8rKuQ
+
 ### Patinoire des Mélèzes (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Rue des Mélèzes 2, 2300 La Chaux-de-Fonds
@@ -77,8 +84,20 @@
 - About: Indoor rink. Home rink of HC La Chaux-de-Fonds, HC Star Chaux-de-Fonds. Sources: https://www.sihf.ch/de/game-center/club/teams/103012 https://www.openstreetmap.org/way/35590051 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=b7q60MFsBMoFPxgV2kqn7A
 
+### Hockey Club La Sagne (club or organization)
+- Address: La Sagne
+- About: Sources: https://www.lasagne.ch/decouverte/culture-sports-loisirs/societes-locales
+- On Ojou: https://ojou.ch/en/listing/?id=-CmzwiJQgJxW7X0lGtm0Ww
+
+### HC Les Ponts de Martel (club or organization)
+- Address: Les Ponts-de-Martel
+- On Ojou: https://ojou.ch/en/listing/?id=YhfOIyRxSHDCwEw0sQk1qA
+
+### HC Ponts-de-Martel (club or organization)
+- Address: Les Ponts-de-Martel
+- On Ojou: https://ojou.ch/en/listing/?id=zwG5QaFFvrQVu8JuVXwoPQ
+
 ### HCC Academy (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Bugnon, Rue du Bugnon, 2316 Les Ponts-de-Martel
 - About: Sources: https://www.sihf.ch/de/game-center/club/103011
 - On Ojou: https://ojou.ch/en/listing/?id=rVMWD6fgco0IXf-wLKVwDg
@@ -90,17 +109,14 @@
 - On Ojou: https://ojou.ch/en/listing/?id=oC2CbCbehLb3GM9dx3HMpg
 
 ### HC Franches - Montagnes (club or organization)
-- Activities: Ice hockey
 - Address: Saignelégier
 - On Ojou: https://ojou.ch/en/listing/?id=U-mKuhVxm_LXlrVJhtPQRw
 
 ### HC Les Enfers-Montfaucon (club or organization)
-- Activities: Ice hockey
 - Address: Saignelégier
 - On Ojou: https://ojou.ch/en/listing/?id=--hn666zUdy5uEH6L53yAQ
 
 ### Hockey Club des Franches-Montagnes (club or organization)
-- Activities: Ice hockey
 - Address: Saignelégier
 - Website: http://hcfm.ch/
 - About: Sources: https://www.saignelegier.ch/Loisirs-et-tourisme/Sport-et-activites
@@ -112,14 +128,35 @@
 - About: Indoor rink. Home rink of HC Franches-Montagnes, HC Les Enfers-Montfaucon. Sources: https://www.sihf.ch/de/game-center/club/teams/103065 https://www.openstreetmap.org/node/5799882570 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patinoire-du-centre-de-loi...
 - On Ojou: https://ojou.ch/en/listing/?id=jzEwedYDCEc8lyfyk3RZIQ
 
+### HC LEM Les Enfers-Montfaucon (club or organization)
+- Addresses: Montfaucon; Les Enfers
+- About: Sources: https://www.montfaucon.ch/societes-locales
+- On Ojou: https://ojou.ch/en/listing/?id=eJBPECj2H5crG6ar_tiEkQ
+
+### Equipe de Hockey sur glace LEM (club or organization)
+- Address: Les Enfers
+- On Ojou: https://ojou.ch/en/listing/?id=-ynlKH5eSvERESp8wvcRDw
+
 ### HC Le Locle (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire du Communal, Route du Communal 3, 2400 Le Locle
 - About: Sources: https://www.sihf.ch/de/game-center/club/103041 https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
 - On Ojou: https://ojou.ch/en/listing/?id=IH3gwfDCwSX4JVY3Bjh2lA
 
+### HC Les Brenets (club or organization)
+- Address: Le Locle
+- On Ojou: https://ojou.ch/en/listing/?id=QjcgvT7it1kqjoTmCkM8Pg
+
+### HC Vétérans (club or organization)
+- Address: Le Locle
+- About: Sources: https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=lC4CcXaEUxFRq2Zmkt2EJg
+
+### Le Locle HC (club or organization)
+- Address: Le Locle
+- About: Sources: https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=YoOsTR6uh9L97m5yB1-EAQ
+
 ### Offizielle Website (club or organization)
-- Activities: Ice hockey
 - Address: Le Locle
 - Website: https://www.tissotwatches.com/de-ch
 - On Ojou: https://ojou.ch/en/listing/?id=QDaRtrzO3t8OtKVZDjLS0A
@@ -130,11 +167,114 @@
 - About: Indoor rink. Home rink of HC Le Locle. Sources: https://www.sihf.ch/de/game-center/club/teams/103041 https://www.openstreetmap.org/way/35593205 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=2AIQllj__fPXMos9lPNsig
 
+### EHC Biel / HC Bienne (NL) (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=AuktfaG3NQhyrhEXWJawzA
+
+### EHC Biel / HC Bienne (NL) (Biel/Bienne) (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=AF-1BPtxQqbHgQcOYSVmfg
+
+### EHC Biel-Bienne (club or organization)
+- Address: Biel/Bienne
+- About: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/219393
+- On Ojou: https://ojou.ch/en/listing/?id=6KTtdsdo0zfzujhwKfDQdg
+
+### EHC Biel-Bienne Spirit (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=L00hR55fUUzH1yrlFkAFtg
+
+### EHC Meinisberg (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=KHkSO8PFgV1D2uyKOMeIxQ
+
+### Eis-Hockey-Club Biel AG (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=4tZBo0DoO0YJV_RKgcEHpQ
+
 ### Tissot Arena (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
 - Address: Boulevard des Sports 18, 2504 Biel/Bienne
 - About: Indoor rink. Home rink of EHC Biel-Bienne, EHC Biel-Bienne Spirit, EHC Kerzers, EHC Meinisberg, HC Büetigen. Sources: https://www.sihf.ch/de/game-center/club/teams/102018 https://www.openstreetmap.org/node/11305055151 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=INEaf01u-xKBBVx809j_fQ
+
+### Skater-Hockey-Club Wine Skaters Twann (club or organization)
+- Address: Twann-Tüscherz
+- On Ojou: https://ojou.ch/en/listing/?id=lC2Q_S2LiM55HjXeRzpN5g
+
+### Skater/Inline Hockey Club La Neuveville (club or organization)
+- Activities: Ice hockey, Inline hockey
+- Address: La Neuveville
+- On Ojou: https://ojou.ch/en/listing/?id=CCL77cMoyBPiYIPdX4PneA
+
+### Inline Hockey Club Grenchen (club or organization)
+- Activities: Ice hockey, Inline hockey
+- Address: Grenchen
+- On Ojou: https://ojou.ch/en/listing/?id=_XxCA3boA-qEHyd_KAEGmA
+
+### Unihockeyclub Pieterlen (club or organization)
+- Activities: Floorball, Ice hockey
+- Address: Pieterlen
+- About: Sources: https://www.localcities.ch/fr/associations/pieterlen/885/9740
+- On Ojou: https://ojou.ch/en/listing/?id=Lt8nv_9CncXnHzaOr4jnnQ
+
+### Streethockeyclub Bettlach (club or organization)
+- Activities: Ice hockey, Inline hockey
+- Address: Bettlach
+- About: Sources: https://www.localcities.ch/fr/associations/bettlach/3549/10008 https://bettlach.ch/site.html?sid=21
+- On Ojou: https://ojou.ch/en/listing/?id=S40_7IfjUWFH8fKICqzPcA
+
+### Unihockeyclub Selzach (club or organization)
+- Activities: Floorball, Ice hockey
+- Address: Selzach
+- About: Sources: https://www.selzach.ch/dorfleben/vereine/vereine/vereine.html/101
+- On Ojou: https://ojou.ch/en/listing/?id=V65-FOsSKdcEaPFCz1v8vw
+
+### Eishockey-Club Meinisberg (club or organization)
+- Address: Meinisberg
+- On Ojou: https://ojou.ch/en/listing/?id=dTaYcRdAd2kLtdhzOo_ytA
+
+### SHC Aegerten Brügg (Strassenhockeyclub) (club or organization)
+- Activities: Ice hockey, Inline hockey
+- Address: Aegerten
+- About: Sources: https://www.aegerten.ch/de/vereinsverzeichnis/
+- On Ojou: https://ojou.ch/en/listing/?id=Huo6Uz6Fz2xUqfuax9zaqA
+
+### EHC Biel-Bienne Regio Team 2001 (club or organization)
+- Address: Nidau
+- On Ojou: https://ojou.ch/en/listing/?id=BOwF3rSGqWI0nxeVsMg0cA
+
+### EHC Bellmund (Eishockey-Club) (club or organization)
+- Address: Bellmund
+- About: Sources: https://www.bellmund.ch/de/vereinsverzeichnis/index.php
+- On Ojou: https://ojou.ch/en/listing/?id=d9MNjt8eC74Hb7is9KUonw
+
+### Hockeyclub EHC Bellmund (club or organization)
+- Address: Bellmund
+- On Ojou: https://ojou.ch/en/listing/?id=udDp4NKIIf2BL5Th0M6cJg
+
+### HC Reuchenette (club or organization)
+- Address: Péry-La Heutte
+- On Ojou: https://ojou.ch/en/listing/?id=b01uVuXLG0Hz3elTJQgXNg
+
+### Hockey-Club Corgémont (club or organization)
+- Address: Corgémont
+- About: Sources: https://www.localcities.ch/fr/associations/corgemont/1009/11404
+- On Ojou: https://ojou.ch/en/listing/?id=kZBjxy8pl9EKC5gl2O67Cg
+
+### HC Cortébert (club or organization)
+- Address: Cortébert
+- About: Sources: https://cortebert.ch/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=crnGvroPkeIFfdLrqanHMw
+
+### HC Saint-Imier (club or organization)
+- Address: Saint-Imier
+- On Ojou: https://ojou.ch/en/listing/?id=9n_6OPXHate6mIOWjDX_Bg
+
+### Hockey Club Saint-Imier (club or organization)
+- Address: Saint-Imier
+- About: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11624 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=0_-gGhnB0b51oHeX9ZmaRA
 
 ### Patinoire d'Erguël (place)
 - Activities: Ice rink, Ice skating, Ice hockey
@@ -143,19 +283,42 @@
 - About: Indoor rink. Home rink of CP Plateau de Diesse, HC Corgémont, HC Cortébert, HC Saint-Imier. Sources: https://www.sihf.ch/de/game-center/club/teams/103013 https://www.openstreetmap.org/way/202795083 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/clientis-ar...
 - On Ojou: https://ojou.ch/en/listing/?id=0T25EDQ2yc7Ilq1mnGxvew
 
+### HC Corgémont (club or organization)
+- Addresses: Cormoret; Saint-Imier
+- On Ojou: https://ojou.ch/en/listing/?id=yTtEKBgkSZkZHE5P8F3gNQ
+
+### Le hockey-club « Le Hameau » (club or organization)
+- Address: Renan (BE)
+- On Ojou: https://ojou.ch/en/listing/?id=4gtD_j-SiMKJXwtXMvDugQ
+
+### HC Le Fuet-Bellelay (club or organization)
+- Addresses: Tramelan; Tavannes
+- On Ojou: https://ojou.ch/en/listing/?id=J3iEBPmu92RB4bmgGOL-yw
+
+### HC Tramelan (club or organization)
+- Address: Tramelan
+- On Ojou: https://ojou.ch/en/listing/?id=8hwv4D8Vietlde5QJQtB8w
+
 ### Patinoire ALLIANZ ARENA (place)
 - Activities: Ice rink, Ice skating, Ice hockey
 - Address: Chemin des Lovières 11, 2720 Tramelan
 - About: Indoor rink. Home rink of CP Tavannes, HC Le Fuet-Bellelay, HC Reconvilier/Tramelan, HC Tramelan. Sources: https://www.sihf.ch/de/game-center/club/teams/103028 https://www.openstreetmap.org/way/291427209 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patin...
 - On Ojou: https://ojou.ch/en/listing/?id=CMRUKqD6ztHPlDL4t-2QYQ
 
+### HC Reconvilier (club or organization)
+- Address: Reconvilier
+- On Ojou: https://ojou.ch/en/listing/?id=byyw9Em7h_3MANzuWJ2_Ew
+
+### Hockey Club Le Fuet-Bellelay (club or organization)
+- Address: Saicourt
+- About: Sources: https://saicourt.ch/societes-locales/
+- On Ojou: https://ojou.ch/en/listing/?id=a00PM_Qm2DvJGhZY0svFnw
+
 ### HC Moutier (club or organization)
-- Activities: Ice hockey
 - Address: Valiant Arena, Chemin de la Piscine 14, Moutier
 - On Ojou: https://ojou.ch/en/listing/?id=KO6Yad7c9PYB9XMoHogmcw
 
 ### HOCKEY CLUB MOUTIER (club or organization)
-- Activities: Ice hockey
 - Address: Valiant Arena, Chemin de la Piscine 14, Moutier
 - About: Sources: https://www.localcities.ch/fr/associations/moutier/1449/278033
 - On Ojou: https://ojou.ch/en/listing/?id=iI_4ZpcyUvJwtbqzIydo_w
@@ -171,8 +334,12 @@
 - About: Indoor rink. Home rink of HC Crémines, HC Moutier. Sources: https://www.sihf.ch/de/game-center/club/teams/103019 https://www.openstreetmap.org/way/207859634 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=A7Qr7nfNPbkufiQe19Tr0w
 
+### HC Crémines (club or organization)
+- Address: Crémines
+- About: Sources: https://www.cremines.ch/ski_club_cremines.html
+- On Ojou: https://ojou.ch/en/listing/?id=EW0Cn-gKMdK_kyu9O_W2Rw
+
 ### HC Delémont-Vallée (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire régionale, Delémont
 - On Ojou: https://ojou.ch/en/listing/?id=-UdEFXyyUNxsuU1YOcPaAw
 
@@ -183,13 +350,29 @@
 - On Ojou: https://ojou.ch/en/listing/?id=7HEnLAlE9viPRitzTqK3mg
 
 ### Skater-Hockey Club Rossemaison (club or organization)
-- Activities: Ice hockey
 - Address: Patinoire régionale, Rossemaison
 - About: Sources: https://www.rossemaison.ch/vivre/societes-locales
 - On Ojou: https://ojou.ch/en/listing/?id=3jnJSO33VXgMOmnxsAJ20w
 
+### HC Courtételle (club or organization)
+- Address: Courtételle
+- On Ojou: https://ojou.ch/en/listing/?id=1AbPAMCu3KqlNK1nZmQiyg
+
+### Hockey-Club Courtételle (club or organization)
+- Address: Courtételle
+- About: Sources: https://www.courtetelle.ch/fr/Vivre/Societes-locales.html
+- On Ojou: https://ojou.ch/en/listing/?id=24WeiXcLtmRtJGZP6r-GgQ
+
+### AJHG – Association jurassienne de hockey sur glace (club or organization)
+- Address: Haute-Sorne
+- About: Sources: https://www.haute-sorne.ch/fr/Vivre/Adresses-utiles/Societes-locales.html https://www.haute-sorne.ch/Scripts/Index.aspx?idn=10839
+- On Ojou: https://ojou.ch/en/listing/?id=3yEZUfgijCq3TCLQib_WUw
+
+### HC Bassecourt (club or organization)
+- Address: Haute-Sorne
+- On Ojou: https://ojou.ch/en/listing/?id=rJIY4FSTqsHgFSX2QLedIg
+
 ### Camps d'été 2027 à Porrentruy (camp or workshop)
-- Activities: Ice hockey
 - Run by: [Bauer Training Center](https://ojou.ch/en/listing/?id=o0rOWd3adj_S01ji3AM4Rw)
 - Address: Ch. des Bains 23, 2900 Porrentruy
 - Dates: 2027-06-30 to 2027-07-23
@@ -197,18 +380,15 @@
 - On Ojou: https://ojou.ch/en/listing/?id=71y1wrITp9qZSJwX7PhBmw
 
 ### HC Ajoie (club or organization)
-- Activities: Ice hockey
 - Address: Raiffeisen Arena, Chemin des Bains 23, Porrentruy
 - About: Sources: https://www.localcities.ch/fr/associations/porrentruy/8869/219401
 - On Ojou: https://ojou.ch/en/listing/?id=ov2x6K6xZyo-ZB9_7TvWzQ
 
 ### HC Ajoie (LA) (club or organization)
-- Activities: Ice hockey
 - Address: Raiffeisen Arena, Chemin des Bains 23, Porrentruy
 - On Ojou: https://ojou.ch/en/listing/?id=X4xq1p_D_csGbW0u9V55cA
 
 ### HC Ajoie (LN) (club or organization)
-- Activities: Ice hockey
 - Address: Raiffeisen Arena, Chemin des Bains 23, Porrentruy
 - On Ojou: https://ojou.ch/en/listing/?id=hB684-jNX-3D5Q0cQTRikA
 
@@ -218,6 +398,15 @@
 - Website: https://www.ccajoie.ch/
 - About: Indoor rink. Home rink of HC Ajoie, HC Vendlincourt. Sources: https://www.sihf.ch/de/game-center/club/teams/103001 https://www.openstreetmap.org/node/11303986235 https://www.openstreetmap.org/way/154508795 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=n0nODS7x7WM2Swm27NYhvA
+
+### HC Vendlincourt (club or organization)
+- Address: Vendlincourt
+- On Ojou: https://ojou.ch/en/listing/?id=cYw2GxuMYowuivJIdaUaBA
+
+### Unihockey Club Ajoie (club or organization)
+- Activities: Floorball, Ice hockey
+- Address: Courgenay
+- On Ojou: https://ojou.ch/en/listing/?id=nEK6ayPU8B3zu5vLfSGWag
 
 ### Unihockey Club UHC Ajoie (club or organization)
 - Activities: Floorball, Ice hockey

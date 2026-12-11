@@ -8,13 +8,13 @@ Siehe auch: [Eisbahn](https://ojou.ch/llms/de/activities/ice-rink.txt).
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/curling/1.txt): 10 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/curling/2.txt): 6 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/curling/3.txt): 32 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/curling/4.txt): 19 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/curling/5.txt): 5 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/curling/6.txt): 19 Einträge
-- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/curling/7.txt): 5 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/curling/8.txt): 24 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/curling/9.txt): 12 Einträge
-- [Ohne Adresse](https://ojou.ch/llms/de/activities/curling/no-address.txt): 150 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/curling/1.txt): 20 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/curling/2.txt): 7 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/curling/3.txt): 75 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/curling/4.txt): 31 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/curling/5.txt): 6 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/curling/6.txt): 37 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/curling/7.txt): 32 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/curling/8.txt): 54 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/curling/9.txt): 16 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/curling/no-address.txt): 4 Einträge

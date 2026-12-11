@@ -6,57 +6,41 @@ Abfahrten im Eiskanal mit Bob, Rodel und Skeleton.
 
 Siehe auch: [Ski](https://ojou.ch/llms/de/activities/skiing.txt).
 
-### Air Tandem, Gleitschirm-Passagierflüge Kerns (Verein oder Organisation)
-- Aktivitäten: Flugsport, Bob und Rodeln
-- Adresse: Kerns
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=q0MSUsARGjcn9K6VUeOiWQ
+### Le Potaluge (Verein oder Organisation)
+- Adresse: Puplinge
+- Beschreibung: Sources: http://www.puplinge.ch/sports-culture-loisirs/associations-communales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SZBvs3GlI1luPAhcUbfz5A
 
 ### Bobclub Stockhorn (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
 - Adresse: Stocken-Höfen
 - Website: http://www.bobclub-stockhorn.ch/
 - Beschreibung: Sources: https://www.stocken-hoefen.ch/l1/vereine-freizeit-sport-freizeit-musik-jugend-handel-gewerbe-gemeinde-stocken-hoefen-thun-stockhorn.php
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4KsZPBCAF49yV7jMswx9gw
 
-### Bobclub Zürichsee (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Herrliberg
-- Beschreibung: Sources: https://www.herrliberg.ch/leben/vereine.html/234
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=FGTz5WyuUkfi433E4JYaxQ
+### Schlittel- und Rodelclub Grindelwald (Verein oder Organisation)
+- Adresse: Grindelwald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grindelwald/1241/37228
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TxpRo8Oo-7_c2nsfjsZ39w
 
-### Le Potaluge (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Puplinge
-- Beschreibung: Sources: http://www.puplinge.ch/sports-culture-loisirs/associations-communales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SZBvs3GlI1luPAhcUbfz5A
+### Vereinsreise und Ausflüge (Verein oder Organisation)
+- Adresse: Lauwil
+- Beschreibung: Sources: https://www.lauwil.ch/de/unser-dorf/dorfleben/vereine/frauenverein/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bYOMPcikMQQ-M5n2xTADvw
+
+### Air Tandem, Gleitschirm-Passagierflüge Kerns (Verein oder Organisation)
+- Aktivitäten: Flugsport, Bob und Rodeln
+- Adresse: Kerns
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=q0MSUsARGjcn9K6VUeOiWQ
+
+### Schlittel- und Rodelclub Prättigau (Verein oder Organisation)
+- Adresse: Klosters
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pFnE-0iv3Xccx2gDx8GTzw
 
 ### Rodels Schützenverein Mitteldomleschg (Verein oder Organisation)
 - Aktivitäten: Schiessen, Bob und Rodeln
 - Adresse: Domleschg
 - Beschreibung: Sources: https://domleschg.ch/leben-arbeiten/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=66A7HEc1zfMB_RKkncVV6A
-
-### Schlittel- und Rodelclub Grindelwald (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Grindelwald
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/grindelwald/1241/37228
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TxpRo8Oo-7_c2nsfjsZ39w
-
-### Schlittel- und Rodelclub Prättigau (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Klosters
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pFnE-0iv3Xccx2gDx8GTzw
-
-### Skeleton Club Engiadina (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Celerina/Schlarigna
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=YnBfJobN5gjONIwT0E3E8g
-
-### St. Moritz Bobsleigh Club (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Andelfingen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/andelfingen/93/160668
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=k2iMru-W4T6C_hiTE_1WSQ
 
 ### Theaterverein “Alpenrose” Rodels | (Verein oder Organisation)
 - Aktivitäten: Theater, Bob und Rodeln
@@ -65,8 +49,16 @@ Siehe auch: [Ski](https://ojou.ch/llms/de/activities/skiing.txt).
 - Beschreibung: Sources: https://domleschg.ch/leben-arbeiten/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iAa5-rVpmC8KIQDPSO_JMw
 
-### Vereinsreise und Ausflüge (Verein oder Organisation)
-- Aktivitäten: Bob und Rodeln
-- Adresse: Lauwil
-- Beschreibung: Sources: https://www.lauwil.ch/de/unser-dorf/dorfleben/vereine/frauenverein/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bYOMPcikMQQ-M5n2xTADvw
+### Skeleton Club Engiadina (Verein oder Organisation)
+- Adresse: Celerina/Schlarigna
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YnBfJobN5gjONIwT0E3E8g
+
+### St. Moritz Bobsleigh Club (Verein oder Organisation)
+- Adresse: Andelfingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/andelfingen/93/160668
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k2iMru-W4T6C_hiTE_1WSQ
+
+### Bobclub Zürichsee (Verein oder Organisation)
+- Adresse: Herrliberg
+- Beschreibung: Sources: https://www.herrliberg.ch/leben/vereine.html/234
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FGTz5WyuUkfi433E4JYaxQ

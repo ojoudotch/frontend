@@ -1,6 +1,6 @@
 # Handball auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 13 Einträge, nach Postleitzahl sortiert.
+> Teil von [Handball auf Ojou](https://ojou.ch/llms/de/activities/handball.txt). 22 Einträge, nach Postleitzahl sortiert.
 
 ### BTV Bürgerturnverein St. Gallen - Handball (Verein oder Organisation)
 - Aktivitäten: Turnen, Handball
@@ -14,63 +14,95 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dFQRtzDsm9gwbcSH4NcCZA
 
 ### LC Brühl Handball (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: St. Gallen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=V5_Rnek8QarIwy3yl9kfnA
 
 ### LC Brühl Handball, St. Gallen (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: St. Gallen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196244
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IzUrR_1pmuthr3x63UIQKQ
 
 ### SV Fides St. Gallen - Handballsport (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: St. Gallen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_HydHACdOxbpiWV6oI-s0g
 
+### TSV St. Otmar, St. Gallen - Handball (Verein oder Organisation)
+- Adresse: St. Gallen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LSSWrg-XkNyxZ_pOqW3mvg
+
+### Handball Teufen (Verein oder Organisation)
+- Adresse: Bühler
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hNcru6eEef0kAhuUDC7_2g
+
+### Handballriege / TV Herisau (Verein oder Organisation)
+- Aktivitäten: Turnen, Handball
+- Adresse: Herisau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9xu1IhnByamC6NppjbhqJQ
+
 ### TSV Fortitudo Gossau SG - Handball (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Gossau (SG)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0z44ytdZhdzb9HZ2hU7zXw
 
 ### TSV Fortitudo Handball (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Gossau (SG)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jeT0eDSFSDQG_EY0luWy-A
 
-### TSV St. Otmar, St. Gallen - Handball (Verein oder Organisation)
-- Aktivitäten: Handball
-- Adresse: St. Gallen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LSSWrg-XkNyxZ_pOqW3mvg
-
 ### Handballclub Flawil (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Flawil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/flawil/4513/203304
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mUvFH2AVrQEcLfx82CJtKg
 
 ### Handballclub Uzwil (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Uzwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/uzwil/4545/204416
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=O3vERgLwvCKl8GzDbE38pQ
 
+### Handballclub Rover Wittenbach HCRW (Verein oder Organisation)
+- Adresse: Wittenbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wittenbach/4273/204652
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=U2uFPEi92SeIifuPgmgY1w
+
 ### Handballclub Arbon (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Obere Stacherholzhalle, Stacherholzstrasse 38, Arbon
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/arbon/5853/205520 https://www.arbon.ch/freizeit/freiwilliges-engagement/vereinsverzeichnis.html/85
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cDfcJwgb7JWcEc2QJgPuUg
 
+### Handballclub Goldach – Rorschach (Verein oder Organisation)
+- Adresse: Tübach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tubach/4281/243046
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F0xocdKK9RrqNU--0IEDbw
+
+### Handballclub HC Goldach-Rorschach (Verein oder Organisation)
+- Aktivitäten: Handball, Eishockey
+- Adresse: Goldach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YmgS0q--JXvMwAHulVhdOg
+
+### Handball Club Rheintal (Verein oder Organisation)
+- Adresse: Au (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/au-sg/4309/208980
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3iy8mxClNck0j8pQH9zfTQ
+
+### Handballclub Rheintal (HC) (Verein oder Organisation)
+- Aktivitäten: Handball, Eishockey
+- Adresse: Altstätten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/altstatten/4337/248110
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eQkumhbMZ02QVWbDw7YkNQ
+
+### Handballclub Buchs-Vaduz (Verein oder Organisation)
+- Adresse: Buchs (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bM-NH-eQw4OV72M9Cu6lzg
+
 ### HC Buchs-Vaduz (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Buchs bzb, Hanflandstrasse 17, 9470 Buchs SG
 - Website: https://www.hcbuchs-vaduz.ch/
 - Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/140764
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=v2uI1S1haO0YOx45xF_H2A
 
 ### HC Kirchberg (Verein oder Organisation)
-- Aktivitäten: Handball
 - Adresse: Kirchberg SG
 - Beschreibung: Sources: https://www.handball.ch/de/matchcenter/vereine/340675
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dJ0_jpSBAFTF5GIsySYKQw
+
+### Handballclub Ebnat-Kappel (Verein oder Organisation)
+- Adresse: Ebnat-Kappel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sNR_zilSWOuTqjZ2_DD3tw

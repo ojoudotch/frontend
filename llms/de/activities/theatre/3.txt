@@ -1,28 +1,569 @@
 # Theater auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Theater auf Ojou](https://ojou.ch/llms/de/activities/theatre.txt). 4 Einträge, nach Postleitzahl sortiert.
+> Teil von [Theater auf Ojou](https://ojou.ch/llms/de/activities/theatre.txt). 120 Einträge, nach Postleitzahl sortiert.
+
+### Berner Puppen Theater (Verein oder Organisation)
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12492
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VY3X9Eb_tK0Oen0Q7EXhbQ
+
+### Berner Theaterverein BTHV (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=isYazcrBt7XXtP4H8nrPxQ
+
+### Theatergruppe Bremgarten (Verein oder Organisation)
+- Adresse: Bremgarten bei Bern
+- Beschreibung: Sources: https://www.3047.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iqfhadFqT7AetjsDWjSMhA
+
+### Theatergruppe Bremgarten b. Bern (Verein oder Organisation)
+- Adresse: Bremgarten bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bremgarten-bei-bern/817/13744
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=URjdLkip_7f5We1M-Y8Jyw
+
+### Theater Ittigen (Verein oder Organisation)
+- Adresse: Ittigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ittigen/857/14580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GtCp2kEfahyFkges6Y9-Gw
+
+### Singspielbühne Worblental (Verein oder Organisation)
+- Adresse: Stettlen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NoSfJEEB-Z3TjhKfHUSwGg
+
+### Theaterverein SchauLust (Verein oder Organisation)
+- Adresse: Ostermundigen
+- Beschreibung: Sources: https://www.ostermundigen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rVSpU5N_pzymjOw67gYHBg
+
+### Zytglöggeler Theater Ostermundigen (Verein oder Organisation)
+- Adresse: Ostermundigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/14904
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f7KOxkiKUvLkbHQK06sjHg
+
+### Verein Kleintheater Braui Worb (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=15J76L7pfDPgcldq9Nmo0w
+
+### Verein Theaterprojekt Worb (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bzsmxxVvl9wZLZbXX0KCbQ
+
+### Spiegelbühne Köniz (Verein oder Organisation)
+- Adresse: Köniz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/16468
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JCTyTL8mjbCzQM0G42Fvow
+
+### Teatrolyssimo Lyss (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VOZ2-YwtGum7AnkATIkL5A
+
+### Theater Platzda Köniz 05 (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xTeSZaJgqZdyNgDK5SPKBA
+
+### Aaretaler Volksbühne Münsingen (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16736 https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5ugoo_XpPatXVihqcTx9aw
+
+### Berner Sommertheater (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Woo-lEvmHIZ95Rt-sT6V5Q
+
+### Theater&Musigbüni Tägertschi (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9dK9TJjjexlUWP73m1HdeA
+
+### Theaterverein Heubühne Rubigen (Verein oder Organisation)
+- Adresse: Rubigen
+- Beschreibung: Sources: https://www.rubigen.swiss/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8Ugwd567ZBLUwI57TuABmA
+
+### Theatergruppe Gringsvoraa Kiesen (Verein oder Organisation)
+- Adresse: Gerzensee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cz04bYM78Pyr321V1s_tFw
+
+### Theaterverein Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/toffen/1801/17952
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=z3PE6tiN0dZW5-Xgkmpx-g
+
+### Sommertheater Gürbetal (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kaufdorf/1741/18020
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QV2dRXpN4F60aWS9uhmd1g
+
+### Theatergruppe Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6iwvKRMTjcoP0I5rV6Eh5A
+
+### Bühne Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DqM_Cd7aqX16FYniV4wvdg
 
 ### Theater im Naturpark Gantrisch (Verein oder Organisation)
-- Aktivitäten: Theater
 - Adresse: Schwarzenburg
 - Website: https://buehne-schwarzenburg.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IuwFIXxXvZCm5y4WUxNp1A
 
+### Kellertheater «Die Tonne» (Verein oder Organisation)
+- Adresse: Laupen
+- Website: https://www.dietonne.ch/joomla4/
+- Beschreibung: Sources: https://laupen.ch/leben/kultur/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1XTGnIfhWkfdhzC8JvfPyw
+
+### Theaterverein "DIE TONNE" Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupen/1413/19556
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QJhzGJbFLWW0v1OQyThJcQ
+
+### Theatergruppe Uebersdorf (Verein oder Organisation)
+- Adresse: Ueberstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zQY71rgaDtSwJWwbvaguDQ
+
+### Theatergesellschaft Düdingen (Verein oder Organisation)
+- Adresse: Düdingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/dudingen/3177/20000
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kgaGDX_itBTHJhCvlMbsuQ
+
+### Theatergruppe Bünifäger (Verein oder Organisation)
+- Adresse: Frauenkappelen
+- Beschreibung: Sources: https://www.frauenkappelen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JYWve6YR1120BTALXzlBCg
+
+### Theatergruppe Bünifäger Frauenkappelen (Verein oder Organisation)
+- Adresse: Mühleberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GAifWZhWLrHkJIAVX-tmuw
+
+### Theaterverein Müntschemier (Verein oder Organisation)
+- Adresse: Müntschemier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=j_hQb_dMuaAOt5uo-zUMrw
+
+### Theaterverein Treiten (Verein oder Organisation)
+- Adresse: Treiten
+- Website: https://theatervereintreit.wixsite.com/theater-treiten
+- Beschreibung: Sources: https://www.treiten.ch/gemeinde-treiten/gemeinde/vereine/index.php
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=agGr9gL-visMit6efpn92w
+
+### Bewegungstheater-Verein Stradini (Verein oder Organisation)
+- Adresse: Ins
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZILpAJIAC40syDdfN3RN2w
+
+### Shakshuk Theater (Verein oder Organisation)
+- Adresse: Ins
+- Website: https://shakshuk.org/
+- Beschreibung: Sources: https://www.ins.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nAghwD81yxG8GzBu36gu5w
+
+### Hoftheater Erlach (Verein oder Organisation)
+- Adresse: Erlach
+- Website: http://www.hoftheater-erlach.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/erlach/1053/20792 https://www.erlach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d3Sg5h0D824UuqwADVVTKw
+
+### Theatergruppe "zur Freud" Schwadernau (Verein oder Organisation)
+- Adresse: Lyss
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cObzVN6PnmwhXKpnt0VLXw
+
+### Theatergruppe des Zugpersonals (Verein oder Organisation)
+- Adresse: Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=anQ0L7N4GXW1HzZMuazeHg
+
+### Theaterverein Worben (Verein oder Organisation)
+- Adresse: Worben
+- Beschreibung: Sources: https://www.worben.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=392zy3NOU2EI3wPNo9MrIQ
+
+### Theatergruppe Rapperswil (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Website: https://theaterapp.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/21704 https://www.rapperswil-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=z28oBpTHrK6pAOGbAkMe6w
+
+### Theatergruppe Rapperswil BE (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-be/693/21704 https://www.rapperswil-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ad3UeHs68pCyc8IrQhfZPQ
+
+### Theatertruppe Urs Blattner (TUB) Münchenbuchsee (Verein oder Organisation)
+- Adresse: Rapperswil (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eZCzSAlru23cifI_N2Us1A
+
+### Theater Grossaffoltern Willkommen (Verein oder Organisation)
+- Adresse: Grossaffoltern
+- Website: https://www.theatergrossaffoltern.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JaTadhm_iSR-GHe4buqcpQ
+
+### Theater und Freilichtspiele besucht. An grösseren Dorfanlässen hat die Gruppe (Verein oder Organisation)
+- Adresse: Diessbach bei Büren
+- Beschreibung: Sources: https://www.diessbach.ch/de/gemeinde/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hre9klbNYQXP_tOG4cPh3Q
+
+### Theaterverein Seedorf BE (Verein oder Organisation)
+- Adresse: Seedorf (BE)
+- Website: http://www.theaterverein-seedorf.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/seedorf-be/681/21940 https://www.seedorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-KxwCxkrs-WVTaScyRONyg
+
+### Theaterverein Dotzigen (Verein oder Organisation)
+- Adresse: Aarberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0T4yoOT4DaGiFF_Qd2K77Q
+
 ### teatrolyssimo spielt: Rollator online (Verein oder Organisation)
-- Aktivitäten: Theater
 - Adresse: Kirchenfeld, Kappelen
 - Website: https://www.teatrolyssimo.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Wpd_wybpmUPYDCcqwNxRkQ
 
+### Theaterverein Kappelen (Verein oder Organisation)
+- Adresse: Kappelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MIJt1eYL_IgOxgthkdp-4w
+
+### Theaterverein Merzligen (Verein oder Organisation)
+- Adresse: Merzligen
+- Website: https://www.theaterverein-merzligen.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buhl/1529/22464 https://merzligen.ch/leben-freizeit/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tiTk-mf-k4YMMXzWTKYg0g
+
+### Kellertheater Murten (Verein oder Organisation)
+- Adresse: Greng
+- Website: https://www.kellertheatermurten.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/greng/3085/22452 https://www.greng.ch/de/informationen/kultur-freizeit
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QQlmhcQdbvdkFoTUX1NiNQ
+
+### Theatergruppe Bargen BE (Verein oder Organisation)
+- Adresse: Bargen (BE)
+- Website: https://www.theatergruppebargen.ch/
+- Beschreibung: Sources: https://www.bargen-be.ch/kultur-freizeit/vereine.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tji2AxgHMruay6Wf_ouP3g
+
+### Theatergruppe Arch (Verein oder Organisation)
+- Adresse: Arch
+- Beschreibung: Sources: https://www.arch-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=W1doaXgCmlXeabU0a2HMKQ
+
+### Konzert Theater Bern (Verein oder Organisation)
+- Adresse: Jegenstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bZ-umhTdSIgJAO2leIwyAA
+
+### Volksbühne Belp (Verein oder Organisation)
+- Adresse: Jegenstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KTuTkWB3Xr1YiE9J3uRaoA
+
+### Theaterteam Herzogenbuchsee (Verein oder Organisation)
+- Adresse: Herzogenbuchsee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/heimenhausen/1981/25068 https://www.herzogenbuchsee.ch/leben/kultur-freizeit/vereine.html/14
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sGLLx0GkFlWI2MG_aN2-qw
+
+### Theatergruppe Hoibühni (Verein oder Organisation)
+- Adresse: Thörigen
+- Beschreibung: Sources: https://www.thoerigen.ch/leben/kultur-freizeit.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=w34QyBeNlNa1NdLs-cb5qA
+
+### Theatergruppe Höibühni Thörigen (Verein oder Organisation)
+- Adresse: Ochlenberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0tR5zrLDncynVN-_jEaabw
+
+### Theaterverein alte Sagi Heimenhausen (Verein oder Organisation)
+- Adresse: Heimenhausen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IVMA8z9PbfC2eqT9yWeuqA
+
+### Kellertheaterverein Wangen (Verein oder Organisation)
+- Adresse: Wangen an der Aare
+- Beschreibung: Sources: https://www.wangen-a-a.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7jal4vP7zruX_ue-Nb6QHA
+
+### Theatergruppe Skorpion Herzogenbuchsee (Verein oder Organisation)
+- Adresse: Wangen an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SpZEi0CPR2f1-GNvRkA0Sw
+
+### TGB Theatergruppe Burgdorf (Verein oder Organisation)
+- Adresse: Burgdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/burgdorf/897/25928 https://www.burgdorf.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qwXWsi6b-X-Wk9lEMYfyAA
+
+### Theo Theaterverein Oberburg (Verein oder Organisation)
+- Adresse: Oberburg
+- Website: http://www.theaterverein-oberburg.ch/
+- Beschreibung: Sources: https://www.oberburg.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/ruderswil/1777/27632
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0C9NNaWudGzhmVhWoapuIQ
+
+### TheoLINO - Jugend-Theatergruppe (Verein oder Organisation)
+- Adresse: Oberburg
+- Beschreibung: Sources: https://www.oberburg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R60CaOvUVZu96ZRuEOTvbg
+
+### Die Bühne, Lyssach (Verein oder Organisation)
+- Adresse: Lyssach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyssach/961/26440
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qBvCT3U01a4eSutgJ9pi-A
+
+### Hof-theater.ch, Lyssach (Verein oder Organisation)
+- Adresse: Lyssach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aY3alPbdzdtAD6sYtM3yjA
+
+### Theatergruppe Spontan Kirchberg (Verein oder Organisation)
+- Adresse: Rüdtligen-Alchenflüh
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Uf-LjIXLxx8SaYmrug1wkQ
+
+### Theaterlüt vom Schache (Verein oder Organisation)
+- Aktivitäten: Theater, Schach
+- Adresse: Rüdtligen-Alchenflüh
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26720
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NfqeiimV0hTrcaZXvTF_2g
+
+### Dorftheater Utzenstorf (Verein oder Organisation)
+- Adresse: Utzenstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IBYRoL_Vp76r_N4GhoFKZQ
+
+### Theater Lützelflüh (Verein oder Organisation)
+- Adresse: Lützelflüh
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lutzelfluh/1929/27304 https://www.luetzelflueh.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OFeZWQn6DAIgbYAXJIFVcg
+
+### Aemmitaler Theaterlüt, Lauperswil (Verein oder Organisation)
+- Adresse: Rüderswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JzV18I760XcUnr5ixAwzeQ
+
+### Emmentaler Liebhaberbühne (Verein oder Organisation)
+- Adresse: Rüderswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A5fIPoBpMJeL9mKS1jWCAA
+
+### Theater- und Kunstverein Langnau i.E. (Verein oder Organisation)
+- Adresse: Signau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HL5bzV9Tb2OEtyxXWKm1fg
+
+### Theatergruppe Signau (Verein oder Organisation)
+- Adresse: Signau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4J9gA74maV6_olRiE_h09w
+
+### Langnauer Kellertheater (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29780 https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2lOZy06teFt8GVlM6fdz9g
+
+### Theater- und Kunstverein Langnau (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=np6fxPmLU_Eb1owUPZhjAA
+
 ### Stäffisburger Spil-Lüt (Verein oder Organisation)
-- Aktivitäten: Theater
 - Adresse: Steffisburg
 - Website: https://theater-steffisburg.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RAp_3Ka9G1K1OesB8rPpkg
 
 ### Theaterwelten (Verein oder Organisation)
-- Aktivitäten: Theater
 - Adresse: info theaterwelten.ch, Weiergrabenweg 42e, 3612 Steffisburg
 - Website: https://theaterwelten.ch/
 - Beschreibung: Sources: https://theaterwelten.ch/kontakt
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=N7sG7UH-AKCP8V4G1kfXXg
+
+### Verein Theater um die Ecke (Verein oder Organisation)
+- Adresse: Steffisburg
+- Website: https://www.theater-um-die-ecke.ch/
+- Beschreibung: Sources: https://www.steffisburg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OA3PVdnrmwkpQjkZCzwmKA
+
+### Theatergruppe Heiligenschwendi-Goldiwil (Verein oder Organisation)
+- Adresse: Heiligenschwendi
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7iTJ2GV4qxNXlAPgsp01aQ
+
+### Theatergruppe des Jodlerklubs Oberhofen (Verein oder Organisation)
+- Aktivitäten: Musik, Theater
+- Adresse: Heimberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eJ2ZFJdRtYs4-MRXG1Puog
+
+### Theatergruppe Gringsvoraa (Verein oder Organisation)
+- Adresse: Kiesen
+- Beschreibung: Sources: https://www.kiesen.ch/bildung-soziales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ozlFwcxvNMIg7YaGbUHMaA
+
+### Theatergruppe Stockental (Verein oder Organisation)
+- Adresse: Stocken-Höfen
+- Beschreibung: Sources: https://www.stocken-hoefen.ch/l1/vereine-freizeit-sport-freizeit-musik-jugend-handel-gewerbe-gemeinde-stocken-hoefen-thun-stockhorn.php
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=r7rah4aYg80UQXPRbhdywQ
+
+### Dachbühne Klösterli Oberhofen (Verein oder Organisation)
+- Adresse: Oberhofen am Thunersee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8CQKHiZzas4l-CnKQNVDVw
+
+### Theatergruppe Grabemüli, Heiligenschwendi (Verein oder Organisation)
+- Adresse: Uetendorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zkfR4C66iq0QraAnBDWdUg
+
+### Theaterverein Gurzelen (Verein oder Organisation)
+- Adresse: Gurzelen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vOH1LNVHT3E7iCKXywSo_g
+
+### Theatergruppe Thunersee, Spiez (Verein oder Organisation)
+- Adresse: Spiez
+- Beschreibung: Sources: https://www.spiez.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Je5RVMEtyHZ-sOdp2xYXow
+
+### Verein Alpentheater (Verein oder Organisation)
+- Adresse: Reichenbach im Kandertal
+- Beschreibung: Sources: https://www.reichenbach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cyHskDKdYcCxuqGyi2OTnw
+
+### Verein Alpentheater Kiental (Verein oder Organisation)
+- Adresse: Reichenbach im Kandertal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/reichenbach-im-kandertal/1193/34220
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EYyE_-56_8Zr1fLu9SOhsw
+
+### Theatergruppe Lampefieber (Verein oder Organisation)
+- Adresse: Boltigen
+- Beschreibung: Sources: https://www.boltigen.ch/leben/vereinsverzeichnis.html/27/l/de https://www.boltigen.ch/leben/vereinsverzeichnis.html/27
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=77z8CQwK2hgbkqdF1VVXxw
+
+### Theatergruppe „beleidigti Brötli“ (Verein oder Organisation)
+- Adresse: Zweisimmen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0bvNNnkJ2LxOkTMNevZjlQ
+
+### Theatergruppe "Szenewächsel" Zweisimmen (Verein oder Organisation)
+- Adresse: Zweisimmen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u3aCFpOnPUjVsOXv4qYmew
+
+### Theatergruppe Alpekomedi Gsteig (Verein oder Organisation)
+- Adresse: Saanen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dkdSY_-1sDCCJ32ZaPOpZQ
+
+### Theatergruppe Harzis Iseltwald (Verein oder Organisation)
+- Adresse: Iseltwald
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6xh_nyQ_41WQBuh3_J_Iog
+
+### Theatergruppe Glinggige Meiringen (Verein oder Organisation)
+- Adresse: Brienz (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=imqdIqxRspxXa_A4LKldGA
+
+### Landschaftstheater Ballenberg (Verein oder Organisation)
+- Adresse: Hofstetten bei Brienz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/hofstetten-bei-brienz/1205/37720
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hv4K4JLtvrjNlvjg1mP6Zw
+
+### Gadmer Theaterliit (Verein oder Organisation)
+- Adresse: Innertkirchen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kMapGab30oMHhXeCTxcesQ
+
+### Theatergruppe Guttannen (Verein oder Organisation)
+- Adresse: Guttannen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hXCuf6z5lNXPNOOMJoxF0A
+
+### Freies Theater Oberwallis (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Website: https://www.freiestheater.ch/
+- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CkL4IMtw4Xf-bx_unXzlIg
+
+### Oberwalliser Kellertheater (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Website: https://www.kellertheater.ch/
+- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VX_OJ-me0eqe04lLa5AKwA
+
+### Theateraufführungen in Naters 2026 (Verein oder Organisation)
+- Adresse: Naters
+- Website: https://www.theater-naters.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NBqXNW588tZO-WRXSt__eg
+
+### Theaterverein Naters (Verein oder Organisation)
+- Adresse: Naters
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/naters/7869/38260 https://www.naters.ch/entdecken-erleben/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ecl0zRslamRoXfLb2UWBYw
+
+### Theaterverein Saas Fee (Verein oder Organisation)
+- Adresse: Saas-Fee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GkzpEAOI2nAHeipuian0zA
+
+### Theaterverein Jeuxmontagne (Verein oder Organisation)
+- Adresse: Simplon
+- Beschreibung: Sources: https://gemeinde-simplon.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5N-UGVrNtZEDkrIls6qdmA
+
+### Theaterverein Saas Grund (Verein oder Organisation)
+- Adresse: Saas-Grund
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1-PFmr-fIrxP3Axc8SX6Eg
+
+### Theater-Gruppe Zermatt (Verein oder Organisation)
+- Adresse: Zermatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=og_Wxt5u9B9jrNdFC8CGUg
+
+### Theaterverein Stalden (Verein oder Organisation)
+- Adresse: Eisten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5ZtMWe7r-3aX6VVHDG7HNQ
+
+### Theaterverein Stalden Open or Close (Verein oder Organisation)
+- Adresse: Stalden (VS)
+- Website: https://www.theatervereinstalden.ch/
+- Beschreibung: Sources: https://www.stalden.ch/sites/vereine-kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GV_Q19-IpYKFVmY3Vg0g7w
+
+### Theatergruppe Grächen (Verein oder Organisation)
+- Adresse: Grächen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=q93qH3h3iA-ujXcGNX95sw
+
+### Theaterverein Grächen (Verein oder Organisation)
+- Adresse: Grächen
+- Beschreibung: Sources: https://gemeinde.graechen.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VZcM3BRJqc6Zr6pwT-syvQ
+
+### Theaterverein Täsch (Verein oder Organisation)
+- Adresse: Täsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XfI-MaXbXbFfncVcWyRdMA
+
+### Theaterverein Steg (Steg-Hohtenn) (Verein oder Organisation)
+- Adresse: Steg-Hohtenn
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qz-jCz1K8IbxEr29_nGxeg
+
+### Theaterverein Raron (Verein oder Organisation)
+- Adresse: Raron
+- Website: http://www.theaterverein-raron.ch/
+- Beschreibung: Sources: https://raron.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zaIBEjlToAZWpWayz2Mkyg
+
+### Theaterverein Steg (Verein oder Organisation)
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=16RVOCgudrQcRFpjktV2Bg
+
+### Theaterverein Steg (Gampel-Bratsch) (Verein oder Organisation)
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iYtO5JyfN7vKRn91rCsKJg
+
+### Theaterfreunde Oberems (Verein oder Organisation)
+- Adresse: Turtmann-Unterems
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PJS9qZkxCuRiRoJUiCacHQ
+
+### Theaterverein Leuk (Verein oder Organisation)
+- Adresse: Leuk
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ARANis9JhJVRze682ByFLQ
+
+### Theaterverein Varen (Verein oder Organisation)
+- Adresse: Varen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/varen/8001/40720
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pk4a6OLhyR2auFD_GxbmDA
+
+### Theaterverein Leukerbad (Verein oder Organisation)
+- Adresse: Leukerbad
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bkhAyuOPsb-k_sPXrciytw
+
+### Theaterverein Salgesch (Verein oder Organisation)
+- Adresse: Salgesch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p9beQaRJiap7StFGBSMEkQ
+
+### Theaterverein Blinnenhorn (Verein oder Organisation)
+- Adresse: Goms
+- Beschreibung: Sources: https://www.gemeinde-goms.ch/freizeit/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uKSWCsYVmRYTdmP4zi7ysQ
+
+### Theaterverein Obergoms (Verein oder Organisation)
+- Adressen: Goms; Obergoms
+- Website: https://www.obergoms.tv/#dialog
+- Beschreibung: Sources: https://www.gemeinde-goms.ch/freizeit/vereine https://gemeinde.obergoms.ch/dorfleben/vereine-stiftung
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2mShVsIyM2eVYS4feMFKaA
+
+### Theaterverein Bellwald (Verein oder Organisation)
+- Adresse: Bellwald
+- Beschreibung: Sources: https://gemeinde.bellwald.ch/gewerbe-vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TnT7ZpPWyNsleN6JzdDuqA

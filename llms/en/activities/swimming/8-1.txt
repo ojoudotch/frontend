@@ -1,66 +1,56 @@
 # Swimming on Ojou: Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 2)
 
-> Part of [Swimming on Ojou](https://ojou.ch/llms/en/activities/swimming.txt). 135 listings, sorted by postal code.
+> Part of [Swimming on Ojou](https://ojou.ch/llms/en/activities/swimming.txt). 142 listings, sorted by postal code.
 
 ### Aquatic Masters Team (club or organization)
-- Activities: Swimming
 - Address: Hallenbad City, Sihlstrasse 71, 8001 Zürich
 - Website: https://www.aquaticmastersteam.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=fyCHD5ZO4FW3dlCIAhd7-w
 
 ### Hallenbad City Zürich (place)
-- Activities: Swimming
 - Address: Sihlstrasse 71, 8001 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/city.html
 - About: Indoor pool. 3 pools: Indoor: 50 m swimming pool Indoor: 10 m non-swimmer pool Indoor: 16 m multipurpose pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/city.html https://www.openstreetmap.org/way/10696509
 - On Ojou: https://ojou.ch/en/listing/?id=q4g7FBJfoEEF-WjwhSQ0_Q
 
+### Schwimmverein Zürileu (club or organization)
+- Address: Seebad Utoquai, Zürich
+- On Ojou: https://ojou.ch/en/listing/?id=-QRAjBqB3Y4CTr9lF4o9Ag
+
+### SLRG Sektion Höngg (club or organization)
+- Address: Flussbad Au-Höngg, Zürich
+- About: Sources: https://www.localcities.ch/fr/associations/zurich/609/138632
+- On Ojou: https://ojou.ch/en/listing/?id=L3HA32rF7MQQKzLkONCvXQ
+
+### SLRG Sektion Rafzerfeld (Zürich) (club or organization)
+- Address: Seebad Utoquai, Zürich
+- On Ojou: https://ojou.ch/en/listing/?id=IINUhF3rEYDo3DpG12jTog
+
 ### Keen (place)
-- Activities: Swimming
 - Address: Viaduktstrasse 27, 8005 Zürich
 - Website: https://www.keenwellbeing.com/
 - About: Source: https://www.openstreetmap.org/node/683404153
 - On Ojou: https://ojou.ch/en/listing/?id=El8pUpAdknbIoCba200EGg
 
 ### Schulschwimm- und Turnhalle Riedtli (place)
-- Activities: Swimming
 - Address: Riedtlistrasse 43, 8006 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/riedtli.html
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/12993479
 - On Ojou: https://ojou.ch/en/listing/?id=QhEJu3l_1VXRGTphdGm47A
 
-### Chlorine Legends (club or organization)
-- Activities: Swimming
-- Address: Seebad Utoquai, Zollikerberg
-- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- On Ojou: https://ojou.ch/en/listing/?id=yhET2idJKAJi46OK8thRoA
-
 ### Schulschwimmanlage Riesbach (place)
-- Activities: Swimming
 - Address: Seefeldstrasse 95, 8008 Zürich
 - Website: https://www.stadt-zuerich.ch/ssd/de/index/sport/schwimmen/schulschwimmbaeder/riesbach.html
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/5685102874
 - On Ojou: https://ojou.ch/en/listing/?id=HWLkGmXm4xU3P3WJfWBtSw
 
-### Schwimmverein Zürileu (club or organization)
-- Activities: Swimming
-- Address: Seebad Utoquai, Zürich
-- On Ojou: https://ojou.ch/en/listing/?id=-QRAjBqB3Y4CTr9lF4o9Ag
-
-### SLRG Sektion Rafzerfeld (Zürich) (club or organization)
-- Activities: Swimming
-- Address: Seebad Utoquai, Zürich
-- On Ojou: https://ojou.ch/en/listing/?id=IINUhF3rEYDo3DpG12jTog
-
 ### Schulschwimmbäder in der Stadt Zürich (place)
-- Activities: Swimming
 - Address: Sportamt, Tödistrasse 48, Postfach 2108, 8027 Zürich
 - About: Indoor pool. 2 pools: Indoor: 16 m pool, 30°C Indoor: 20 m pool, 29°C Source: https://www.badi-info.ch/schulschwimmbaeder.html
 - On Ojou: https://ojou.ch/en/listing/?id=_GY1HD2-DT6C-Ryoh8Ij6w
 
 ### Hallenbad Bungertwies Zürich (place)
-- Activities: Swimming
 - Address: Hofstrasse 56, 8032 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/bungertwies.html
 - About: Indoor pool. 1 pool: Indoor: 25 m multipurpose pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/bungertwies.html https://www.openstreetmap.org/way/124012394
@@ -81,19 +71,16 @@
 - On Ojou: https://ojou.ch/en/listing/?id=GGL6dMvNGrCq2gs7Qf7bGQ
 
 ### Kneipp-Bad (place)
-- Activities: Swimming
 - Address: Tobelhofstrasse 32, 8044 Zürich
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/125325725
 - On Ojou: https://ojou.ch/en/listing/?id=CGjMHv6JdyI6mUS97WEYKA
 
 ### Schulschwimmanlage Isengrind (place)
-- Activities: Swimming
 - Address: Wolfswinkel 3, 8046 Zürich
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/10156569975
 - On Ojou: https://ojou.ch/en/listing/?id=_sJ3vgjMt_Kbye8rLgCfKA
 
 ### Schul-Schwimmbad Altweg (place)
-- Activities: Swimming
 - Address: Letzigraben 204, 8047 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/altweg.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/node/10108400496
@@ -121,78 +108,61 @@
 - On Ojou: https://ojou.ch/en/listing/?id=VApdjQJ93wsZY-2Im-VKOg
 
 ### Limmat Sharks Zürich (club or organization)
-- Activities: Swimming
 - Addresses: Wallisellenstrasse 100, 8050 Zürich; Nordic Walking Kurse - C-Trainer VDNOWAS, Bühlackerweg 2, 8606 Nänikon; Sport-/Turnhalle Limmat A+B, Limmatstrasse 90, 8005 Zürich
 - Website: https://limmatsharks.com/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://limmatsharks.com/trainingsgruppen/
 - On Ojou: https://ojou.ch/en/listing/?id=8M5E397FkjkqfxJfjvSwtA
 
 ### Schulschwimmanlage Kügeliloo (place)
-- Activities: Swimming
 - Address: Regensbergstrasse 263, 8050 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/kuegeliloo.html
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/2106918738
 - On Ojou: https://ojou.ch/en/listing/?id=0yXyRsHkjjrdB4RVX-sX0w
 
 ### Schulschwimmanlage Aubrücke (place)
-- Activities: Swimming
 - Address: Luegislandstrasse 160, 8051 Zürich
 - Website: https://www.schwimmschulezuerich.ch/aubr%C3%BCcke
 - About: Indoor and outdoor pools. Sources: https://www.openstreetmap.org/node/8730240414 https://www.openstreetmap.org/way/38806268
 - On Ojou: https://ojou.ch/en/listing/?id=GRbS0X-TDfvDvyLH5Z-nIA
 
 ### Sport-/Turnhalle Stettbach (place)
-- Activities: Swimming
 - Address: Dübendorfstrasse 150, 8051 Zürich
 - About: Indoor pool. Sources: https://www.openstreetmap.org/way/122075926 https://www.openstreetmap.org/node/10156975964
 - On Ojou: https://ojou.ch/en/listing/?id=sfrkuMH5mA93YrH5W2IuGQ
 
 ### Freibad Seebach (place)
-- Activities: Swimming
 - Address: Glattalstrasse 43, 8052 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/seebach.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/41843720
 - On Ojou: https://ojou.ch/en/listing/?id=aL3zsPTHZk_E4pZ4Jgo8Ug
 
 ### Schulschwimmanlage Staudenbühl (place)
-- Activities: Swimming
 - Address: Himmeristrasse 57, 8052 Zürich
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/672459574
 - On Ojou: https://ojou.ch/en/listing/?id=na-nIbydFpLbnUWk_nOy0A
 
 ### Freibad Heuried (place)
-- Activities: Swimming
 - Address: Bernhard-Jaeggi-Weg 2, 8055 Zürich
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/29102979
 - On Ojou: https://ojou.ch/en/listing/?id=0ZIj9Dw5AbSC573_h4hRew
 
 ### Freibad Letzigraben (place)
-- Activities: Swimming
 - Address: Edelweissstrasse 5, 8055 Zürich
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/14390375
 - On Ojou: https://ojou.ch/en/listing/?id=NlvkMDe1rppAR6GBxxtyDg
 
 ### Schulschwimmanlage Borrweg (place)
-- Activities: Swimming
 - Address: Borrweg 85, 8055 Zürich
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/hallenbaeder/borrweg.html
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/13248561693
 - On Ojou: https://ojou.ch/en/listing/?id=UWdv6NRdCSkxe-cYroStMg
 
 ### Freibad Allenmoos (place)
-- Activities: Swimming
 - Address: Ringstrasse 75, 8057 Zürich
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/11987164
 - On Ojou: https://ojou.ch/en/listing/?id=Ub0qEDNqVsvCEueNzxltUA
 
-### SLRG Sektion Höngg (club or organization)
-- Activities: Swimming
-- Address: Flussbad Au-Höngg, Zürich
-- About: Sources: https://www.localcities.ch/fr/associations/zurich/609/138632
-- On Ojou: https://ojou.ch/en/listing/?id=L3HA32rF7MQQKzLkONCvXQ
-
 ### Freibad Zwischen den Hölzern (place)
-- Activities: Swimming
 - Address: Zwischen den Hölzern 2, 8102 Oberengstringen
 - Website: https://www.stadt-zuerich.ch/de/stadtleben/sport-und-erholung/sport-und-badeanlagen/sommerbaeder/zwischen-den-hoelzern.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/14849290
@@ -206,23 +176,25 @@
 - On Ojou: https://ojou.ch/en/listing/?id=J6mxW6RLivk8h6HYdPwoNQ
 
 ### Schwimmbad Schulhaus Zihl (place)
-- Activities: Swimming
 - Address: Zihlstrasse 9, 8107 Buchs ZH
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/304646121
 - On Ojou: https://ojou.ch/en/listing/?id=BkC7Qeog7RRku0mK_7qX0A
 
-### Schwimmclub Regensdorf (club or organization)
-- Activities: Swimming
-- Address: Schwimmbad Schulhaus Zihl, Otelfingen
-- About: Sources: https://www.localcities.ch/fr/associations/otelfingen/285/139688
-- On Ojou: https://ojou.ch/en/listing/?id=MB5yxcBn_7Uf_PSGjiC8WQ
-
 ### Hallenbad Leepünt, Dällikon (place)
-- Activities: Swimming
 - Address: Dorfstrasse 7, 8108 Dällikon
 - Website: https://www.daellikon.ch/publikationen/47948
 - About: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 27°C Indoor: paddling pool Sources: https://www.badi-info.ch/zh/daellikon-hallenbad.html https://www.openstreetmap.org/node/2392581194
 - On Ojou: https://ojou.ch/en/listing/?id=LiZ3xhc1JLG6idpQxdnDSQ
+
+### Schwimmclub Regensdorf (club or organization)
+- Address: Schwimmbad Schulhaus Zihl, Otelfingen
+- About: Sources: https://www.localcities.ch/fr/associations/otelfingen/285/139688
+- On Ojou: https://ojou.ch/en/listing/?id=MB5yxcBn_7Uf_PSGjiC8WQ
+
+### Chlorine Legends (club or organization)
+- Address: Seebad Utoquai, Zollikerberg
+- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- On Ojou: https://ojou.ch/en/listing/?id=yhET2idJKAJi46OK8thRoA
 
 ### Aquastar Küsnacht / Zollikon (club or organization)
 - Activities: Swimming, Water polo
@@ -239,7 +211,6 @@
 - On Ojou: https://ojou.ch/en/listing/?id=rX2wtnfjAy7cQymO7JiPtQ
 
 ### Schulschwimmbad Egg (place)
-- Activities: Swimming
 - Address: Schulstrasse 7, 8132 Egg b. Zürich
 - About: Indoor pool. 1 pool: Indoor: teaching pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/zh/egg-hallenbad.html
 - On Ojou: https://ojou.ch/en/listing/?id=MjyRQZKzKuxJD6fkQP9kMw
@@ -252,34 +223,25 @@
 - On Ojou: https://ojou.ch/en/listing/?id=XTMBq4PQto8xY4EGYwl6vg
 
 ### Schwimmclub Sihlfisch (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad im Tal, Talstrasse 10, Adliswil
 - About: Sources: https://www.localcities.ch/fr/associations/adliswil/361/141728
 - On Ojou: https://ojou.ch/en/listing/?id=UMylDeIwtO_dKKJ810Dtbg
 
 ### Schwimmclub Sihlfisch Adliswil (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad im Tal, Talstrasse 10, 8134 Adliswil
 - Website: https://www.sihlfisch.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=CUyfznuwT3Kz8da5zOaEXg
 
 ### Schwimmklub Kilchberg (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad im Tal, Talstrasse 10, Adliswil
 - On Ojou: https://ojou.ch/en/listing/?id=POSmulK_HHZAyuBjQV3j_Q
 
 ### Hallenbad Langnau am Albis ZH (place)
-- Activities: Swimming
 - Address: Heuackerstrasse 3, 8135 Langnau am Albis
 - Website: https://www.langnauamalbis.ch/sehenswuerdigkeiten/817
 - About: Indoor pool. 3 pools: Indoor: 25 m swimming pool, 28°C Indoor: 11 m non-swimmer pool Indoor: paddling pool Sources: https://www.badi-info.ch/zh/langnau-am-albis.html https://www.openstreetmap.org/way/38778312
 - On Ojou: https://ojou.ch/en/listing/?id=cDorhWt8eriymwKGiCjbLA
-
-### SLRG Sektion Thalwil-Langnau am Albis (club or organization)
-- Activities: Swimming
-- Address: Hallenbad Langnau, Thalwil
-- On Ojou: https://ojou.ch/en/listing/?id=d1VVT-8O6mNlTBFLxpD49w
 
 ### Hallenbad Schweikrüti, Gattikon/Thalwil (place)
 - Activities: Swimming, Aqua fitness, Water polo
@@ -310,13 +272,11 @@
 - On Ojou: https://ojou.ch/en/listing/?id=0-Hsqqy6XddHJsznL7jaXQ
 
 ### Hallenbad Früebli (place)
-- Activities: Swimming
 - Address: Früeblistrasse 4, 8157 Dielsdorf
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/183465042
 - On Ojou: https://ojou.ch/en/listing/?id=Y4L2KVZ7Ps9glcW3_thdgA
 
 ### SLRG Sektion Wehntal (club or organization)
-- Activities: Swimming
 - Address: Dielsdorf
 - About: Sources: https://www.localcities.ch/fr/associations/dielsdorf/281/142968
 - On Ojou: https://ojou.ch/en/listing/?id=STd1b5vhvW4bn_8cwsqRaQ
@@ -329,14 +289,12 @@
 - On Ojou: https://ojou.ch/en/listing/?id=BHdKenBQL8_4fsggrNiQ6A
 
 ### Schwimmbad Sandhöli (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 11, 8166 Niederweningen
 - Website: https://www.niederweningen.ch/de/tourismus/schwimmbad/
 - About: Indoor pool. Sources: https://www.openstreetmap.org/way/233939492 https://www.openstreetmap.org/way/174376997
 - On Ojou: https://ojou.ch/en/listing/?id=HEaC7cZIS0nYx6a0dxv50Q
 
 ### Freibad Bülach (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 12, 8180 Bülach
 - Website: https://www.badi-info.ch/buelach.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/34917399
@@ -349,76 +307,69 @@
 - About: Indoor pool. Has water slides. 3 pools: Indoor: 25 m swimming pool, 28.5°C Indoor: 12 m non-swimmer pool, 31°C Indoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/haba/buelach.html https://www.openstreetmap.org/way/27122759
 - On Ojou: https://ojou.ch/en/listing/?id=3PlobUktp3uKWZ_faKxaEA
 
-### Schwimmclub Bülach SCB (club or organization)
-- Activities: Swimming
-- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
-- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144020
-- On Ojou: https://ojou.ch/en/listing/?id=oI8-vaFFCeKXxRYs6JVnaw
-
-### Schwimmschule Büli-Fisch, Bülach (club or organization)
-- Activities: Swimming
-- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
-- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144036
-- On Ojou: https://ojou.ch/en/listing/?id=tR1nKoR42wOirOy_lT7wWw
-
-### SLRG Sektion Bülach (club or organization)
-- Activities: Swimming
-- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
-- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144060
-- On Ojou: https://ojou.ch/en/listing/?id=amtjf3tjaWLbQstomaFbRQ
-
 ### Schwimmclub Bülach (club or organization)
-- Activities: Swimming
 - Address: Hallenbad Hirslen, Hochfelderstrasse 75, Bülach
 - Website: https://www.scbuelach.ch/clubdesk/www
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=ba0IPtT2ByF35JjLFTgEhA
 
+### Schwimmclub Bülach SCB (club or organization)
+- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
+- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144020
+- On Ojou: https://ojou.ch/en/listing/?id=oI8-vaFFCeKXxRYs6JVnaw
+
+### Schwimmschule Büli-Fisch, Bülach (club or organization)
+- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
+- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144036
+- On Ojou: https://ojou.ch/en/listing/?id=tR1nKoR42wOirOy_lT7wWw
+
+### SLRG Sektion Bülach (club or organization)
+- Address: Freibad Bülach, Schwimmbadstrasse 12, Bülach
+- About: Sources: https://www.localcities.ch/fr/associations/bulach/149/144060
+- On Ojou: https://ojou.ch/en/listing/?id=amtjf3tjaWLbQstomaFbRQ
+
 ### Schwimmschule Happy Swim Externer Link wird in einem neuen Fenster geöffnet. (club or organization)
-- Activities: Swimming
 - Address: Hallenbad Hirslen, Hochfelderstrasse 75, 8181 Höri
 - Website: https://happy-swim.ch/
 - On Ojou: https://ojou.ch/en/listing/?id=wV224pub2hxQBj-SFaFjag
 
 ### Schwimmschule Happy Swim, Bülach (club or organization)
-- Activities: Swimming
 - Address: Hallenbad Hirslen, Hochfelderstrasse 75, Hochfelden
 - About: Sources: https://www.localcities.ch/fr/associations/hochfelden/169/144208
 - On Ojou: https://ojou.ch/en/listing/?id=DTZvSios1Gsff-mL71HXeA
 
 ### Schwimmbad Glattfelden (place)
-- Activities: Swimming
 - Address: Wiesengrundstrasse 11, 8192 Glattfelden
 - Website: https://www.badi-info.ch/zh/glattfelden-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/26706384
 - On Ojou: https://ojou.ch/en/listing/?id=HLJ-68HyuBL-X5_7Ok9ZSQ
 
 ### Schwimmbad Rafz-Wil (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 20, 8197 Rafz-Wil
 - Website: https://www.badi-info.ch/zh/rafz-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/39951347
 - On Ojou: https://ojou.ch/en/listing/?id=jvHlf-q3iriWMI3b7u-e8w
 
 ### SLRG Sektion Rafzerfeld (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Rafz-Wil, Schwimmbadstrasse 20, Rafz
 - Website: https://slrg-rafzerfeld.ch/
 - About: Sources: https://www.huentwangen.ch/freizeit/vereine/ https://www.wasterkingen.ch/freizeit/vereine.html/148
 - On Ojou: https://ojou.ch/en/listing/?id=i-ILLLt5UXv_MrCAm3LVDw
 
 ### Rheinbad Schaffhausen – «d'Rhybadi» (place)
-- Activities: Swimming
 - Address: Rheinuferstrasse 1, 8200 Schaffhausen
 - Website: https://rhybadi.ch/
 - About: Outdoor pool. 1 pool: Pool Source: https://www.badi-info.ch/zh/schaffhausen-rheinbad.html
 - On Ojou: https://ojou.ch/en/listing/?id=DkdVmrVR7cuVGIMU8P0iMw
 
 ### Hallenbad Winkelried (place)
-- Activities: Swimming
 - Address: Winkelriedstrasse 22, 8203 Schaffhausen
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/869096382
 - On Ojou: https://ojou.ch/en/listing/?id=G25Dau5Tstka4YSn62pLIQ
+
+### Schwimmclub Schaffhausen (club or organization)
+- Address: KSS, Breitenaustrasse 117, Schaffhausen
+- On Ojou: https://ojou.ch/en/listing/?id=hr7UayVSCRlRRk9iFCq7FA
 
 ### KSS Sport- & Freizeitpark Schaffhausen (place)
 - Activities: Swimming, Aqua fitness
@@ -426,11 +377,6 @@
 - Website: https://kss.ch/
 - About: Indoor and outdoor pools. Has water slides. 9 pools: Outdoor: 50 m swimming pool, 24°C Outdoor: leisure pool, 22°C Outdoor: leisure pool, 33°C Outdoor: diving pool Outdoor: paddling pool Indoor: 25 m swimming pool, 29°C Indoor: teaching pool Indoor: paddling pool Indoor: leisure pool, 33°C Classe...
 - On Ojou: https://ojou.ch/en/listing/?id=LZpn2W13tKcsPzjVxoMKCQ
-
-### Schwimmclub Schaffhausen (club or organization)
-- Activities: Swimming
-- Address: KSS, Breitenaustrasse 117, Schaffhausen
-- On Ojou: https://ojou.ch/en/listing/?id=hr7UayVSCRlRRk9iFCq7FA
 
 ### Freibad Otterstall Neuhausen am Rheinfall (place)
 - Activities: Swimming, Aqua fitness
@@ -440,109 +386,92 @@
 - On Ojou: https://ojou.ch/en/listing/?id=bbX32mSobOWJHhmbBX8fgQ
 
 ### Schwimmclub Neuhausen (club or organization)
-- Activities: Swimming
 - Address: Freibad Otterstall, Brunnenwiesenstrasse, Laufen-Uhwiesen
 - On Ojou: https://ojou.ch/en/listing/?id=g_L-q4w5cbEd9335hIAxxg
 
 ### Schwimmbad Neunkirch (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 40, 8213 Neunkirch
 - Website: https://www.neunkirch.ch/freizeit/schwimmbad/willkommen-in-der-badi-neunkirch.html/170
 - About: Outdoor pool. Has water slides. 3 pools: 25 m swimming pool Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/a/neunkirch.html https://www.openstreetmap.org/way/188087912
 - On Ojou: https://ojou.ch/en/listing/?id=HVr1TKC8k2WIbtgoy1lkOw
 
 ### Schwimmbad Hallau (place)
-- Activities: Swimming
 - Address: Tacherstrasse 14, 8215 Hallau
 - Website: https://schwimmbad-hallau.ch/
 - About: Outdoor pool. Has water slides. 3 pools: 50 m swimming pool Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/a/hallau.html https://www.openstreetmap.org/way/833351623
 - On Ojou: https://ojou.ch/en/listing/?id=UiAb7QLI8YUr78fwRIsnCg
 
 ### Freibad Haslach Wilchingen (place)
-- Activities: Swimming
 - Address: Haslacherstrasse, 8217 Wilchingen
 - Website: https://probadi.ch/
 - About: Outdoor pool. Has water slides. 3 pools: Outdoor: 25 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/wilchingen.html https://www.openstreetmap.org/way/833665085
 - On Ojou: https://ojou.ch/en/listing/?id=xrDwc52rCaKFvwoirz80iA
 
 ### Schwimmbad Beringen (place)
-- Activities: Swimming
 - Address: Lieblosental 106, 8222 Beringen
 - Website: https://www.beringen.ch/de/schwimmbad
 - About: Outdoor pool. 2 pools: 50 m swimming pool Paddling pool Sources: https://www.badi-info.ch/a/beringen.html https://www.openstreetmap.org/way/26660843 https://www.openstreetmap.org/way/1180419181
 - On Ojou: https://ojou.ch/en/listing/?id=ZdmqGFDPlwgs5PU9XNZkWw
 
 ### Schwimmbad Schleitheim - «Badi Schlaate» (place)
-- Activities: Swimming
 - Address: Schlechtenbol 28, 8226 Schleitheim
 - Website: https://www.badi-info.ch/a/schleitheim.html
 - About: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: 25 m non-swimmer pool Outdoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/schleitheim.html https://www.openstreetmap.org/way/71439369 https://www.openstreetmap.org/way/314599365
 - On Ojou: https://ojou.ch/en/listing/?id=RDkFa_AcCcZWHrlgeNIJcA
 
 ### Merishuser Badi (place)
-- Activities: Swimming
 - Address: Hauptstrasse 116, 8232 Merishausen
 - About: Outdoor pool. Source: https://www.openstreetmap.org/node/7782354619
 - On Ojou: https://ojou.ch/en/listing/?id=yrZ8Hup4vFQSAMh6W-rnwQ
 
 ### Schwimmbad Büte, Thayngen (place)
-- Activities: Swimming
 - Address: Büteweg, 8240 Thayngen
 - Website: https://thayngen.ch/CMS/Webseite/Home/Gemeinde-Thayngen/Kultur---Freizeit/Schwimmbad-2243281-DE.html
 - About: Outdoor pool. Has water slides. 4 pools: 50 m swimming pool Non-swimmer pool Paddling pool Diving pool Sources: https://www.badi-info.ch/a/thayngen.html https://www.openstreetmap.org/node/2938046346
 - On Ojou: https://ojou.ch/en/listing/?id=mT7aGwB0C9jSEM3GEdQkgg
 
 ### Reiatbadi – Schwimmbad Unterer Reiat (place)
-- Activities: Swimming
 - Address: Hauptstrasse 1, 8242 Hofen SH
 - Website: http://reiatbadi.ch/
 - About: Outdoor pool. 1 pool: Outdoor: non-swimmer pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/reiat.html https://www.openstreetmap.org/way/801055658
 - On Ojou: https://ojou.ch/en/listing/?id=eWK1SDUP56JTNlhACkn1xQ
 
 ### Hallenbad Stumpenboden (place)
-- Activities: Swimming
 - Address: Erlenstrasse 4, 8245 Feuerthalen
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/1074125991
 - On Ojou: https://ojou.ch/en/listing/?id=U_t6vuB6dx8NKdFUUUxOOA
 
 ### Freizeitanlage Rheinwiese (place)
-- Activities: Swimming
 - Address: Hauptstrasse 96c, 8246 Langwiesen
 - Website: https://www.camping-schaffhausen.ch/
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/130666833
 - On Ojou: https://ojou.ch/en/listing/?id=kpiDGN4GIIMKHV-SFGIVYQ
 
 ### Schwimmbad Rodenbrunnen, Diessenhofen (place)
-- Activities: Swimming
 - Address: Rodenbrunnenweg, 8253 Diessenhofen
 - About: Outdoor pool. Has water slides. 2 pools: Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/tg/diessenhofen.html https://www.openstreetmap.org/way/282199536
 - On Ojou: https://ojou.ch/en/listing/?id=unWwMIhPMuMM3pHKM6YGag
 
 ### Badi Etzwilen (place)
-- Activities: Swimming
 - Address: Blaaki 1, 8259 Wagenhausen
 - About: Source: https://www.openstreetmap.org/node/10832256872
 - On Ojou: https://ojou.ch/en/listing/?id=PPEqU2gYGTyq666z6cIHgQ
 
 ### Rhiibadi (place)
-- Activities: Swimming
 - Address: Schmittenstrasse 12, 8259 Wagenhausen
 - About: Source: https://www.openstreetmap.org/way/260534623
 - On Ojou: https://ojou.ch/en/listing/?id=MK6RMYwe76EvSEmjocO_CA
 
 ### SLRG Schweizerische Lebensrettungsgesellschaft (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Espi, Espiweg 28, Stein am Rhein
 - On Ojou: https://ojou.ch/en/listing/?id=PJE8qzSuYBkWX8rE-YcZSg
 
 ### Schwimmbad Ramsen (place)
-- Activities: Swimming
 - Address: Sonnenstrasse 320, 8262 Ramsen
 - About: Outdoor pool. 2 pools: Swimming pool Paddling pool Source: https://www.badi-info.ch/a/ramsen.html
 - On Ojou: https://ojou.ch/en/listing/?id=a8MEqGGJagM0BUQ3NqgluQ
 
 ### Badi Buch (place)
-- Activities: Swimming
 - Address: Oberdorfstrasse 15, 8263 Buch SH
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/87260987
 - On Ojou: https://ojou.ch/en/listing/?id=RVptt1EiTsTtMwvF5y6Dxg
@@ -555,14 +484,12 @@
 - On Ojou: https://ojou.ch/en/listing/?id=auWJ7M2vA2EXUUOHWCkgaQ
 
 ### SLRG Sektion Ermatingen (club or organization)
-- Activities: Swimming
 - Address: Strandbad Ermatingen, Ermatingen
 - Website: https://www.slrg-ermatingen.ch/index.html
 - About: Sources: https://www.ermatingen.ch/de/Leben-am-Untersee/Freizeit,-Kultur,-Vereine/Vereine
 - On Ojou: https://ojou.ch/en/listing/?id=pPqI_Y-TybGWzwE0oMOcxQ
 
 ### Bad Egelsee, Kreuzlingen (place)
-- Activities: Swimming
 - Address: Hauptstrasse 88a, 8280 Kreuzlingen
 - Website: https://www.bad-egelsee.ch/
 - About: Indoor pool. Has water slides. 5 pools: Indoor: 25 m swimming pool, 26°C Indoor: 25 m teaching pool, 30°C Indoor: leisure pool, 34°C Indoor: pool, 30°C Indoor: 33 m teaching pool Source: https://www.badi-info.ch/tg/kreuzlingen-egelsee.html
@@ -576,19 +503,16 @@
 - On Ojou: https://ojou.ch/en/listing/?id=vOvD2mjfZvfaOx0k4IjTfA
 
 ### Schwimmclub Kreuzlingen (club or organization)
-- Activities: Swimming
 - Address: Thermalbad Egelsee, Gaissbergstrasse 6, Kreuzlingen
 - On Ojou: https://ojou.ch/en/listing/?id=fssOAf_gsZ5icgqsSloHVw
 
 ### Schwimmschule Egelsee (club or organization)
-- Activities: Swimming
 - Address: Emmishoferstrasse 24c, 8280 Kreuzlingen
 - Website: https://www.schwimmschule-egelsee.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=zQV70uACUnF7RYR2VszzVQ
 
 ### SLRG Sektion Kreuzlingen (club or organization)
-- Activities: Swimming
 - Address: Thermalbad Egelsee, Gaissbergstrasse 6, Kreuzlingen
 - On Ojou: https://ojou.ch/en/listing/?id=9Oqk1X-_ZEJ_07cMLawFJA
 
@@ -600,7 +524,6 @@
 - On Ojou: https://ojou.ch/en/listing/?id=QxemneP48LmSwBVM3dQFww
 
 ### SLRG Kloten (Schweizerische Lebensrettungsgesellschaft) (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad Schluefweg, Schluefweg 10, Kloten
 - On Ojou: https://ojou.ch/en/listing/?id=kwTQbgCI4aOQQt6_iALJGw
 
@@ -612,14 +535,12 @@
 - On Ojou: https://ojou.ch/en/listing/?id=QPxwCoF26W5dTNEJZ-ul1Q
 
 ### Schwimmbad Hasenbühl (place)
-- Activities: Swimming
 - Address: Hasenbühlweg 8, 8303 Bassersdorf
 - Website: https://www.badi-info.ch/zh/bassersdorf-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/37130610
 - On Ojou: https://ojou.ch/en/listing/?id=7kiZXCs_Ju0AiA6tQPF4ug
 
 ### SchwimmClub Uster-Wallisellen (Wallisellen ZH) (club or organization)
-- Activities: Swimming
 - Address: Wellness World Wallisellen, Alte Winterthurerstrasse 62, Wallisellen
 - On Ojou: https://ojou.ch/en/listing/?id=rO018cock2U9M5sXVh6iow
 
@@ -631,87 +552,74 @@
 - On Ojou: https://ojou.ch/en/listing/?id=e98czHXFKvwZTn9FUNz_0w
 
 ### aqua-life – Schwimmbad Faisswiesen, Dietlikon / Wangen-Brüttisellen (place)
-- Activities: Swimming
 - Address: Faisswiesen 10, 8305 Dietlikon
 - Website: https://www.aqua-life.ch/
 - About: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Sources: https://www.badi-info.ch/zh/dietlikon-schwimmbad.html https://www.openstreetmap.org/...
 - On Ojou: https://ojou.ch/en/listing/?id=lPYML7M37ylaiz-NgvsxlA
 
 ### Schwimmbad Eselriet (place)
-- Activities: Swimming
 - Address: Sportplatzstrasse 4, 8307 Effretikon
 - Website: https://www.badi-info.ch/zh/effretikon-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/136505891
 - On Ojou: https://ojou.ch/en/listing/?id=6ID8fA1tc6cuBEfoOeebGA
 
 ### SLRG Sektion Illnau-Effretikon (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Eselriet, Sportplatzstrasse 4, Illnau-Effretikon
 - On Ojou: https://ojou.ch/en/listing/?id=6F-S9C8EkgVzI4NjR81KZw
 
 ### Schwimmbad Grafstal (place)
-- Activities: Swimming
 - Address: Badstrasse 23, 8310 Grafstal
 - Website: https://www.badi-info.ch/grafstal.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/38229993
 - On Ojou: https://ojou.ch/en/listing/?id=ib0eZHkW4R-BTH8Jed-CBw
 
 ### Hallenbad Fehraltorf (place)
-- Activities: Swimming
 - Address: Schulhausstrasse 9a, 8320 Fehraltorf
 - Website: https://www.fehraltorf.ch/hallenbad
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/13689438696
 - On Ojou: https://ojou.ch/en/listing/?id=oWnHW_nSGUwRneG5iV_AfQ
 
 ### SLRG Sektion Pfäffikon (club or organization)
-- Activities: Swimming
 - Address: Strandbad Baumen Pfäffikersee, Baumenstrasse 40, Pfäffikon
 - Website: http://www.slrg-pfaeffikon.ch/
 - About: Sources: https://www.localcities.ch/fr/associations/pfaffikon/489/153648 https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
 - On Ojou: https://ojou.ch/en/listing/?id=zgqkGbKxWYefKY4kDV9zZQ
 
 ### Freibad Eisweiher Hinwil (place)
-- Activities: Swimming
 - Address: Wihaldenstrasse 60, 8340 Hinwil
 - Website: https://www.hinwil.ch/schwimmbad
 - About: Outdoor pool. Source: https://www.openstreetmap.org/node/7779395217
 - On Ojou: https://ojou.ch/en/listing/?id=yKdSzR4ksHNnSyNW0wFrQw
 
 ### Schwimmhalle Schulhaus Breite (place)
-- Activities: Swimming
 - Address: Breitestrasse 6, 8340 Hinwil
 - Website: https://www.schulehinwil.ch/de/schulischeang/schwimmhallebreiten/
 - About: Indoor pool. Source: https://www.openstreetmap.org/way/252014693
 - On Ojou: https://ojou.ch/en/listing/?id=gz5hZFj5fBursLluX5wDyA
 
 ### SLRG Sektion Hinwil (club or organization)
-- Activities: Swimming
 - Address: Freibad Eisweiher Hinwil, Hinwil
 - On Ojou: https://ojou.ch/en/listing/?id=xUcA2fFTr5MgDo-_b2Ba0w
 
 ### Lehrschwimmbecken Schulhaus Letten (place)
-- Activities: Swimming
 - Address: Engelsteinstrasse 2, 8344 Bäretswil
 - Website: https://www.baeretswil.org/letten.htm
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/3172316033
 - On Ojou: https://ojou.ch/en/listing/?id=VXmHD8iP_DqjsithpCK_1g
 
 ### Schwimmbad Niderwis (place)
-- Activities: Swimming
 - Address: Niderwis 2, 8352 Elsau-Räterschen
 - Website: https://www.badi-info.ch/zh/elsau-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/136505888
 - On Ojou: https://ojou.ch/en/listing/?id=kwgWb6k52bzi6uosVyh1KQ
 
 ### Schwimmbad Elgg (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 20, 8353 Elgg
 - Website: https://www.badi-info.ch/zh/elgg-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/34749389
 - On Ojou: https://ojou.ch/en/listing/?id=AEq8hYJgv_cMFk1w75ER8Q
 
 ### Freibad Heidelberg, Aadorf (place)
-- Activities: Swimming
 - Address: Wittenwilerstrasse 51, 8355 Aadorf
 - Website: https://www.aadorf.ch/kultur-freizeit-sport/sport-und-freizeitanlagen/freibad/ueber-uns-aktuelles.html/346
 - About: Outdoor pool. Has water slides. 4 pools: Outdoor: 50 m pool Outdoor: diving pool Outdoor: wave pool Outdoor: paddling pool Sources: https://www.badi-info.ch/tg/aadorf.html https://www.openstreetmap.org/way/201317331
@@ -725,42 +633,40 @@
 - On Ojou: https://ojou.ch/en/listing/?id=Z4I0xCtFPcBYxaN2hEk1Ow
 
 ### Schwimmclub Aadorf (club or organization)
-- Activities: Swimming
 - Address: Aadorf
 - About: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155296
 - On Ojou: https://ojou.ch/en/listing/?id=_OY9_wF6B5WcgqIIGLrSLA
 
 ### SLRG Sektion Wald (Bichelsee-Balterswil) (club or organization)
-- Activities: Swimming
 - Address: Strandbad Bichelsee, Seelmatten, Bichelsee-Balterswil
 - On Ojou: https://ojou.ch/en/listing/?id=vIAjUXJP4gifFe8GF7AcaQ
 
 ### Hallenbad Grünau (place)
-- Activities: Swimming
 - Address: Grünaustrasse 22, 8370 Sirnach
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/12431855593
 - On Ojou: https://ojou.ch/en/listing/?id=_NB3TKLnNlnp2sedp45Eew
 
 ### Freibad Wolfensberg (place)
-- Activities: Swimming
 - Address: Rütihofstrasse 15, 8400 Winterthur
 - Website: https://schwimmbad-wolfensberg.ch/
 - About: Outdoor pool. Sources: https://www.openstreetmap.org/way/22901086 https://www.openstreetmap.org/way/5259699
 - On Ojou: https://ojou.ch/en/listing/?id=KCzld5j7ftHSVhKVwFqOBw
 
-### Hallen- und Freibad Geiselweid Winterthur (place)
-- Activities: Swimming
-- Address: Pflanzschulstrasse 6a, 8402 Winterthur
-- Website: https://stadt.winterthur.ch/themen/freizeit-sport/baeder-hallen-bewegungsorte/hallen-freibad-geiselweid
-- About: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: leisure pool Outdoor: paddling pool Indoor: 50 m swimming pool Indoor: teaching pool Indoor: paddling pool Sources: https://www.badi-info.ch/zh/winterthur-geiselweid.html https://www.openstreetmap.org/way/50...
-- On Ojou: https://ojou.ch/en/listing/?id=derR32b9JqKMEypiD_NsLg
-
 ### Schwimmclub Winterthur (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Geiselweid, Winterthur
 - Website: https://www.sc-winterthur.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=Y5fvWC7nNXA-RhaAhoaV_Q
+
+### Schwimmclub Winterthur (SCW) (club or organization)
+- Address: Schwimmbad Oberwinterthur, Mooswiesenweg 44, Winterthur
+- About: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157620
+- On Ojou: https://ojou.ch/en/listing/?id=KzZo78ntwmnN4LuD-aFn_w
+
+### SLRG Sektion Küsnacht (club or organization)
+- Address: Schwimmbad Oberwinterthur, Mooswiesenweg 44, Winterthur
+- About: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157136
+- On Ojou: https://ojou.ch/en/listing/?id=cc5Sp9egRFlTmFhFcpxCiQ
 
 ### WaterPolo Winterthur (club or organization)
 - Activities: Swimming, Water polo
@@ -769,113 +675,138 @@
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=ohwSayY8iGMdRY1SXFiMSw
 
+### Hallen- und Freibad Geiselweid Winterthur (place)
+- Address: Pflanzschulstrasse 6a, 8402 Winterthur
+- Website: https://stadt.winterthur.ch/themen/freizeit-sport/baeder-hallen-bewegungsorte/hallen-freibad-geiselweid
+- About: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: leisure pool Outdoor: paddling pool Indoor: 50 m swimming pool Indoor: teaching pool Indoor: paddling pool Sources: https://www.badi-info.ch/zh/winterthur-geiselweid.html https://www.openstreetmap.org/way/50...
+- On Ojou: https://ojou.ch/en/listing/?id=derR32b9JqKMEypiD_NsLg
+
 ### Schwimmbad Oberwinterthur (place)
-- Activities: Swimming
 - Address: Mooswiesenweg 44, 8404 Winterthur
 - Website: https://www.badi-info.ch/zh/winterthur-ober.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/110570463
 - On Ojou: https://ojou.ch/en/listing/?id=moevS-e0v4Xb5cyY_ifiQQ
 
-### Schwimmclub Winterthur (SCW) (club or organization)
-- Activities: Swimming
-- Address: Schwimmbad Oberwinterthur, Mooswiesenweg 44, Winterthur
-- About: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157620
-- On Ojou: https://ojou.ch/en/listing/?id=KzZo78ntwmnN4LuD-aFn_w
-
-### SLRG Sektion Küsnacht (club or organization)
-- Activities: Swimming
-- Address: Schwimmbad Oberwinterthur, Mooswiesenweg 44, Winterthur
-- About: Sources: https://www.localcities.ch/fr/associations/winterthur/585/157136
-- On Ojou: https://ojou.ch/en/listing/?id=cc5Sp9egRFlTmFhFcpxCiQ
-
 ### Schwimmbad Auwiesen-Töss (place)
-- Activities: Swimming
 - Address: Auwiesenstrasse 45, 8406 Winterthur
 - Website: https://www.badi-info.ch/zh/winterthur-toess.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/959684854
 - On Ojou: https://ojou.ch/en/listing/?id=sempmbuAihk2U7NB87JrdQ
 
 ### Schwimmbad Wülflingen (place)
-- Activities: Swimming
 - Address: Wässerwiesenstrasse 71, 8408 Winterthur
 - Website: https://www.badi-info.ch/wuelflingen.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/31985966
 - On Ojou: https://ojou.ch/en/listing/?id=5d5KpcqRhedR2HUIKnzkJQ
 
 ### Schwimmbad Neftenbach (place)
-- Activities: Swimming
 - Address: Seuzachstrasse 29, 8413 Neftenbach
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/37197351
 - On Ojou: https://ojou.ch/en/listing/?id=TdD0h38vq7z5xwYMx36q3w
 
 ### Schwimmschule Neftenbach (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Neftenbach, Seuzachstrasse 29, Neftenbach
 - About: Sources: https://www.localcities.ch/fr/associations/neftenbach/553/159096
 - On Ojou: https://ojou.ch/en/listing/?id=DK7aOJhC3_VN8m5CdJbaAw
 
-### Schwimmbad Flaach (place)
-- Activities: Swimming
-- Address: 1, 8416 Flaach
-- Website: https://www.badi-info.ch/zh/flaach-schwimmbad.html
-- About: Outdoor pool. Source: https://www.openstreetmap.org/way/11545898
-- On Ojou: https://ojou.ch/en/listing/?id=fPCBn3ncHZ2WWwucMe0VvA
-
-### SLRG Sektion Rafzerfeld (Buchberg) (club or organization)
-- Activities: Swimming
-- Address: Badeplatz Rüdlingen, Chratzeren, Buchberg
-- On Ojou: https://ojou.ch/en/listing/?id=GS6NcoXTNKCqklM8Ya3jtw
-
 ### SLRG, Sektion Seuzach-Weinland (club or organization)
-- Activities: Swimming
 - Address: Schwimmbad Flaach, 1, Berg am Irchel
 - Website: http://www.slrg-seuzi-wyland.ch/
 - About: Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
 - On Ojou: https://ojou.ch/en/listing/?id=DTM_p70ykGukGczh6bCi3A
 
+### Schwimmbad Flaach (place)
+- Address: 1, 8416 Flaach
+- Website: https://www.badi-info.ch/zh/flaach-schwimmbad.html
+- About: Outdoor pool. Source: https://www.openstreetmap.org/way/11545898
+- On Ojou: https://ojou.ch/en/listing/?id=fPCBn3ncHZ2WWwucMe0VvA
+
 ### Schwimmbad Schlatt (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 3, 8418 Schlatt
 - Website: https://www.schlatt-zh.ch/index.php/schwimmbad
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/37281316
 - On Ojou: https://ojou.ch/en/listing/?id=Bxtyx7wcilIcmCvmyn-39A
 
 ### Schwimmbad Reckholdern (place)
-- Activities: Swimming
 - Address: Zweirütistrasse 8, 8422 Pfungen
 - Website: https://www.badi-info.ch/zh/pfungen-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/483734790
 - On Ojou: https://ojou.ch/en/listing/?id=88GOpEbPyAjv0lxEJxGOKg
 
 ### Frei- & Hallenbad Talegg Embrach (place)
-- Activities: Swimming
 - Address: Taleggstrasse 30, 8424 Embrach
 - Website: https://www.embrach.ch/badi
 - About: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/zh/embrach-schwimmbad....
 - On Ojou: https://ojou.ch/en/listing/?id=af6yYlFSY4TNaD3w0i2ZKg
 
 ### Schwimmclub Embrach (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
 - About: Sources: https://www.localcities.ch/fr/associations/embrach/201/159816
 - On Ojou: https://ojou.ch/en/listing/?id=Opecjk1gGdcED0ZxaXMouA
 
 ### Schwimmschule Blubberspass (club or organization)
-- Activities: Swimming
 - Address: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
 - About: Sources: https://www.localcities.ch/fr/associations/embrach/201/219071
 - On Ojou: https://ojou.ch/en/listing/?id=MhzaGpW9Rgr2o59A_AsKOg
 
 ### Schwimmbad Rorbas (place)
-- Activities: Swimming
 - Address: Tannholzstrasse 1, 8427 Rorbas
 - Website: https://www.badi-info.ch/zh/rorbas-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/37192468
 - On Ojou: https://ojou.ch/en/listing/?id=uBXkOBh6hldc8s94df_MiQ
 
 ### Schwimmbad Hettlingen (place)
-- Activities: Swimming
 - Address: Schwimmbadstrasse 1, 8442 Hettlingen
 - Website: https://www.badi-info.ch/zh/hettlingen-schwimmbad.html
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/173382413
 - On Ojou: https://ojou.ch/en/listing/?id=WmdAezftl_e3g3aV-cwLlA
+
+### Schwimmbad Andelfingen (place)
+- Address: Bodenwiesstrasse 11, 8450 Andelfingen
+- Website: https://schwimmbadandelfingen.ch/
+- About: Outdoor pool. Source: https://www.openstreetmap.org/way/39929777
+- On Ojou: https://ojou.ch/en/listing/?id=yDjSjwZrBOrE-CZ8rmb_eg
+
+### Schwimmbad Oerlingen (place)
+- Address: Alte Ossingerstrasse 55, 8451 Kleinandelfingen
+- Website: https://www.badi-info.ch/zh/oerlingen-schwimmbad.html
+- About: Outdoor pool. Source: https://www.openstreetmap.org/way/833355055
+- On Ojou: https://ojou.ch/en/listing/?id=OdvEoBMDzo4DGMLQZuHqTg
+
+### SLRG Sektion Rafzerfeld (Buchberg) (club or organization)
+- Address: Badeplatz Rüdlingen, Chratzeren, Buchberg
+- On Ojou: https://ojou.ch/en/listing/?id=GS6NcoXTNKCqklM8Ya3jtw
+
+### Aquarina · Hallen- und Freibad Rheinau (place)
+- Activities: Swimming, Aqua fitness, Scuba diving
+- Address: Ellikonerstrasse 2, 8462 Rheinau
+- Website: https://aquarina.ch/
+- About: Indoor and outdoor pools. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: paddling pool Classes mentioned: swimming lessons, aqua fitness, and scuba diving. Sources: https://www.badi-info.ch/zh/rheinau-schw...
+- On Ojou: https://ojou.ch/en/listing/?id=VKuXcclQSEswngXrM55qbQ
+
+### Schwimmclub Rheinau (club or organization)
+- Address: Aquarina – Hallen- und Freibad Rheinau, Ellikonerstrasse 2, Rheinau
+- On Ojou: https://ojou.ch/en/listing/?id=4hS0NzKHB0ni0YW7aOxLrw
+
+### Schwimmbad Mösli (place)
+- Address: Schlossbergstrasse, 8465 Rudolfingen
+- Website: https://www.badi-info.ch/zh/rudolfingen.html
+- About: Outdoor pool. Source: https://www.openstreetmap.org/way/40120154
+- On Ojou: https://ojou.ch/en/listing/?id=AY9DqC4q9UrHocbY-aVFLQ
+
+### Schwimmbad Weiher (place)
+- Address: Landstrasse 26, 8472 Seuzach
+- Website: https://www.badi-info.ch/zh/seuzach-schwimmbad.html
+- About: Outdoor pool. Source: https://www.openstreetmap.org/way/37106305
+- On Ojou: https://ojou.ch/en/listing/?id=Xpky4ixiB-Uf17_et5XWxg
+
+### SLRG Sektion Seuzach-Weinland (club or organization)
+- Address: Schwimmbad Weiher, Landstrasse 26, Seuzach
+- About: Sources: https://www.dinhard.ch/gesellschaft/vereine.html/168 https://www.localcities.ch/fr/associations/hettlingen/561/158144 https://www.localcities.ch/fr/associations/rickenbach-zh/573/158144 https://www.localcities.ch/fr/associations/seuzach/577/158144
+- On Ojou: https://ojou.ch/en/listing/?id=rQE79wHQqiMcrHuQOLFpYA
+
+### Schwimmbad Im Röhrli (place)
+- Address: 1, 8476 Unterstammheim
+- Website: https://www.badi-info.ch/zh/unterstammheim-schwimmbad.html
+- About: Outdoor pool. Sources: https://www.openstreetmap.org/way/477943014 https://www.openstreetmap.org/way/435041152
+- On Ojou: https://ojou.ch/en/listing/?id=gU_oBITgvvKmwJZslWmIvw

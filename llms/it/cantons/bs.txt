@@ -1,0 +1,62 @@
+# Basilea Città (BS, Basel-Stadt, Bâle-Ville) su Ojou
+
+> Le attività con annunci su Ojou in questo cantone, e quanti ne ha ognuna. Ognuna porta ai suoi annunci qui. Annunci pubblicati al 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/it/cantons/bs/adaptive-sports.txt): 1 annuncio
+- [Aikido](https://ojou.ch/llms/it/cantons/bs/aikido.txt): 2 annunci
+- [Alpinismo](https://ojou.ch/llms/it/cantons/bs/mountaineering.txt): 3 annunci
+- [Atletica leggera](https://ojou.ch/llms/it/cantons/bs/athletics.txt): 2 annunci
+- [Badminton](https://ojou.ch/llms/it/cantons/bs/badminton.txt): 2 annunci
+- [Biliardo](https://ojou.ch/llms/it/cantons/bs/billiards.txt): 2 annunci
+- [Calcio](https://ojou.ch/llms/it/cantons/bs/football.txt): 20 annunci
+- [Canoa](https://ojou.ch/llms/it/cantons/bs/canoeing.txt): 5 annunci
+- [Canottaggio](https://ojou.ch/llms/it/cantons/bs/rowing.txt): 4 annunci
+- [Ciclismo](https://ojou.ch/llms/it/cantons/bs/cycling.txt): 10 annunci
+- [Circus](https://ojou.ch/llms/it/cantons/bs/circus.txt): 1 annuncio
+- [Corsa](https://ojou.ch/llms/it/cantons/bs/running.txt): 3 annunci
+- [Cricket](https://ojou.ch/llms/it/cantons/bs/cricket.txt): 3 annunci
+- [Curling](https://ojou.ch/llms/it/cantons/bs/curling.txt): 2 annunci
+- [Danza](https://ojou.ch/llms/it/cantons/bs/dance.txt): 12 annunci
+- [Equitazione](https://ojou.ch/llms/it/cantons/bs/equestrian.txt): 2 annunci
+- [Faustball](https://ojou.ch/llms/it/cantons/bs/fistball.txt): 1 annuncio
+- [Freccette](https://ojou.ch/llms/it/cantons/bs/darts.txt): 1 annuncio
+- [Ginnastica](https://ojou.ch/llms/it/cantons/bs/gymnastics.txt): 48 annunci
+- [Golf](https://ojou.ch/llms/it/cantons/bs/golf.txt): 1 annuncio
+- [Hockey su ghiaccio](https://ojou.ch/llms/it/cantons/bs/ice-hockey.txt): 10 annunci
+- [Judo](https://ojou.ch/llms/it/cantons/bs/judo.txt): 4 annunci
+- [Karate](https://ojou.ch/llms/it/cantons/bs/karate.txt): 11 annunci
+- [Lotta](https://ojou.ch/llms/it/cantons/bs/wrestling.txt): 1 annuncio
+- [Martial arts](https://ojou.ch/llms/it/cantons/bs/martial-arts.txt): 4 annunci
+- [Minigolf](https://ojou.ch/llms/it/cantons/bs/minigolf.txt): 1 annuncio
+- [Mountain bike](https://ojou.ch/llms/it/cantons/bs/mountain-biking.txt): 1 annuncio
+- [Musica](https://ojou.ch/llms/it/cantons/bs/music.txt): 78 annunci
+- [Nuoto](https://ojou.ch/llms/it/cantons/bs/swimming.txt): 14 annunci
+- [Pallacanestro](https://ojou.ch/llms/it/cantons/bs/basketball.txt): 4 annunci
+- [Pallamano](https://ojou.ch/llms/it/cantons/bs/handball.txt): 1 annuncio
+- [Pallanuoto](https://ojou.ch/llms/it/cantons/bs/water-polo.txt): 1 annuncio
+- [Pallavolo](https://ojou.ch/llms/it/cantons/bs/volleyball.txt): 12 annunci
+- [Pattinaggio](https://ojou.ch/llms/it/cantons/bs/ice-skating.txt): 8 annunci
+- [Pesca](https://ojou.ch/llms/it/cantons/bs/fishing.txt): 2 annunci
+- [Pista di ghiaccio](https://ojou.ch/llms/it/cantons/bs/ice-rink.txt): 3 annunci
+- [Pontoniers](https://ojou.ch/llms/it/cantons/bs/pontoniers.txt): 3 annunci
+- [Pugilato](https://ojou.ch/llms/it/cantons/bs/boxing.txt): 4 annunci
+- [Pumptrack](https://ojou.ch/llms/it/cantons/bs/pump-track.txt): 1 annuncio
+- [Roller sports](https://ojou.ch/llms/it/cantons/bs/roller-sports.txt): 3 annunci
+- [Rugby](https://ojou.ch/llms/it/cantons/bs/rugby.txt): 3 annunci
+- [Scacchi](https://ojou.ch/llms/it/cantons/bs/chess.txt): 7 annunci
+- [Scherma](https://ojou.ch/llms/it/cantons/bs/fencing.txt): 3 annunci
+- [Sci](https://ojou.ch/llms/it/cantons/bs/skiing.txt): 7 annunci
+- [Scout](https://ojou.ch/llms/it/cantons/bs/scouts.txt): 29 annunci
+- [Skatepark](https://ojou.ch/llms/it/cantons/bs/skate-park.txt): 6 annunci
+- [Sport aerei](https://ojou.ch/llms/it/cantons/bs/air-sports.txt): 2 annunci
+- [Squash and padel](https://ojou.ch/llms/it/cantons/bs/squash-and-padel.txt): 1 annuncio
+- [Taekwondo](https://ojou.ch/llms/it/cantons/bs/taekwondo.txt): 3 annunci
+- [Teatro](https://ojou.ch/llms/it/cantons/bs/theatre.txt): 4 annunci
+- [Tennis](https://ojou.ch/llms/it/cantons/bs/tennis.txt): 19 annunci
+- [Tennis da tavolo](https://ojou.ch/llms/it/cantons/bs/table-tennis.txt): 4 annunci
+- [Tiro](https://ojou.ch/llms/it/cantons/bs/shooting.txt): 20 annunci
+- [Tiro con l'arco](https://ojou.ch/llms/it/cantons/bs/archery.txt): 1 annuncio
+- [Tuffi](https://ojou.ch/llms/it/cantons/bs/diving.txt): 5 annunci
+- [Unihockey](https://ojou.ch/llms/it/cantons/bs/floorball.txt): 6 annunci
+- [Vela](https://ojou.ch/llms/it/cantons/bs/sailing.txt): 2 annunci
+- [Water sports](https://ojou.ch/llms/it/cantons/bs/water-sports.txt): 1 annuncio

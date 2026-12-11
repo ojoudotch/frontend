@@ -1,6 +1,42 @@
 # Eishockey auf Ojou: Postleitzahlen 4000-4999: Basel und Solothurn
 
-> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 54 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eishockey auf Ojou](https://ojou.ch/llms/de/activities/ice-hockey.txt). 89 Einträge, nach Postleitzahl sortiert.
+
+### Basel Hockey Ladies (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0pijT8Zh-EeqRNnawbPVXA
+
+### Basel Hockey Ladies 2020 (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=g5z1rw0pbERhOUSFXDknwg
+
+### Basler Hockey Club 1911 (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42672
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E9pBzOX3IMp8gqvncWa2Cg
+
+### EHC Basel (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/308163
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y7uaexI4qZBF7VWrPWntsg
+
+### EHC Basel Kleinhüningen (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hv0SKjO1QcL_lw4e98ah8w
+
+### EHC Basel Nachwuchs (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MttRu9WaYl15QYeYrhIZKg
+
+### EHC Uni Basel (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-9Mc5Hw5Z9dJr0PhazFR7A
+
+### Unihockey Club Riehen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Kunsteisbahn Margarethen, Basel
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42384
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u3tQlQVEuHbpzeOsTTgQDg
 
 ### St. Jakob Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -8,60 +44,29 @@
 - Beschreibung: Indoor rink. Home rink of EHC Basel, EHC Basel Nachwuchs. Sources: https://www.sihf.ch/de/game-center/club/teams/102146 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-Dvx2xCCvR85XkOmuO7PMA
 
-### Basel Hockey Ladies (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0pijT8Zh-EeqRNnawbPVXA
-
-### Basel Hockey Ladies 2020 (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=g5z1rw0pbERhOUSFXDknwg
-
-### Basler Hockey Club 1911 (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42672
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=E9pBzOX3IMp8gqvncWa2Cg
-
-### EHC Basel (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/308163
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=y7uaexI4qZBF7VWrPWntsg
-
-### EHC Basel Kleinhüningen (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Hv0SKjO1QcL_lw4e98ah8w
-
-### EHC Basel Nachwuchs (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MttRu9WaYl15QYeYrhIZKg
-
-### EHC Uni Basel (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-9Mc5Hw5Z9dJr0PhazFR7A
-
-### Eishockey-Club Binningen (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Kunsteisbahn Margarethen, Binningen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/binningen/3733/42920
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=kareC58chi-rKN5zCPhFnA
-
 ### Kunsteisbahn Margarethen (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Margarethenpark 10, 4053 Basel
 - Beschreibung: Indoor rink. Home rink of Basel Hockey Ladies 2020, EHC Binningen, EHC Uni Basel. Sources: https://www.sihf.ch/de/game-center/club/teams/102007 https://www.openstreetmap.org/way/23980320 https://www.openstreetmap.org/way/23980321 https://skateconnect.ch/patinoires.html https://www.myswitzerland.c...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=swMWG690tWy2NV6MybLXRg
 
-### Unihockey Club Riehen (Verein oder Organisation)
-- Aktivitäten: Unihockey, Eishockey
-- Adresse: Kunsteisbahn Margarethen, Basel
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42384
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=u3tQlQVEuHbpzeOsTTgQDg
+### Eishockey-Club Binningen (Verein oder Organisation)
+- Adresse: Kunsteisbahn Margarethen, Binningen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/binningen/3733/42920
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kareC58chi-rKN5zCPhFnA
+
+### HC Oberwil (Verein oder Organisation)
+- Adresse: Oberwil (BL)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yun8HY_0COCRbT9uP3vQOg
+
+### EHC Binningen (Verein oder Organisation)
+- Adresse: Therwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ABEs0QFlYKzZqRqIfkYqmA
+
+### HC Therwil (Verein oder Organisation)
+- Adresse: Therwil
+- Beschreibung: Sources: https://www.therwil.ch/de/vereinsverzeichnis/?navid=842704842704
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QdQ0KhD6LN0KRGyB44W1Cg
 
 ### Handballclub HC Allschwil (Verein oder Organisation)
 - Aktivitäten: Handball, Eishockey
@@ -75,13 +80,25 @@
 - Beschreibung: Sources: https://wc.swissunihockey.ch/clubs https://www.localcities.ch/fr/associations/munchenstein/3741/46344 https://www.uhc-sharks-muenchenstein.ch/index.php/turnhallen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E-mJ7NfJMU8hRgj87RJN4g
 
+### Unihockey Club Sharks Münchenstein (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Münchenstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46344
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UBUzOB9IXlMBCs9P75UZ6A
+
+### EHC Black-Hawks (Verein oder Organisation)
+- Adresse: Seewen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7xdvJoMMoDNlZ-SwgubyzA
+
+### EHC Seewen (Verein oder Organisation)
+- Adresse: Seewen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mQDQSBEaGg1bPNtYqfa99g
+
 ### EHC Laufen (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Eishalle Laufen, Birspark 10, Laufen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3D6vQxp5j6CHA9NFo2kg0w
 
 ### Eishockey-Club Laufen (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Eishalle Laufen, Birspark 10, Laufen
 - Beschreibung: Sources: https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AbgXo7ziW7UcG77HLp8shA
@@ -98,34 +115,28 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gYdfSl3W9EFpRX2y8MGc1A
 
 ### HC Gymnasium (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Eishalle Laufen, Birspark 10, Laufen
 - Beschreibung: Sources: https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pkyPBZPIl2gXb6Fa7UBfBQ
 
 ### HC Nordwest United (Laufen) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Eishalle Laufen, Birspark 10, Laufen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xeRDYWYCwLyL8JPTbkarvg
 
 ### EHC Rheinfelden (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Rheinfelden, Rheinfelden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KQSQkN25APGeLIUogR1efA
 
 ### Eishockey-Club Rheinfelden (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Rheinfelden, Rheinfelden
 - Beschreibung: Sources: https://www.rheinfelden.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RAQX4f9uxxFwoUIFmfQEKw
 
 ### HC Nordwest United (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Rheinfelden, Rheinfelden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aemNgEnoEd2cBoMqKr2jlQ
 
 ### HC Nordwest United (Rheinfelden) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Rheinfelden, Rheinfelden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mfKjj38eTw-EU-bD3jfgbQ
 
@@ -136,29 +147,52 @@
 - Beschreibung: Indoor rink. Home rink of EHC Rheinfelden. Sources: https://www.sihf.ch/de/game-center/club/teams/102069 https://www.openstreetmap.org/way/107254602 https://www.openstreetmap.org/way/107254612 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kuba-freizeitzen...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qpeTj9VZirXH6r1dh7ys1A
 
+### EHC Herrischried (Stein (AG)) (Verein oder Organisation)
+- Adresse: Stein (AG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SOY7ou-roe-sEioRLE-lJQ
+
+### EHC Herrischried (Münchwilen (AG)) (Verein oder Organisation)
+- Adressen: Münchwilen (AG); Sisseln
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p4VHtpACM6iPzPX95fZeNw
+
+### HC Vikings Liestal (Verein oder Organisation)
+- Adresse: Liestal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausen/3845/52756
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nSOhznrBuTmPqLcIrjKqwA
+
+### EHC Lausen (Verein oder Organisation)
+- Adresse: Lausen
+- Beschreibung: Sources: https://www.lausen.ch/de/kultur-freizeit/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=m23EaDgvT0C-r3oXRCM-Lw
+
+### Eishockey Club Lausen (Verein oder Organisation)
+- Adresse: Lausen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lausen/3845/52680
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rH7RoxCHz6nMLDk6yo13VA
+
+### HC Mühlethurnen (Verein oder Organisation)
+- Adresse: Thurnen
+- Beschreibung: Sources: https://www.thurnen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HeLyzcqRI-xapX2D_1stxQ
+
 ### EHC Lausen (Sissach) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Sissach, Renggenweg 12, Sissach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yJIYm7aKL_XMIrhByiEvHw
 
 ### EHC Zunzgen-Sissach (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adressen: Kunsteisbahn Sissach, Renggenweg 12, Sissach; Zunzgen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ErWxArVukoU_xnTi6Kc8pA
 
 ### Eishockeyclub Zunzgen-Sissach (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Sissach, Renggenweg 12, Sissach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sissach/3957/54868
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TVhK8uYGMwrmeT989AmxQg
 
 ### HC Nordwest United (Sissach) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Sissach, Renggenweg 12, Sissach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1uC5HeeKefY10tmktfxcbQ
 
 ### HC Vikings Liestal (Sissach) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Kunsteisbahn Sissach, Renggenweg 12, Sissach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VUa7BhssISvaHnRIpcrccw
 
@@ -168,31 +202,35 @@
 - Beschreibung: Indoor rink. Home rink of EHC Lausen, EHC Zunzgen-Sissach. Sources: https://www.sihf.ch/de/game-center/club/teams/102049 https://www.openstreetmap.org/node/8766022670 https://www.openstreetmap.org/way/428779298 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experience...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9v2dtoIkpsMG3CIWTCGOpA
 
-### EHC Bucheggberg (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Regio-Bank Arena, Zuchwil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_T39H4Q2v68ju0utXVLOqg
+### Inline-Hockey-Club „Red Rocks" Rothenfluh (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Tenniken
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/tenniken/3949/55592
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6t_OAotLUWggsubom0ysug
 
-### EHC Zuchwil Regio (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Regio-Bank Arena, Zuchwil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PVIi67qbRIc3ISuJ4UGXGg
-
-### Eishockey-Club Koppigen (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Regio-Bank Arena, Luterbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luterbach/3521/58816
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5qWniz-iR21zn3tjTTLDYg
-
-### Eishockeyclub Zuchwil-Regio (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Regio-Bank Arena, Lohn-Ammannsegg
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=zvpbxkR9Hmlb53_PO2rMVg
+### Inline-Hockey-Club "Red Rocks" (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Rothenfluh
+- Website: https://www.redrocks.ch/
+- Beschreibung: Sources: https://www.rothenfluh.ch/bildung-kultur/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TyB6nXDmP7cYmYbf2Xe1YA
 
 ### Inline Hockey Gekkos Gerlafingen (Verein oder Organisation)
 - Aktivitäten: Eishockey, Inlinehockey
 - Adresse: Regio-Bank Arena, Solothurn
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Vj0defcYgwu2nE9S5O7y3A
+
+### EHC BULLDOG ICETEAM (Verein oder Organisation)
+- Adresse: Bellach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rYq2NHNsAvevtEObp-yraQ
+
+### EHC Bucheggberg (Verein oder Organisation)
+- Adresse: Regio-Bank Arena, Zuchwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_T39H4Q2v68ju0utXVLOqg
+
+### EHC Zuchwil Regio (Verein oder Organisation)
+- Adresse: Regio-Bank Arena, Zuchwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PVIi67qbRIc3ISuJ4UGXGg
 
 ### Regiobank Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -202,37 +240,85 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GywvxYs_T_IFJRikjo3h3A
 
 ### WildStars (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Regiobank Arena, Amselweg 59-61, 4528 Zuchwil
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/102063
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ezdLdzJoeoSDYFWaVhxSMg
 
+### Eishockey-Club Koppigen (Verein oder Organisation)
+- Adresse: Regio-Bank Arena, Luterbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/luterbach/3521/58816
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5qWniz-iR21zn3tjTTLDYg
+
+### Unihockeyclub Oekingen (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Kriegstetten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kriegstetten/3477/60388
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9aMR3RAJPc0swZ4GjRPFMA
+
+### Eishockeyclub Zuchwil-Regio (Verein oder Organisation)
+- Adresse: Regio-Bank Arena, Lohn-Ammannsegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zvpbxkR9Hmlb53_PO2rMVg
+
+### Unihockey Club Lohn-Ammannsegg (Verein oder Organisation)
+- Aktivitäten: Unihockey, Eishockey
+- Adresse: Lohn-Ammannsegg
+- Beschreibung: Sources: https://www.lohn-ammannsegg.ch/freizeit/vereine.html/129
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QlYuXm3co9ry_0GFyuzung
+
+### EHC Ice Eagles Utzenstorf (Verein oder Organisation)
+- Adresse: Buchegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RyS0doT94O27kUNkGSzTEA
+
+### Eishockeyclub Bucheggberg (Verein oder Organisation)
+- Adresse: Buchegg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/buchegg/3385/60796
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wm53IhlynHcZVlq9GVznFg
+
 ### EHC Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/olten/3617/61248 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bEaMF9AGVAHQj1zTSodUGg
 
 ### EHC Olten (NL) (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=L7WE_xwdOqM8nQsu-oSowg
 
 ### EHC Olten Prospect (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EPH5ne2_jY1tNJsj1y5PtA
 
+### EHC Olten Prospect AG (AL) (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rHlhIc7F66HCj1WJykf2SA
+
+### Eishockey Club Olten AG EHCO (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Website: http://www.ehco.ch/
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5jbv1byn3Zji-UYusSkPCQ
+
+### HC Olten (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/olten/3617/240234 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QhTmmEHXC5d5TzDx9TM4WQ
+
+### Hockey Club Blauweiss Olten (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=usUA7C1RBRa5IuEXF_LuVA
+
+### Hockey Club Olten (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xnySpgghipcL82KmC7gC2A
+
+### Hockeyclub Blauweiss Olten (Verein oder Organisation)
+- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
+- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Edehox6xqke8OC53ayBRkw
+
 ### EHC Olten Prospect AG (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Eisbahn Kleinholz, 4600, Sportstrasse 95, 4603 Olten
 - Beschreibung: Sources: https://www.sihf.ch/de/game-center/club/102066
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Rh0uK95Ic273w8J7xfhwxg
-
-### EHC Olten Prospect AG (AL) (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rHlhIc7F66HCj1WJykf2SA
 
 ### Eisbahn Kleinholz (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -240,43 +326,12 @@
 - Beschreibung: Indoor rink. Home rink of EHC Olten, SC Altstadt Olten. Sources: https://www.sihf.ch/de/game-center/club/teams/102066 https://www.openstreetmap.org/way/53640834 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/sportpark-olten-ag/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uoeVIlEGPM5l1tyT2mIRzQ
 
-### Eishockey Club Olten AG EHCO (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Website: http://www.ehco.ch/
-- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5jbv1byn3Zji-UYusSkPCQ
-
-### HC Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/olten/3617/240234 https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QhTmmEHXC5d5TzDx9TM4WQ
-
-### Hockey Club Blauweiss Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=usUA7C1RBRa5IuEXF_LuVA
-
-### Hockey Club Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xnySpgghipcL82KmC7gC2A
-
-### Hockeyclub Blauweiss Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Olten
-- Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Edehox6xqke8OC53ayBRkw
-
 ### Strassenhockeyclub (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Wangen bei Olten
 - Beschreibung: Sources: https://www.wangenbo.ch/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=lk99qCH96efg3JZoFyNpRw
 
 ### Strassenhockeyclub Icebears Wangen b. Olten (Verein oder Organisation)
-- Aktivitäten: Eishockey
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Wangen bei Olten
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wO-3ETLfaapz443DBbksVw
 
@@ -285,10 +340,59 @@
 - Adresse: Stadion Kleinholz Olten, Sportstrasse 95, Trimbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Zvu5BuIK-5y2IH6dNOVkoA
 
-### Hockeyclub Thunstetten HCT (Verein oder Organisation)
-- Aktivitäten: Eishockey
-- Adresse: Thunstetten
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=FPbqWWQTFVaRC3NOgNoh3A
+### HC MAD DOGS DULLIKEN (Verein oder Organisation)
+- Adresse: Dulliken
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MG9Qmx4APDzVJRxf6sKoFQ
+
+### EHC Niederbipp (Verein oder Organisation)
+- Adresse: Niederbipp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hW8UUg_TNUsqB4TJqcaWzA
+
+### Eishockeyclub (PDF, 8.88 MB) (Verein oder Organisation)
+- Adresse: Niederbipp
+- Beschreibung: Sources: https://www.niederbipp.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=y57yAa4_yeXhaZcVsLGnmA
+
+### Hockeyclub Laupersdorf (Verein oder Organisation)
+- Adresse: Laupersdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/laupersdorf/3309/64816
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xuWGf3q06qoveUSZnJkW8g
+
+### Inline-Hockey-Club Wild-Cats (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Laupersdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D2KmgpcPRLr0_ZGJMdFaEQ
+
+### HC Egerkingen Bluekings (Verein oder Organisation)
+- Adresse: Zofingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3ZI7P0jUvhAcci2ybXS9xg
+
+### Inline Hockey Club Black Panthers, Zofingen (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Zofingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o4UtscdQmSwl3w-2jHlOSg
+
+### Inline-Hockey-Club Rothrist (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Zofingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65600
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dUqhgEXHLpm2s_2Aw0Xu8Q
+
+### Rollhockeyclub Vordemwald (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Vordemwald
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/vordemwald/5745/66128
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7krjDR6pCTDnqKIpxhNPzA
+
+### Eishockey-Club Holziken (Verein oder Organisation)
+- Adresse: Brittnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RD_jWMmemOoVQZZi_zJZ6A
+
+### EHC Heimenhausen Nordiques (Verein oder Organisation)
+- Aktivitäten: Eishockey, Langlauf
+- Adresse: Langenthal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jOJwYqdXyEIhbbWA8mgoCw
 
 ### Kunsteisbahn Langenthal (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -297,8 +401,36 @@
 - Beschreibung: Indoor rink. Home rink of EHC Herzogenbuchsee, Ice Bober, SC Langenthal AG. Sources: https://www.sihf.ch/de/game-center/club/teams/102034 https://www.baerner-cup.ch/gruppe-d/tabelle-gruppe-d/team/44-gruppe-d-hockey-saison-2026-2027/68-ice-bober https://www.openstreetmap.org/node/207110412 https:/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E0aWNaLOWoBBcrDbwDNfkQ
 
+### Streethockeyclub Langenthal Devils (Verein oder Organisation)
+- Aktivitäten: Eishockey, Inlinehockey
+- Adresse: Langenthal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lmxmoy5qkwiKJj-i9eDSDw
+
+### Hockeyclub Thunstetten HCT (Verein oder Organisation)
+- Adresse: Thunstetten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FPbqWWQTFVaRC3NOgNoh3A
+
+### EHC Pöschtli-Team Huttwil (Verein oder Organisation)
+- Adresse: Huttwil
+- Beschreibung: Sources: https://www.huttwil.ch/freizeit/vereine.html/144
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vJ5rdA0MAha1Cv9kbSW_mQ
+
+### Hockey Huttwil (Verein oder Organisation)
+- Adresse: Huttwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/huttwil/1925/219441 https://www.huttwil.ch/freizeit/vereine.html/144
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dohlIz4dlnJMe2qMMzJHfw
+
+### Hockey Huttwil Academy (Verein oder Organisation)
+- Adresse: Huttwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gn4VXho7vw9wqY9GntFEhw
+
 ### Eishalle Campus Huttwil (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Schwarzenbach Dörfli 6, 4953 Schwarzenbach
 - Beschreibung: Outdoor rink. Home rink of EHC Brandis, Hockeyplöischler Escholzmatt, SV Heimisbach. Sources: https://www.sihf.ch/de/game-center/club/teams/102032 https://www.baerner-cup.ch/gruppe-a/tabelle-gruppe-a/team/41-gruppe-a-hockey-saison-2026-2027/71-sv-heimisbach https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wWYcFFBq9l7hySz7dAaCjg
+
+### Hockey Huttwil - EHC Seewen (Verein oder Organisation)
+- Adresse: Wyssachen
+- Beschreibung: Sources: https://www.wyssachen.ch/freizeit-tourismus/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0Os-xvMhTjANXfpz8aNpDA

@@ -8,17 +8,15 @@ Vedi anche: [Pallacanestro](https://ojou.ch/llms/it/activities/basketball.txt), 
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/volleyball/1.txt): 58 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/volleyball/2.txt): 23 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/volleyball/3.txt): 117 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/volleyball/4.txt): 34 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/volleyball/5.txt): 60 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/volleyball/6.txt): 53 annunci
-- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/volleyball/7.txt): 13 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/volleyball/8.txt): 114 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/volleyball/9.txt): 28 annunci
-- [Senza indirizzo (parte 1 di 5)](https://ojou.ch/llms/it/activities/volleyball/no-address-1.txt): 208 annunci
-- [Senza indirizzo (parte 2 di 5)](https://ojou.ch/llms/it/activities/volleyball/no-address-2.txt): 217 annunci
-- [Senza indirizzo (parte 3 di 5)](https://ojou.ch/llms/it/activities/volleyball/no-address-3.txt): 240 annunci
-- [Senza indirizzo (parte 4 di 5)](https://ojou.ch/llms/it/activities/volleyball/no-address-4.txt): 215 annunci
-- [Senza indirizzo (parte 5 di 5)](https://ojou.ch/llms/it/activities/volleyball/no-address-5.txt): 92 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/volleyball/1.txt): 171 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/volleyball/2.txt): 55 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 1 di 2)](https://ojou.ch/llms/it/activities/volleyball/3-1.txt): 206 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese (parte 2 di 2)](https://ojou.ch/llms/it/activities/volleyball/3-2.txt): 32 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/volleyball/4.txt): 141 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/volleyball/5.txt): 152 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/volleyball/6.txt): 150 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/volleyball/7.txt): 49 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 1 di 2)](https://ojou.ch/llms/it/activities/volleyball/8-1.txt): 209 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia (parte 2 di 2)](https://ojou.ch/llms/it/activities/volleyball/8-2.txt): 63 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/volleyball/9.txt): 93 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/volleyball/no-address.txt): 151 annunci

@@ -8,8 +8,12 @@
 
 ## By region
 
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/hunting/6.txt): 1 listing
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/hunting/9.txt): 1 listing
-- [No address (part 1 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-1.txt): 226 listings
-- [No address (part 2 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-2.txt): 219 listings
-- [No address (part 3 of 3)](https://ojou.ch/llms/en/activities/hunting/no-address-3.txt): 8 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/hunting/1.txt): 20 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/hunting/2.txt): 4 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/hunting/3.txt): 52 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/hunting/4.txt): 88 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/hunting/5.txt): 67 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/hunting/6.txt): 93 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/hunting/7.txt): 15 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/hunting/8.txt): 53 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/hunting/9.txt): 63 listings

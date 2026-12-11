@@ -8,13 +8,12 @@ Also look at: [Running](https://ojou.ch/llms/en/activities/running.txt), [Triath
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/athletics/1.txt): 22 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/athletics/2.txt): 10 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/athletics/3.txt): 37 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/athletics/4.txt): 25 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/athletics/5.txt): 17 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/athletics/6.txt): 28 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/athletics/7.txt): 6 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/athletics/8.txt): 54 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/athletics/9.txt): 8 listings
-- [No address](https://ojou.ch/llms/en/activities/athletics/no-address.txt): 51 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/athletics/1.txt): 27 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/athletics/2.txt): 14 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/athletics/3.txt): 44 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/athletics/4.txt): 32 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/athletics/5.txt): 18 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/athletics/6.txt): 43 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/athletics/7.txt): 9 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/athletics/8.txt): 61 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/athletics/9.txt): 10 listings

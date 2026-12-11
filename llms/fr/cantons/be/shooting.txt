@@ -1,0 +1,10 @@
+# Tir sur Ojou : Berne
+
+> Les annonces sur Ojou avec l'activité Tir (Shooting (en), Schiessen (de), Tiro (it)). Canton : Berne (BE, Bern, Berna). 1210 annonces, triées par code postal. Annonces publiées au 2026-12-11.
+
+- [partie 1 sur 6, 1797-3067](https://ojou.ch/llms/fr/cantons/be/shooting/1.txt) : 209 annonces
+- [partie 2 sur 6, 3072-3283](https://ojou.ch/llms/fr/cantons/be/shooting/2.txt) : 227 annonces
+- [partie 3 sur 6, 3283-3510](https://ojou.ch/llms/fr/cantons/be/shooting/3.txt) : 220 annonces
+- [partie 4 sur 6, 3510-3700](https://ojou.ch/llms/fr/cantons/be/shooting/4.txt) : 226 annonces
+- [partie 5 sur 6, 3700-4900](https://ojou.ch/llms/fr/cantons/be/shooting/5.txt) : 249 annonces
+- [partie 6 sur 6, 4911-9320](https://ojou.ch/llms/fr/cantons/be/shooting/6.txt) : 79 annonces

@@ -1,6 +1,6 @@
 # Leichtathletik auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Leichtathletik auf Ojou](https://ojou.ch/llms/de/activities/athletics.txt). 37 Einträge, nach Postleitzahl sortiert.
+> Teil von [Leichtathletik auf Ojou](https://ojou.ch/llms/de/activities/athletics.txt). 44 Einträge, nach Postleitzahl sortiert.
 
 ### FSG Montagny (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
@@ -8,8 +8,14 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=36&cHash=6cd780257d71192a35ae210582345f86 https://www.stv-fsg.ch/mitg...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1BZA8HRQDTrVTIHL3oPn_A
 
+### LAC Wohlen (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Stadion Neufeld, Bern
+- Website: https://www.lac-wohlen.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=125&cHash=d0702294dd8e1b676274c1603...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jV7ddXWaOVopDxW0TzhuBg
+
 ### STBern Leichtathletik (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Bern
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0BFUeyhRzQAza28KYa14fQ
 
@@ -19,12 +25,10 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12400
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Q5Uywo0JcnidvXdY11lzlg
 
-### LAC Wohlen (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Stadion Neufeld, Bern
-- Website: https://www.lac-wohlen.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=125&cHash=d0702294dd8e1b676274c1603...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=jV7ddXWaOVopDxW0TzhuBg
+### Leichtathletikclub LAC Wohlen b. Bern (Verein oder Organisation)
+- Adresse: Wohlen bei Bern
+- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JimjTWXpmueIaj2J6h7Xfg
 
 ### TV Kirchlindach (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
@@ -40,7 +44,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PTzvbu3OP0ozCosDrpRtsw
 
 ### Buchsi-Athletics (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Münchenbuchsee
 - Website: http://www.buchsi-athletics.ch/
 - Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
@@ -67,6 +70,13 @@
 - Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=78&cHash=4c40564ba2ce4bdfcf45be4f49...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j-9MzncCeXkT44wAQzG3-A
 
+### TV Oberwangen (Verein oder Organisation)
+- Aktivitäten: Turnen, Korbball, Leichtathletik
+- Adresse: Köniz
+- Website: https://www.tv-oberwangen.ch/
+- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=76&cHash=ae37316e55b7d58f075032f380...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5kwKTNZBeLz0FCg94QP-qg
+
 ### TV Kehrsatz (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
 - Adresse: Kehrsatz
@@ -79,31 +89,12 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f10079b693db2b26641e0
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YBZysEKwfxyTMYGwfI8tVg
 
-### TV Oberwangen (Verein oder Organisation)
-- Aktivitäten: Turnen, Korbball, Leichtathletik
-- Adresse: Köniz
-- Website: https://www.tv-oberwangen.ch/
-- Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=76&cHash=ae37316e55b7d58f075032f380...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5kwKTNZBeLz0FCg94QP-qg
-
-### Leichtathletikclub LAC Wohlen b. Bern (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
-- Adresse: Wohlen bei Bern
-- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=JimjTWXpmueIaj2J6h7Xfg
-
 ### TSV Frauenkappelen (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Korbball
 - Adresse: 3202 Frauenkappelen
 - Website: https://www.tsvf.ch/
 - Beschreibung: Sources: https://tb-mittelland.ch/verband/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=35&cHash=0259404ba48bf16c71ce2c4b91...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NagX1Vd1_jX0_asH6XdKuA
-
-### Club Athlétique Gibloux Farvagny (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
-- Adresse: Muntelier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muntelier/3141/22756
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HhePynGIutMhf_2flb7vNA
 
 ### Murten TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
@@ -112,12 +103,35 @@
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=69&cHash=582b6ef25fd90fcc87527c3a1f4ad60d
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=V71fpIOY9au6IHyqY2Akfg
 
+### Club Athlétique Gibloux Farvagny (Verein oder Organisation)
+- Adresse: Muntelier
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muntelier/3141/22756
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HhePynGIutMhf_2flb7vNA
+
+### Turnverein Fraubrunnen - Leichtathletik Riege (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Fraubrunnen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fraubrunnen/1117/23840 https://www.fraubrunnen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qd1l55Y479mfewQBnVLeIw
+
 ### Wangen a/A TSV (Verein oder Organisation)
 - Aktivitäten: Volleyball, Turnen, Leichtathletik
 - Adresse: 3380 Wangen an der Aare
 - Website: https://tsvwangen.ch/
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=119&cHash=4a773e127a1e8e7f9fbf7e7a00a09796 https://www.volleyball.ch/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vftJh36Lws1P_IyQkRkNOQ
+
+### Koppigen TV (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik, Korbball, Volleyball
+- Adresse: Koppigen
+- Website: https://tvkoppigen.ch/
+- Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=53&cHash=c209341106678f530f2d05fe19fcccfe
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9Tlu2eXe7qBcyGFFaflCgA
+
+### Leichtathletikclub Kirchberg (Verein oder Organisation)
+- Adresse: Koppigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koppigen/953/26904
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D2ZyWtAKeRuMsO2Kb3IA1Q
 
 ### Lützelflüh Athletics TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik
@@ -159,15 +173,19 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SDb3ZCaNcUjFSZpF2uAl_Q
 
 ### Langnau i.E. Sport-Klub (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Langnau i.E.
 - Beschreibung: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=55&cHash=c3ec9722dd11433c3da975327240b253
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KmVmrokH5-L0bjb2K8QBXg
 
 ### Leichtathletik-Vereinigung Thun (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Thun
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AXKM-qG2hcup_IlDhX-Z9w
+
+### Wimmis TV (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Reutigen
+- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab1...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=56fNgo1BsMT1R_rAcuR13g
 
 ### Uetendorf LG - Schützen (Verein oder Organisation)
 - Aktivitäten: Leichtathletik, Schiessen
@@ -181,6 +199,12 @@
 - Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=113&cHash=759476f3c1d78...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VRba0Zos15bWx0_VaHY4hw
 
+### Oberdiessbach TV (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik
+- Adresse: Oberdiessbach
+- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=73&cHash=d6c861e66fdcdc...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VQIs_CAYX8kcJPArKM4DZw
+
 ### Spiez TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Volleyball
 - Adressen: Turnhalle Dürrenbühl, Dürrenbühlweg 19, 3700 Spiez; Turnhalle Seematte, Asylstrasse 5, 3700 Spiez; Sportplatz Schulhaus Spiezwiler, Spiez
@@ -188,11 +212,9 @@
 - Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=98&cHash=e2dad3490b41ce...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=APhZ-UcbS9iHdzz0XnPNKA
 
-### Wimmis TV (Verein oder Organisation)
-- Aktivitäten: Turnen, Leichtathletik
-- Adresse: Reutigen
-- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=123&cHash=e02e592f89ab1...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=56fNgo1BsMT1R_rAcuR13g
+### LV Kandertal (Verein oder Organisation)
+- Adresse: Reichenbach im Kandertal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WVtZzscCa2QFXVr1Vg6hxQ
 
 ### Reichenbach TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Unihockey, Volleyball
@@ -206,6 +228,13 @@
 - Adresse: Erlenbach im Simmental
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=89BRCZK9O5PWkaAh2dPAZw
 
+### Saanen-Gstaad TV (Verein oder Organisation)
+- Aktivitäten: Turnen, Leichtathletik, Unihockey
+- Adresse: Saanen
+- Website: https://www.tvsaanen-gstaad.ch/
+- Beschreibung: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=87&cHash=af09ed9b53a041...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YR7nWXkUb2LZH5_URwpMZw
+
 ### Brienz TV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Unihockey
 - Adresse: Turnhalle Kienholz, Lauenenstrasse 20a, 3855 Brienz BE
@@ -214,17 +243,19 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=a84JYkAV1W-qL5oQk10c2A
 
 ### Conchita Zimmermann Leichtathletik und Laufteam Oberwallis (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Brig-Glis
 - Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=f-oqWXcWsSNwkKNybL5o3g
 
 ### Termen-Athletics (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Termen
 - Website: http://www.termen-athletics.ch/
 - Beschreibung: Sources: https://termen.ch/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mQx_fxJbDgnPz4O0cWTNAA
+
+### LV Visp (Verein oder Organisation)
+- Adresse: Visp
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TezHw7M6WxMni3hIObKzbg
 
 ### Gampel STV (Verein oder Organisation)
 - Aktivitäten: Turnen, Leichtathletik, Volleyball
@@ -234,7 +265,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4BtV8zDV6SYQO_ofVOkNYg
 
 ### Club Athlétique de Sierre (Verein oder Organisation)
-- Aktivitäten: Leichtathletik
 - Adresse: Sierre
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sierre/8249/239726
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OryotrV5gqJHR_dcN82qkw

@@ -1,819 +1,1014 @@
-# Schiessen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)
+# Schiessen auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 5)
 
-> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 127 Einträge, nach Postleitzahl sortiert.
+> Teil von [Schiessen auf Ojou](https://ojou.ch/llms/de/activities/shooting.txt). 216 Einträge, nach Postleitzahl sortiert.
+
+### Bern Helvetia Schützen (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=B_Xb98yIZXqVZkTAOMWe9g
+
+### Bern Pistolenschützengesellschaft der Stadt Bern (Verein oder Organisation)
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/233750
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h1uKXXQg6AvWdPUJd28DfQ
+
+### Bern Scharfschützen (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eVb2oAI1LwlML1TTmHRsRA
+
+### Bern Stadtschützen (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zuLWETOFMFB0NEfneQm8Ig
+
+### Bern Stadtschützen, Abtl. Armbrust (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ycOkTNyh0uxVdNBs213ijA
+
+### Bern-Länggasse, Schützengesellschaft (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d6smhg8e3IkcgfmMqdQhDA
+
+### Bern-Stadt Sportschützen (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KPTRU_mAcAZa158nA5v1lA
+
+### Bern, Arbeiterpistolenschützen Bümpliz (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=V0lDeC-XTEJGYLR4Y9mFXA
+
+### Bern, Schützengesellschaft Bern-Felsenau (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qSgQH_L6I2zrlpkVw5RQcw
+
+### Bogenschützenclub Forst Bern (Verein oder Organisation)
+- Aktivitäten: Schiessen, Bogenschiessen
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QEEvPmgaABP_crlJyud5Aw
+
+### Bogenschützenverein Bern (Verein oder Organisation)
+- Aktivitäten: Schiessen, Bogenschiessen
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12060
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pUQm9vwhO9HWpLGoqWR-Zg
+
+### Eidgenössischer Armbrustschützenverband EASV (Bern) (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2L-QYGQs5-zzcrcJZwnGfA
+
+### Feldschützen Wangental (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VQn-ChRKrA2ebQiGhPs_-A
+
+### Feldschützen Zwieselberg (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=w2BVHzeiVd0BPRu15ykljA
+
+### Landwehrschützen Bern (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SskDN4Jlilxph2WoE813SA
+
+### Pistolenschützen Riedbach-Oberbottigen (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KrzteqWVX17uumjh5YlEnQ
+
+### Pistolenschützen Schliern (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ygsgFXmAaDIY_EM1l2CNZA
+
+### Schützengesellschaft Bümpliz (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nLaROLSXuTLMGO-KcOB5Nw
+
+### Schützengesellschaft Länggasse Bern (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hf8OwEi7VcjAfETcFOSfYA
+
+### Société de tir pratique "Bern-Fribourg" (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ACRKPc-EPSV-GBSSIH8SvA
+
+### Sportschützen Bern-Gurten (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PlWYW_wSfGZTL1ymLvA0Gw
+
+### Sportschützen Oberbalm (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sHhxrB_Rnx6fNfAkH4qIDg
+
+### Stadtschützen Bern (Verein oder Organisation)
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12348
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=c9rxdjkghE8-Ki_HVqTaOw
 
 ### Bern Schützengesellschaft Union (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Bern-RiedbachForst, Mannenriedstrasse 29, 3020 Bern
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jHI-9mCywxRrwUkl-Rpk8Q
 
 ### Bümliz Arbeiterpistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Bern-RiedbachForst, Mannenriedstrasse 29, 3020 Bern
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YgHtXjvTuPyUUXiA2ZAKnw
 
 ### Bümpliz Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Bern-RiedbachForst, Mannenriedstrasse 29, 3020 Bern
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LX2Xe_hQJ7m5y5gzm8SiYw
 
 ### Frauenkappelen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Bern-RiedbachForst, Mannenriedstrasse 29, 3020 Bern
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tBFsptP10KfPIRn42rn8SQ
 
 ### Riedbach-Oberbottigen Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Bern-RiedbachForst, Mannenriedstrasse 29, 3020 Bern
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XGxIxYzJyc879ngnnXwvGw
 
 ### Wohlen b. Bern Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Wohlen, Murzelen, 3033 Wohlen
 - Website: https://www.sg-wohlen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.wohlen-be.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/wohlen-bei-bern/829/232526
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wq5uxce1lSNsz0qzvzNGHg
 
+### Jagdschützen Bern (Verein oder Organisation)
+- Aktivitäten: Schiessen, Hunting
+- Adressen: Wohlen bei Bern; Belp
+- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dzo9w33LztInzoidyghWVQ
+
+### Schützengesellschaft Wohlen b. Bern (Verein oder Organisation)
+- Adresse: Wohlen bei Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z8uIZnmk1m9cRhwsIHGEYw
+
+### Schützengesellschaft Wohlen BE (Verein oder Organisation)
+- Adresse: Wohlen bei Bern
+- Beschreibung: Sources: https://www.wohlen-be.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dNW9cWdOnWwVwyDB8Fn2rg
+
+### Wohlen b. Bern, Schützengesellschaft (Verein oder Organisation)
+- Adresse: Wohlen bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wohlen-bei-bern/829/232526
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-KYxvm5HSl4FCvW1nzPk1g
+
 ### Bremgarten-Kirchlindach Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adressen: Schiessanlage Kirchlindach, Bittmatt, 3038 Kirchlindach; Pistolenschützen Niederwil, Niederwil (AG)
 - Website: https://pistolenschuetzen-bremgarten-kirchlindach.clubdesk.com/willkommen
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.kirchlindach.ch/de/vereinsverzeichnis/ https://www.3047.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IaTSK2OEjGfJRn9w4urUWA
 
+### Bremgarten-Kirchlindach, Pistolenschützen (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.kirchlindach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rQhCH-AuDpy7pdynKwy8fg
+
+### Feldschützen Kirchlindach-Bremgarten (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.3047.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Nn39hBp077g6j2p9OKo7EQ
+
+### Feldschützengesellschaft Kirchlindach-Bremgarten b. Bern (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=en9oZoJ-RSgQW8-xw8XLMQ
+
 ### Kirchlindach Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Kirchlindach, Bittmatt, 3038 Kirchlindach
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.3047.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MlIzhUC6UcRrwici_MM4YA
 
+### Kirchlindach, Feldschützen Kirchlindach-Bremgarten (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LV9pmve1irvsGWPgiSznXg
+
 ### Riedli Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: KK-SA Kirchlindach, Riedli, Buchsackerweg, 3038 Kirchlindach
 - Website: https://www.kk-riedli.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/kirchlindach/789/234850 https://www.localcities.ch/fr/associations/kirchlindach/789/13436 https://www.kirchlindach.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aS8SsZW4aU7FyolJ0eCJhA
 
+### Sportschützen RIEDLI Kirchlindach (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kirchlindach/789/234850
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XB6f7NN-Y4_DiSLRtxYDMQ
+
+### Sportschützen Riedli, Kirchlindach-Zollikofen (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kirchlindach/789/13436 https://www.kirchlindach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HDJwZKExupu10AYHIagbkQ
+
+### Vereinigte Schützengesellschaft Bittmatt-Kirchlindach (Verein oder Organisation)
+- Adresse: Kirchlindach
+- Beschreibung: Sources: https://www.kirchlindach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O5-AAP3aPfNuTQui0ZGNVw
+
+### Pistolenschützen Bremgarten-Kirchlindach (Verein oder Organisation)
+- Adressen: Meikirch; Bern; Bremgarten bei Bern
+- Beschreibung: Sources: https://www.3047.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3LPqAAvNN72HGYv0juVFkw
+
+### Sportschützen Wahlendorf (Verein oder Organisation)
+- Adresse: Meikirch
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/meikirch/713/13580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3rIWxfNb6Xv4_1xgVS9Irw
+
+### Wahlendorf Sportschützen (Verein oder Organisation)
+- Adresse: Meikirch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X_NlhUv_-ulPhwr57wTh9A
+
+### 10-Meter-Schützen Zollikofen (Verein oder Organisation)
+- Adresse: Zollikofen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/232514
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=V95C8bVNkALV1ExHUJ8ghg
+
+### Armbrustschützen Zollikofen (Verein oder Organisation)
+- Adresse: Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PRn5doKmbFGRX4ptx_PjpA
+
+### Feldschützen Zollikofen (Verein oder Organisation)
+- Adresse: Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zS_oTar3opBziWcm3a-H2A
+
+### Kleinkaliberschützen Rapperswil BE (Verein oder Organisation)
+- Adresse: Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yn5FHtrQCJ9Jl_AHgdWDNA
+
+### Pistolenschützen Zollikofen (Verein oder Organisation)
+- Adresse: Zollikofen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zollikofen/845/233002
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=V0gp7MEejZ_ni7xnVFrKlg
+
+### Revolverschützen Hindelbank (Verein oder Organisation)
+- Adresse: Zollikofen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FfGClzG5h_FizSEgDbZLAA
+
 ### Zollikofen Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Pistolen-Schiessanlage Zollikofen, Meiele, 3052 Zollikofen
 - Website: https://pistolenschuetzen-zollikofen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/zollikofen/845/233002
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=j2nlii9MFhDAsyxaa9kWkA
 
+### Deisswil-Wiggiswil Schützengesellschaft (Verein oder Organisation)
+- Adresse: Wiggiswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jLk8O5-G7BsQIWXN_NTyOg
+
+### Militärschützen Münchenbuchsee (Verein oder Organisation)
+- Adresse: Münchenbuchsee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munchenbuchsee/1169/234966 https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZMegfzR6tTWaTu0FgoC5BA
+
+### Münchenbuchsee Feldschützen (Verein oder Organisation)
+- Adresse: Münchenbuchsee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4iWlk15Pdqpk26O2yjyiYQ
+
 ### Münchenbuchsee Militärschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Münchenbuchsee, Bärenried, Bärenriedweg, 3053 Münchenbuchsee
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/munchenbuchsee/1169/234966 https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DUyG5IYrCW8ISov21Ll_uA
 
+### Münchenbuchsee Pistolenschützen (Verein oder Organisation)
+- Adresse: Münchenbuchsee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ogmCjw2hObCOOoBqGapUGQ
+
+### Militärschützengesellschaft Münchenbuchsee (Verein oder Organisation)
+- Adresse: Schüpfen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Lzl9o0jENcy7-IbEMSGb0g
+
+### Schüpfen Pistolenklub (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.schuepfen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u-FwGqG9YI_aITGsx9juEg
+
+### Schüpfen Schützengesellschaft (Verein oder Organisation)
+- Adresse: Schüpfen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gjuAY29pkpm84GfDjq2xZQ
+
+### Schüpfen Sportschützen Schwanden (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.schuepfen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Tem3uCeeZwzPqW02Hb9CaQ
+
+### Schützengesellschaft Schüpfen (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfen/685/14416 https://www.schuepfen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DeD7Wc5POagnQorELbmMFQ
+
 ### Schwanden Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Indoor Schiessanlage Schwanden, Schwanden 64, 3054 Schüpfen
 - Website: https://www.isa-sks.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.schuepfen.ch/de/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/schupfen/685/14492
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=um51hw_1i7J4AgUALTM1OQ
 
+### Sportschützen Schwanden (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schupfen/685/14492
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yDJnoeHla7TRLMsfcbUznw
+
+### Tontaubenschützen JET Schüpfen (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.schuepfen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d_GR5H1Ovfp9vLythNBVxQ
+
+### Bern Artillerie-Schützen Grauholz (Verein oder Organisation)
+- Adresse: Ittigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3NQu1pwvh9Lav-wMPXnpjQ
+
 ### Bolligen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Ittigen/Zollikofen/Bolligen, Wolfacker, 3063 Ittigen
 - Website: http://www.fsbolligen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.bolligen.ch/vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TEmiqyhV1vv6NwvAQwTsAQ
 
+### Ittigen, Sportschützen Wolfacker (Verein oder Organisation)
+- Adresse: Ittigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S6V6Blq_PKTZ7V6_QxcpzQ
+
+### Schützengesellschaft Hindelbank (Verein oder Organisation)
+- Adresse: Ittigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RwaR3g9XdeolCp8gn19LEA
+
+### Schützengesellschaft Papiermühle-Worblaufen (Verein oder Organisation)
+- Adresse: Ittigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OnqsYAgSOcqxHxS8jkm5jg
+
 ### Wolfacker Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Ittigen/Zollikofen/Bolligen, Wolfacker, 3063 Ittigen
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=u97DiVdIKDDE8zlMH_AxWA
 
 ### Zollikofen 10-Meter-Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adressen: Schiessanlage Wolfacker, 24, 3063 Ittigen; Schiessstand 300m, Ziegeleistrasse 9, 3054 Schüpfen
 - Website: https://www.shooting-event.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/zollikofen/845/232514
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6bPmlGYDcee5NhyEqygDAw
 
+### Bolligen, Feldschützengesellschaft (Verein oder Organisation)
+- Adresse: Bolligen
+- Beschreibung: Sources: https://www.bolligen.ch/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X_xmXzzB-CvcjZIiQtxHeA
+
+### Feldschützengesellschaft Habstetten (Verein oder Organisation)
+- Adresse: Bolligen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=R2SiU1fPE-RmvgSike7hGA
+
+### Feldschützen Stettlen-Deisswil (Verein oder Organisation)
+- Adresse: Stettlen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Abo8Z7DM2oEi1e0fka3Ymg
+
 ### Schützengesellschaft Kröschenbrunnen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Stettlen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=B4iwE_eZuqcJtzuNqqmxfQ
 
+### Schützengesellschaft Kröschenbrunnen (Stettlen) (Verein oder Organisation)
+- Adresse: Stettlen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dms2mdmyfwueaTt4YEWbOQ
+
 ### Stettlen-Deisswil Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Stettlen, Moos, 3066 Stettlen
 - Website: https://fs-stettlen-deisswil.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://fs-stettlen-deisswil.ch/über-uns
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8WW2bOR2T7AkjZqxB-VJCg
 
+### Stettlen, Feldschützen Stettlen-Deisswil (Verein oder Organisation)
+- Adresse: Stettlen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DvSPQGaQUR7_QA1a6C7Ttg
+
+### Sportschützen Vechigen (Verein oder Organisation)
+- Adresse: Vechigen
+- Beschreibung: Sources: https://www.vechigen.ch/de/leben-arbeiten/leben/Vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SLsdbXpOX8tfuxBRWMEdrw
+
 ### Vechigen Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: 109g, Vechigen
 - Website: https://www.ss-vechigen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.vechigen.ch/de/leben-arbeiten/leben/Vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ttMeZdn-R2o9rwX_RYh4oA
 
+### Freischützen Wabern (Verein oder Organisation)
+- Adresse: Ostermundigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ostermundigen/841/15140
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kxMZwZzdQKLVCaOhCZBPdA
+
+### Kleinkaliber- und Armbrustschützen Muri-Gümligen (Verein oder Organisation)
+- Adresse: Ostermundigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6CDuEIstqpuzqW9IhDTTsw
+
+### Luftgewehr- und Luftpistolenschützen Bern (Verein oder Organisation)
+- Adresse: Ostermundigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mG4cEG-1o79ph0KSwY_idw
+
+### Dynamisches Schiessen PPC Muri (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yOG_b_dHNy5_0564vvjmgg
+
+### Gümligen, Schützengesellschaft Muri-Gümligen (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EM3mV6qynn5Uh7GIg69m5Q
+
+### Muri-Gümligen Kleinkaliber- + Armbrustschützen (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/235114
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6V2ke4VG5P09HLnZGDS2tQ
+
+### Muri-Gümligen Kleinkaliber- und Armbrustschützen (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3VNg535UbwwlNoyilcRRLQ
+
 ### Muri-Gümligen Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adressen: Schiessanlage Muri-Gümligen, Gümligental Gümligen, 3074 Muri b. Bern; Gewehr-Schiessanlage Gysenstein, Konolfingen
 - Website: https://schuetzen-muri-guemligen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/muri-bei-bern/805/15424
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FHKcYhq63n_asZByyuIcGA
 
+### Schützengesellschaft Muri-Gümligen (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/15424
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qzqa8DmtgZejCNcrqRzksw
+
+### Bern Infanterie Schützen (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WvKTMeVWiHjpTqum7BsNZA
+
+### Feldschützen Richigen (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=z5Xd3PhkvvYFVTu7YHM8OQ
+
+### Feldschützen Rüfenacht (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3rmMbgf1vYauzs8_9WEQcA
+
+### Pistolenschützen Worb (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VIxIWtTspE9FNy0kNfRA0w
+
+### Pistolenschützenverein Hasle-Rüegsau (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P36prHp5nGVcWpxOTQN4Qg
+
+### Richigen bei Worb Feldschützen (Verein oder Organisation)
+- Adresse: Worb
+- Website: https://www.fsrichigen.ch/
+- Beschreibung: Sources: https://www.worb.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8pl4g6iEnYZuL2eIU8Q7Zg
+
+### Sportschützen Mitholz (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6r_9IP2rYCbissiCPxvvFA
+
+### Sportschützen Vielbringen (Verein oder Organisation)
+- Adresse: Worb
+- Website: https://www.sportschuetzen-vielbringen.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/15644 https://www.worb.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=plBB-P327ps4W0C7P5h_XA
+
+### Vereinigte Schützengesellschaften Worb (Verein oder Organisation)
+- Adresse: Worb
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ecibWNNfNn5YJwoxkoYUqQ
+
 ### Worb Vereinigte Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Worb, Lehn, 3076 Worb
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K5MqZcJdUbCDkUBNPHCHHw
 
+### Worb Vereinigte Schützengesellschaft VSGW (Verein oder Organisation)
+- Adresse: Worb
+- Beschreibung: Sources: https://www.worb.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=roQ4ACD8LV_SCMrZUpFfJA
+
+### Worb, Worber Sportschützen (Verein oder Organisation)
+- Adresse: Worb
+- Website: http://www.worber-sportschuetzen.ch/
+- Beschreibung: Sources: https://www.worb.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=N__71XcLmjSyYIJrzPy2ow
+
+### Worber Sportschützen (Verein oder Organisation)
+- Adresse: Worb
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/worb/1341/16036
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DNCakFkXX-6Nz5aQk5qfLQ
+
 ### Lokales Leistungszentrum (LLZ) Bern - Pistole (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Benchen 338, 3078 Richigen
 - Website: https://www.bssvbe.ch/de/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nPs8bd-9WjMgsyt0QHcwww
 
 ### Bern-Gurten Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adressen: Schiesstand Nesslerenhölzli, Lindenweg 60, 3084 Wabern; Sportschützen Thörishaus, Schorrgasse 40, 3174 Thörishaus; Schiesstand, Brambergstrasse 7, 3176 Neuenegg
 - Website: https://www.sportschuetzen-bern-gurten.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/koniz/821/231394 https://www.sportschuetzen-bern-gurten.ch/schiesstand/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U5Aogg1uAeM2a3bx7KCBdA
 
+### Kehrsatz-Zimmerwald Schützenverein (Verein oder Organisation)
+- Adresse: Wald (BE)
+- Beschreibung: Sources: https://www.wald-be.ch/de/gesellschaft/freizeit
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6VfnxJwRWoGRhlGqWLtT3A
+
+### Schützenverein Kehrsatz-Zimmerwald (Verein oder Organisation)
+- Adresse: Wald (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WIT3_EgdaKAJU-1ri9Krzw
+
+### Niedermuhlern Schützengesellschaft (Verein oder Organisation)
+- Adresse: Niedermuhlern
+- Beschreibung: Sources: https://niedermuhlern.ch/freizeit-tourismus-veranstaltungen/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VVwnvuup1elDHQ_hsKy80g
+
+### Schützengesellschaft Niedermuhlern (Verein oder Organisation)
+- Adresse: Niedermuhlern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Iwzv2puXTaJRSIFxBwMyMQ
+
+### Feldschützen Bütschel (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ju69c7fQ7C69AF6qltvBZQ
+
+### Fultigen Militärschützengesellschaft (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7hG3I0_Y2ctEPmwhZybyfA
+
+### Liste Schützenvereine (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Beschreibung: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZsC9-8d5KqQNn0et6rjh1w
+
+### Militärschützen Fultigen (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Beschreibung: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5UzIcLjJl7e4gFdFbD_DEQ
+
+### Rüeggisberg Kleinkaliberschützen (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Beschreibung: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=91HsFdnPcAaGTftsj7S_yA
+
+### Rüeggisberg Schützengesellschaft (Verein oder Organisation)
+- Adresse: Rüeggisberg
+- Beschreibung: Sources: https://www.rueggisberg.ch/de/freizeit_kultur/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nYvTOSvLUVDnG5i8VgBNLA
+
+### Oberbalm, Sportschützen (Verein oder Organisation)
+- Adresse: Oberbalm
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0Zw-dFafdVIOIygIM4338Q
+
+### 10-Meter-Schützen Mittelhäusern (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rsylQ5br4EWLdj-VWpb4rw
+
+### Bern, Pistolenschützen Bümpliz (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qE1PNfKZ84XNfFvNeLUUAQ
+
 ### Bubenberg Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Website: https://www.ps-bubenberg.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/koniz/821/18308
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M_-8Y5HxXhINQ6A46-RSlg
 
+### Feldschützen Niederscherli (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S02g5vNHUB554vf_W7H5Kg
+
+### Feldschützengesellschaft Liebewil (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wHaLmbH4YMgKmmDUvwbLPg
+
 ### Köniz Sportschützen Platten (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Website: https://www.sportschuetzen-platten.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Je0qyYB7gHUNwmF1SxFm2Q
 
+### Köniz, Sportschützen Platten (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sb5WXVbSzcj_djB3LGYqeg
+
+### Liebewil, Feldschützen (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WGetM7uiXZ2-cYYztnkeHA
+
 ### Niederscherli Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Website: https://feldschuetzen-niederscherli.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks http://feldschuetzen-niederscherli.ch
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BqUiFuONPtHcIw9Ni61-aA
 
+### Niederscherli, Feldschützengesellschaft (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kCGuwwVPKv8baHVImjd7LA
+
+### Niederscherli, Pistolenschützen Bubenberg (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=KtyNVsOpJOaiBr746AkFOg
+
 ### Oberbalm Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adressen: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz; Sportschützen Thörishaus, Schorrgasse 40, 3174 Thörishaus
 - Website: http://sportschuetzen-oberbalm.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jLC6lFxg4QYaI9FHJfqn5g
 
 ### Oberscherli Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AbGDU2pQqgkiZ-skvxYBhQ
 
+### Oberscherli, Schützengesellschaft (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=K5kQf44MvutPR8jG-KWYGg
+
+### Pistolenschützen Bubenberg (Verein oder Organisation)
+- Adresse: Köniz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/18308
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RgWt7FM3gePjMjB2_uEwiQ
+
 ### Schliern b/Köniz Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Website: https://www.ps-schliern.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=x1tm1CYrlWumXd4LJnFtZw
 
+### Schliern b/Köniz, Pistolenschützen (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o_rrjAi_t1pHY1GfBiqTbg
+
+### Schützengesellschaft Gasel (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DJoC6xKsNLKSLUUI8xWX_Q
+
+### Schützengesellschaft Köniz (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OJhqgjLogsCYWSanuV7CeA
+
+### Schützengesellschaft Köniz Jungschützen (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Qpzy2W3-i-D9_W8KQ-dO2w
+
+### Schützengesellschaft Oberscherli (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5ikwpg4czL6N_7aLwjHYug
+
+### Schützengesellschaft Schliern (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8htqt1hhlRzIPWrVT7uKUg
+
+### Sportschützen Thörishaus (Verein oder Organisation)
+- Adressen: Köniz; Neuenegg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/19104 https://www.neuenegg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZglqlfrxVWJim783Da5FLg
+
+### Thörishaus Sportschützen (Verein oder Organisation)
+- Adresse: Köniz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/234258
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CvpzRu9lwI0Xc5SGJvdPEA
+
+### Thörishaus, Feldschützen (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Nmw6-G2nsMLzkp-2XGmE5Q
+
 ### Wabern Freischützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Köniz, Schliern, Platten, Platten, 3098 Köniz
 - Website: https://www.freischuetzenwabern.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/ostermundigen/841/15140
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=V1AIBOMgMSbKDoGriFsVzw
 
+### Wabern, Freischützen (Verein oder Organisation)
+- Adresse: Köniz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gpuk72bkbMCplZ702sCoCA
+
+### Wabern, Sportschützen Bern-Gurten (Verein oder Organisation)
+- Adresse: Köniz
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/koniz/821/231394
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1S3CNr8r5cg33AjM1zNalA
+
 ### Rüti b/Riggisberg Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Rüti b. Riggisberg, Rüti, 3099 Rüti bei Riggisberg
 - Website: https://www.sg-rueti.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.riggisberg.ch/de/riggisberg_erleben/vereine http://www.sg-rueti.ch
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E6Cxajo6tIGw_Gn0xcDeXw
 
+### Feldschützengesellschaft Tägertschi (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=UuVr4OBEQpruyY2xqSgO0g
+
+### Münsingen Sportschützen (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZeQJZqoYGSJniHURauRh6A
+
+### Sportschützen Münsingen (Verein oder Organisation)
+- Adresse: Münsingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0tPekKGOuILDKYVR6pUAnA
+
+### Tägertschi Feldschützengesellschaft (Verein oder Organisation)
+- Adresse: Münsingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BWoJ2aLD4NJn1WPpsMinbQ
+
+### Trimstein-Eichi Feldschützen (Verein oder Organisation)
+- Adresse: Münsingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HlrU8zrwQ4_q1DNS0VZFwA
+
+### Allmendingen bei Bern Feldschützengesellschaft (Verein oder Organisation)
+- Adresse: Allmendingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CAouSXPRtuW9YjzvjFno8A
+
+### Feldschützen Allmendingen (Verein oder Organisation)
+- Adresse: Allmendingen
+- Beschreibung: Sources: https://www.allmendingen.ch/freizeit-und-kultur/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bggI9wfsUNmU2G_bopRvlQ
+
+### Pistolenklub Schüpfen (Verein oder Organisation)
+- Adresse: Rubigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s0nNMulCPfnPAclNR2dIcg
+
+### Rubigen, Sportschützen (Verein oder Organisation)
+- Adresse: Rubigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1NyIvUPwI658hTGqZoQqvQ
+
+### Schützen Wichtrach (Verein oder Organisation)
+- Adresse: Rubigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rubigen/1393/17188
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oh-heG5u8FPMc7FQnsq28g
+
+### Sportschützen Rubigen (Verein oder Organisation)
+- Adresse: Rubigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rubigen/1393/17180
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hgTpAdBKNBRulq-baWcdFA
+
+### Militärschützenverein Bleiken (Verein oder Organisation)
+- Adresse: Wichtrach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZjdkpzuwgFmljgwJEw_6JQ
+
+### Pistolenschützen Thalgut (Verein oder Organisation)
+- Adressen: Wichtrach; Gerzensee
+- Beschreibung: Sources: https://www.gerzensee.ch/de//vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xSEALOJLUhbXwD1gmHTzxw
+
+### Wichtrach Pistolenschützen Thalgut (Verein oder Organisation)
+- Adresse: Wichtrach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TTWjO9jMPpqFvh0lzxtcUQ
+
+### Wichtrach Schützen (Verein oder Organisation)
+- Adresse: Wichtrach
+- Beschreibung: Sources: https://www.wichtrach.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mm-8uv6eQnB_N3d68Z072g
+
 ### Bern Reismusketenschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Thalgut Gerzensee, Thalgut, 3115 Gerzensee
 - Website: https://www.reismusketen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HxJ19XN9ji7L4m7_mHp8Jw
 
+### Feldschützen Gerzensee (Verein oder Organisation)
+- Adresse: Gerzensee
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/gerzensee/1721/17356 https://www.gerzensee.ch/de//vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P3FerRcLlm3NZ8Rx4yaFWA
+
+### Gerzensee Feldschützengesellschaft (Verein oder Organisation)
+- Adresse: Gerzensee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=otqQqdsLYSe6e1MTPyH6wQ
+
 ### Thalgut Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Thalgut Gerzensee, Thalgut, 3115 Gerzensee
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.gerzensee.ch/de//vereinsverzeichnis/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uLqCUPMS81EbpTOGVlwlOw
 
+### Feldschützen Kirchdorf (Verein oder Organisation)
+- Adresse: Kirchdorf (BE)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YI4GWAkdVLAl47nQXv87RA
+
+### Gelterfingen Schützengesellschaft (Verein oder Organisation)
+- Adresse: Kirchdorf (BE)
+- Website: http://www.sggelterfingen.ch/
+- Beschreibung: Sources: https://www.kirchdorf-be.ch/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_Uu1VHQzIUxzWjuVwdrBqw
+
+### Freischützen Ferenbalm (Verein oder Organisation)
+- Adresse: Kehrsatz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zc7hw9qE3QpchRNGaYMACQ
+
 ### Belp Pistolenklub (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Belp, Mühlematt, 3123 Belp
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/belp/1729/231098
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BDXo9bSjfHphBmIUJQofcg
 
 ### Belp Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Belp, Mühlematt, 3123 Belp
 - Website: https://www.belp-schuetzen.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/belp/1729/17604
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pSzpEVTm2QciU_eQOPI_PA
 
+### Pistolenklub Belp (Verein oder Organisation)
+- Adresse: Belp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/231098
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dRhCHUp2wCGVZzde23MvXg
+
+### Schützen Belp (Verein oder Organisation)
+- Adresse: Belp
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/belp/1729/17604
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uocC2x9wrVwbTs9bJyGsrg
+
+### Jungschützen Toffen (Verein oder Organisation)
+- Adresse: Toffen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dA3YQr6etWccAJixdTvxhQ
+
+### Kaufdorf Sportschützen (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=I4UZ5YSBbPlX53ORQN89Sw
+
+### Schützengesellschaft Rümligen-Kaufdorf-Kirchenthurnen (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rvmFv_6iV-kdgXWiYWhj7g
+
+### Schützenverein Gelterfingen (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QF3E2Pr2HW8roUwqyPHSKg
+
+### Sportschützen Kaufdorf (Verein oder Organisation)
+- Adresse: Kaufdorf
+- Beschreibung: Sources: https://www.kaufdorf.ch/Vereine.htm https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=25oyOWvbcxgb8hfoVafNQA
+
 ### Gürbetal Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Pistolen- und KK-SA Mühlethurnen, Mühlebach, 3127 Mühlethurnen
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.riggisberg.ch/de/riggisberg_erleben/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nsW_zhr5dWVFDXGSVet1ig
 
 ### Mühlethurnen Lohnstorf Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Mühlethurnen, Mühlebach, 3127 Mühlethurnen
 - Website: https://sgmuehlethurnen.weebly.com/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Wg7gy-PUcwzyJPdysMM_Xg
 
+### Feldschützen Grundbach, Wattenwil (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Uzcg8EMVBroZDCzhOy62rg
+
+### Kleinkaliberschützen Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ALzyX10bCTqSRlasP9fKsA
+
+### Pistolenschützen Gürbetal (Verein oder Organisation)
+- Adressen: Riggisberg; Thurnen
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SDgx_3Vj0Culk7bWdYDIog
+
+### Riggisberg Schützengesellschaft (Verein oder Organisation)
+- Adresse: Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XU7sV5FFWidjTBH2tFTARQ
+
+### Rüti b/Riggisberg, Schützengesellschaft (Verein oder Organisation)
+- Adresse: Riggisberg
+- Beschreibung: Sources: https://www.riggisberg.ch/de/riggisberg_erleben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uR-bfJu0QVdeuMTd8n8Xqw
+
+### Schützengesellschaft Riggisberg (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ml-d6mBJ7rcedPl2zfDcCg
+
+### Schützengesellschaft Rüti (Verein oder Organisation)
+- Adresse: Riggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=acNkkrG6dnVAM6QvO0bssQ
+
+### Armbrustschützengesellschaft Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cnGdbnO_KCSWsLr37QMNgQ
+
+### Bogenschützen Grasburg (Verein oder Organisation)
+- Aktivitäten: Schiessen, Bogenschiessen
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0wSM8zdmdw5dS0SwhDHTQg
+
+### Feldschützengesellschaft Albligen (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bh-d4xlmOJWSj-DUR9K0Ug
+
+### Feldschützengesellschaft Schwarzhäusern (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18516
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pPWv8ijnkjIis80AYIwG1Q
+
+### Lanzenhäusern Schützengesellschaft (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iR0xIl0ZhYLS8BO1mflXiQ
+
+### Pistolenschützen Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18600
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2WFcmEiLhJdWg1LYy6Dmmw
+
+### Schiesssportverband Schwarzenburgerland (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Website: http://www.ssv-schwarzenburgerland.ch/
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=37njhPkq7phYa74nGV03Fg
+
+### Schönentannen Schützengesellschaft (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QYQNpMW-EVeSYaQiKGwpVg
+
+### Schützen Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18700
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p1Gno1DhzWYo_oo9uz0f6w
+
+### Schützengesellschaft Lanzenhäusern (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18404
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SmOdp0kIzIEdwV8fEReAVA
+
+### Schützengesellschaft Schönentannen (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schwarzenburg/1765/18756
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZJ4EBzfoBu0q9RYiEh3uCQ
+
+### Schützenveteranen Schwarzenburg und Umgebung (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EKHFEFRBFgJ1kB3CTGZb5w
+
+### Schwarzenburg Pistolenschützen (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JxeyycUQfGYeWztXRCzNYg
+
+### Schwarzenburg Schützen (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P9mbpNFO2egQiw3NwtMqCQ
+
+### Schwarzenburg Sportschützen (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Kp0xxvKnBRJYvseoJHeScw
+
+### Sportschützenverein Schwarzenburg (Verein oder Organisation)
+- Adresse: Schwarzenburg
+- Beschreibung: Sources: https://www.schwarzenburg.ch/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ho6xG3oNUG0B5ZWtUbkjZQ
+
+### Pistolenschützen Gambach (Verein oder Organisation)
+- Adresse: Rüschegg
+- Website: https://www.ps-gambach.ch/home
+- Beschreibung: Sources: https://www.rueschegg.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6eDKT_aALealNgUzbpbr8A
+
+### Rüschegg-Gambach Pistolenschützen (Verein oder Organisation)
+- Adresse: Rüschegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=arGnJMXfTk2JgvX9pN9Vmw
+
+### Rüschegg, Schützen Rüschegg (Verein oder Organisation)
+- Adresse: Rüschegg
+- Beschreibung: Sources: https://www.rueschegg.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3kOvGlBVV_VSVOlv-mAYkA
+
+### Schützengesellschaft Sangernboden (Verein oder Organisation)
+- Aktivitäten: Musik, Schiessen
+- Adresse: Rüschegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Mjzy_MXtX-dcNEsMeJ35Aw
+
+### Schützenverein Rüschegg (Verein oder Organisation)
+- Adresse: Rüschegg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kwEUji6_j-YeAH_SNzn0-Q
+
 ### Rüschegg Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
 - Adresse: Schiessanlage Rüschegg-Graben, Graben, 3154 Rüschegg
 - Website: http://schuetzenrueschegg.ch/
 - Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.rueschegg.ch/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9lLlauUNExFXKpIX6eO8WA
 
-### Thörishaus Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Schiessanlage Bramberg Neuenegg, Bramberg, 3176 Neuenegg; Landstuhl 386, 3176 Neuenegg; Sportschützen Thörishaus, Schorrgasse 40, 3174 Thörishaus
-- Website: https://fs-thoerishaus.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.neuenegg.ch/de/vereinsverzeichnis/ https://fs-thoerishaus.ch/verein/vorstand
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IaoOL9x6GGXmaMSPBLaOAw
-
-### Wünnewil-Flamatt Schützenverein (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schrötern, 3184 Wünnewil Flamatt
-- Website: http://www.svwuefla.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://wuennewil-flamatt.ch/leben-freizeit/vereine-freiwilligenarbeit/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=856WmkADzQdkzy1voCHL6g
-
-### Schmitten-Flamatt Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: 50/25/10m Gwatt, Gwattstrasse, 3185 Schmitten
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://wuennewil-flamatt.ch/leben-freizeit/vereine-freiwilligenarbeit/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MML3cDqEd81Xe7HSVA-euQ
-
-### Bogenschützenverein Düdingen (Verein oder Organisation)
-- Aktivitäten: Bogenschiessen, Schiessen
-- Adresse: Pistolenstand, 15, Düdingen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PHV41zTUTgGOnO9o-h_DvQ
-
-### Düdingen Pistolenschiessverein (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: 50m/25m, Räsch, Räsch 15, 3186 Düdingen
-- Website: http://www.psv-duedingen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4ZIlj09FNS5y-vs7iC7S5g
-
-### Frauenkappelen Kleinkaliberschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA 50m Frauenkappelen, Mühlefeld (Hubelloch), 3202 Frauenkappelen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=eXOzn2TKe_p9FsWKcd67iQ
-
-### Bern Pistolenschützengesellschaft der Stadt (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Mühleberg, Mühleholz, 3203 Mühleberg
-- Website: https://pistolier.ch/wordpress/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/bern/801/233750
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HYMx9zUwWgxV8F_nOsesgw
-
-### Mühleberg Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Schiessanlage Mühleberg, Mühleholz, 3203 Mühleberg; Sportschützen Thörishaus, Schorrgasse 40, 3174 Thörishaus
-- Website: https://www.sportschuetzen-muehleberg.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/muhleberg/1425/20188 https://www.muehleberg.ch/de/vereinsverzeichnis/ https://laupen.ch/leben/freizeit/ https://www.sportschuetzen-muehleberg.ch/vorstand/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IN_Rfp5vCfkYoX2u3Bx7zQ
-
-### Gurmels Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: 300m, Sportweg, 3212 Gurmels
-- Website: https://www.sggurmels.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/gurmels/3121/231902
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wmj_HmMnD2N7zvPhpK-5rw
-
-### Liebistorf-Kleinbösingen-Wallenbuch Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: 300m, Gurt, 3213 Liebistorf
-- Website: http://www.sgliebistorf.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Ky6dlOravtZWpiStRP6sWQ
-
-### Ried Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Druckluftschiessanlage ZSA, Schulhausgässli 2 - Zufahrt über Kreuzweg 4, 3216 Ried bei Kerzers
-- Website: https://www.sportschuetzen-ried.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/ried-bei-kerzers/3129/20528
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oDeVBLgCj2NKari0DS2cWw
-
-### Erlach UOV (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen-SA Ins, Witzwil, 3232 Ins
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TSfLIW9jcvLCnTdr7KeBfA
-
-### Erlach Pistolenklub des Amtes (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Erlach-Vinelz, Rebenweg, 3235 Erlach
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dvwZMuWd5yi47zV-0QxF8g
-
-### Gampelen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage 300m Gampelen/Ins, Känzeli, 3236 Gampelen
-- Website: https://fsgampelen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Iwn8Xkgu-zZ3TN17gpVpFQ
-
-### Lyss Pistolensektion (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Winigraben Lyss / Grossaffoltern, Winigraben, 3257 Grossaffoltern
-- Website: https://psl.pslyss.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Zbyr3h8krhKReKiZC_qOrg
-
-### Seedorf-Lobsigen Löhrschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Seedorf, Löhr/Lobsigen, 3267 Seedorf
-- Website: https://www.loehrschuetzen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.seedorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wVlzs1x_8_-FuZ-2nS-7Wg
-
-### Aarberg Mühlau VSG (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Aarberg, Mühlau, 3270 Aarberg
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZkC_0gi_OARZsLnFs-0HUA
-
-### Fräschels-Muntelier Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Rebenweg, 3284 Fräschels
-- Website: http://www.sgfm.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.fraeschels.ch/gemeinde/kultur-vereine https://www.localcities.ch/fr/associations/gurmels/3121/7308
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_qyeqk5Zoy9k8HYZzNbeBw
-
-### Dotzigen Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Moos Büren an der Aare, Moos, 3294 Büren a.A.
-- Website: https://www.sg-dotzigen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.dotzigen.ch/de/dorf/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3jEbHCPZXbzVWip31gPUew
-
-### Rüti-Arch Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Rüti/Arch, Berghof Rüti / Arch, 3295 Rüti bei Büren
-- Website: https://schuetzen-rueti-arch.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=N6NemhfakZT-kJer1ZzPgA
-
-### Bernerbär Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Moosseedorf/Urtenen-Schönbühl, Sand, 3302 Moosseedorf
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=BlB8XVW1bMlHlPlq8jIxmw
-
-### Grauholz Artillerie-Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Moosseedorf/Urtenen-Schönbühl, Sand, 3302 Moosseedorf
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2BTPf-ZHPVoT7gBo9g4xFA
-
-### Grauholz Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Moosseedorf/Urtenen-Schönbühl, Sand, 3302 Moosseedorf
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.moosseedorf.ch/de/vereinsverzeichnis/?navid=909965909965 https://www.moosseedorf.ch/de/vereinsverzeichnis/?navid=782857782857 https://www.moosseedorf.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2lyT7sLFglVv0dPU7-f8tQ
-
-### Schönbühl-Urtenen & Umgebung Pistolen- & Revolver-Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Schiessanlage Moosseedorf/Urtenen-Schönbühl, Sand, 3302 Moosseedorf; Schiessplatz Sand, Grauholzstrasse 22, 3322 Urtenen-Schönbühl
-- Website: https://prssu.ch/prssu/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://prssu.ch/prssu/list-menu-home/situationsplan/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=eOXQHZBooMGJyflutClMNw
-
-### Lyssach Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Kernenried/Zauggenried, Eichelacker, 3309 Kernenried
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/lyssach/961/233202
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lanGfdNMjaDKOCt4F-ruKA
-
-### Zauggenried Kernenried Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Kernenried/Zauggenried, Eichelacker, 3309 Kernenried
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.kernenried.ch/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=njoUqIALa9KHOW4TaFk8oQ
-
-### Bätterkinden - Jegenstorf Pistolenclub (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Gemeinschaftsschiessanlage Bätterkinden, Schützenstrasse 30, 3315 Bätterkinden
-- Website: http://www.ssbaetterkinden.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/batterkinden/1081/235118 https://www.baetterkinden.ch/de/freizeit-kultur/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=TLFeFglm15jhY719b7Y-ZQ
-
-### Bätterkinden Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Gemeinschaftsschiessanlage Bätterkinden, Schützenstrasse 30, 3315 Bätterkinden
-- Website: http://www.schiessen-baetterkinden.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/batterkinden/1081/23908 https://www.baetterkinden.ch/de/freizeit-kultur/vereinsverzeichnis/ https://www.localcities.ch/fr/associations/batterkinden/1081/232810 https://www.localcities.c...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=dLALETFQLOSF_yTM1HPaeg
-
-### Fraubrunnen Pistolenclub (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Mülchi (Gde Fraubrunnen), Aebnit, Mühlegässli, 3317 Mülchi
-- Website: https://www.pcfraubrunnen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.fraubrunnen.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=raHgzqgNLVgKN7Zu7Mmf2w
-
-### Bäriswil Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Bäriswil, Hausmattweg, 3323 Bäriswil
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=o_gtqXvAC5pgIZKIHnAFNg
-
-### Seeberg-Grasswil Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Seeberg, Seeberg, 3365 Seeberg
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.seeberg.ch/freizeit/vereine.html/241
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=raduRznDQXq-e1730qFZ1w
-
-### Walliswil b/Wangen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen, Turnen
-- Adressen: Schiessanlage Walliswil b. Wangen, Walliswil b. Wangen, 3377 Walliswil b. Wangen; Sporthalle (einfach), Rapperswilerstrasse 18, 8733 Eschenbach SG; Schule Walliswil-Wangen, Walliswil bei Wangen
-- Website: https://fsg-walliswil-wg.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/walliswil-bei-wangen/2037/25172
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RrDjEKmfoo-iKA5MDgZMZw
-
-### sg-oberburg.wixsite.com/schiessen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessstand Schützenmatte, 3400 Burgdorf
-- Website: https://sg-oberburg.wixsite.com/schiessen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Wm7H4CLha4W6N_JfnkrOcQ
-
-### Lauterbach-Tannen Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Lauterbach-Tannen, Tannen, 3414 Oberburg
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.oberburg.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hzWg9ofFNh4X0nPHYcEnaw
-
-### Hasle bei Burgdorf Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Hasle, Obereichholz, 3415 Hasle bei Burgdorf
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lJ2cYLhz2H2inZbfkbu4Yw
-
-### Schweikhof Werktagsschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Schweikhof / Weier, Schweikhof, 3416 Affoltern
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.affolternimemmental.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9oOcfqJ23KDE_I97Szr0lg
-
-### Burgdorf Stadtschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Pistolen-SA Rüegsau, Wintersei, 3417 Rüegsau; Steinhofstrasse 30, 3400 Burgdorf; Armbrust, Pistole, Gewehr 10m, Oberburg
-- Website: https://www.stadtschuetzen-burgdorf.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/burgdorf/897/233106 https://www.burgdorf.ch/de/vereinsverzeichnis/ https://www.stadtschuetzen-burgdorf.ch/verein/vorstand
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VHftLjBUiFJ0ZgNuQOr4hg
-
-### Ranflüh Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Schiessanlage Ranflüh (Gde Lützelflüh), Ranflüh, 3432 Lützelflüh; Rüderswil 300m, Rüderswil
-- Website: https://schuetzen.ranflueh.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.luetzelflueh.ch/de/vereinsverzeichnis/ https://www.ruederswil.ch/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=n2f5SwRGEszxu_dpPrkWug
-
-### Kratzmatt Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Landiswil, Chratzme, 3434 Landiswil
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KTSm5KqPGo6UfcmSYxPLSA
-
-### Lauperswil Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Lauperswil, Alisbach, 3438 Lauperswil
-- Website: https://www.sportschuetzenlauperswil.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/lauperswil/1809/234790 https://www.lauperswil.ch/freizeit/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ATgqe1MeCT0Z_qtjcY6uFA
-
-### Sumiswald-Wasen Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Sumiswald, Spittel, 3454 Sumiswald
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=142SORZrukArg-6FxEyB_Q
-
-### Wasen im Emmental Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Wasen, Oberhof, 3454 Sumiswald
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xqFdNEMouMAJ78W4PX_vrg
-
-### Furth Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Bigenthal / Walkringen, Furth, 3512 Walkringen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/walkringen/1349/28972
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uCMbPcOjP2kghApZLS5GwQ
-
-### Signau-Höhe Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adressen: Schiessanlage Signau-Höhe, Höhe, 3534 Signau; Schützengesellschaft Konolfingen, Oberdorfstrasse 26, 3510 Konolfingen
-- Website: https://www.sg-hoehe.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7Du5qKb4c0uSiko7xhryYQ
-
-### Signau-Langnau i/E. Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen-Schiessanlage Signau-Langnau, Buebenei, 3534 Signau
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nEslGvBn0_NRkoSgBi8aJA
-
-### Röthenbach i/E. Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Röthenbach i. E., Häbern, 3538 Röthenbach
-- Website: https://www.fs-roethenbach.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/rothenbach-im-emmental/1837/235518 https://www.fs-roethenbach.ch/kontakt/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=z0jhshhOtzjqdc0ATAfc6Q
-
-### Kleinkaliberschützen Spitzenberg Gohl (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Gohl, Waldmatt, 3550 Langnau i. E.
-- Website: http://www.spitzenberg-gohl.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GtJtFTUguj60zR9513II7Q
-
-### Oberemmental 10-M-Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage 10m Langnau, Dorfbergstrasse 2, Kirchgemeindehaus UG, 3550 Langnau
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KopA8FJvnSOkXEiJsdHruw
-
-### Spitzenberg Kleinkaliberschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Gohl, Waldmatt, 3550 Langnau i. E.
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wTWuCc6w1Oz-7GiZqm1mVQ
-
-### Langnau-Bärau Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Langnau-Bärau, Ramseren, 3552 Bärau
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=o-nNVXVlY-QLKe3AW9SUDQ
-
-### British Alpine Rifles (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Guntelsey Thun, Guntelsey 1, 3608 Thun
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bTrbcoO8_a8hylzfyXPpmQ
-
-### Lauenen b/Thun Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Guntelsey Thun, Guntelsey 1, 3608 Thun
-- Website: https://www.fslauenenthun.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RO0v2-fefnR3xv-yx6YVpg
-
-### Thun Stadtschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Guntelsey Thun, Guntelsey 1, 3608 Thun
-- Website: https://www.stadtschuetzen-thun.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/thun/1933/234806
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Rexg55HeaBs_-7Us_pnCjg
-
-### Thun-Strättligen Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Guntelsey Thun, Guntelsey 1, 3608 Thun
-- Website: http://www.sgstraettligen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/thun/1933/235294
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=B_2O3y0-imhCNBtB5bQ_3w
-
-### Thunersee-Region Luftgewehrschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Guntelsey Thun, Guntelsey 1, 3608 Thun
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/thun/1933/233110
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iwkFHt5UJ6y8zd31DTEX1Q
-
-### Buchholterberg Kleinkaliberschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage 50m Buchholterberg, Rohrimoos, 3615 Heimenschwand
-- Website: https://www.kk-buchholterberg.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7c2fddr5xBve_cBq6ONo5w
-
-### Buchholterberg Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Buchholterberg Heimenschwand, Heimenschwand, Bätterich, 3615 Heimenschwand
-- Website: https://www.buchholterberg-schuetzen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.buchholterberg.ch/dorfleben/vereine.html/39
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=c17gjIQPjpcOoj-6hm95Zg
-
-### Süderen Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Süderen, Süderen, 3618 Wachseldorn
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.roethenbach.ch/freizeitkulturtourismus/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=oPNVVNoXW1dlf9k26wEBBQ
-
-### Reust-Horrenbach Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Horrenbach, Reust-Horrenbach, 3623 Horrenbach-Buchen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/horrenbach-buchen/1865/230414 https://www.sigriswil.ch/de/vereinsverzeichnis/?navid=782857782857
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2UAcauNQCb97dpED0d3_cg
-
-### Teuffenthal bei Thun Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Teuffenthal, Allmend, 3623 Teuffenthal
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=BVkyvAjKHPt9KfKig7fnyw
-
-### Uetendorf LG - Schützen (Verein oder Organisation)
-- Aktivitäten: Leichtathletik, Schiessen
-- Adresse: Untere Au, Uetendorf
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fJZebm55XEbnQos3QMYEYg
-
-### Höfen b/Thun Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Höfen (Gde Stocken-Höfen), Hofallmend, 3631 Höfen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=OHFpkAkaIILIGtk6It2R4A
-
-### Stocken Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Oberstocken (Gde Stocken-Höfen), Allmend, 3632 Oberstocken
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.stocken-hoefen.ch/l1/vereine-freizeit-sport-freizeit-musik-jugend-handel-gewerbe-gemeinde-stocken-hoefen-thun-stockhorn.php
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZojxbgyWgRo4bXSv43_cmg
-
-### Stalden-Schwanden Luftgewehr- + Luftpistolen-Sektion (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Telefonzentrale, mittlere Strasse 7, 3654 Gunten
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=aJhGX93otJ3bhahxzfIBcg
-
-### Aeschlen bei Sigriswil Infanterie Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Aeschlen, Aeschlen, 3655 Sigriswil
-- Website: https://www.infanterieschuetzen-aeschlen.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WJu1obAujvSdSUAouxzrcg
-
-### Tschingel-Sigriswil Schützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Tschingel, Bösenzelg, 3655 Sigriswil
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.sigriswil.ch/de/vereinsverzeichnis/?navid=782857782857
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ALjxs8K1O55PMEqAvbUnlw
-
-### Kleinkaliberschützen Merligen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Traubenweg 9, 3658 Merligen
-- Website: https://www.kleinkaliberschuetzen-merligen.ch/
-- Beschreibung: Sources: https://www.kleinkaliberschuetzen-merligen.ch/kontakt/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=c8s2B0inc-5nYMM1gpQIvQ
-
-### Uetendorf Luftgewehr Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: 231a, Uetendorf
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=tYC7Bdb-0Hb2vu-bVtYl_Q
-
-### Uetendorf Pistolensektion (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen- und KK-SA Uetendorf, Au, 3661 Uetendorf
-- Website: https://www.psuetendorf.ch/clubdesk/www
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/thun/1933/30556 https://www.localcities.ch/fr/associations/uetendorf/1905/235774 https://www.uetendorf.ch/dorfleben/kultur-freizeit/vereine.html/374
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RVPEmSujodHV1ElzDD0Fjg
-
-### Feldschützengesellschaft Gwatt (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Seftigen Dornersmatt 300 m, Seftigenstrasse 30, 3662 Seftigen
-- Website: https://www.fsgwatt.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=O3wVhet7PahCYIp_jxSFVg
-
-### Grundbach b. Wattenwil Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Grundbach Wattenwil, Stafelalp/Grundbach, 3665 Wattenwil
-- Website: https://www.fsgrundbach.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.wattenwil.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=60e1WzDulzUs5wiM5zL2nA
-
-### Linden Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen-SA Linden, Münchenweid, 3673 Linden
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GDDJrWsJ6oZwk0CqfbTJsg
-
-### Pistolenschützen Röthenbach (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen-SA Linden, Münchenweid, 3673 Linden
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.roethenbach.ch/freizeitkulturtourismus/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=yNA6AvwoCOnUzx4LSpduJQ
-
-### Spiez Lötschbergschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Spiez, Gesigen, 3700 Spiez
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.spiez.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=J-CKZrH0ZCCSpSbQYfBB1A
-
-### Aeschi BE Kleinkaliberschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Aeschi, Ryffenbühl / Kalchofen, 3703 Aeschi
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pdy4OU4MwXiuV93Uwu_Kww
-
-### Suldtal Schützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Aeschi, Feldmoos, 3703 Aeschi
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=PLwkTiG9wBXSzyALM8Eglg
-
-### Därligen Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Därligen, Lee, 3707 Därligen
-- Website: https://fs-daerligen.ch/index.html
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=6U2KywWcfG85mwTaey_-sg
-
-### Frutigland Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage 10m Frutigen, Sporthalle Wydi Untergeschoss, 3714 Frutigen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0Zg3bHINUhI1KuyjPd-JQQ
-
-### Adelboden Kleinkaliberschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Adelboden, Gilbach, 3715 Adelboden
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/adelboden/1137/229866
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IvpHmmDdFdVrOLpGbvMRHw
-
-### Kandergrund - Mitholz Feldschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Kandergrund-Mitholz, Mitholz, 3716 Kandergrund
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=p2oPMlbrnDqCR5Q3Rp4sjQ
-
-### Wimmis-Reutigen Pistolenschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Pistolen-Schiessanlage Wimmis-Reutigen, Herrenmätteli, 3752 Wimmis
-- Website: http://pswr.ch/
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.wimmis.ch/einwohnergemeinde/freizeit/vereine.html/25
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7QoayrpL4CnYp8MSrmzOVg
-
-### Diemtigtal Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Schönbühl Diemtigen, Schönbühl, 3754 Diemtigen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.diemtigen.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=asXyqeEfFF5GfTMvA-t_SA
-
-### Schützengesellschaft Zwischenflüh-Schwenden (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Diemtigen Schönbühl 300m, Diemtigen
-- Website: https://www.schuetzengesellschaft-zwischenflueh-schwenden.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LoNcGGA3iynqEwWNNELPAQ
-
-### Schützenverein Diemtigen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Diemtigen Schönbühl 300m, 3754 Diemtigen
-- Website: https://sportschuetzen-diemtigtal.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=djYAcXK2GwsOHp-XXLmXnA
-
-### Balzenberg Militärschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Balzenberg, Balzenberg, 3762 Erlenbach
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=qyAYKgnMSFU8KaVQEMKhpQ
-
-### LG + LP Schützen NST i.P., Erlenbach (Verein oder Organisation)
-- Aktivitäten: Leichtathletik, Schiessen
-- Adresse: Erlenbach im Simmental
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=89BRCZK9O5PWkaAh2dPAZw
-
-### Zweisimmen-St.Stephan Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: St. Stephan Fermel 300m, St. Stephan
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bzUE2n5QRxFNzm799HHYyw
-
-### Lauenen b/Gstaad Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Lauenen, Unter dem Stutz, 3782 Lauenen
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=e7Fe81joq2zh5I-buO3NFg
-
-### Saanen-Gstaad Feldschützengesellschaft (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: Schiessanlage Gsteig, Innergsteig, 3785 Gsteig
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hanpDlQRwTNw7-K24wob8A
-
-### Berner Oberland Jungfrau Sportschützen (Verein oder Organisation)
-- Aktivitäten: Schiessen
-- Adresse: KK-SA Matten, Heimwehfluhstrasse 14, am Rugen, 3800 Matten
-- Beschreibung: Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wz2npYHVJxVxcaJecmGcfg
+### Feldschützen Riffenmatt (Verein oder Organisation)
+- Adresse: Guggisberg
+- Beschreibung: Sources: https://www.guggisberg-be.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PF3A3VlwtK5v-O2iywlsJg
+
+### Guggisberg Militärschützengesellschaft (Verein oder Organisation)
+- Adresse: Guggisberg
+- Beschreibung: Sources: https://www.guggisberg-be.ch/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lIZkl00OisGLl53lkjYHRQ
+
+### Militärschützengesellschaft Guggisberg (Verein oder Organisation)
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jqARniT_7fFOvqvr4AnEOw
+
+### Riffenmatt Feldschützen (Verein oder Organisation)
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=g8zF7WbxZXkvOtaAElu8gw
+
+### Sangernboden Schützengesellschaft (Verein oder Organisation)
+- Aktivitäten: Musik, Schiessen
+- Adresse: Guggisberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4-ChKPOLts5LCsLQzQy7TA
+
+### Bogenschützen Lyss (Wünnewil-Flamatt) (Verein oder Organisation)
+- Aktivitäten: Schiessen, Bogenschiessen
+- Adresse: Wünnewil-Flamatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=swznH_Ed7aMXASgnaQ6R_w
+
+### Sportschützen Schmitten-Flamatt (Verein oder Organisation)
+- Adresse: Wünnewil-Flamatt
+- Beschreibung: Sources: https://wuennewil-flamatt.ch/leben-freizeit/vereine-freiwilligenarbeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=anmxB5O26CbejX5QzTn34g
+
+### Wünnewil-Flamatt, Schützenverein (Verein oder Organisation)
+- Adresse: Wünnewil-Flamatt
+- Beschreibung: Sources: https://wuennewil-flamatt.ch/leben-freizeit/vereine-freiwilligenarbeit/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AmDRfT_UMormEEs3o5rUow

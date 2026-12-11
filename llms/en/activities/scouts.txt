@@ -8,20 +8,17 @@ Also look at: [Hiking](https://ojou.ch/llms/en/activities/hiking.txt).
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/scouts/1.txt): 24 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/scouts/2.txt): 11 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/scouts/3.txt): 21 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/scouts/4.txt): 20 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/scouts/5.txt): 11 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/scouts/6.txt): 22 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/scouts/8.txt): 27 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/scouts/9.txt): 11 listings
-- [No address (part 1 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-1.txt): 228 listings
-- [No address (part 2 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-2.txt): 217 listings
-- [No address (part 3 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-3.txt): 212 listings
-- [No address (part 4 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-4.txt): 233 listings
-- [No address (part 5 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-5.txt): 215 listings
-- [No address (part 6 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-6.txt): 207 listings
-- [No address (part 7 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-7.txt): 202 listings
-- [No address (part 8 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-8.txt): 201 listings
-- [No address (part 9 of 9)](https://ojou.ch/llms/en/activities/scouts/no-address-9.txt): 90 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/scouts/1.txt): 86 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/scouts/2.txt): 42 listings
+- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/scouts/3.txt): 206 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 1 of 2)](https://ojou.ch/llms/en/activities/scouts/4-1.txt): 223 listings
+- [Postal codes 4000-4999: Basel and Solothurn (part 2 of 2)](https://ojou.ch/llms/en/activities/scouts/4-2.txt): 2 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/scouts/5.txt): 186 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 2)](https://ojou.ch/llms/en/activities/scouts/6-1.txt): 252 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 2)](https://ojou.ch/llms/en/activities/scouts/6-2.txt): 92 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/scouts/7.txt): 37 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 3)](https://ojou.ch/llms/en/activities/scouts/8-1.txt): 238 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 3)](https://ojou.ch/llms/en/activities/scouts/8-2.txt): 224 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 3)](https://ojou.ch/llms/en/activities/scouts/8-3.txt): 13 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/scouts/9.txt): 222 listings
+- [No address](https://ojou.ch/llms/en/activities/scouts/no-address.txt): 129 listings

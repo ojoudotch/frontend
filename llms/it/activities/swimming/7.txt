@@ -1,9 +1,8 @@
 # Nuoto su Ojou: Codici postali 7000-7999: Grigioni
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 37 annunci, ordinati per codice postale.
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 45 annunci, ordinati per codice postale.
 
 ### Schweizerische Lebensrettungsgesellschaft SLRG Sektion Chur (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Freibad Obere Au, Grossbruggerweg 6, Chur
 - Su Ojou: https://ojou.ch/it/scheda/?id=xY93lAMMbIq3tJNBxNK4kQ
 
@@ -15,13 +14,11 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=s_g_BTn8xY5eMVkr_-uD1g
 
 ### Schwimmbad Sand, Chur (luogo)
-- Attività: Nuoto
 - Indirizzo: St. Luzistrasse 7, 7000 Chur
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/chur.html https://www.openstreetmap.org/way/422651361
 - Su Ojou: https://ojou.ch/it/scheda/?id=_TRvTSWvdy9iT-kPRR3bbQ
 
 ### Schwimmclub Chur (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Freibad Obere Au, Grossbruggerweg 6, Chur
 - Su Ojou: https://ojou.ch/it/scheda/?id=RzhGIrT7gBqVQMllRpKMOA
 
@@ -31,123 +28,138 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=F6nZtreMEvV4CRny4_nvdQ
 
 ### Hallenbad Tuma Platta, Domat/Ems (luogo)
-- Attività: Nuoto
 - Indirizzo: Via Tello 3, 7013 Domat/Ems
 - Sito web: https://www.domat-ems.ch/sportanlagen/27212
 - Descrizione: Indoor pool. 1 pool: Indoor: 25 m swimming pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/domat-ems.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=KOpUDtDMgkc-jbnJBxzbZQ
 
+### Schwimmteam Domat-Ems (società o organizzazione)
+- Indirizzo: Domat/Ems
+- Sito web: https://schwimmteam-domatems.ch/
+- Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=-rDjI_eDiI8AAas7xm_opQ
+
+### Schwimmteam Domat/Ems (società o organizzazione)
+- Indirizzo: Domat/Ems
+- Su Ojou: https://ojou.ch/it/scheda/?id=CslbObmwib5nlIlSn_RgOw
+
 ### Hallenbad Aua Grava, Laax (luogo)
-- Attività: Nuoto
 - Indirizzo: Via Grava 45, 7031 Laax
 - Sito web: https://www.auagrava.ch/
 - Descrizione: Indoor pool. Has water slides. 3 pools: Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/laax.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=Sju-cjGBYoqK1FfoHUad5g
 
 ### Freibad Churwalden (luogo)
-- Attività: Nuoto
 - Indirizzo: Bärgliweg, 7075 Churwalden
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 25 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/churwalden.html https://www.openstreetmap.org/way/1304455764
 - Su Ojou: https://ojou.ch/it/scheda/?id=lTuXzJny7mv7w31GKEnUXA
 
 ### Schwimmclub Lai (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Freibad Churwalden, Churwalden
 - Descrizione: Sources: https://www.vazobervaz.ch/sport-and-freizeit/vereine/sportvereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=JrXtlOs7pz2L77EGNxImZw
 
 ### Schwimmclub Lai (Churwalden) (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Freibad Churwalden, Churwalden
 - Su Ojou: https://ojou.ch/it/scheda/?id=de9qbHtZiUOreZIYU07Hpw
 
 ### Wellnessbad H 2 Lai - Schwimmbad Dieschen, Lenzerheide (luogo)
-- Attività: Nuoto
 - Indirizzo: Dieschen-Sot, 7078 Lenzerheide
 - Sito web: https://arosalenzerheide.swiss/de/Lenzerheide/Sommer/Sportzentrum
 - Descrizione: Indoor pool. Has water slides. 3 pools: Indoor: 25 m swimming pool, 28°C Indoor: non-swimmer pool Indoor: paddling pool, 32°C Sources: https://www.badi-info.ch/a/lenzerheide.html https://www.openstreetmap.org/node/9556778899
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZVG6ZrGRwvp7k5-VD72FPA
 
+### Schwimmclub Lai (Vaz/Obervaz) (società o organizzazione)
+- Indirizzo: Vaz/Obervaz
+- Descrizione: Sources: https://www.vazobervaz.ch/sport-and-freizeit/vereine/sportvereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=6W0YOe2FGXGn5XI_pCWTcw
+
 ### Schwimmbad Ilanz/Glion (luogo)
-- Attività: Nuoto
 - Indirizzo: Paradiesgärtli, 7130 Ilanz/Glion
 - Sito web: https://www.ilanz-glion.ch/leben-arbeiten/tourismus/schwimmbad-ilanz/glion
 - Descrizione: Outdoor pool. Has water slides. 2 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/ilanz.html https://www.openstreetmap.org/way/350238419 https://www.openstreetmap.org/way/350238420
 - Su Ojou: https://ojou.ch/it/scheda/?id=LsyQQOZL8DE9dDaGKHVJ-g
 
 ### Hallenbad im Feld, Zizers (luogo)
-- Attività: Nuoto
 - Indirizzo: Feldstrasse 6, 7205 Zizers
 - Sito web: https://schule.zizers.ch/hallenbad/
 - Descrizione: Indoor pool. 2 pools: Indoor: 20 m swimming pool Indoor: 12 m teaching pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/zizers.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=91ev3TGacC23B9pFgBo9Fg
 
+### Schwimmschule Marine (società o organizzazione)
+- Indirizzo: Zizers
+- Sito web: https://www.schwimmschule-raetia.ch/bad-zizers/
+- Descrizione: Sources: https://zizers.ch/dorfvereine-von-a-z/
+- Su Ojou: https://ojou.ch/it/scheda/?id=M1wNVvpBiKdK-v-EDsKxiw
+
 ### Schwimmbad EMS, Schiers (luogo)
-- Attività: Nuoto
 - Indirizzo: Garglasweg 21, 7220 Schiers
 - Sito web: https://ems-schiers.ch/schulareal/schwimmbad/
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 25 m swimming pool Outdoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/schiers.html https://www.openstreetmap.org/way/1102824698
 - Su Ojou: https://ojou.ch/it/scheda/?id=CmY-WxRlMk8Vsh7Knge3hA
 
 ### Schwimmbad Tobel, Fideris (luogo)
-- Attività: Nuoto
 - Indirizzo: Ufem Tobel, 7235 Fideris
 - Sito web: https://badifideris.ch/
 - Descrizione: Outdoor pool. Has water slides. 2 pools: Outdoor: 25 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/fideris.html https://www.openstreetmap.org/node/7779486872
 - Su Ojou: https://ojou.ch/it/scheda/?id=tNWB1sIL4tFc2zbVW4vsFQ
 
 ### Schwimmbad Pany (luogo)
-- Attività: Nuoto
 - Indirizzo: Schwimmbadstrasse 6, 7243 Pany
 - Sito web: https://www.badipany.ch/
 - Descrizione: Outdoor pool. 3 pools: Outdoor: 33 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/pany.html https://www.openstreetmap.org/node/7782262505
 - Su Ojou: https://ojou.ch/it/scheda/?id=eLm-bUwIioIijrxJYvL5eA
 
 ### Schwimm Club Klosters (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Strandbad, Klosters
 - Su Ojou: https://ojou.ch/it/scheda/?id=ozKmOoxV3nT13COidpICng
 
 ### Strandbad Klosters (luogo)
-- Attività: Nuoto
 - Indirizzo: Doggilochstrasse 51, 7250 Klosters
 - Sito web: https://www.sportanlagen-klosters.ch/sommerangebot/freibad/
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 25 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Outdoor: diving pool Source: https://www.badi-info.ch/a/klosters.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=ab80jDk0Ut_klfEXkx390w
 
 ### Hawaiibucht (luogo)
-- Attività: Nuoto
 - Indirizzo: Seepromenade 12, 7265 Davos Wolfgang
 - Descrizione: Source: https://www.openstreetmap.org/node/13095876995
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ag445-X6Aa5H8ZdbKKVgrQ
 
 ### Schwimmverein Davos (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Wellness- und Erlebnisbad Davos "eau-là-là", Promenade 90, Davos
 - Su Ojou: https://ojou.ch/it/scheda/?id=6NxSY96vopYQKgpDvqC7AA
 
 ### Schwimm Team Zizers (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Maienfeld
 - Sito web: http://www.stzizers.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=F82kJpHPe4fRcNuipmenIg
 
+### Schwimmteam Zizers (società o organizzazione)
+- Indirizzo: Maienfeld
+- Su Ojou: https://ojou.ch/it/scheda/?id=XcuF73HTmmbuVT9A9Yjfwg
+
 ### Giessenparkbad, Bad Ragaz (luogo)
-- Attività: Nuoto
 - Indirizzo: Seestrasse 41, 7310 Bad Ragaz
 - Sito web: https://www.giessenparkbad.ch/
 - Descrizione: Outdoor pool. Has water slides. 5 pools: 50 m swimming pool 50 m pool Diving pool Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/sg/bad-ragaz.html https://www.openstreetmap.org/way/42417480
 - Su Ojou: https://ojou.ch/it/scheda/?id=Kbc506Lq0GY_E6iMN00MQA
 
+### Schweizerische Lebensrettungsgesellschaft SLRG (Sektion Sarganserland) (società o organizzazione)
+- Indirizzo: Hallenbad Mels, Melibündtenweg 30, Sargans
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bad-ragaz/4397/133828 https://www.localcities.ch/fr/associations/flums/4409/133828 https://www.localcities.ch/fr/associations/mels/4389/133828 https://www.localcities.ch/fr/associations/pfafers/4413/133828 https://www.localcities.ch/fr/associati...
+- Su Ojou: https://ojou.ch/it/scheda/?id=MHfCjurlQ7_tu62xc3jx5A
+
+### Seniorenschwimmen Domat/Ems (società o organizzazione)
+- Indirizzo: Bonaduz
+- Su Ojou: https://ojou.ch/it/scheda/?id=mu_DdcWeEynE4Okl1vYqXA
+
 ### Waldschwimmbad Thusis (luogo)
-- Attività: Nuoto
 - Indirizzo: Pantunweg, Postfach 65, 7430 Thusis
 - Sito web: https://viamala.ch/erleben/ausflugsziele/badi-thusis.html
 - Descrizione: Outdoor pool. 3 pools: 50 m swimming pool Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/a/thusis.html https://www.openstreetmap.org/way/1091866774
 - Su Ojou: https://ojou.ch/it/scheda/?id=Jc7YSa0tnCDU3mPtEhxq0A
 
 ### Schwimmbad Andeer (luogo)
-- Attività: Nuoto
 - Indirizzo: Sut Baselgia, 7440 Andeer
 - Descrizione: Outdoor pool. Has water slides. 3 pools: Outdoor: 25 m swimming pool Outdoor: 12 m non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/andeer.html https://www.openstreetmap.org/way/1304793874
 - Su Ojou: https://ojou.ch/it/scheda/?id=H2batAdQ-efoRqKuOdABxg
@@ -160,34 +172,34 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=AdbW2GhewT8ysQFSWamsTQ
 
 ### Kurbad (luogo)
-- Attività: Nuoto
 - Indirizzo: Veja Grusaida 9, 7482 Bergün/Bravuogn
 - Descrizione: Outdoor pool. Source: https://www.openstreetmap.org/way/1125719401
 - Su Ojou: https://ojou.ch/it/scheda/?id=3xBZWjSOIa6fk7mt8jCJkQ
 
 ### Schwimmbad Bergün (luogo)
-- Attività: Nuoto
 - Indirizzo: Hauptstrasse 90, 7482 Bergün/Bravuogn
 - Sito web: https://www.bergbadi.ch/
 - Descrizione: Outdoor pool. Has water slides. 1 pool: 50 m pool Sources: https://www.badi-info.ch/a/berguen.html https://www.openstreetmap.org/way/1126027373
 - Su Ojou: https://ojou.ch/it/scheda/?id=vxY0qH07WMsBgi_u85FB9A
 
 ### Hallenbad & Spa OVAVERVA, St. Moritz (luogo)
-- Attività: Nuoto
 - Indirizzo: Via Mezdi 17, 7500 St. Moritz
 - Sito web: https://www.ovaverva.ch/
 - Descrizione: Indoor pool. Has water slides. 5 pools: Indoor: 25 m swimming pool Indoor: teaching pool Indoor: diving pool Indoor: paddling pool Indoor: leisure pool Sources: https://www.badi-info.ch/a/st-moritz-hallenbad-spa.html https://www.openstreetmap.org/way/239178457
 - Su Ojou: https://ojou.ch/it/scheda/?id=SZQAy6PRRykopDcS7f6f5g
 
 ### Schweizerische Lebensretter- Gesellschaft SLRG (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Ovaverva, St. Moritz
 - Su Ojou: https://ojou.ch/it/scheda/?id=absC56wAVFy4BPZ4JWu8xw
 
 ### Schwimmclub St. Moritz (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Ovaverva, St. Moritz
 - Su Ojou: https://ojou.ch/it/scheda/?id=WEhhPm6xD37eIcEF-PsUVA
+
+### Schwimmclub Piranhas (società o organizzazione)
+- Indirizzo: Bever
+- Descrizione: Sources: https://www.gemeinde-bever.ch/gemeinde/das-dorf/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=QTbCXBmyTf-8JbCRR7v1Ig
 
 ### Bogn Zernez - das Familienbad (luogo)
 - Attività: Nuoto, Acquagym, Immersione subacquea
@@ -197,40 +209,34 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=1jnsExRrYQ6VzJ-8o3ORpw
 
 ### Bogn Engiadina Scuol | Engadin Bad Scuol – Mineral- & Erlebnisbad (luogo)
-- Attività: Nuoto
 - Indirizzo: Via dals Bogns 323, 7550 Scuol
 - Sito web: https://www.bognengiadina.ch/
 - Descrizione: Indoor and outdoor pools. 2 pools: Pool, 33°C Leisure pool, 36°C Sources: https://www.badi-info.ch/a/engadin-bad-scuol.html https://www.openstreetmap.org/node/334580485
 - Su Ojou: https://ojou.ch/it/scheda/?id=_b85YJS4FeGhoOl8qpfn-A
 
 ### Bogn Quadras · Hallenbad Quadras, Scuol (luogo)
-- Attività: Nuoto
 - Indirizzo: Bagnera, 7550 Scuol GR
 - Sito web: http://www.badquadras.ch/
 - Descrizione: Indoor pool. 2 pools: Indoor: 25 m swimming pool Indoor: teaching pool Sources: https://www.badi-info.ch/quadras.html https://www.openstreetmap.org/way/314687734
 - Su Ojou: https://ojou.ch/it/scheda/?id=ItXHZN68vhYNt0nfm0SD-Q
 
 ### Freibad Trü, Scuol (luogo)
-- Attività: Nuoto
 - Indirizzo: Via da Trü 394A, 7550 Scuol
 - Sito web: https://www.engadin.com/de/freibad-true
 - Descrizione: Outdoor pool. 3 pools: Outdoor: 25 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/scuol.html https://www.openstreetmap.org/way/1420013637 https://www.openstreetmap.org/way/1421197294
 - Su Ojou: https://ojou.ch/it/scheda/?id=ahgCj-tADeq4GFiZfOW75w
 
 ### Schwimmclub Scuol (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Freibad Trü, Via da Trü 394a, Scuol
 - Su Ojou: https://ojou.ch/it/scheda/?id=4-2Oga1VR5NG8vnxcWqEqw
 
 ### Freibad Vulpera (luogo)
-- Attività: Nuoto
 - Indirizzo: LMEY Schweiz AG, 7552 Vulpera
 - Sito web: http://www.engadin.com/wellness-gesundheit/baeder/frei-und-hallenbaeder/freibad-vulpera/?S=1
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 33 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/vulpera.html https://www.openstreetmap.org/relation/7928485
 - Su Ojou: https://ojou.ch/it/scheda/?id=Ndzg46cBds40G5oEBsxjNQ
 
 ### Alpenquell ❘ Erlebnisbad Samnaun-Compatsch (luogo)
-- Attività: Nuoto
 - Indirizzo: Alpenquellweg 37, 7562 Samnaun-Compatsch
 - Sito web: https://www.samnaun.ch/de/aktivitaeten-erlebnisse/alpenquell-erlebnisbad-samnaun
 - Descrizione: Indoor pool. 3 pools: Indoor: 17 m swimming pool, 29°C Indoor: leisure pool, 33°C Indoor: paddling pool Sources: https://www.badi-info.ch/a/alpenquell.html https://www.openstreetmap.org/way/296193562

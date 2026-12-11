@@ -8,17 +8,15 @@ Siehe auch: [Basketball](https://ojou.ch/llms/de/activities/basketball.txt), [Ha
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/volleyball/1.txt): 58 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/volleyball/2.txt): 23 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/volleyball/3.txt): 117 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/volleyball/4.txt): 34 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/volleyball/5.txt): 60 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/volleyball/6.txt): 53 Einträge
-- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/volleyball/7.txt): 13 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/volleyball/8.txt): 114 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/volleyball/9.txt): 28 Einträge
-- [Ohne Adresse (Teil 1 von 5)](https://ojou.ch/llms/de/activities/volleyball/no-address-1.txt): 204 Einträge
-- [Ohne Adresse (Teil 2 von 5)](https://ojou.ch/llms/de/activities/volleyball/no-address-2.txt): 210 Einträge
-- [Ohne Adresse (Teil 3 von 5)](https://ojou.ch/llms/de/activities/volleyball/no-address-3.txt): 238 Einträge
-- [Ohne Adresse (Teil 4 von 5)](https://ojou.ch/llms/de/activities/volleyball/no-address-4.txt): 212 Einträge
-- [Ohne Adresse (Teil 5 von 5)](https://ojou.ch/llms/de/activities/volleyball/no-address-5.txt): 108 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/volleyball/1.txt): 171 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/volleyball/2.txt): 55 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/volleyball/3-1.txt): 205 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/volleyball/3-2.txt): 33 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/volleyball/4.txt): 141 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/volleyball/5.txt): 152 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/volleyball/6.txt): 150 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/volleyball/7.txt): 49 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 2)](https://ojou.ch/llms/de/activities/volleyball/8-1.txt): 207 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 2)](https://ojou.ch/llms/de/activities/volleyball/8-2.txt): 65 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/volleyball/9.txt): 93 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/volleyball/no-address.txt): 151 Einträge

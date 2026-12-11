@@ -1,14 +1,12 @@
 # Pattinaggio su Ojou: Codici postali 7000-7999: Grigioni
 
-> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 18 annunci, ordinati per codice postale.
+> Parte di [Pattinaggio su Ojou](https://ojou.ch/llms/it/activities/ice-skating.txt). 20 annunci, ordinati per codice postale.
 
 ### Eisclub Chur (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn Obere Au, Chur
 - Su Ojou: https://ojou.ch/it/scheda/?id=5woPh0Cwx5c1b6JyMMp91g
 
 ### Eislaufverein Dreibünden Chur (società o organizzazione)
-- Attività: Pattinaggio
 - Indirizzo: Kunsteisbahn Obere Au, Chur
 - Su Ojou: https://ojou.ch/it/scheda/?id=z2Cos_AXceTcPJyLFC-6oQ
 
@@ -19,17 +17,16 @@
 - Descrizione: Indoor rink. Home rink of EHC Barracuda, EHC Chur, EHC Sils i.D.. Sources: https://www.sihf.ch/de/game-center/club/teams/101337 https://www.openstreetmap.org/way/263665016 https://www.openstreetmap.org/way/570762711 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/exper...
 - Su Ojou: https://ojou.ch/it/scheda/?id=VUqy00n_iVJXceBo586m9w
 
+### Eislaufclub Flims-Surselva (società o organizzazione)
+- Indirizzo: Sportzentrum Prau la Selva, Via Prau la Selva 6, Flims
+- Su Ojou: https://ojou.ch/it/scheda/?id=8QGXYdnixbRhuhtIs6R8Bg
+
 ### Arena Flims (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
 - Indirizzo: Via Prau la Selva 6, 7018 Flims Waldhaus
 - Sito web: https://sportzentrum-flims.ch/
 - Descrizione: Indoor rink. Home rink of EHC Flims. Sources: https://www.sihf.ch/de/game-center/team/heimarena/18-2-103187 https://www.openstreetmap.org/way/1031608545 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=_yTFuxYDcnZJvDwxEnT4eQ
-
-### Eislaufclub Flims-Surselva (società o organizzazione)
-- Attività: Pattinaggio
-- Indirizzo: Sportzentrum Prau la Selva, Via Prau la Selva 6, Flims
-- Su Ojou: https://ojou.ch/it/scheda/?id=8QGXYdnixbRhuhtIs6R8Bg
 
 ### Eisbahn Arosa (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -42,6 +39,16 @@
 - Indirizzo: Dieschen sot 4, 7078 Lenzerheide/Lai
 - Descrizione: Outdoor rink. Home rink of EHC Lenzerheide-Valbella. Sources: https://www.sihf.ch/de/game-center/club/teams/101049 https://www.openstreetmap.org/node/9556778900 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/eisfeld-lenzerheide/ https://www.myswitzerland.c...
 - Su Ojou: https://ojou.ch/it/scheda/?id=Scw3l9LIVlPKasXJHZBfkw
+
+### Eislaufclub Lenzerheide-Valbella (società o organizzazione)
+- Indirizzo: Vaz/Obervaz
+- Descrizione: Sources: https://www.vazobervaz.ch/sport-and-freizeit/vereine/sportvereine/
+- Su Ojou: https://ojou.ch/it/scheda/?id=X9BqF7xny3gXVExRB2SB7g
+
+### Eislaufclub Flims-Surselva (Ilanz/Glion) (società o organizzazione)
+- Indirizzo: Ilanz/Glion
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/ilanz-glion/4601/129076
+- Su Ojou: https://ojou.ch/it/scheda/?id=_7ex_SxFlkRuntrxdtLhhA
 
 ### Kunsteisfeld Vella (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio

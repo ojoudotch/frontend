@@ -13,13 +13,6 @@ Vedi anche: [Ginnastica](https://ojou.ch/llms/it/activities/gymnastics.txt).
 - Descrizione: Sources: https://www.tb-oberland.ch/mitgliedervereine/ https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=106&cHash=77db9af6ee0f1...
 - Su Ojou: https://ojou.ch/it/scheda/?id=x7A8y1U9vLpaqLvs4FjQgA
 
-### TV Waldstatt (società o organizzazione)
-- Attività: Ginnastica, Unihockey, Ruota tedesca
-- Indirizzo: Waldstatt
-- Sito web: https://tvwaldstatt.ch/
-- Descrizione: Sources: https://www.app-tv.ch/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=118&cHash=d6898a3b58cf2f32846063730eb7c...
-- Su Ojou: https://ojou.ch/it/scheda/?id=Cih5UAA2VxXI-8vDxUdHSQ
-
 ### Untersiggenthal FTV STV (società o organizzazione)
 - Attività: Ginnastica, Ruota tedesca
 - Indirizzo: Sickinga-Hallen, Untersiggenthal
@@ -28,7 +21,6 @@ Vedi anche: [Ginnastica](https://ojou.ch/llms/it/activities/gymnastics.txt).
 - Su Ojou: https://ojou.ch/it/scheda/?id=5-Ye36yyp7J0ANojv0InJQ
 
 ### Baar SATUS (società o organizzazione)
-- Attività: Ruota tedesca
 - Indirizzo: Baar
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=6&cHash=4d8e8f1e1d1e1433f1232b500c0f6efd
 - Su Ojou: https://ojou.ch/it/scheda/?id=2STyKy4jNSudBE9G-KODqQ
@@ -45,3 +37,10 @@ Vedi anche: [Ginnastica](https://ojou.ch/llms/it/activities/gymnastics.txt).
 - Sito web: https://www.stv-dietikon.ch/
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=24&cHash=21eac5f607de7861c2a32e63cb9dd58a
 - Su Ojou: https://ojou.ch/it/scheda/?id=Vr8Xrew_A1RZg1tsjckeMQ
+
+### TV Waldstatt (società o organizzazione)
+- Attività: Ginnastica, Unihockey, Ruota tedesca
+- Indirizzo: Waldstatt
+- Sito web: https://tvwaldstatt.ch/
+- Descrizione: Sources: https://www.app-tv.ch/vereine https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=118&cHash=d6898a3b58cf2f32846063730eb7c...
+- Su Ojou: https://ojou.ch/it/scheda/?id=Cih5UAA2VxXI-8vDxUdHSQ

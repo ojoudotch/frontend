@@ -1,17 +1,6 @@
 # Hockey su ghiaccio su Ojou: Codici postali 5000-5999: Argovia
 
-> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 11 annunci, ordinati per codice postale.
-
-### Eishockey Club Aarau EHC (società o organizzazione)
-- Attività: Hockey su ghiaccio
-- Indirizzo: KEBA, Aarau
-- Su Ojou: https://ojou.ch/it/scheda/?id=r1G0fDFx_KSyqV7wivIBPQ
-
-### Eishockey Vereinigung Nordwestschweiz (società o organizzazione)
-- Attività: Hockey su ghiaccio
-- Indirizzo: KEBA, Aarau
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69408 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
-- Su Ojou: https://ojou.ch/it/scheda/?id=MlFoQtpw0fTg9sFcQr6ndA
+> Parte di [Hockey su ghiaccio su Ojou](https://ojou.ch/llms/it/activities/ice-hockey.txt). 44 annunci, ordinati per codice postale.
 
 ### Kunsteisbahn Region Aarau (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio, Curling
@@ -19,11 +8,61 @@
 - Descrizione: Indoor rink. Home rink of Argovia Stars, EHC Kleindöttingen. Sources: https://www.sihf.ch/de/game-center/club/teams/102039 https://www.openstreetmap.org/node/12374005841 https://www.openstreetmap.org/node/12374005842 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=ng_ktUVePtY-alQ6DRaygg
 
+### Eishockey Club Aarau EHC (società o organizzazione)
+- Indirizzo: KEBA, Aarau
+- Su Ojou: https://ojou.ch/it/scheda/?id=r1G0fDFx_KSyqV7wivIBPQ
+
+### Eishockey Vereinigung Nordwestschweiz (società o organizzazione)
+- Indirizzo: KEBA, Aarau
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69408 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Su Ojou: https://ojou.ch/it/scheda/?id=MlFoQtpw0fTg9sFcQr6ndA
+
+### Strassenhockey Club Erlinsbach SO (società o organizzazione)
+- Indirizzo: Erlinsbach (SO)
+- Descrizione: Sources: https://www.erlinsbach-so.ch/freizeit-sport-kultur/vereine.html/190
+- Su Ojou: https://ojou.ch/it/scheda/?id=upTLhLNlphTjhm90ANtRyQ
+
+### Strassenhockey Club Erlinsbach (società o organizzazione)
+- Indirizzo: Erlinsbach (AG)
+- Descrizione: Sources: https://www.erlinsbach.ch/freizeit-kultur/vereine.html/123
+- Su Ojou: https://ojou.ch/it/scheda/?id=X0ETvnoxBTL5Gyeba16OKA
+
+### Rollhockeyclub Gipf-Oberfrick (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Gipf-Oberfrick
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/gipf-oberfrick/5393/73792
+- Su Ojou: https://ojou.ch/it/scheda/?id=fQKjFCmwOfD6COSbBMLBJA
+
 ### UHC T.S. Unterkulm (società o organizzazione)
 - Attività: Unihockey, Hockey su ghiaccio
 - Indirizzo: Sporthalle Hofstatt, Kaisten
 - Descrizione: Sources: https://wc.swissunihockey.ch/clubs https://www.localcities.ch/fr/associations/unterkulm/5377/88036
 - Su Ojou: https://ojou.ch/it/scheda/?id=CybWSBvVn9uEwEbMXiemWw
+
+### Unihockey Club Endingen (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Endingen
+- Su Ojou: https://ojou.ch/it/scheda/?id=G-xgwlZrRpCabeFD4MfVBw
+
+### Eishockeyclub Kleindöttingen (società o organizzazione)
+- Indirizzo: Böttstein
+- Descrizione: Sources: https://www.boettstein.ch/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=GV1FQyweeGBQu3_3Rl525Q
+
+### HC Kleindöttingen (società o organizzazione)
+- Indirizzo: Böttstein
+- Su Ojou: https://ojou.ch/it/scheda/?id=zDlR8sKVq9d5Anp-LSC5tg
+
+### Inlinehockey Club Mad Skulls, Koblenz (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Leuggern
+- Su Ojou: https://ojou.ch/it/scheda/?id=x0wF6vYFvr1lS1pB6hRLvA
+
+### Inline Hockey Club Mad Skulls (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Koblenz
+- Descrizione: Sources: https://www.koblenz.ch/kultur-freizeit/freizeit/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=VTewQWNKXHHfPOS2te562g
 
 ### Unihockeyclub Red Taurus Wislikofen (società o organizzazione)
 - Attività: Unihockey, Hockey su ghiaccio
@@ -31,11 +70,72 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/zurzach/8942/82244
 - Su Ojou: https://ojou.ch/it/scheda/?id=IEFzvvSYulod7ffofj-ZSA
 
+### EHC Vogelsang (società o organizzazione)
+- Indirizzi: Baden; Gebenstorf
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/baden/5057/77092 https://www.gebenstorf.ch/de/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=sSahGtd5GHk-vGFJufca_w
+
+### Unihockeyclub Zurzach (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Obersiggenthal
+- Su Ojou: https://ojou.ch/it/scheda/?id=434lGpjtBioqNmhuProYjA
+
+### Ranger Hockey Club Untersiggenthal (società o organizzazione)
+- Indirizzo: Untersiggenthal
+- Descrizione: Sources: https://www.untersiggenthal.ch/de/vereinsverzeichnis/
+- Su Ojou: https://ojou.ch/it/scheda/?id=UFgVdUpMrfI63phtrs2yRw
+
+### HC Ehrendingen (società o organizzazione)
+- Indirizzo: Ehrendingen
+- Su Ojou: https://ojou.ch/it/scheda/?id=LKQ6FiBubFa77Z7yQl6BKw
+
+### EHC Kleindöttingen (società o organizzazione)
+- Indirizzo: Wettingen
+- Su Ojou: https://ojou.ch/it/scheda/?id=O4i9FmOFh4wvnEB7Of3KSA
+
+### EHC Wettingen-Baden (società o organizzazione)
+- Indirizzo: Wettingen
+- Su Ojou: https://ojou.ch/it/scheda/?id=5zKhaMfnRP_AhZFhEtFT6A
+
+### HC Rotweiss Wettingen (società o organizzazione)
+- Indirizzo: Wettingen
+- Su Ojou: https://ojou.ch/it/scheda/?id=16_AzuhTW__odzCiIM5eZQ
+
+### HC Wettingen (società o organizzazione)
+- Indirizzo: Wettingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80716
+- Su Ojou: https://ojou.ch/it/scheda/?id=w4oRzDM95f5Z92U_S-iI7A
+
+### Hockey Club Rotweiss Wettingen (società o organizzazione)
+- Indirizzo: Wettingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80688
+- Su Ojou: https://ojou.ch/it/scheda/?id=NlRdRu6ikK6j5pSVHAXdvw
+
 ### Kunsteisbahn Tägerhard (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Tägerhardstrasse 122, 5430 Wettingen
 - Descrizione: Home rink of HC Limmattal Wings. Sources: https://www.sihf.ch/de/game-center/club/teams/101019 https://www.myswitzerland.com/en-ch/experiences/eisbahn-taegi-wettingen/
 - Su Ojou: https://ojou.ch/it/scheda/?id=Z0kX3qHaf-ZLaCjyJ0s5NA
+
+### IHC Wettingen (Inlinehockeyclub Wettingen) (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Würenlos
+- Su Ojou: https://ojou.ch/it/scheda/?id=H05IS78blZqNB_6dM1Tmuw
+
+### Unihockey Club Mutschellen (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Eggenwil
+- Descrizione: Sources: https://www.eggenwil.ch/gesellschaft/vereine-freizeit-kultur/vereine-org-gruppen.html/191
+- Su Ojou: https://ojou.ch/it/scheda/?id=aVowgDBJRF-xs8ltYrjEZQ
+
+### HC Fischbach-Göslikon (società o organizzazione)
+- Indirizzo: Fischbach-Göslikon
+- Su Ojou: https://ojou.ch/it/scheda/?id=ZmICc_5N1PZXeFmIiEBCtQ
+
+### Inline Hockey Klub Hurricanes Lenzburg (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Ammerswil
+- Su Ojou: https://ojou.ch/it/scheda/?id=w3cRsQG98tK-0UWi_Wl83A
 
 ### Streethockey Club Seetal Admirals (società o organizzazione)
 - Attività: Hockey su ghiaccio, Hockey in-line
@@ -44,6 +144,12 @@
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/durrenasch/5329/244434 https://www.localcities.ch/fr/associations/hallwil/5541/244434 https://www.localcities.ch/fr/associations/hunzenschwil/5537/244434 https://www.localcities.ch/fr/associations/lenzburg/5481/244434 https://www.localcities.ch/...
 - Su Ojou: https://ojou.ch/it/scheda/?id=vnU9INNNaUbf-zfIR4Tgng
 
+### Unihockeyclub Lenzburg (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Lenzburg
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/ammerswil/5485/83440 https://www.localcities.ch/fr/associations/hendschiken/5517/83440 https://www.localcities.ch/fr/associations/hunzenschwil/5537/83440 https://www.localcities.ch/fr/associations/lenzburg/5481/83440 https://www.localcities.ch/f...
+- Su Ojou: https://ojou.ch/it/scheda/?id=g53-zP_tr-AsNlstbD8lCg
+
 ### Eishalle Schüwo Park (luogo)
 - Attività: Pista di ghiaccio, Pattinaggio, Hockey su ghiaccio
 - Indirizzo: Sorenbühlweg 44, 5610 Wohlen
@@ -51,8 +157,55 @@
 - Descrizione: Indoor rink. Home rink of Full Flash Rangers, HC Fischbach-Göslikon, HC Wohlen Freiamt. Sources: https://www.sihf.ch/de/game-center/club/teams/102027 https://www.zshl.ch/ https://www.openstreetmap.org/way/651603007 https://skateconnect.ch/patinoires.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=ZMO7O8QTTaUPNOv_ncEaOw
 
+### HC Wohlen-Freiamt (società o organizzazione)
+- Indirizzo: Wohlen (AG)
+- Su Ojou: https://ojou.ch/it/scheda/?id=5kLdT7et-ipKXczhsTXqVA
+
+### FIH Muri - Freiämter Inline Hockey Club Muri (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Bremgarten (AG)
+- Su Ojou: https://ojou.ch/it/scheda/?id=uyKWP8lXrTe-cP9LZjXlfQ
+
+### HC Wohlen Freiamt (società o organizzazione)
+- Indirizzo: Bremgarten (AG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85128
+- Su Ojou: https://ojou.ch/it/scheda/?id=3ZTOxQ-O6njPdg0XSl2fMQ
+
+### Inline-Hockey Club Bremgarten (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Bremgarten (AG)
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/bremgarten-ag/5133/85152
+- Su Ojou: https://ojou.ch/it/scheda/?id=TpCIo6eChdDTDAvUgS1NEQ
+
+### Streethockey Club Seetal Admirals (Hallwil) (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzi: Hallwil; Hunzenschwil; Lenzburg; Möriken-Wildegg; Niederlenz; Schafisheim; Seengen; Seon; Staufen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/hallwil/5541/244434 https://www.localcities.ch/fr/associations/hunzenschwil/5537/244434 https://www.localcities.ch/fr/associations/lenzburg/5481/244434 https://www.localcities.ch/fr/associations/moriken-wildegg/5593/244434 https://www.localcitie...
+- Su Ojou: https://ojou.ch/it/scheda/?id=sHNcD0RfPfqdXqs8ViZMUQ
+
+### Fraueneishockeyclub "Seetal Wildcats" (società o organizzazione)
+- Indirizzo: Gränichen
+- Su Ojou: https://ojou.ch/it/scheda/?id=azHh6eH7_jUitYCratAtGw
+
+### Streethockey Club Seetal Admirals (Dürrenäsch) (società o organizzazione)
+- Attività: Hockey su ghiaccio, Hockey in-line
+- Indirizzo: Dürrenäsch
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/durrenasch/5329/244434
+- Su Ojou: https://ojou.ch/it/scheda/?id=FouqUGJkzEBegM4lj32PlQ
+
+### Unihockeyclub Tigersharks Kulm (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Unterkulm
+- Descrizione: Sources: https://www.unterkulm.ch/freizeit-und-kultur/vereine.html/563
+- Su Ojou: https://ojou.ch/it/scheda/?id=V4we2ZhxNBh8LvZaMFDO0Q
+
+### Unihockeyclub Tigersharks Unterkulm (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Unterkulm
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/unterkulm/5377/88036
+- Su Ojou: https://ojou.ch/it/scheda/?id=1xpo7w6PvzPL73ug0gzwLQ
+
 ### Hockey Reinach (società o organizzazione)
-- Attività: Hockey su ghiaccio
 - Indirizzo: Kunsteisbahn Oberwynental, Im Moos, 5734 Reinach
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102155
 - Su Ojou: https://ojou.ch/it/scheda/?id=F85icVik_6_3Ruk0bBRpHw
@@ -63,8 +216,17 @@
 - Descrizione: Indoor rink. Home rink of Hockey Innerschwyz HCI, Hockey Reinach, SC Reinach. Sources: https://www.sihf.ch/de/game-center/club/teams/101179 https://www.openstreetmap.org/way/206318294 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-oberwynental/
 - Su Ojou: https://ojou.ch/it/scheda/?id=6GejiP6fF1CO-fG8kG3VEQ
 
+### Lunoxx Hockey (Reinach (AG)) (società o organizzazione)
+- Indirizzo: Reinach (AG)
+- Su Ojou: https://ojou.ch/it/scheda/?id=kCM3OGZsqg1tR2Jxv65oEQ
+
 ### SC Reinach (società o organizzazione)
-- Attività: Hockey su ghiaccio
 - Indirizzo: Kunsteisbahn Oberwynental, Im Moos, 5734 Reinach
 - Descrizione: Sources: https://www.sihf.ch/de/game-center/club/102067
 - Su Ojou: https://ojou.ch/it/scheda/?id=aqVEUgtdw2upLgAIJVCLzQ
+
+### Unihockey Club Lok Reinach (società o organizzazione)
+- Attività: Unihockey, Hockey su ghiaccio
+- Indirizzo: Menziken
+- Descrizione: Sources: https://www.menziken.ch/freizeit-dorfleben/vereine-a-z.html/238
+- Su Ojou: https://ojou.ch/it/scheda/?id=Kut-MK_KjtrG3_CJecyg0g

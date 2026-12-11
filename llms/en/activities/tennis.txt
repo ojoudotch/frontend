@@ -8,18 +8,17 @@ Also look at: [Badminton](https://ojou.ch/llms/en/activities/badminton.txt), [Ta
 
 ## By region
 
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/1-1.txt): 187 listings
-- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/1-2.txt): 83 listings
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/tennis/2.txt): 70 listings
-- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/3-1.txt): 168 listings
-- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/3-2.txt): 29 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/tennis/4.txt): 149 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/tennis/5.txt): 83 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/6-1.txt): 170 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/6-2.txt): 38 listings
-- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/tennis/7.txt): 79 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 3)](https://ojou.ch/llms/en/activities/tennis/8-1.txt): 173 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 3)](https://ojou.ch/llms/en/activities/tennis/8-2.txt): 162 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 3)](https://ojou.ch/llms/en/activities/tennis/8-3.txt): 68 listings
-- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/tennis/9.txt): 121 listings
-- [No address](https://ojou.ch/llms/en/activities/tennis/no-address.txt): 71 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/1-1.txt): 204 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/1-2.txt): 79 listings
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/tennis/2.txt): 74 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/3-1.txt): 185 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/3-2.txt): 19 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/tennis/4.txt): 152 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/tennis/5.txt): 90 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 1 of 2)](https://ojou.ch/llms/en/activities/tennis/6-1.txt): 186 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino (part 2 of 2)](https://ojou.ch/llms/en/activities/tennis/6-2.txt): 36 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/tennis/7.txt): 86 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 1 of 3)](https://ojou.ch/llms/en/activities/tennis/8-1.txt): 186 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 2 of 3)](https://ojou.ch/llms/en/activities/tennis/8-2.txt): 183 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau (part 3 of 3)](https://ojou.ch/llms/en/activities/tennis/8-3.txt): 47 listings
+- [Postal codes 9000-9999: St. Gallen, Appenzell, and eastern Switzerland](https://ojou.ch/llms/en/activities/tennis/9.txt): 124 listings

@@ -1,19 +1,24 @@
 # Radsport auf Ojou: Postleitzahlen 3000-3999: Bern und Oberwallis
 
-> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 13 Einträge, nach Postleitzahl sortiert.
+> Teil von [Radsport auf Ojou](https://ojou.ch/llms/de/activities/cycling.txt). 69 Einträge, nach Postleitzahl sortiert.
 
-### Cycle Circus Club (Verein oder Organisation)
-- Aktivitäten: Radsport
+### Cyclists Club Bern (Verein oder Organisation)
 - Adresse: Bern
-- Website: https://www.cyclecircus.cc/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=X4OEyes0G_KI-Ftg3vumzA
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12068
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Z0hkiKHS9HUDp0DZVMaxpQ
 
-### Der Radsportclub im Aaretal (Verein oder Organisation)
-- Aktivitäten: Radsport
-- Adressen: Turnweg 7, 3013 Bern; Erlenauweg 15, 3110 Münsingen; Stöckackerstrasse 9, 3027 Bern
-- Website: https://www.rscaaretal.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16920 https://www.muensingen.ch/de/vereinsverzeichnis/ https://www.rscaaretal.ch/anlasse/trainingslager/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QFj2sXr438mfKZV2jcMM9g
+### ProVelo Bern (Verein oder Organisation)
+- Adresse: Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12584
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cNGqoP1_mMeRJpY-2uSxuA
+
+### Radballclub Bern-Süd (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gifVqepzejBk9WR5tQWbdA
+
+### Radrennclub Bern (Verein oder Organisation)
+- Adresse: Bern
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kqG0GmY4KP3kFIFBNaXyuA
 
 ### VC Los Unidos Ob.Seetal (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
@@ -41,28 +46,249 @@
 - Adresse: Bern
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ax0H5Ibpp75gGeu_GDpHww
 
+### Cycle Circus Club (Verein oder Organisation)
+- Adresse: Bern
+- Website: https://www.cyclecircus.cc/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=X4OEyes0G_KI-Ftg3vumzA
+
+### Der Radsportclub im Aaretal (Verein oder Organisation)
+- Adressen: Turnweg 7, 3013 Bern; Erlenauweg 15, 3110 Münsingen; Stöckackerstrasse 9, 3027 Bern
+- Website: https://www.rscaaretal.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16920 https://www.muensingen.ch/de/vereinsverzeichnis/ https://www.rscaaretal.ch/anlasse/trainingslager/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QFj2sXr438mfKZV2jcMM9g
+
+### Verein VeloSoleX Schweiz (Verein oder Organisation)
+- Adresse: Münchenbuchsee
+- Website: http://www.velosolex-schweiz.ch/
+- Beschreibung: Sources: https://www.muenchenbuchsee.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6OftO_Po7QyvvWKYk-y-jg
+
+### Seeland Indoor Cycling Verein (Verein oder Organisation)
+- Adresse: Schüpfen
+- Beschreibung: Sources: https://www.schuepfen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0SUBgS3iK4mYa5JPkdTQFw
+
+### Velo-Moto-Club Worblental (Verein oder Organisation)
+- Adresse: Ittigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s-Y9rm01YXnor-K7QCvI9Q
+
+### IG VELO Bolligen-Ittigen (Verein oder Organisation)
+- Adresse: Bolligen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bolligen/793/14712
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=En5m5pueIl4_R5WrQi3EHQ
+
+### ATB Radsportclub Gümligen (Verein oder Organisation)
+- Adresse: Muri bei Bern
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/muri-bei-bern/805/15328 https://www.muri-guemligen.ch/freizeit/vereine.html/59
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0PsaS9RrtqblDdHvwgrRlA
+
+### Radsportclub Aaretal Münsingen (Verein oder Organisation)
+- Adresse: Münsingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munsingen/1333/16920 https://www.muensingen.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YpBCIDFZ9Fg6l7_8vrsXow
+
+### RMV Alpenrose Allmendingen (Verein oder Organisation)
+- Adresse: Allmendingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=klFofNHwhwGgIUw836wQBA
+
+### Velo Club Oberhofen (Verein oder Organisation)
+- Adresse: Wichtrach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wichtrach/1365/17360
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9FGB6ebHhpVeviv7hoyV-Q
+
+### Radfahrerverein ATB Laupen (Verein oder Organisation)
+- Adresse: Laupen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=F3Mglqrz6Z4TNCGu55I9Cg
+
+### Veloclub Berg (Verein oder Organisation)
+- Adresse: Düdingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9NX2lmaZlBys6ZnJZv9AVg
+
 ### Willkommen beim CC Bern (Verein oder Organisation)
-- Aktivitäten: Radsport
 - Adresse: Frauenkappelen
 - Website: https://www.ccbern.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/bern/801/12068
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PEdIl28AFkPq8B1K986XKg
 
 ### Velo Club Kerzers (Verein oder Organisation)
-- Aktivitäten: Radsport
 - Adresse: Kerzers
 - Website: https://vckerzers.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hrgj4cVtxjjMAP6Fi3yXcQ
+
+### Velo Club Ins (Verein oder Organisation)
+- Adresse: Ins
+- Website: http://www.veloclubins.ch/
+- Beschreibung: Sources: https://www.ins.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=t4IsF2X1kFOc7-QdyJyfsw
+
+### Pro Radsport Seeland, Lyss (Verein oder Organisation)
+- Adresse: Lyss
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/lyss/717/21264 https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8PA4AjDpn9m2IXc6n_zJ9w
 
 ### VC Lyss (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Lyss
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZdoUxhkLzYYw4TThD-kDHA
 
+### Velo Club Lyss (Verein oder Organisation)
+- Adresse: Lyss
+- Beschreibung: Sources: https://www.lyss.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VB-arYjPgNlH5FDR6bWFHQ
+
+### Pro Radsport Seeland (Verein oder Organisation)
+- Adresse: Aarberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b_-McXtys1GyW1F6bZwnVQ
+
+### Veloclub Mauss (Verein oder Organisation)
+- Adresse: Murten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EujXK4gT_bsNc-Wp5w9J9Q
+
+### Radfahrerverein der Stadt Biel (Verein oder Organisation)
+- Adresse: Büren an der Aare
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Tc4Lv_LoYHFqgKrFVZ4i9A
+
+### VMC Herzogenbuchsee (Verein oder Organisation)
+- Adresse: Herzogenbuchsee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GTGol4YaopNIDFTvHWpELg
+
+### BMX Emmental, Oberburg (Verein oder Organisation)
+- Adresse: Oberburg
+- Beschreibung: Sources: https://www.oberburg.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=naagfE9c2YJjMGh1zLw9xA
+
+### Radfahrerteam Lyssach (Verein oder Organisation)
+- Adresse: Lyssach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GSpiQp0G8VaVmHmAvODgUQ
+
+### Radfahrerverein Ersigen (Verein oder Organisation)
+- Adresse: Rüdtligen-Alchenflüh
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rudtligen-alchenfluh/957/26672
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Yv_mWog29L8cycS2CR1Z4g
+
+### RV Ersigen (Verein oder Organisation)
+- Adresse: Ersigen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JnjWMwjhrQecWMeGcUpWCA
+
+### Radfahrerverein Utzenstorf (Verein oder Organisation)
+- Adresse: Utzenstorf
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=e226_YjkmuBY_5RrPvIAkw
+
+### Velo-Moto-Club Zollbrück (Verein oder Organisation)
+- Adresse: Rüderswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qkjgK8Ucjgty55JYsYMSIA
+
+### Veloclub Bärau (Freimettigen) (Verein oder Organisation)
+- Adresse: Freimettigen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/freimettigen/1289/28820
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4AUJhFUCIS9ukG7g2cSLiw
+
+### IG Radsport Region Emmental (Verein oder Organisation)
+- Adressen: Eggiwil; Langnau im Emmental
+- Website: http://www.ig-radsport.ch/
+- Beschreibung: Sources: https://www.eggiwil.ch/leben-freizeit/vereine https://www.localcities.ch/fr/associations/langnau-im-emmental/1769/29788
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zFpr9YCH17LXHbPP9R7MBA
+
+### VC Bärau (Verein oder Organisation)
+- Aktivitäten: Volleyball, Radsport
+- Adresse: Langnau im Emmental
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uaTQfFSzjl7bS--i57fLGA
+
+### Veloclub Bärau (Langnau im Emmental) (Verein oder Organisation)
+- Adresse: Langnau im Emmental
+- Beschreibung: Sources: https://www.langnau-ie.ch/freizeit-kultur/vereine.html/112
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gRJ7yxYxanqWIansUdArbA
+
+### Radrennclub Thun (Verein oder Organisation)
+- Adresse: Thun
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/thun/1933/30636
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=S6RPoGnLf4r8hT5hqHf8xw
+
+### Abfallverwertung AG – Entsorgung, Recycling, Energie (Verein oder Organisation)
+- Adresse: Jaberg
+- Website: https://www.avag.ch/entsorgungszentrum-jaberg
+- Beschreibung: Sources: https://www.jaberg.ch/gewerbe-vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IvQdZ461BE5Zq0a5HgGIZw
+
+### BMX-Club Blumenstein (Verein oder Organisation)
+- Adresse: Stocken-Höfen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/stocken-hofen/1661/31728
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZSaEoDZI_-JGPrR60scaIg
+
+### BMX-Club (Verein oder Organisation)
+- Adresse: Blumenstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/blumenstein/1797/284523 https://www.localcities.ch/fr/associations/stocken-hofen/1661/31728 https://www.localcities.ch/fr/associations/wattenwil/1817/284523
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XecyJBq9WbXX0uFgqmVeXg
+
+### BMX-Club (Blumenstein) (Verein oder Organisation)
+- Adresse: Blumenstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/blumenstein/1797/284523
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Qv6kIOshsqTHfHXmWWyItQ
+
+### VC Oberhofen (Verein oder Organisation)
+- Aktivitäten: Volleyball, Radsport
+- Adresse: Oberhofen am Thunersee
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Lvbepdh1vRaCmeVwv3h4fQ
+
+### Verein IG Bergvelo (Verein oder Organisation)
+- Adresse: Sigriswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jVGZdBHABtLr2pBFFMnMKA
+
+### Velobörse Gantrisch (Verein oder Organisation)
+- Adresse: Seftigen
+- Website: http://www.veloboerse-gantrisch.com/
+- Beschreibung: Sources: https://seftigen.ch/dorfleben/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tnvaRN5o9Wi_vdXSzAFZxw
+
+### BMX-Club (Wattenwil) (Verein oder Organisation)
+- Adresse: Wattenwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wattenwil/1817/284523
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CPm2YhMeRGOufLTAJyMB6w
+
+### Radsportclub Belp (Verein oder Organisation)
+- Adresse: Oberdiessbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qPFj5wghhx69X8yzSrNyzw
+
+### Simmen-Bike Radsportgruppe Zweisimmen (Verein oder Organisation)
+- Aktivitäten: Radsport, Mountainbike
+- Adresse: Zweisimmen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hrFuq3L2tMJFrnCbAjjrOg
+
+### Velosolex Verein SoLaLa Zweisimmen (Verein oder Organisation)
+- Adresse: Zweisimmen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8xCzu2nbSbWPfa0iqudAQA
+
 ### VC Saanenland (Verein oder Organisation)
 - Aktivitäten: Volleyball, Radsport
 - Adresse: Saanen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nMUQ51TETL0iuSmDxBJAag
+
+### Veloclub Saanenland (Verein oder Organisation)
+- Adresse: Saanen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E2A9VxV7wgFmVXrJxmptHw
+
+### IG Velo Bödeli (Verein oder Organisation)
+- Adresse: Beatenberg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/beatenberg/1197/36044
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YxDaIazdQYARw-E60Jq2Gw
+
+### Veloclub Grindelwald (Verein oder Organisation)
+- Adresse: Grindelwald
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9CKwt_9uZijxqozyErfIiQ
+
+### Velogruppe Grindelwald (Verein oder Organisation)
+- Adresse: Grindelwald
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Xl3OQTFTcef127SBZEG1ng
+
+### Veloclub Meiringen-Brienz (Verein oder Organisation)
+- Adresse: Meiringen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Lt3tgaesZuX1A8B9gcyCrQ
+
+### Charly Zumofen Radclub Simplon (Verein oder Organisation)
+- Adresse: Brig-Glis
+- Website: https://www.radclub-simplon.ch/
+- Beschreibung: Sources: https://www.brig-glis.ch/freizeit-tourismus/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OlilTrdCtD16U0urwV5uhQ
 
 ### Hans-Peter Brunner VC International (Verein oder Organisation)
 - Aktivitäten: Volleyball, Laufen, Radsport
@@ -76,3 +302,34 @@
 - Website: https://www.vc-international.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/brig-glis/7889/38168 https://www.brig-glis.ch/freizeit-tourismus/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xgSp5QUDoBJh5p8qxeZRsw
+
+### Velo Club Zermatt (Verein oder Organisation)
+- Adresse: Zermatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=BtwlETj5WBjZnDAUonV-yQ
+
+### Velo Club Lonza (Steg-Hohtenn) (Verein oder Organisation)
+- Adresse: Steg-Hohtenn
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kPHBh43fY5a4YpnHJKjmvA
+
+### Velo Club Lonza (Verein oder Organisation)
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=CWnSTrwTDpXZIBLpUrnbGw
+
+### Velo Club Lonza (Gampel-Bratsch) (Verein oder Organisation)
+- Adresse: Gampel-Bratsch
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gWEjGR-5vqOlLiW75qIeVg
+
+### Velo Trial Club Leuk (Verein oder Organisation)
+- Aktivitäten: Radsport, Motocross
+- Adresse: Leuk
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h_1Hy0iL2Yt4w0gow6zZ3Q
+
+### Velo-Club Elite Leuk (Verein oder Organisation)
+- Adresse: Leuk
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oiUYdNgTk088173u9hYKaA
+
+### Chippis Cycling Club (Verein oder Organisation)
+- Adresse: Chippis
+- Website: https://www.chippiscycling.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/chippis/8233/225834 https://chippis.ch/vie-locale/societes-et-associations/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nVVgip5ZG0RdlSfPYyXs4w

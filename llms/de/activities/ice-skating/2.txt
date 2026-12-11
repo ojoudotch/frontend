@@ -1,12 +1,23 @@
 # Eislaufen auf Ojou: Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel
 
-> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 15 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 29 Einträge, nach Postleitzahl sortiert.
 
 ### Patinoires du Littoral (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Quai Robert-Comtesse 4, 2000 Neuchâtel
 - Beschreibung: Indoor rink. Home rink of EHC Ins, HC Neuchâtel Université, HC Val de Ruz, Neuchâtel Hockey Academy, Neuchâtel Young Sprinters. Sources: https://www.sihf.ch/de/game-center/club/teams/103022 https://www.sihf.ch/de/game-center/club/teams/103301 https://www.openstreetmap.org/node/11303970422 https:/...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hwQ6BKVQZ_plFsRRN3iQDQ
+
+### Club de Patinage Artistique Val de Travers (Verein oder Organisation)
+- Adresse: Val-de-Travers
+- Beschreibung: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PH6EoN1R_yHwlCuFupZmuA
+
+### CP Fleurier (Verein oder Organisation)
+- Adresse: Val-de-Travers
+- Website: http://www.cpfleurier.ch/
+- Beschreibung: Sources: https://www.val-de-travers.ch/soci%C3%A9t%C3%A9s
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gm32MUuubc5VJiHUBEMc_w
 
 ### Patinoire de Fleurier (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -15,6 +26,10 @@
 - Beschreibung: Indoor rink. Home rink of CP Fleurier. Sources: https://www.sihf.ch/de/game-center/club/teams/103025 https://www.openstreetmap.org/way/41201647 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VxDxlwpr7X1xpwaC9v5pww
 
+### Club des Patineurs de La Chaux-de-Fonds (Verein oder Organisation)
+- Adresse: La Chaux-de-Fonds
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ENIqkYQ0tCQp0bD65L4-ZQ
+
 ### Patinoire des Mélèzes (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Rue des Mélèzes 2, 2300 La Chaux-de-Fonds
@@ -22,11 +37,19 @@
 - Beschreibung: Indoor rink. Home rink of HC La Chaux-de-Fonds, HC Star Chaux-de-Fonds. Sources: https://www.sihf.ch/de/game-center/club/teams/103012 https://www.openstreetmap.org/way/35590051 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=b7q60MFsBMoFPxgV2kqn7A
 
+### Club des Patineurs Franches Montagnes (Verein oder Organisation)
+- Adresse: Saignelégier
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0ZpzzMIECCaHRrDbj9YzxQ
+
 ### Patinoire de Saignelégier (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Chemin des Sports 10, 2350 Saignelégier
 - Beschreibung: Indoor rink. Home rink of HC Franches-Montagnes, HC Les Enfers-Montfaucon. Sources: https://www.sihf.ch/de/game-center/club/teams/103065 https://www.openstreetmap.org/node/5799882570 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patinoire-du-centre-de-loi...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jzEwedYDCEc8lyfyk3RZIQ
+
+### Club des Patineurs le Locle (Verein oder Organisation)
+- Adresse: Le Locle
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AIvvWhrGDpAj7thAS3StBg
 
 ### Patinoire du Communal (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -35,7 +58,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2AIQllj__fPXMos9lPNsig
 
 ### Club des Patineurs Biel - Bienne (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Paradice, Biel/Bienne
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rA5EMcpmCeAlqxwREC_u2Q
 
@@ -45,14 +67,30 @@
 - Beschreibung: Indoor rink. Home rink of EHC Biel-Bienne, EHC Biel-Bienne Spirit, EHC Kerzers, EHC Meinisberg, HC Büetigen. Sources: https://www.sihf.ch/de/game-center/club/teams/102018 https://www.openstreetmap.org/node/11305055151 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=INEaf01u-xKBBVx809j_fQ
 
+### Club des Patineurs du Plateau de Diesse (Verein oder Organisation)
+- Adresse: Plateau de Diesse
+- Beschreibung: Sources: https://www.leplateaudediesse.ch/sorties-visites/societes-sportives-et-culturelles
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xn4OjkJagtZY-MDqlmUiAA
+
+### CP Plateau de Diesse (Verein oder Organisation)
+- Adresse: Plateau de Diesse
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=tLDnaYMyAu46VW_VyLbiHQ
+
+### Club des patineurs / Patisympa (Verein oder Organisation)
+- Adresse: Sonceboz-Sombeval
+- Beschreibung: Sources: https://www.sonceboz.ch/societes-locales/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JTSi_6ixYQAHMHhBBq3bdw
+
+### Club des Patineurs Bienne (Verein oder Organisation)
+- Adresse: Courtelary
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=69FvDfT1Z7BonHgA5ydMmw
+
 ### Club des Patineurs Saint-Imier (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Patinoire d'Erguël, Saint-Imier
 - Beschreibung: Sources: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E5hi5NfsSlXgHjwD9CAbeQ
 
 ### Club des Patineurs St. Imier (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Patinoire d'Erguël, Saint-Imier
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vBI2YtHREn13EkQroSZDDg
 
@@ -63,11 +101,25 @@
 - Beschreibung: Indoor rink. Home rink of CP Plateau de Diesse, HC Corgémont, HC Cortébert, HC Saint-Imier. Sources: https://www.sihf.ch/de/game-center/club/teams/103013 https://www.openstreetmap.org/way/202795083 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/clientis-ar...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0T25EDQ2yc7Ilq1mnGxvew
 
+### CP Tavannes (Verein oder Organisation)
+- Adresse: Tavannes
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pzmzpCeBoDYh_P9eewynEg
+
 ### Patinoire ALLIANZ ARENA (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Chemin des Lovières 11, 2720 Tramelan
 - Beschreibung: Indoor rink. Home rink of CP Tavannes, HC Le Fuet-Bellelay, HC Reconvilier/Tramelan, HC Tramelan. Sources: https://www.sihf.ch/de/game-center/club/teams/103028 https://www.openstreetmap.org/way/291427209 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patin...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CMRUKqD6ztHPlDL4t-2QYQ
+
+### Club des Patineurs de Court (CP Court) (Verein oder Organisation)
+- Adresse: Court
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/court/1465/11800 https://www.court.ch/vivre/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1zxqhkNVScxNdFMF_C2emQ
+
+### CLUB DES PATINEURS (Moutier) (Verein oder Organisation)
+- Adresse: Moutier
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/moutier/1449/277989
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vMvsdMOI460_5XOZdXQZug
 
 ### Valiant Arena Moutier (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
@@ -76,7 +128,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=A7Qr7nfNPbkufiQe19Tr0w
 
 ### Club de Patinage Artistique Delémont (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Patinoire régionale, Delémont
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2-YplPoGmvm3f_PijD2euA
 
@@ -86,9 +137,18 @@
 - Beschreibung: Indoor rink. Home rink of HC Bassecourt, HC Courtételle, HC Delémont-Vallée. Sources: https://www.sihf.ch/de/game-center/club/teams/103004 https://www.openstreetmap.org/node/4195551926 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/patinoire-regionale-de-d...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7HEnLAlE9viPRitzTqK3mg
 
+### Hôtel de Ville, CP 117 (Verein oder Organisation)
+- Adresse: Clos du Doubs
+- Beschreibung: Sources: https://closdudoubs.ch/vie-locale/ https://closdudoubs.ch/ova_sev/vie-locale/societes-locales/ https://closdudoubs.ch/tourisme-culture/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sHEFOh7hhWg_sxDPQPLk6w
+
 ### Raiffeisen Arena (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
 - Adresse: Ch. des Bains 23, 2900 Porrentruy
 - Website: https://www.ccajoie.ch/
 - Beschreibung: Indoor rink. Home rink of HC Ajoie, HC Vendlincourt. Sources: https://www.sihf.ch/de/game-center/club/teams/103001 https://www.openstreetmap.org/node/11303986235 https://www.openstreetmap.org/way/154508795 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=n0nODS7x7WM2Swm27NYhvA
+
+### Club des Patineurs d'Ajoie (Verein oder Organisation)
+- Adresse: Haute-Ajoie
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NIxNa-Fxx_BS5gsxWp2gmg

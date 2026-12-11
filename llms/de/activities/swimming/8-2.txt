@@ -1,102 +1,43 @@
-# Schwimmen auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 3)
+# Schwimmen auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 2)
 
-> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 141 Einträge, nach Postleitzahl sortiert.
-
-### Schwimmclub Embrach (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/embrach/201/159816
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Opecjk1gGdcED0ZxaXMouA
-
-### Schwimmschule Blubberspass (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Hallen- und Freibad Embrach, Taleggstrasse 30, Embrach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/embrach/201/219071
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MhzaGpW9Rgr2o59A_AsKOg
-
-### Schwimmbad Rorbas (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Tannholzstrasse 1, 8427 Rorbas
-- Website: https://www.badi-info.ch/zh/rorbas-schwimmbad.html
-- Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/37192468
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=uBXkOBh6hldc8s94df_MiQ
-
-### Schwimmbad Hettlingen (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Schwimmbadstrasse 1, 8442 Hettlingen
-- Website: https://www.badi-info.ch/zh/hettlingen-schwimmbad.html
-- Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/173382413
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WmdAezftl_e3g3aV-cwLlA
-
-### Schwimmbad Andelfingen (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Bodenwiesstrasse 11, 8450 Andelfingen
-- Website: https://schwimmbadandelfingen.ch/
-- Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/39929777
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=yDjSjwZrBOrE-CZ8rmb_eg
-
-### Schwimmbad Oerlingen (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Alte Ossingerstrasse 55, 8451 Kleinandelfingen
-- Website: https://www.badi-info.ch/zh/oerlingen-schwimmbad.html
-- Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/833355055
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=OdvEoBMDzo4DGMLQZuHqTg
-
-### Aquarina · Hallen- und Freibad Rheinau (Ort)
-- Aktivitäten: Schwimmen, Aquafit, Tauchen
-- Adresse: Ellikonerstrasse 2, 8462 Rheinau
-- Website: https://aquarina.ch/
-- Beschreibung: Indoor and outdoor pools. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: paddling pool Classes mentioned: swimming lessons, aqua fitness, and scuba diving. Sources: https://www.badi-info.ch/zh/rheinau-schw...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=VKuXcclQSEswngXrM55qbQ
-
-### Schwimmclub Rheinau (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Aquarina – Hallen- und Freibad Rheinau, Ellikonerstrasse 2, Rheinau
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=4hS0NzKHB0ni0YW7aOxLrw
-
-### Schwimmbad Mösli (Ort)
-- Aktivitäten: Schwimmen
-- Adresse: Schlossbergstrasse, 8465 Rudolfingen
-- Website: https://www.badi-info.ch/zh/rudolfingen.html
-- Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/40120154
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=AY9DqC4q9UrHocbY-aVFLQ
+> Teil von [Schwimmen auf Ojou](https://ojou.ch/llms/de/activities/swimming.txt). 140 Einträge, nach Postleitzahl sortiert.
 
 ### Schwimmbad Weiher (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Landstrasse 26, 8472 Seuzach
 - Website: https://www.badi-info.ch/zh/seuzach-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/37106305
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Xpky4ixiB-Uf17_et5XWxg
 
 ### SLRG Sektion Seuzach-Weinland (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Weiher, Landstrasse 26, Seuzach
 - Beschreibung: Sources: https://www.dinhard.ch/gesellschaft/vereine.html/168 https://www.localcities.ch/fr/associations/hettlingen/561/158144 https://www.localcities.ch/fr/associations/rickenbach-zh/573/158144 https://www.localcities.ch/fr/associations/seuzach/577/158144
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rQE79wHQqiMcrHuQOLFpYA
 
 ### Schwimmbad Im Röhrli (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: 1, 8476 Unterstammheim
 - Website: https://www.badi-info.ch/zh/unterstammheim-schwimmbad.html
 - Beschreibung: Outdoor pool. Sources: https://www.openstreetmap.org/way/477943014 https://www.openstreetmap.org/way/435041152
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gU_oBITgvvKmwJZslWmIvw
 
+### SLRG Sektion Seuzach-Weinland (Thalheim an der Thur) (Verein oder Organisation)
+- Adressen: Schwimmbad Ellikon an der Thur, Alte Horgenbachstrasse 22, Thalheim an der Thur; Schwimmbad Mösli, Schlossbergstrasse, Benken (ZH); Dorf; Andelfingen
+- Website: http://www.slrg-seuzi-wyland.ch/
+- Beschreibung: Sources: https://www.thalheim.ch/index.php/freizeit/vereine https://www.thalheim.ch/index.php/freizeit/vereine/schuetzenverein https://www.thalheim.ch/index.php/freizeit/vereine/samariterverein https://www.benken-zh.ch/dorfleben/vereine.html/122 https://www.dorf.ch/dorfleben/vereine.html/19 https...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cWRIsLZuMgZRlnMK2smilA
+
 ### Brauiweiher Weisslingen/Agasul (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Illnauerstrasse 32, 8484 Weisslingen
 - Website: https://www.badi-info.ch/brauiweiher.html
 - Beschreibung: Source: https://www.openstreetmap.org/way/18072039
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3AwO2v9P0Rc1VS8NW0ukHQ
 
 ### Schwimmbad Engelburg (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schulstrasse 9, 8486 Rikon
 - Website: https://www.badi-info.ch/zh/rikon-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/34698000
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rQa6LkKZwsfqU3XrwMo-7Q
 
 ### Schwimmbad Neuguet (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Tösstalstrasse 148, 8488 Turbenthal
 - Website: https://www.badi-info.ch/zh/turbenthal-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/34700306
@@ -110,44 +51,37 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4oCUwHXCbG0_IwOCJ5mV9w
 
 ### SLRG Sektion Bauma (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Bauma
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=07Na6p13hTrb2idRFvr5AQ
 
 ### Freibad Steg (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Ohrütistrasse 22, 8496 Steg im Tösstal
 - Website: https://www.badi-info.ch/zh/steg-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/236019199
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=DHWDFdcjJhN0baj6dBdndg
 
-### Schwimm Sport Team Züri Oberland (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Freibad Steg, Ohrütistrasse 22, Fischenthal
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1hdYgXGdCf56K6-dgTWQTQ
-
-### Schwimm Sport Team Züri-Oberland (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Freibad Steg, Ohrütistrasse 22, Fischenthal
-- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WI1a1YZpGwS4o3O9TarVSg
-
 ### Meine Schwimmschule – Natabilis GmbH (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Tösstalstrasse 275, 8497 Fischenthal
 - Website: https://www.meineschwimmschule.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.meineschwimmschule.ch/schwimmkurse/kursangebote/techniktraining/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WY54KYCBVqlMeplcDUFx5A
 
+### Schwimm Sport Team Züri Oberland (Verein oder Organisation)
+- Adresse: Freibad Steg, Ohrütistrasse 22, Fischenthal
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1hdYgXGdCf56K6-dgTWQTQ
+
+### Schwimm Sport Team Züri-Oberland (Verein oder Organisation)
+- Adresse: Freibad Steg, Ohrütistrasse 22, Fischenthal
+- Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WI1a1YZpGwS4o3O9TarVSg
+
 ### Hallen- und Freibad Frauenfeld | Schlossbadi (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schlossmühlestrasse 26, 8500 Frauenfeld
 - Website: https://www.frauenfeld.ch/kultur-freizeit/freizeit/freizeitanlagen-sport/hallen-frei-und-sprudelbad.html/295
 - Beschreibung: Indoor and outdoor pools. Has water slides. 7 pools: Outdoor: 50 m swimming pool, 22°C Outdoor: leisure pool Outdoor: 25 m diving pool Outdoor: paddling pool Indoor: 25 m swimming pool, 28°C Indoor: teaching pool, 32°C Indoor: paddling pool, 34°C Classes mentioned: swimming lessons. Sources: http...
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=i5Cb0jYb3U4qWrwfXAu6kQ
 
 ### Schwimmclub Frauenfeld (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GZyIIxtPNmxYkFfWT2VzLQ
 
@@ -157,13 +91,11 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LislaP8CA_DcnoWjuqHzvA
 
 ### SLRG Frauenfeld - Trainingsgruppe (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schlossbadi Frauenfeld, Schlossmühlestrasse 26, Frauenfeld
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/164212
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=X8Ioi39FHn3XaTfnmEICrg
 
 ### Schwimmbad Büel (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbadstrasse, 8542 Wiesendangen
 - Website: https://www.wiesendangen.ch/de/kulturfreizeit/schwimmbaeder/welcome.php?action=showobject&object_id=9241
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/37171222
@@ -177,25 +109,16 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pWwVdILWRYWrp4Fqgn_zNQ
 
 ### Schwimmbad Rickenbach ZH (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbadstrasse 5, 8545 Rickenbach (ZH)
 - Website: https://www.badi-info.ch/zh/rickenbach-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/37137826
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U-hvaCZDPEMBYkNfLxC6FQ
 
 ### Schwimmbad Ellikon an der Thur (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Alte Horgenbachstrasse 22, 8548 Ellikon an der Thur
 - Website: https://www.badi-info.ch/zh/ellikon-schwimmbad.html
 - Beschreibung: Outdoor pool. Sources: https://www.openstreetmap.org/way/39143006 https://www.openstreetmap.org/way/39143018
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=h8ZuoycEEuJF1Eq76iz5CA
-
-### SLRG Sektion Seuzach-Weinland (Thalheim an der Thur) (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adressen: Schwimmbad Ellikon an der Thur, Alte Horgenbachstrasse 22, Thalheim an der Thur; Schwimmbad Mösli, Schlossbergstrasse, Benken (ZH); Dorf; Andelfingen
-- Website: http://www.slrg-seuzi-wyland.ch/
-- Beschreibung: Sources: https://www.thalheim.ch/index.php/freizeit/vereine https://www.thalheim.ch/index.php/freizeit/vereine/schuetzenverein https://www.thalheim.ch/index.php/freizeit/vereine/samariterverein https://www.benken-zh.ch/dorfleben/vereine.html/122 https://www.dorf.ch/dorfleben/vereine.html/19 https...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cWRIsLZuMgZRlnMK2smilA
 
 ### Freibad Weinfelden, das Thurbad (Ort)
 - Aktivitäten: Schwimmen, Aquafit
@@ -212,56 +135,47 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4NQ84QQT9OE5FQhKtR1jCg
 
 ### SLRG Weinfelden (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Weinfelden, Weinfelden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zJZnM-0t8kMqkL_EtcN0-g
 
 ### Schwimmschule Schwimmfreunde (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Andhausen
 - Website: https://www.schwimmfreunde.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9Z33Mkde1sRpBImjvl9_XQ
 
 ### Schwimmbad Amriswil (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbadweg 2, Postfach, 8580 Amriswil
 - Website: https://www.amriswil.ch/badi
 - Beschreibung: Outdoor pool. Has water slides. 3 pools: 50 m pool Diving pool Paddling pool Sources: https://www.badi-info.ch/tg/amriswil.html https://www.openstreetmap.org/way/988547304
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hOeP42jbsBhyx0gfoayH-Q
 
 ### Schwimmschule Amriswil (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Amriswil, Amriswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IBHXN-Aafi1IBIa3O9gNqQ
 
 ### SLRG Sektion Kreuzlingen (Hefenhofen) (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Amriswil, Hefenhofen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/hefenhofen/5865/168948
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4k4zM7IzAB4weHqHzl6F2g
 
 ### Schwimmclub Romanshorn (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Seebad Romanshorn, Romanshorn
 - Beschreibung: Sources: https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=50CdvdvNb82jv3aIP47y_w
 
 ### Seebad Romanshorn (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Badstrasse 50, 8590 Romanshorn
 - Website: https://www.romanshorn.ch/verwaltung/bau-und-verkehr/anlagen-und-betriebe/see-bad.html/137/l/de
 - Beschreibung: Indoor and outdoor pools. Has water slides. 4 pools: 50 m swimming pool 25 m non-swimmer pool Paddling pool Indoor: 25 m pool, 26°C Source: https://www.badi-info.ch/tg/romanshorn.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gvTNqhPDfEYIbSTNp-IGQw
 
 ### SLRG Sektion Romanshorn (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Seebad Romanshorn, Romanshorn
 - Beschreibung: Sources: https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196/l/de https://www.romanshorn.ch/kultur-freizeit/freizeit/vereine.html/196
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MzQIVMCXd5HVmRGCBgf6Ug
 
 ### Freibad Oberdorf (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Oberdorfstrasse 23, 8600 Dübendorf
 - Website: https://www.sfd-ag.ch/home/freibad-oberdorf/
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/relation/7403487
@@ -275,157 +189,127 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Shr4LIbXAiz793zY1-Ct8A
 
 ### Schwimmclub Dübendorf (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Bafana Sport Stebler, Buenstrasse 73, Dübendorf
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/dubendorf/497/171464
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=JdP063kinEbgATh4klEzuQ
 
 ### Schulschwimmbad Schwerzenbach (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Bahnhofstrasse 7, 8603 Schwerzenbach
 - Website: https://www.schule-schwerzenbach.ch/schule/unterricht/hallenbad/p-127/
 - Beschreibung: Indoor pool. 1 pool: Indoor: 16 m swimming pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/zh/schwerzenbach.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6VcrUTTHmiBzeObvGb47hQ
 
 ### PLUSPORT Behindertensport Schweiz (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Waldacher, Schwimmbadstrasse 1, 8604 Volketswil
 - Website: https://www.plusport.ch/de/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uxDI7zbpmep7JlSSV7RGyQ
 
 ### Schwimmbad Waldacher (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbadstrasse 1, 8606 Volketswil
 - Website: https://www.badi-info.ch/zh/volketswil-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/38280309
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=A-dBfLWDGAf6P477HGRDhw
 
+### Seniorenschwimmen Seegräben (Verein oder Organisation)
+- Adresse: Badi Seegräben, Seegräben
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pBowvlzonMgSxmoLtNZD7A
+
 ### Hallenbad Bergli (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Bürgstrasse 4, 8608 Bubikon
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/291616818
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gZ8x7hyxBFq1zlioV19odA
 
 ### Dorfbadi Uster (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Florastrasse 22, 8610 Uster
 - Website: https://www.badi-info.ch/zh/uster-dorfbadi.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/24810385
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pw6f7BffWFe-nJAOInc3gA
 
 ### Hallenbad Uster (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbadweg 3, 8610 Uster
 - Website: https://www.uster.ch/anlagen/9526
 - Beschreibung: Indoor pool. Has water slides. 1 pool: Indoor: 50 m swimming pool Sources: https://www.badi-info.ch/zh/uster-hallenbad.html https://www.openstreetmap.org/way/522247653
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=o7V2n8xWbXEM-7nsNr2pgQ
 
 ### Schwimmclub Uster (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adressen: Hallenbad Uster, Hallenbadweg 3, 8610 Uster; Sport- und Turnhalle am Wasser, Zürich
 - Website: https://scu.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://scu.ch/contact/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xtKnSXBDXNXfyIYcsxuSzg
 
 ### SchwimmClub Uster Masters (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Dorfbadi Uster, Florastrasse 22, Uster
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2_2LcyUCws7iU1qzMBUDhw
 
 ### Schwimmclub Uster-Wallisellen (Uster ZH) (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Dorfbadi Uster, Florastrasse 22, Uster
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vNrdKcjKvDnw5RFluDqUEg
 
 ### Schwimmbad Eichbüel (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schachenstrasse 6, 8618 Oetwil am See
 - Website: https://www.badi-info.ch/zh/oetwil-see-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/218863749
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2fZXltvafQHQ90735DoXYA
 
 ### Schwimmbad Meierwiesen Wetzikon (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Meierwiesen 6, 8620 Wetzikon
 - Website: https://www.wetzikon.ch/stadtleben/sport/sf/anlagen1/badi-meierwiesen
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/41669699
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qGwPUobUJ2gSArGjQYjCFQ
 
-### Seniorenschwimmen Seegräben (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Badi Seegräben, Seegräben
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pBowvlzonMgSxmoLtNZD7A
-
 ### SLRG Sektion Wetzikon (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Meierwiese, Meierwiesen 6, Wetzikon (ZH)
 - Beschreibung: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hu0Vyw-NRevyCrHpgrU4Cw
 
 ### Hallenbad Schulhaus Feld (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Kreuzackerstrasse 15c, 8623 Wetzikon ZH
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/264987082
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Nc4DP6-Y7URrQzI9-wSKzQ
 
 ### Bernis Schwimmsportschule (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmerbecken Badi, Tannenbergstrasse 1, Gossau (ZH)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uxHguU_DSItZLRELTAKI6g
 
 ### Kinderschwimmen Gossau ZH (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmerbecken Badi, Tannenbergstrasse 1, Gossau (ZH)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/gossau-zh/345/175024
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3zI1cq7xUPeiq3QTk24sYQ
 
 ### Schwimmbad Tannenberg (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Tannenbergstrasse 1, 8625 Gossau ZH
 - Website: https://www.badi-info.ch/gossau.html
 - Beschreibung: Indoor pool. Sources: https://www.openstreetmap.org/way/283556285 https://www.openstreetmap.org/way/99154220
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=34gxt6pMjxZllPMQmrvRaQ
 
 ### Freibad Tränkibach (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Badiweg 4, 8627 Grüningen
 - Website: https://www.badi-info.ch/zh/grueningen-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/291113844
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qt_t-g0BaRWbS7GZs1ygaw
 
 ### Badi Rüti (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwarz 1, 8630 Rüti ZH
 - Website: https://www.rueti.ch/themen/kultur-freizeit/sport/schwimmbader/schwimmbad-an-der-schwarz
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/34393567
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=64g-J8vIQqsfztYnJiJHAQ
 
 ### Lehrschwimmbad Widacher (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Neuhusstrasse 41, 8630 Rüti (ZH)
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/204444108
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Ygnk-AHrslcxeCoyCXf8Xw
 
-### SLRG Sektion Rapperswil-Jona (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Lehrschwimmbad Widacher, Neuhusstrasse 41, Rapperswil-Jona
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/266169
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=sm2318OuAlRMK4u1zDPvVA
-
 ### SLRG Sektion Rüti (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Badi Rüti, Schwarz 1, Rüti (ZH)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZKKDMKBPcGxvbLJHfPBY6A
 
 ### Schwimmhalle (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Eichtalstrasse 27, 8634 Hombrechtikon
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/97147517
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zZNXEJvD5LcQdNqvqT0NEA
 
 ### Bleiche Bad (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Jonastrasse 17b, 8636 Wald ZH
 - Website: https://bleiche.ch/bad/
 - Beschreibung: Source: https://www.openstreetmap.org/node/692832402
@@ -439,58 +323,54 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=GknKwpNm9444PoKKh91GEw
 
 ### Schwimmbad Sunnetal (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Werkstrasse 18, 8636 Wald (ZH)
 - Website: https://www.badi-info.ch/zh/wald-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/1112240477
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K-r99cPgT4wvml70wbAthw
 
 ### SLRG Sektion Wald (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Sunnetal, Werkstrasse 18, Wald (ZH)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YeF8b2o7GxZ34fLUMa0pdA
 
 ### SLRG Wald (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbad Sunnetal, Werkstrasse 18, Wald (ZH)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=n1_j7jjWyP25NuvoJA_nBA
 
 ### Hallenbad Hanfländer (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Birkenstrasse 4, 8640 Rapperswil SG
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/284915181
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hJNJYaY5fbx8kHQzm6HT8A
 
 ### Schulschwimmbäder Jona-Rapperswil (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Attenhoferstrasse 13, 8640 Rapperswil
 - Website: https://www.rapperswil-jona.ch/sportanlagen
 - Beschreibung: Indoor pool. 1 pool: Indoor: 20 m swimming pool Source: https://www.badi-info.ch/sg/jona-hallenbaeder.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=gYax9cS0gVsQmWOcCC0csw
 
+### SLRG Sektion Rapperswil-Jona (Verein oder Organisation)
+- Adresse: Lehrschwimmbad Widacher, Neuhusstrasse 41, Rapperswil-Jona
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/266169
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=sm2318OuAlRMK4u1zDPvVA
+
 ### Hallenbad Heslibach Küsnacht - Schulschwimmbad (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Untere Heslibachstrasse 37, 8700 Küsnacht
 - Website: https://www.kuesnacht.ch/page/839
 - Beschreibung: Indoor pool. 1 pool: Indoor: 25 m pool Sources: https://www.badi-info.ch/zh/kuesnacht-hallenbad.html https://www.openstreetmap.org/way/1015865362
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MGK-P86j_DqLaXi1ize6vA
 
 ### Kusenbad (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Badhausweg 2, 8700 Küsnacht
 - Website: https://www.kuesnacht.ch/leben-freizeit/sportanlagen/seebaeder/kusenbad.page/932
 - Beschreibung: Source: https://www.openstreetmap.org/way/437252374
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Dv8zTWXkjfUOkhgCUoMo1A
 
 ### Küsnachter Schwimmverein (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Heslibach, Untere Heslibachstrasse 37, 8700 Küsnacht ZH
 - Website: https://www.kuesnachtersv.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dPf7ObHjGBgXa3AfCYkBvA
 
 ### Schwimmverein Küsnacht (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Strandbad Küsnacht, Seestrasse 246, Küsnacht (ZH)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/kusnacht-zh/429/179352
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tviXE0gQ9wzhMTOmpAEHrQ
@@ -503,19 +383,16 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1mer7dWe1kaGiEtiA-4B4g
 
 ### Schwimmklub Zollikon (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Fohrbach - Hallen-/Freibad, Sauna und Fitnesscenter, Zollikon
 - Website: https://skz.ch/
 - Beschreibung: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4atPSfUMiQ07WFRsBivteA
 
 ### SKZ - Schwimmklub Zollikon (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Fohrbach - Hallen-/Freibad, Sauna und Fitnesscenter, Zollikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FXrOp8XIQ-S2IXytcS6glQ
 
 ### Holzbadi Wyden (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Wydenweg 1, 8703 Erlenbach ZH
 - Website: https://www.badi-info.ch/zh/erlenbach-wyden.html
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/138785533
@@ -529,7 +406,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9r6mTQqYF8OOapZOioO6JA
 
 ### Schwimmclub Meilen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Strandbad Meilen, Seestrasse 720, Meilen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/meilen/445/178872
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=663o2UQfEU_IA3f2d7225Q
@@ -542,12 +418,10 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YJX9gZmXKDFHUJSsILb27A
 
 ### SLRG Sektion Männedorf (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Strandbad Sonnenfeld, Ziegelhüttenweg 1, Männedorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=i7GL03-KOM2ymEECMtEelg
 
 ### SLRG Sektion Stäfa - Rettungsschwimmen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Stäfa
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dFS8Fe3VTL8pbTk2VnzJuw
 
@@ -566,7 +440,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=cW05rgA73ARZKN2N423jUQ
 
 ### Schwimmbad Ygruben Glarus (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Ygrubenstrasse 12F, 8750 Glarus
 - Website: https://www.glarus.ch/freizeit-wohnen/sportanlagen/freizeitbaeder/freibad-ygruben.html/6222
 - Beschreibung: Outdoor pool. 3 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Swimming pool Source: https://www.badi-info.ch/a/glarus.html
@@ -580,7 +453,6 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FODYVMYSr5VnZwYz5OtyIw
 
 ### Schwimm- und Rettungsverein Linth (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: lintharena, Glarus Nord
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/182004
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=p6xRgdTLzzIRBid6e0Gkpg
@@ -591,49 +463,46 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9xb9tt-v7N4aEQ5MpRME1w
 
 ### SLRG Sektion St. Gallen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: lintharena, Glarus Nord
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dvH1L9OdMJIfV9CCEbiuQw
 
 ### Freibad Goldigen, Netstal (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schwimmbadstrasse 1, 8754 Netstal
 - Website: https://www.glarus.ch/freizeit-wohnen/sportanlagen/freizeitbaeder/freibad-goldigen.html/6228
 - Beschreibung: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/netstal.html https://www.openstreetmap.org/way/554057599
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t9JB1Om9vh_GNx7vwrEHqQ
 
 ### Hallenbad Kerenzerberg Filzbach (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Kerenzerstrasse, 8757 Filzbach
 - Website: https://www.szk.ch/sportzentrum/bewegen/hallenbad-und-sauna/hallenbad.html
 - Beschreibung: Indoor pool. 1 pool: Indoor: 25 m swimming pool, 28°C Source: https://www.badi-info.ch/a/filzbach.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OVytjGevJyB5R99twb6WGg
 
 ### Alpines Freibad Schwändi (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Allmeindli 3, 8762 Schwanden
 - Website: https://www.badischwaendi.ch/
 - Beschreibung: Outdoor pool. 2 pools: Outdoor: swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/schwaendi.html https://www.openstreetmap.org/way/856855583
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=azD6P1fjFCqm8Ufrhc7pQA
 
 ### Schwimmbad Wyden, Schwanden (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Im Wyden, 8762 Schwanden
 - Beschreibung: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Sources: https://www.badi-info.ch/a/schwanden.html https://www.openstreetmap.org/way/299375448
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PdLVj16v786uFsX1ojSe3w
 
 ### Ludibadi (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Seestrasse 160, 8800 Thalwil
 - Website: https://www.badi-info.ch/zh/thalwil-strandbad.html
 - Beschreibung: Source: https://www.openstreetmap.org/way/95851766
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fvg2cdKr3eIzkNahNkyOpw
 
 ### Schwimmclub Thalwil (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Seebad Bürger 2, Seestrasse 60, Thalwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/193828
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hdTi6Chc87W6hteUNvQdjg
+
+### SLRG Sektion Thalwil-Langnau am Albis (Verein oder Organisation)
+- Adresse: Hallenbad Langnau, Thalwil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d1VVT-8O6mNlTBFLxpD49w
 
 ### Hallenbad Hochweid, Kilchberg ZH (Ort)
 - Aktivitäten: Schwimmen, Aquafit
@@ -642,72 +511,51 @@
 - Beschreibung: Indoor pool. 3 pools: Indoor: 25 m swimming pool Indoor: 12 m non-swimmer pool Indoor: paddling pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/zh/kilchberg-hallenbad.html https://www.openstreetmap.org/way/38887300
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=II_vv561RfoTSCvejUns9A
 
-### Schwimmverein Wädenswil (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Strandbad Rietliau, Seeweg 64, Wädenswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wadenswil/389/185904
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HeKDeUPHeb0zw8hB90iOgA
-
-### SLRG Wädenswil (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Strandbad Rietliau, Seeweg 64, Wädenswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IJEL38crrmFEA-2cVEge-g
-
 ### Horn - Kleine Treppe (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Hornstrasse 3, 8805 Richterswil
 - Beschreibung: Sources: https://www.openstreetmap.org/node/6474983302 https://www.openstreetmap.org/node/6474983303
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=X8sbdlaFuBRnyj-yFShVCA
 
 ### SLRG Sektion Richterswil (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Horn - Kleine Treppe, Richterswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_ewmd9VNVCdSV_gR-x3X0w
 
 ### IG Freizeit Wilen – Schwimmkurse in Wilen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Badeanstalt Freienbach, Freienbach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186280
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hzDXfW-eZdDvQpeJ87gkwg
 
 ### Schweiz. Lebensrettungsgesellschaft SLRG, Sektion Rapperswil-Jona (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Badeanstalt Freienbach, Freienbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2ZzfDkLu6GDzxCoYDhHkEg
 
 ### SLRG Sektion Rapperswil-Jona (Freienbach) (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Badeanstalt Freienbach, Freienbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Bf5I74nqgOJAtZ4AsKmErQ
 
 ### Hallenbad Bergli, Horgen (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Püntstrasse 4, 8810 Horgen ZH
 - Website: https://www.horgen.ch/leben-in-horgen/freizeit/freizeit-und-sportanlagen/hallenbad-bergli.html/450
 - Beschreibung: Indoor pool. 1 pool: Indoor: 25 m pool, 29°C Sources: https://www.badi-info.ch/zh/horgen-hallenbad.html https://www.openstreetmap.org/way/32452785
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jnQQgHRtxbJclrSvzqGZFg
 
 ### Schwimmclub Horgen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Parkbad Seerose, Seegartenstrasse 20, Horgen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/horgen/625/185268
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jI0KAT5oKRrWrDu53qkAxw
 
 ### SLRG Sektion Horgen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Parkbad Seerose, Seegartenstrasse 20, Horgen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/horgen/625/185332
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rvyQ5SWOPalKNCfE5iOk3A
 
 ### Strand und Sportbad Käpfnach (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Strandbadstrasse 1, 8810 Horgen
 - Website: https://www.badi-info.ch/zh/horgen-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/97867701
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dwbCiPMznLvi_mFXtN5cOA
 
 ### Bretterbadi (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Seeweg 14, 8820 Wädenswil
 - Website: https://www.badi-info.ch/zh/waedenswil-seebadi.html
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/98643212
@@ -720,14 +568,21 @@
 - Beschreibung: Indoor pool. Has water slides. 3 pools: Indoor: 25 m swimming pool, 28°C Indoor: 16 m teaching pool, 31°C Indoor: paddling pool, 34°C Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/zh/waedenswil.html https://www.openstreetmap.org/way/165626597
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2famX_Q1SDbrYYJDbCUmWw
 
+### Schwimmverein Wädenswil (Verein oder Organisation)
+- Adresse: Strandbad Rietliau, Seeweg 64, Wädenswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wadenswil/389/185904
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HeKDeUPHeb0zw8hB90iOgA
+
+### SLRG Wädenswil (Verein oder Organisation)
+- Adresse: Strandbad Rietliau, Seeweg 64, Wädenswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IJEL38crrmFEA-2cVEge-g
+
 ### Schwimmclub Biber (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Sihlseebadi, Staumauerstrasse 16, Einsiedeln
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187760
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ItTyRwELTRvcQAPBPgrUmA
 
 ### SLRG Sektion Sihlsee (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Sihlseebadi, Staumauerstrasse 16, Einsiedeln
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=CGHQmZIzui2w6idNyLrjxA
 
@@ -739,25 +594,21 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hfOQOYqXYVt5aTe5sIGq-A
 
 ### SLRG Sektion Lachen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Seefeld, Lachen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/lachen/2537/188328 https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=r6PUQmrRTiPOOb4F2ctEKA
 
 ### Hallenbad Sek 1 (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Äussere Bahnhofstrasse 45, 8854 Siebnen
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/node/7076449610
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hqqufKHM35hzctKWMOekyA
 
 ### Lehrschwimmbecken Stockberg 1 (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Ausserdorfweg 13, 8854 Siebnen
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/node/8090378133
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uVxeiFZn3rV_1VYk17FLRQ
 
 ### Schwimmclub Siebnen (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Sek 1, Wangen (SZ)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Jvx4Xx7uh85QWmU3ulEa1Q
 
@@ -775,17 +626,15 @@
 - Beschreibung: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 28°C Indoor: 12 m teaching pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/sg/mels.html https://www.openstreetmap.org/way/396918505
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yx7JqEZVSpxi1elf_kRqKg
 
-### Schweizerische Lebensrettungsgesellschaft SLRG (Sektion Sarganserland) (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Hallenbad Mels, Melibündtenweg 30, Sargans
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bad-ragaz/4397/133828 https://www.localcities.ch/fr/associations/flums/4409/133828 https://www.localcities.ch/fr/associations/mels/4389/133828 https://www.localcities.ch/fr/associations/pfafers/4413/133828 https://www.localcities.ch/fr/associati...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MHfCjurlQ7_tu62xc3jx5A
-
 ### Schwimmclub Mels (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Mels, Melibündtenweg 30, Mels
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190840
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mrTUDqU0n4HBI64PzVHCLA
+
+### Schwimmclub Flumserberg (Verein oder Organisation)
+- Adresse: Hallenbad & Sauna Flumserberg, Flumserbergstrasse 167, Flums
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/flums/4409/191188
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bYKeV4CBBh5VePbPWPNGiA
 
 ### Hallenbad & Sauna Flumserberg (Ort)
 - Aktivitäten: Schwimmen, Aquafit
@@ -794,47 +643,35 @@
 - Beschreibung: Indoor pool. 2 pools: Indoor: 25 m swimming pool Indoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/sg/flumserberg.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3qDgNxb7WOqrZi8q7XRIgA
 
-### Schwimmclub Flumserberg (Verein oder Organisation)
-- Aktivitäten: Schwimmen
-- Adresse: Hallenbad & Sauna Flumserberg, Flumserbergstrasse 167, Flums
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/flums/4409/191188
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bYKeV4CBBh5VePbPWPNGiA
-
 ### Freibad Weihermatt (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Weihermattstrasse 60, 8902 Urdorf
 - Website: https://www.urdorf.ch/sportfreizeitanlagen/7669
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/38913946
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8YcioNz3JVRbswZwN4YxDA
 
 ### Hallenbad Urdorf (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Birmensdorferstrasse 77, 8902 Urdorf
 - Website: https://www.urdorf.ch/sportfreizeitanlagen/7642
 - Beschreibung: Indoor pool. 2 pools: Indoor: 25 m swimming pool Indoor: non-swimmer pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/zh/urdorf.html https://www.openstreetmap.org/node/7984505738
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=T_nBxKLP_--q93c97vfkjQ
 
 ### Schwimmclub Butterfly Urdorf (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Freibad Weihermatt, Weihermattstrasse 60, Urdorf
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/urdorf/617/191372
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fDiZfxE6uW9LPkeSldFQ0g
 
 ### SLRG Sektion Altberg (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Freibad Weihermatt, Weihermattstrasse 60, Urdorf
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/urdorf/617/191400
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0KVR0bMmmolyeCKRd9Vfqw
 
 ### Schwimmbad Geren (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Gerenstrasse 30, 8903 Birmensdorf (ZH)
 - Website: https://www.badi-info.ch/birmensdorf.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/814934145
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KH_rShjxB2Qxjfx9W2hZSw
 
 ### Kinderschwimmen Wettswil a. Albis (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Wolfetsloh, Wettswil am Albis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aapkQ-YhO4KyeWijefNOEA
 
@@ -844,12 +681,10 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2DcNYKFG5mqUN8v10Bkzmg
 
 ### SLRG Sektion Wettswil a. Albis (Verein oder Organisation)
-- Aktivitäten: Schwimmen
 - Adresse: Hallenbad Wolfetsloh, Wettswil am Albis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M6_Ira8cd_DI-I2UXKp-9A
 
 ### Schwimmbad Stigeli (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Mühlebergstrasse 52, 8910 Affoltern am Albis
 - Website: https://www.stadtaffoltern.ch/sportanlagen/10132
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/146875791
@@ -863,35 +698,76 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jF95opjm5V9aXW47w5-2-g
 
 ### Schwimmbad Obfelden (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Wolserstrasse 71b, 8912 Obfelden
 - Website: https://www.badiobfelden.ch/
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/264104759
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7P8N7_t1FYYqNOQNd_4BHQ
 
 ### Hallenbad Ottenbach, Schulschwimmbad (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schulhaus Chappelistein I, Schulrain, 8913 Ottenbach
 - Website: https://ps-ottenbach.ch/
 - Beschreibung: Indoor pool. 1 pool: Indoor: 17 m teaching pool, 28°C Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/zh/ottenbach-hallenbad.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NIGucJTGxRPmmKnv9bdIpA
 
+### Tauchgruppe der SLRG Zug (Verein oder Organisation)
+- Aktivitäten: Schwimmen, Wasserspringen
+- Adresse: Kappel am Albis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4YFdTMDi3oRRoA1DpkLtnw
+
 ### Schwimmbad Mettmenstetten (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Bolletstrasse 14a, 8932 Mettmenstetten
 - Website: https://www.mettmenstetten.ch/tourismusbadeanstalt
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/308326180
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fvQfEoDPpfCg7CuWXg8jLQ
 
 ### Hallenbad Pünt (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Püntstrasse 12, 8942 Oberrieden
 - Beschreibung: Indoor pool. Source: https://www.openstreetmap.org/way/44115957
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1LpwQEi65SRmP_GrbQuzLg
 
 ### Schwimmbad Im Moos (Ort)
-- Aktivitäten: Schwimmen
 - Adresse: Schulstrasse 48, 8952 Schlieren
 - Website: https://www.badi-info.ch/zh/schlieren-schwimmbad.html
 - Beschreibung: Outdoor pool. Source: https://www.openstreetmap.org/way/38910359
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tLvxb9_fg5LmQSERC2YDAQ
+
+### Schwimmbad Fondli, Dietikon (Ort)
+- Aktivitäten: Schwimmen, Aquafit
+- Adresse: Fondlistrasse 7, 8953 Dietikon
+- Website: https://www.dietikon.ch/badifondli
+- Beschreibung: Indoor and outdoor pools. Has water slides. 5 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Outdoor: diving pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/zh/dietikon-schwimmbad.html http...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o7gb5ed_aAJCBK52TL34rw
+
+### Hallenbad Geroldswil (Ort)
+- Aktivitäten: Schwimmen, Aquafit
+- Adresse: Huebwiesenstrasse 36, 8954 Geroldswil
+- Website: https://www.geroldswil.ch/verwaltungpolitik/verwaltung/abteilungen/bevoelkerungsdienste/hallenbad.html/583
+- Beschreibung: Indoor pool. 4 pools: Indoor: 25 m swimming pool Indoor: non-swimmer pool Indoor: paddling pool Indoor: swimming pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/zh/geroldswil-hallenbad.html https://www.openstreetmap.org/node/2577545824
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f0ITeagrGmsWgs59lf5ccA
+
+### Schweizerische Lebensrettungs-Gesellschaft (SLRG) Sektion Altberg (Verein oder Organisation)
+- Adresse: Hallenbad Geroldswil, Geroldswil
+- Beschreibung: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p-V1zvMvx-4meWZvHdl-XA
+
+### Schwimmclub Limmattal (Verein oder Organisation)
+- Adresse: Hallenbad Geroldswil, Geroldswil
+- Beschreibung: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JYK7wt8jPWBQALbguQyTyg
+
+### Meierbädli | Freibad Killwangen (Ort)
+- Adresse: Rebäckerstr. 11, 8956 Killwangen
+- Website: https://www.killwangen.ch/freizeit/meierbaedli/
+- Beschreibung: Outdoor pool. 1 pool: Outdoor: non-swimmer pool Source: https://www.badi-info.ch/a/killwangen.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=udxXSeqXd4gNT29zTP83LA
+
+### Swiss Alumni Swimming (Verein oder Organisation)
+- Adresse: Meierbädli, Killwangen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k7jfr3jrqnmZqszsuSchBQ
+
+### Hallenbad Spreitenbach (Ort)
+- Aktivitäten: Schwimmen, Aquafit
+- Adresse: Shopping Center 4, 8957 Spreitenbach
+- Website: https://www.spreitenbach.ch/leben/freizeit/hallenbad/
+- Beschreibung: Indoor pool. 1 pool: Indoor: 25 m swimming pool, 30°C Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/spreitenbach-hallenbad.html https://www.openstreetmap.org/node/3055441633
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o-vdsRFjCCvgPDyQKFz_FA

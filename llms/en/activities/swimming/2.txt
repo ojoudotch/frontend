@@ -1,56 +1,44 @@
 # Swimming on Ojou: Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel
 
-> Part of [Swimming on Ojou](https://ojou.ch/llms/en/activities/swimming.txt). 44 listings, sorted by postal code.
+> Part of [Swimming on Ojou](https://ojou.ch/llms/en/activities/swimming.txt). 47 listings, sorted by postal code.
 
 ### Piscine de Serrières, Neuchâtel (place)
-- Activities: Swimming
 - Address: Quai Jeanrenaud, 2000 Neuchâtel
 - Website: https://www.lessports.ch/infrastructures/sportives/piscines
 - About: Outdoor pool. Has water slides. 1 pool: Outdoor: 25 m pool Sources: https://www.badi-info.ch/a/neuchatel-serrieres.html https://www.openstreetmap.org/way/35535371 https://www.openstreetmap.org/way/229603285
 - On Ojou: https://ojou.ch/en/listing/?id=6CwFRoVPzsxGJGMtvrtnHA
 
 ### Schwimmbad Nid du Crô Neuenburg ▻ Freibad - Seebad - Hallenbad (place)
-- Activities: Swimming
 - Address: Route des Falaises 30, 2000 Neuchâtel
 - Website: https://www.lessports.ch/infrastructures/sportives/piscines/nid-du-cro
 - About: Indoor and outdoor pools. Has water slides. 12 pools: Outdoor: 50 m swimming pool Outdoor: 21 m diving pool Outdoor: non-swimmer pool Outdoor: 16 m paddling pool Indoor: 25 m swimming pool Indoor: paddling pool Paddling pool Outdoor: 21 m swimming pool Outdoor: 15 m pool Outdoor: 35 m pool Indoor...
 - On Ojou: https://ojou.ch/en/listing/?id=zRDGBiX-7hy9AovMupvHwg
 
 ### Charlotte Natation (club or organization)
-- Activities: Swimming
 - Addresses: Boudry; Piscine de la Brunette, Milvignes; piscine des Cerisiers, La Grande Béroche; Piscine du Communal, Le Locle; Piscine d'Engollon, Chemin de la Piscine 1, Val-de-Ruz
 - On Ojou: https://ojou.ch/en/listing/?id=fbcb-NT-hG1D9TyCbVvI7Q
 
 ### piscine des Cerisiers (place)
-- Activities: Swimming
 - Address: Rue des Cerisiers 25, 2023 Gorgier
 - About: Outdoor pool. Source: https://www.openstreetmap.org/node/6415003061
 - On Ojou: https://ojou.ch/en/listing/?id=AE4majxtjeWE-OF2qSMwEA
 
 ### Piscine de la Fontenelle (place)
-- Activities: Swimming
 - Address: Rue de Chasseral 3, 2053 Cernier
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/8786697739
 - On Ojou: https://ojou.ch/en/listing/?id=3eBbaFY4QBJkfcu6wJlDEw
 
 ### Piscine de Val-de-Ruz ❘ Engollon (place)
-- Activities: Swimming
 - Address: Chemin de la Piscine 1, 2063 Engollon
 - Website: https://www.val-de-ruz.ch/decouverte/culture-sports-loisirs/piscines
 - About: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m pool Sources: https://www.badi-info.ch/a/engollon.html https://www.openstreetmap.org/way/49249732
 - On Ojou: https://ojou.ch/en/listing/?id=ehMCoSr4IdYtVMgqRiNKsQ
 
 ### Club de Natation du Val-de-Travers (club or organization)
-- Activities: Swimming
 - Address: Piscine des Combes, Les Combes, 2108 Couvet
 - Website: https://cnsvt.ch/
 - About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
 - On Ojou: https://ojou.ch/en/listing/?id=tcZ95INOm4izum5W2aBnRQ
-
-### Club de Natation Val-de-Travers (club or organization)
-- Activities: Swimming
-- Address: Piscine des Combes, Les Combes, Val-de-Travers
-- On Ojou: https://ojou.ch/en/listing/?id=P4yPNDZgv3DE9q4j93odXw
 
 ### Piscine couverte de Couvet ❘ espaceVAL (place)
 - Activities: Swimming, Aqua fitness
@@ -59,52 +47,58 @@
 - About: Indoor pool. Has water slides. 1 pool: Indoor: pool, 27°C Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/couvet.html https://www.openstreetmap.org/node/2610051991
 - On Ojou: https://ojou.ch/en/listing/?id=mo08wtB1HA6wg2sN0vEo7A
 
+### Club de Natation Val-de-Travers (club or organization)
+- Address: Piscine des Combes, Les Combes, Val-de-Travers
+- On Ojou: https://ojou.ch/en/listing/?id=P4yPNDZgv3DE9q4j93odXw
+
 ### Piscine des Combes Val-de-Travers Boveresse (place)
-- Activities: Swimming
 - Address: Route cantonale, 2113 Boveresse NE
 - Website: https://espaceval.ch/piscine-2
 - About: Outdoor pool. 2 pools: Outdoor: 50 m pool Outdoor: 50 m swimming pool Sources: https://www.badi-info.ch/a/boveresse.html https://www.openstreetmap.org/way/958278974
 - On Ojou: https://ojou.ch/en/listing/?id=AT6fGg576tkBFYv0NXrKuA
 
 ### Club de Natation La Chaux-de-Fonds (club or organization)
-- Activities: Swimming
 - Address: Piscine des Arêtes, Rue de la Croix-Fédérale 35, La Chaux-de-Fonds
 - On Ojou: https://ojou.ch/en/listing/?id=i8Cmqz56NQ5kfwre1tqXrg
 
 ### Piscine des Arêtes, La Chaux-de-Fonds (place)
-- Activities: Swimming
 - Address: Croix-Fédérale 35, 2300 La Chaux-de-Fonds
 - Website: https://www.chaux-de-fonds.ch/sports/installations-sportives/piscine-des-aretes
 - About: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 28°C Indoor: paddling pool Sources: https://www.badi-info.ch/a/chaux-de-fonds.html https://www.openstreetmap.org/way/38326302
 - On Ojou: https://ojou.ch/en/listing/?id=7RUODamDQ2TaADS88ecQzQ
 
 ### Piscine des Mélèzes, La Chaux-de-Fonds (place)
-- Activities: Swimming
 - Address: Chemin des Mélèzes 2, 2300 La Chaux-de-Fonds
 - Website: https://www.chaux-de-fonds.ch/sports/installations-sportives/piscine-des-melezes
 - About: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: 28 m pool Outdoor: 16 m pool Sources: https://www.badi-info.ch/a/chaux-de-fonds-melezes.html https://www.openstreetmap.org/way/35590049
 - On Ojou: https://ojou.ch/en/listing/?id=98NoZO-18s9fPhyIQMYshg
 
 ### Charlottenatation (club or organization)
-- Activities: Swimming
 - Address: Piscine du Communal, Le Locle
 - Website: http://www.charlottenatation.com/
 - About: Sources: https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
 - On Ojou: https://ojou.ch/en/listing/?id=jEPpih5VgrUNKeczddUNrA
 
 ### Le Locle Natation (club or organization)
-- Activities: Swimming
 - Address: Piscine du Communal, Le Locle
 - Website: http://www.lln.ch/
 - About: Sources: https://www.lelocle.ch/loisirs-et-manifestations/culture/societes-locales/
 - On Ojou: https://ojou.ch/en/listing/?id=5ZR2x-uFQdfHCszvSZn_jg
 
 ### Piscine du Communal au Locle (place)
-- Activities: Swimming
 - Address: Route du Communal 3, 2400 Le Locle
 - Website: https://www.lelocle.ch/loisirs-manifestations/loisirs-et-sports/piscine-du-communal/
 - About: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool Sources: https://www.badi-info.ch/a/le-locle.html https://www.openstreetmap.org/way/35593203
 - On Ojou: https://ojou.ch/en/listing/?id=Hg2CzyiwQ7Wsyrfsl_ZPuQ
+
+### Swim Team Biel-Bienne (club or organization)
+- Address: Bieler Strandbad/ Plage de Bienne, Biel/Bienne
+- About: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8672
+- On Ojou: https://ojou.ch/en/listing/?id=2ff46yuSQNNge6OM0TbiIw
+
+### Verein Insel-Ligerz-Schwimmen (club or organization)
+- Address: Biel/Bienne
+- On Ojou: https://ojou.ch/en/listing/?id=HFXL9g1pO1Izz-0qfiS6Aw
 
 ### Hallenbad CTS, Biel (place)
 - Activities: Swimming, Aqua fitness
@@ -114,18 +108,11 @@
 - On Ojou: https://ojou.ch/en/listing/?id=Qrz6vrQjsFIyvAaBaRtbeQ
 
 ### Hallenbad Stiftung Battenberg - Bain Fondation Battenberg (place)
-- Activities: Swimming
 - Address: 55, 2504 Biel/Bienne
 - About: Indoor pool. Source: https://www.openstreetmap.org/node/10731698272
 - On Ojou: https://ojou.ch/en/listing/?id=XNOaDnBmj4iHp0zw6ZfdJQ
 
-### Verein Insel-Ligerz-Schwimmen (club or organization)
-- Activities: Swimming
-- Address: Biel/Bienne
-- On Ojou: https://ojou.ch/en/listing/?id=HFXL9g1pO1Izz-0qfiS6Aw
-
 ### Strandbad Rostele, Twann (place)
-- Activities: Swimming
 - Address: Postfach 50, 2513 Twann
 - About: Outdoor pool. 1 pool: Outdoor: pool Source: https://www.badi-info.ch/be/twann.html
 - On Ojou: https://ojou.ch/en/listing/?id=iFAZgUqJoyRqXzfy24cX5w
@@ -138,145 +125,132 @@
 - On Ojou: https://ojou.ch/en/listing/?id=ajqWDgm93P9mGWVmStjRUQ
 
 ### Schwimmbad Magglingen (place)
-- Activities: Swimming
 - Address: Promenadenweg, 2532 Leubringen
 - Website: https://www.baspo.admin.ch/de/sportzentren/nationales-sportzentrum-magglingen/sportanlagen/kostenlose-anlagen.html
 - About: Outdoor pool. 1 pool: 25 m swimming pool Sources: https://www.badi-info.ch/be/magglingen.html https://www.openstreetmap.org/relation/19883099
 - On Ojou: https://ojou.ch/en/listing/?id=_NNpiVawCQe71w5e5D6gTg
 
 ### Schwimmbad Grenchen (place)
-- Activities: Swimming
 - Address: Neumattstrasse 30, 2540 Grenchen
 - Website: https://www.grenchen.ch/aemter/5632
 - About: Outdoor pool. Has water slides. 3 pools: 50 m swimming pool Non-swimmer pool Paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/grenchen-schwimmbad.html https://www.openstreetmap.org/way/32071668
 - On Ojou: https://ojou.ch/en/listing/?id=hkSWIka43T9n9bPGGh77hQ
 
 ### Schwimmhalle Grenchen (place)
-- Activities: Swimming
 - Address: Schulstrasse 11, 2540 Grenchen
 - Website: https://www.schulen-grenchen.ch/schulhaeuser/694
 - About: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 28°C Indoor: non-swimmer pool, 29°C Sources: https://www.badi-info.ch/a/grenchen.html https://www.openstreetmap.org/node/702427891
 - On Ojou: https://ojou.ch/en/listing/?id=MriPbxxm24AUAz-IqObaGQ
 
-### Schwimmverein Blue Star Grenchen Bettlach SVBS (club or organization)
-- Activities: Swimming
-- Address: Schwimmbad Grenchen, Bettlach
-- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://bettlach.ch/site.html?sid=21
-- On Ojou: https://ojou.ch/en/listing/?id=gTLewxvOXdk0NYZLeVypeg
-
-### Schwimmverein Blue Star Grenchen-Bettlach (club or organization)
-- Activities: Swimming
-- Addresses: Schwimmbad Grenchen, Bettlach; Hallenbad Grenchen, Grenchen
-- About: Sources: https://bettlach.ch/site.html?sid=21
-- On Ojou: https://ojou.ch/en/listing/?id=I5w8gWV9JDAN77NRNYE-LQ
-
 ### SLRG Grenchen - Ihre Rettungsschwimmer (club or organization)
-- Activities: Swimming
 - Address: Hallenbad Grenchen, Grenchen
 - About: Sources: https://www.localcities.ch/fr/associations/grenchen/3533/9556
 - On Ojou: https://ojou.ch/en/listing/?id=uXGctiK4J7KzfSnmddRuAw
 
 ### Hallenbad Kleinfeld, Lengnau (place)
-- Activities: Swimming
 - Address: Simon Gfellerweg 5, 2543 Lengnau BE
 - Website: https://www.lengnau.ch/themen/freizeit/hallenbad/
 - About: Indoor pool. 1 pool: Indoor: 20 m swimming pool, 29°C Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/be/lengnau-hallenbad.html
 - On Ojou: https://ojou.ch/en/listing/?id=9CTYJha3D1iMYrC_W0Jtdw
 
+### Schwimmverein Blue Star Grenchen Bettlach SVBS (club or organization)
+- Address: Schwimmbad Grenchen, Bettlach
+- About: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://bettlach.ch/site.html?sid=21
+- On Ojou: https://ojou.ch/en/listing/?id=gTLewxvOXdk0NYZLeVypeg
+
+### Schwimmverein Blue Star Grenchen-Bettlach (club or organization)
+- Addresses: Schwimmbad Grenchen, Bettlach; Hallenbad Grenchen, Grenchen
+- About: Sources: https://bettlach.ch/site.html?sid=21
+- On Ojou: https://ojou.ch/en/listing/?id=I5w8gWV9JDAN77NRNYE-LQ
+
 ### Hallenbad Primarschule Orpund (place)
-- Activities: Swimming
 - Address: Nordstrasse 10, 2552 Orpund BE
 - Website: https://www.orpund.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=132
 - About: Indoor pool. 1 pool: Indoor: 16 m swimming pool, 28°C Sources: https://www.badi-info.ch/be/orpund-hallenbad.html https://www.openstreetmap.org/node/8355859657
 - On Ojou: https://ojou.ch/en/listing/?id=0NnZsOUcyIp6M4yJ60JLlQ
 
 ### Schwimmclub Pinguin Orpund (club or organization)
-- Activities: Swimming
 - Address: Hallenbad Orpund, Orpund
 - On Ojou: https://ojou.ch/en/listing/?id=dD1vI1j_jwXOMpmj3eqwGg
 
+### SLRG Sektion Büren a.A. (club or organization)
+- Address: Schwimmbad Büren an der Aare, Meinisberg
+- About: Sources: https://www.localcities.ch/fr/associations/meinisberg/945/10332
+- On Ojou: https://ojou.ch/en/listing/?id=A0vVCJ5wZE-UrCMG0d-3jQ
+
+### SLRG Sektion Muri-Gümligen (Brügg) (club or organization)
+- Address: Brügg
+- About: Sources: https://www.localcities.ch/fr/associations/brugg/1517/10448
+- On Ojou: https://ojou.ch/en/listing/?id=j1yMjJ3V3KAercgFDZMO7g
+
 ### Strandbad und Freibad Nidau (place)
-- Activities: Swimming
 - Address: Erlenstrasse 40, 2560 Nidau
 - Website: https://www.nidau.ch/de/verwaltung/dienstleistungen/detail/detail.php?i=171
 - About: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Source: https://www.badi-info.ch/be/nidau.html
 - On Ojou: https://ojou.ch/en/listing/?id=-kvGoMthAFIpWh_R4dInsQ
 
-### Swim Team Biel-Bienne (club or organization)
-- Activities: Swimming
-- Address: Bieler Strandbad/ Plage de Bienne, Biel/Bienne
-- About: Sources: https://www.localcities.ch/fr/associations/biel-bienne/853/8672
-- On Ojou: https://ojou.ch/en/listing/?id=2ff46yuSQNNge6OM0TbiIw
-
 ### Badi Port (place)
-- Activities: Swimming
 - Address: Moosgasse 25, 2562 Port
 - About: Outdoor pool. Source: https://www.openstreetmap.org/way/376277238
 - On Ojou: https://ojou.ch/en/listing/?id=uMVwc9poPOdxNS0B1305Ww
 
 ### Hallenbad Schule Ipsach (place)
-- Activities: Swimming
 - Address: Höhestrasse 9, 2563 Ipsach
 - Website: https://www.ipsach.ch/de/verwaltung/dienstleistungen/100_hallenbad
 - About: Indoor pool. 1 pool: Indoor: 16 m swimming pool, 28°C Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/be/ipsach-hallenbad.html
 - On Ojou: https://ojou.ch/en/listing/?id=wPkTBgt4phRH9o-OFbYo3Q
 
+### SLRG Sektion Täuffelen (club or organization)
+- Address: Täuffelen
+- On Ojou: https://ojou.ch/en/listing/?id=uFKLrPaV4W-Ob8oXBdDS7g
+
 ### Piscine de Saint Imier (place)
-- Activities: Swimming
 - Address: Sur le Pont, 2610 Saint-Imier
 - Website: https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/sports-et-loisirs
 - About: Outdoor pool. 4 pools: Outdoor: 50 m swimming pool Outdoor: 44 m pool Outdoor: non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/be/st-imier.html https://www.openstreetmap.org/way/1087430817
 - On Ojou: https://ojou.ch/en/listing/?id=s9ATy_ehC-cQCZ0IZxKA1Q
 
 ### Société de sauvetage de Saint-Imier (club or organization)
-- Activities: Swimming
 - Address: Piscine d'Erguël, Sur le Pont, Saint-Imier
 - About: Sources: https://www.localcities.ch/fr/associations/saint-imier/1025/11700 https://www.saint-imier.ch/culture-sport-loisirs-et-tourisme/societes-locales/
 - On Ojou: https://ojou.ch/en/listing/?id=w4CIED4sS8yudTnCVrxrYw
 
 ### Piscine du Château, Tramelan (place)
-- Activities: Swimming
 - Address: Chemin du Château 30, 2720 Tramelan
 - Website: https://www.tramelan.ch/vie-locale/infrastructures/piscine.html
 - About: Outdoor pool. 1 pool: Outdoor: 50 m swimming pool Source: https://www.badi-info.ch/be/tramelan.html
 - On Ojou: https://ojou.ch/en/listing/?id=UiL2taRnoOPs4B73vH3fIQ
 
 ### Piscine couverte de l'Orval, Bévilard (place)
-- Activities: Swimming
 - Address: Route de Champoz 45, 2735 Bévilard
 - Website: https://www.piscineorval.ch/
 - About: Indoor pool. 3 pools: Indoor: 25 m swimming pool Indoor: 12 m pool Indoor: 12 m non-swimmer pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/be/bevilard.html https://www.openstreetmap.org/way/227898418
 - On Ojou: https://ojou.ch/en/listing/?id=o7jXMrzsoixM4GdKVCRNJQ
 
 ### Piscine de Moutier (place)
-- Activities: Swimming
 - Address: Chemin de la Piscine 4, 2740 Moutier
 - Website: https://moutier.ch/culture/activites-sportives-et-de-loisirs/piscine/
 - About: Outdoor pool. Has water slides. 1 pool: Outdoor: 50 m swimming pool, 22°C Sources: https://www.badi-info.ch/be/moutier.html https://www.openstreetmap.org/way/209145003
 - On Ojou: https://ojou.ch/en/listing/?id=obUPHTNyPnZ0Nbtn4GG9EA
 
 ### Club de Natation Delémont (club or organization)
-- Activities: Swimming
 - Address: Centre sportif de la Blancherie, Rue de la Blancherie 4, Delémont
 - About: Sources: https://www.localcities.ch/fr/associations/delemont/8681/292454
 - On Ojou: https://ojou.ch/en/listing/?id=ONDvAhDz0-I0wXU4yK148A
 
 ### Piscines du Centre Sportif la Blancherie, Delémont (place)
-- Activities: Swimming
 - Address: Rue de la Blancherie 4, 2800 Delémont
 - Website: https://www.delemont.ch/fr/Tourisme-culture-et-loisirs/Sport/Sport.html
 - About: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Indoor: 25 m pool, 27.5°C Indoor: 12 m pool Indoor: 25 m swimming pool Indoor: 12 m non-swimmer pool Sources: https://www.badi-info.ch/a/delemont.html https://www.openstreetmap.org/node/4195...
 - On Ojou: https://ojou.ch/en/listing/?id=O0HQyvhRVQfBxEanl52Ugg
 
 ### Piscine de plein air Porrentruy (place)
-- Activities: Swimming
 - Address: Chemin des Bains 17, 2900 Porrentruy
 - Website: https://espace-loisirs-ajoie.ch/piscine/
 - About: Outdoor pool. 1 pool: Outdoor: 50 m swimming pool Sources: https://www.badi-info.ch/a/porrentruy-piscine.html https://www.openstreetmap.org/way/154508810
 - On Ojou: https://ojou.ch/en/listing/?id=S7yssunydYyby4ECTNe9dA
 
 ### Piscine Les Tilleuls, Porrentruy (place)
-- Activities: Swimming
 - Address: Rue du Temple 12, 2900 Porrentruy
 - Website: https://www.porrentruy.ch/installationssportives/67231
 - About: Indoor pool. 2 pools: Indoor: 25 m swimming pool, 27.3°C Indoor: 12 m pool, 27.3°C Sources: https://www.badi-info.ch/a/porrentruy.html https://www.openstreetmap.org/way/154926405

@@ -1,0 +1,9 @@
+# Tiro su Ojou: Zurigo
+
+> Gli annunci su Ojou con l'attività Tiro (Shooting (en), Tir (fr), Schiessen (de)). Cantone: Zurigo (ZH, Zurich, Zürich). 833 annunci, ordinati per codice postale. Annunci pubblicati al 2026-12-11.
+
+- [parte 1 di 5, 8001-8180](https://ojou.ch/llms/it/cantons/zh/shooting/1.txt): 202 annunci
+- [parte 2 di 5, 8180-8404](https://ojou.ch/llms/it/cantons/zh/shooting/2.txt): 203 annunci
+- [parte 3 di 5, 8404-8603](https://ojou.ch/llms/it/cantons/zh/shooting/3.txt): 188 annunci
+- [parte 4 di 5, 8604-8910](https://ojou.ch/llms/it/cantons/zh/shooting/4.txt): 185 annunci
+- [parte 5 di 5, 8910-8957](https://ojou.ch/llms/it/cantons/zh/shooting/5.txt): 55 annunci

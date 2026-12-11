@@ -1,447 +1,978 @@
-# Tir sur Ojou : Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 3 sur 3)
+# Tir sur Ojou : Codes postaux 8000-8999 : Zurich, Schaffhouse et Thurgovie (partie 3 sur 7)
 
-> Fait partie de [Tir sur Ojou](https://ojou.ch/llms/fr/activities/shooting.txt). 67 annonces, triées par code postal.
+> Fait partie de [Tir sur Ojou](https://ojou.ch/llms/fr/activities/shooting.txt). 207 annonces, triées par code postal.
 
-### Stäfa, Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Stäfa, Wanne, Bergstrasse, 8712 Stäfa
-- Site web : https://www.sgstaefa.ch/
+### Armbrustschützen Bisikon (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Description : Sources: https://www.localcities.ch/fr/associations/illnau-effretikon/677/152328
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kTVgqHXpsFnmjPjQIhpUAQ
+
+### Armbrustschützen Ottikon (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aEIQjD9tVjT06V0d8CaXKg
+
+### FZO Feldarmbrustschützen Züri-Oberland (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jm2HhImv17oEOCJRJhRRnQ
+
+### Illnau-Effretikon Schiesssportverein (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FDqqDghH_KzdK3fxa0nD1A
+
+### Illnau-Effretikon, Schiesssportverein (club ou organisation)
+- Adresses : Luckhausen bei Ottikon, 8307 Ottikon; Rütelistrasse 11, 8310 Grafstal
+- Site web : https://www.ssvie.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.ssvie.ch/index.php?seite=vorstand.php&vertreter=vorstand&titel=Vorstand
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bIrdfEmsIEDoPT77nVvBuw
+
+### Kyburg ZH, Schützengesellschaft (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a2q9FqZFD3VVMpSpafZ0EQ
+
+### Ottikon Schützengesellschaft (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3k2Ilhp7DlvhmMsOB9UHvQ
+
+### Schiesssportverein Illnau-Effretikon (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Description : Sources: https://www.localcities.ch/fr/associations/illnau-effretikon/677/152752
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-bkaVyfJsdGiwia6F3gXpg
+
+### Schützengesellschaft Kyburg (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4UDolniCtgQaO0ADyeQN5w
+
+### Schützengesellschaft Ottikon (club ou organisation)
+- Adresse : Illnau-Effretikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d0tyB0XjO8u1xzvluruLUg
+
+### Armbrustschützenverein Nürensdorf (club ou organisation)
+- Adresse : Nürensdorf
+- Description : Sources: https://www.localcities.ch/fr/associations/nurensdorf/213/152860 https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UXhz7q4BeYJjKosgZ4KSOA
+
+### Armbrustschützenverein Oberwil (Nürensdorf) (club ou organisation)
+- Adresse : Nürensdorf
+- Description : Sources: https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oWo0SosT-9g7ZmJZsQzv2g
+
+### Bassersdorf Schützengesellschaft (club ou organisation)
+- Adresse : Nürensdorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zew_dMda2t4L3RhBoo8kFQ
+
+### Schützenverein Nürensdorf (club ou organisation)
+- Adresse : Nürensdorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lqMoZLNp6rxRJkaQTZqDxA
+
+### Armbrustschützenverein Oberwil (club ou organisation)
+- Adresse : Schützenhaus Brütten, 3, Brütten
+- Description : Sources: https://www.nuerensdorf.ch/leben-und-wohnen/vereine.html/44
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=B_EIS3YgvWcdEWgvFGXukQ
+
+### Armbrustschützenverein Oberwil (Brütten) (club ou organisation)
+- Adresse : Brütten
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zCyQTxxGK_iVEmW2KuxHHA
+
+### Brütten Schiessverein (club ou organisation)
+- Adresse : Brütten
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=i54uOF3Oqmq96l84UZ9llw
+
+### Brütten, Schiessverein (club ou organisation)
+- Adresse : Brütten, Sumpf, Chrebsbachstrasse, 8311 Brütten
+- Site web : https://test.xn--sv-brtten-u9a.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=y3Um7BGZoq28D0JXumJxIQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9_MG2JEKtpzXiA32ErVbew
 
-### Schmerikon Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage am Aabach, 8716 Schmerikon; Sportschützen Kaltbrunn, Kaltbrunn
-- Site web : https://www.sportschuetzen-schmerikon.ch/
+### Schiessverein Brütten (club ou organisation)
+- Adresse : Brütten
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V-IdBkaH3cLl5MfQ5oTd4Q
+
+### Schützenverein Embrach-Lufingen (club ou organisation)
+- Adresse : Brütten
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=PciLEXww8C0yvqWRw_T-yA
+
+### Kyburg, Schützengesellschaft (club ou organisation)
+- Adresse : Kyburg, Brüel, 8314 Kyburg
+- Site web : https://www.sg-kyburg1.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5Q6vNzNclY_BrNyQ7qn-uw
+
+### Armbrustschützenverein Tagelswangen (club ou organisation)
+- Adresse : Lindau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WJGhVUPBVNtdYTW1LPv5ZA
+
+### Lindau Gemeinde-Schiessverein (club ou organisation)
+- Adresse : Lindau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=I65ZosW-S9bcYSCbCD_-OQ
+
+### Lindau Pistolenschützenverein (club ou organisation)
+- Adresse : Lindau, Lindengüetli, 8315 Lindau
+- Site web : https://www.psvlindau.ch/
 - Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ARIbpft12N70Lvl4_l1QSA
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JTxREqk1PHe6f1D2Yi-Xeg
 
-### Schänis-Weesen Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresse : 8718 Schänis
-- Site web : https://www.pssw.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Dxwsn3vzZElzqySkrE9PUQ
+### Lindau, Gemeindeschiessverein (club ou organisation)
+- Adresse : Lindau, Lindengüetli, 8315 Lindau
+- Site web : https://www.gsv-lindau.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.gsv-lindau.ch/kontakt/anfahrt/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x-QdjDk0WWB7uTqHGi_iBg
 
-### Eschenbach-Neuhaus Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Cholloch, 8735 St. Gallenkappel
-- Site web : https://www.sg-eschenbach-neuhaus.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=scvtUwTOnQG0owEI06fAPQ
-
-### Walde-St.Gallenkappel Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Cholloch-Ricken, 8735 St. Gallenkappel
-- Site web : http://www.waldesg.ch/Schuetzen/index.html
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=xH1yvh0Jj6ACBLoz5uXKcg
-
-### Glarus Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Allmeind, 8750 Glarus
-- Site web : https://schuetzen-glarus.ch/wordpress/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/glarus/2661/229966
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=nGwd5IMmAR2cg_uCuaVr8w
-
-### Schützenverein Nuolen (club ou organisation)
-- Activités : Tir
-- Adresse : Jagdschiessanlage Äschen, Glarus Nord
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=W2cVYCE9VdynNny_-HH7Jg
-
-### Kerenzen Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Feldbach, 8753 Mollis
-- Site web : https://www.svkerenzen.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=fwX6r0ruBpDNEx1w-Ojf0A
-
-### Netstal Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Butzi, 8754 Netstal
-- Site web : https://www.svnetstal.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/glarus/2661/182440
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pWcnbXr-qcr_Q7VlD4QECg
-
-### Glarus Matchschützenvereinigung des Kantons (club ou organisation)
-- Activités : Tir
-- Adresse : Haslen Grund 50 m, Dorfstrasse 175, 8775 Luchsingen
-- Site web : https://glksv.online/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5tLOBmPzTgnCfTK5-Ndo-g
-
-### Feldschützengesellschaft Linthal (club ou organisation)
-- Activités : Tir
-- Adresse : Haslen Grund 50 m, Dorfstrasse 175, 8783 Linthal
-- Site web : http://www.fs-linthal.ch/
-- Description : Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/183160
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=4z0K804TND0nai6ARoVJYQ
-
-### Linthal Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Rubschen, 8783 Linthal
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pplY0Oaye-DmvqFHMQoiyw
-
-### Kilchberg, Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Kilchberg (ZH)
+### Lindau, Pistolenschützenverein (club ou organisation)
+- Adresse : Pistolenschiessstand Lindau, Neuhofstrasse 57, Lindau
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=fYTv9jNr7XROCl9WV7aCgQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DZVNYQkHIYHUz6OLDGMEWg
 
-### Rüschlikon, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Rüschlikon, Leilöcher, 8803 Rüschlikon
-- Site web : https://www.fsvr.ch/
+### Pistolenschützenverein Lindau (club ou organisation)
+- Adresse : Lindau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qquI78UNgcGi2vg8EAchyg
+
+### Vorderladerschützen Lindau (club ou organisation)
+- Adresse : Lindau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=7dqD1u8MHZlxyzfFfnXp1g
+
+### Fehraltorf Pistolenschützenverein (club ou organisation)
+- Adresse : Fehraltorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8eB6AvcRpeQI74DDeQSWuQ
+
+### Fehraltorf, Pistolenschützenverein (club ou organisation)
+- Adresse : Schiessanlage Burg, 8320 Fehraltorf
+- Site web : https://www.psv-fehraltorf.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=6uWfjl57DdQUeyC58G6BuQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cDG4vYPOnaL9AK-r4cP_og
 
-### Militärschützenverein Wilen b/Wollerau (club ou organisation)
-- Activités : Tir
-- Adresses : Neuhusweg 4, 8805 Richterswil; Schiessanlage Roggenacker, Freienbach
-- Site web : https://www.msvwilen.ch/
-- Description : Sources: https://www.msvwilen.ch/verein/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=aTGuiOLGAY6hnq7WOwD8-Q
+### Fehraltorf, Sportschützen Fehraltorf u.Umgebung (club ou organisation)
+- Adresse : Fehraltorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=av3BYgDVmPFlUBYs-VU1TQ
 
-### Pfäffikon SZ Pistolenschützen am Etzel (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Roggenacher, 8808 Pfäffikon
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=5CN4sZDiyjmiKv3kip_QMg
+### Schützenverein Bubikon (club ou organisation)
+- Adresse : Fehraltorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LtI1iOMVxk4cW_y4Nbf0aQ
 
-### Pistolenschützen am Etzel (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Roggenacker, Freienbach
-- Site web : https://www.ps-am-etzel.ch/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=TjjXD0aX_mqQ_w_ShcZhEg
+### Schützenverein Fehraltorf (club ou organisation)
+- Adresse : Fehraltorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=q60lUd3bO9tojlamf9SqUw
 
-### Wilen Militärschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Roggenacher, 8808 Pfäffikon
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lt5lh3WvywSoxZ1zLFQRKg
+### Sportschützen Fehraltorf und Umgebung (club ou organisation)
+- Adresse : Fehraltorf
+- Site web : http://www.sps-fehraltorf-uu.ch/
+- Description : Sources: https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YsSHZfymAnTaRr6dklnKuQ
 
-### Horgen, Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Horgen, Käpfnach, Mühletalweg 6, 8810 Horgen, 8810 Horgen; Standwart, Feldstrasse 15, 8805 Richterswil
-- Site web : https://www.sghorgen.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.sghorgen.ch/ueber-uns/funktionen-ausserhalb-vorstand/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=W09nU5y1z3Iy71VsGjgE4A
+### Hermatswil-Gündisau, Schiessverein (club ou organisation)
+- Adresse : Pfäffikon, Hermatswil, Gündisauerstrasse, 8330 Pfäffikon ZH
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tLJ3KuW0v4lzEo4jBCXGsQ
 
-### Hirzel, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Hirzel, Chruzelnmoos, Harütistrasse, 8816 Hirzel
+### Jagdschützen Pfäffikon (club ou organisation)
+- Activités : Tir, Hunting
+- Adresse : Pfäffikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fZXFyXav7v95uPYDHB_XzQ
+
+### Pfäffikon Schiessverein (club ou organisation)
+- Adresse : Pfäffikon
+- Description : Sources: https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=d1G8XQVFA6mpolVPqN8FBg
+
+### Pfäffikon ZH Pistolenschützen (club ou organisation)
+- Adresse : Pfäffikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=svcKf0mIqWhG0WVbCRW6Lw
+
+### Pfäffikon, Pistolenschützen (club ou organisation)
+- Adresse : Pfäffikon, Im Saumholz, Schützenhausstr. 19, 8330 Pfäffikon
+- Site web : https://www.ps-pfaeffikon.com/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=MLm87oYjqQks--lEgkf4Wg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_QIqqGo0YzEounHAWS1nBw
 
-### Horgen, Kleinkaliberschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Hirzel, Harütistrasse 100, Horgen
+### Pfäffikon, Schiessverein (club ou organisation)
+- Adresses : Pfäffikon, Im Saumholz, Schützenhausstr. 19, 8330 Pfäffikon; Schiessplatz Stäfa (50m & 300m), Männedorf; Schützenstube, Kleinweidweg 7, 8820 Wädenswil
+- Site web : https://sv-pfaeffikon-zh.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=El1ePsmsdyi0WQDxtFVQsg
+
+### Schiessverein Hermatswil-Gündisau (club ou organisation)
+- Adresse : Pfäffikon
+- Description : Sources: https://www.pfaeffikon.ch/kultur-freizeit/vereine/vereine-und-institutionen/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TceRt1ejupnSU-KbVtjxmw
+
+### Schiessverein Pfäffikon (club ou organisation)
+- Adresse : Pfäffikon
+- Description : Sources: https://www.localcities.ch/fr/associations/pfaffikon/489/153644
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oZtVCg9jHHGb6gO27MHd5A
+
+### Hermatswil-Gündisau Schiessverein (club ou organisation)
+- Adresse : Russikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=E_Jvvw-gSNMA_vb_s02iDg
+
+### Russikon-Wildberg-Wila Schützenverein (club ou organisation)
+- Adresse : Russikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fRBdDJwRHOppR5NQiQclVA
+
+### Russikon-Wildberg-Wila, Schützenverein (club ou organisation)
+- Adresses : Russikon, 8332 Russikon; Anlage- und Scheibenwart, Zelgliweg 5, 8332 Russikon; Rikonerstrasse 15, 8489 Wildberg
+- Site web : http://www.svrww.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.wila.ch/leben/vereine.html/232 http://www.svrww.ch/vorstand-sv-russikon-wildber-wila.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GWkcC9wtRZlA-fMZn7-aPA
+
+### Schützenverein Russikon-Wildberg-Wila (club ou organisation)
+- Adresses : Russikon; Wila
+- Description : Sources: https://www.wila.ch/leben/vereine.html/232
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3l-R-ybqdqdwHh4UCQuL5Q
+
+### Schützenverein Weisslingen (club ou organisation)
+- Adresse : Russikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zGI-hxw7ydELuRRlX1Y9BA
+
+### Hittnau Schützengesellschaft (club ou organisation)
+- Adresse : Hittnau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=f92ORtLf0m9gNP7QUjmhIg
+
+### Hittnau, Schützengesellschaft (club ou organisation)
+- Adresse : Hittnau, Wertig, 8335 Hittnau
+- Site web : https://www.sghittnau.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Bodh0KQVIUUu8gTujpi9Xw
+
+### Schützenverein Sternenberg (club ou organisation)
+- Adresse : Hittnau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=_TVvzdu3UDHNm6h3Ca6SqA
+
+### Sternenberg, Schützenverein (club ou organisation)
+- Adresse : Hittnau
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0suV090xsTRhvkUZwDQ97A
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fwukSdvB9tojqXahouf_jA
 
-### Oberrieden, Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : 300m, Horgen
-- Site web : https://sportschuetzen-oberrieden.ch/
+### Gemeinschafts-Schiessanlage GESA Betzholz (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HCIF3eUHhQWdh5oWoZzbDg
+
+### Hinwil Bezirksschützenverein (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=X-PC6viVcDra1PvR79rzRw
+
+### Hinwil Pistolenschützen am Bachtel-Hinwil (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BO987fbk0I3ck5CFWIi54w
+
+### Hinwil Schützengesellschaft Betzholz (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=UECg8f-z7pFRADfOi4hbbQ
+
+### Pistolenschützen am Bachtel-Hinwil (club ou organisation)
+- Adresse : Scheibenstand Gibswil-Ried, Hintersennenbergweg 20.2, Hinwil
+- Site web : http://www.ps-bachtel-hinwil.ch/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TB3W5OpUkjTnLP4TsIW9AQ
+
+### Pistolenschützen am Bachtel, Hinwil (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aWvSTemYwSSRiLRBKVqSbQ
+
+### Schützengesellschaft Betzholz (club ou organisation)
+- Adresse : Hinwil
+- Description : Sources: https://www.localcities.ch/fr/associations/hinwil/353/154316
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=39pEweBfSSDNf0szDnAxMA
+
+### Sportschützen Wernetshausen (club ou organisation)
+- Adresse : Hinwil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zztc6CcaR1ZejY7d_zcw7g
+
+### Bäretswil Schützengesellschaft (club ou organisation)
+- Adresse : Bäretswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1v2tp2SU3s7j6HjF12xTwA
+
+### Bäretswil, Schützengesellschaft (club ou organisation)
+- Adresse : Schiessanlage Bäretswil, Baumastrasse 20, 8344 Bäretswil
+- Site web : https://www.sgbaeretswil.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fBOrnEmF4rANVIhanStn4g
+
+### Schiessverein Lipperschwendi Bauma (club ou organisation)
+- Adresse : Bäretswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Lf0ZOsWis286dqdykhgOKw
+
+### Schützengesellschaft Bäretswil (club ou organisation)
+- Adresse : Bäretswil
+- Description : Sources: https://www.localcities.ch/fr/associations/baretswil/337/154612
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=R5FtMYXXvANfj1CMLKWUYw
+
+### Dickbuch Schiessverein (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r9cPm2ZtArTBKREJ1v-N0w
+
+### Elgg Pistolenclub (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=w0cQ-fT6zc1et2nKe5fh4g
+
+### Elgg Schützengesellschaft (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Ot9w2JiAS921vzsFgpx8-A
+
+### Elgg, Pistolenclub (club ou organisation)
+- Adresse : Elgg, 8353 Elgg
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tFSOygxUV5xPWRUo4lZoNA
+
+### Elgg, Schützengesellschaft (club ou organisation)
+- Adresses : Elgg, 8353 Elgg; Schützenhauswirt, Florahof 2, 8353 Elgg
+- Site web : https://www.sgelgg.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.sgelgg.ch/verein
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=-eIaCy7Q9dXR6EDuXJDpvw
+
+### Pistolenschiessverein Tösstal (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FZEt1AxkH6qhnmQRfPtnZQ
+
+### Pistolenschützenverein Fehraltorf (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Gv9Zwyjkz9iqLGT3ef3XfQ
+
+### Pistolenschützenverein Zell (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=SjSE6WtPHOteiWG7NJnERA
+
+### Schützengesellschaft Elgg (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=N6xqV8WCaFUVas5xlImEnw
+
+### Schützenverein Hofstetten (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=P5hjeRpEu3F5pBbipVDqeg
+
+### Schützenverein Schlatt ZH (club ou organisation)
+- Adresse : Elgg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=O8rGAy5uOymKkCmpVLzeZw
+
+### Dickbuch, Schiessverein (club ou organisation)
+- Adresses : Hofstetten, 8354 Hofstetten bei Elgg; Waltensteinerstrasse 74, 8418 Schlatt ZH
+- Site web : http://www.svdickbuch.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jqgt_ow0JT5jjk_9Y2zUOQ
+
+### Aadorf Pistolenschützenverein (club ou organisation)
+- Adresse : Schiessanlage Steig, Kieswerkstrasse, 8355 Aadorf
+- Site web : https://www.psvaadorf.ch/
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/PublicClubSummary?id=2230034 https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4Q0fsibnX-SR22Dm8DCgAg
+
+### Aadorf Vereinigte Schützen (club ou organisation)
+- Adresse : Schiessanlage Steig, Kieswerkstrasse, 8355 Aadorf
+- Site web : https://vsaadorf.ch/
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/PublicClubSummary?id=2231026 https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=4bQzIj1WZA5wvgMET0JMzA
+
+### Feldschützen Ettenhausen (club ou organisation)
+- Adresse : Aadorf
+- Description : Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155288
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YMK1krBDYTaNGc6IsHAYYA
+
+### Feldschützen Ettenhausen TG, (club ou organisation)
+- Adresse : Aadorf
+- Description : Sources: https://www.localcities.ch/fr/associations/aadorf/5969/237018
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OrROe72f8c3VyTVye0bLdQ
+
+### Luftgewehrschützenverein Aadorf (club ou organisation)
+- Adresse : Aadorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dabL8etAdN6f_PCSTQa1lg
+
+### Pistolenschützenverein Aadorf (club ou organisation)
+- Adresse : Aadorf
+- Description : Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155196
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Vu7L_8LXRegmShIumxOIQQ
+
+### Schützengesellschaft Aadorf (club ou organisation)
+- Adresse : Aadorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WtrAv5AY0V-liu0RP0Ac_g
+
+### Schützengesellschaft Guntershausen (club ou organisation)
+- Adresse : Aadorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=v__B3nX3DGzpVzMX6xP4BA
+
+### Schützengesellschaft Wittenwil-Weiern (club ou organisation)
+- Adresse : Aadorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kLIXhZrytt4YxdBZZ1sq0w
+
+### Vereinigte Schützen Aadorf (club ou organisation)
+- Adresse : Aadorf
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LxjoKejHd4XP-D83ms8log
+
+### Ettenhausen TG Feldschützen (club ou organisation)
+- Adresse : Schiessanlage, 8356 Ettenhausen
+- Site web : https://www.fs-ettenhausen.ch/
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/PublicClubSummary?id=2232018 https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AohC6kZryIvlWA7PXjMUlg
+
+### Eschlikon Schützen (club ou organisation)
+- Adresse : Eschlikon
+- Description : Sources: https://www.eschlikon.ch/leben/freizeitangebote/vereine.html/338-253-360-235
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=5hsElcDfuIO_XhiFhbNcxA
+
+### Schützen Eschlikon (club ou organisation)
+- Adresse : Eschlikon
+- Description : Sources: https://www.localcities.ch/fr/associations/eschlikon/6045/155648
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=sNMbaB_w9tP-rs12M_XOOw
+
+### Sportschützen Wängi (club ou organisation)
+- Adresse : Eschlikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=kMj3A9uvd7IVz1q1NzRU3g
+
+### Balterswil-Ifwil Schützengesellschaft (club ou organisation)
+- Adresse : Bichelsee-Balterswil
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FUsUMurtuXiJwVRCBIiiPQ
+
+### Bichelsee-Balterswil Schützengesellschaft (club ou organisation)
+- Adresse : Schützenhaus Hurnen, Bichelsee-Balterswil
+- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/PublicClubSummary?id=2265746
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zpfp7JJY_dpFKu2RglUTaw
+
+### Schützengesellschaft Balterswil-Ifwil (club ou organisation)
+- Adresse : Bichelsee-Balterswil
+- Description : Sources: https://www.localcities.ch/fr/associations/bichelsee-balterswil/6037/155712 https://www.bichelsee-balterswil.ch/leben/vereine.html/30
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uygg27-O9uwrVDfojn712Q
+
+### Pistolenclub Sirnach (club ou organisation)
+- Adresse : Sirnach
+- Description : Sources: https://www.localcities.ch/fr/associations/sirnach/6073/155948
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=33tXCtuI2dGE79zNCVQV6A
+
+### Schützengesellschaft Sirnach-Busswil (club ou organisation)
+- Adresse : Sirnach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=oWwlPtyHMWx_3Umcc7uNgg
+
+### Sirnach Pistolenclub (club ou organisation)
+- Adresse : Sirnach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=2N_b7Laamt2jWGsIIYZztQ
+
+### Sirnach-Busswil Schützengesellschaft (club ou organisation)
+- Adresse : Sirnach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=a6JpJ1WfQMSDEULMrDDNkg
+
+### Arbeiterschützenbund Dübendorf (Fischingen) (club ou organisation)
+- Adresse : Fischingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y6ttzUmfg9bpGHyH5XkIxg
+
+### Fischingen Schützengesellschaft (club ou organisation)
+- Adresse : Fischingen
+- Description : Sources: https://www.fischingen.ch/leben/vereine/vereine.html/193
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=3ZgLVFEQEdX62_xy1g6QDQ
+
+### Freundschaftsschützenverband Oberwangen (club ou organisation)
+- Adresse : Fischingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0D9DT-_cfWCeBBuADnVEEQ
+
+### Schützengesellschaft Fischingen (club ou organisation)
+- Adresse : Fischingen
+- Description : Sources: https://www.localcities.ch/fr/associations/fischingen/6041/216612
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=cQn38ARaMgq26gpCvT-A6w
+
+### Schützengesellschaft Hörnli-Au (club ou organisation)
+- Adresse : Fischingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=B3VrsPMQ3NBFJXxY2UWhIw
+
+### Bezirksschützenverband Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/neftenbach/553/158988
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G5Jom0AoGFUqzXOqchU_zQ
+
+### Bogenschützen Winterthur (club ou organisation)
+- Activités : Tir, Tir à l'arc
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Vni9hGWXJxoU-MDNBlR1Cg
+
+### Eisenbahner-Schützen Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tgbLhjufCh3pHPGb6speJg
+
+### Feldschützen Töss, Pistolensektion (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=n_-gQnIF7tzC3bHChYPTqA
+
+### Feldschützen Töss, PS (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nXQF2F3CU-2otaiRrpomSQ
+
+### Oberwinterthur Standschützen (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/234410
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0KxitKpd6GL-_AOhoThgEg
+
+### Pistolenklub Seen-Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=t02AO6MQ5752b4m778hTcw
+
+### Schützengesellschaft Eschenz (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/157964
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9vo0a6Gal2EN2L4Pe0zClw
+
+### Schützengesellschaft Kaltenbach-Etzwilen (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zkhtdV4pn91dmU3M351Nuw
+
+### Schützenverein Seen, Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yrE9y43puiPtnnEJWniiig
+
+### Schützenverein Wülflingen (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/158708
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Si6QGD-EyqypeQyIIzAE1g
+
+### Sportschützen Winterthur-Stadt (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/158036
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rM98D3TqA0kHCKGO5BdQyA
+
+### Stadel und Umgebung Pistolenschiessverein (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=iilTNTpNuXU4EjXeFeT-bA
+
+### Stadtschützen Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/158504
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XJyHFzIfaKI_zxZCnM5XzQ
+
+### Standschützen Oberwinterthur (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=rkRfVebpodnuAIjLr0q0lQ
+
+### Sternenberg Schützenverein (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=GKr5A8L2puu7L8XiKgLGZw
+
+### VETERANIA Schützenveteranen Bezirk Winterthur (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=EKxPfuZnndTw12xJ9zEoeA
+
+### Winterthur Feldschützen Töss Pistolensektion (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XP13LgKG78vMl48hXDf_iQ
+
+### Winterthur Feldschützengesellschaft (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=XTrpX_H00IYkuEmiesp5OQ
+
+### Winterthur Matchschützenvereinigung (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NDK0xb0eehu63453yBGpAA
+
+### Winterthur Polizeischützen (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wq3Cr55a2AgvXkmKvesnKQ
+
+### Winterthur Schützenverein Veltheim (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hc1PDOKNkcJJ5qXlyMNcGQ
+
+### Winterthur Schützenverein Wülflingen (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tvY6S9ap2ePbH-XmAe9Hhw
+
+### Winterthur Stadtschützen (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NmFUzLK2Ed-FBUo-ILtOoQ
+
+### Winterthur-Seen, Pistolenklub (club ou organisation)
+- Adresse : Schiessanlage Ohrbühl, Seenerstrasse 139, Winterthur
+- Site web : https://www.pistolenklub-seen.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gthEngbufzTgV8LRr2rxIQ
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yHLIDA-c0W-yITlimAns8w
 
-### Richterswil, Pistolen- & Revolverclub (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Hirzel, Chruzelnmoos, Harütistrasse, 8816 Hirzel
-- Site web : https://www.prc-richterswil.ch/
+### Winterthur-Stadt Sportschützen (club ou organisation)
+- Adresse : Winterthur
+- Description : Sources: https://www.localcities.ch/fr/associations/winterthur/585/235910
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=eZaJ3EhgfRP6XKV1LcWO3Q
+
+### Winterthur-Veltheim, Schützenverein (club ou organisation)
+- Adresses : Schiessanlage Veltheim, Pfaffenstudenstrasse, 8400 Winterthur; Schiessanlage 300m, Windisch
+- Site web : https://www.svveltheim.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=icCKAho44kD88bJjfhk8Bg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=id3wnhHFIthHs-VV40ayOg
 
-### Schönenberg, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Wädenswil, Beichlen, Kleinweidweg 7, 8820 Wädenswil
-- Site web : https://www.fsv-schoenenberg.ch/
+### Winterthur, Eisenbahnerschützen (club ou organisation)
+- Adresse : Winterthur
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZrXDEVaaMlBYS37g_bugpQ
+
+### Winterthur, Feldschützen Töss (Pistolensektion) (club ou organisation)
+- Adresse : ASV Oberwinterthur, Frauenfelderstrasse 39, Winterthur
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=o4fmzRqVrv9pUHpUm4JVcA
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bf6fP0UhwgN5BP3OxJ3wkw
 
-### Wädenswil, Pistolenschiessverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Wädenswil, Beichlen, Kleinweidweg 7, 8820 Wädenswil
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=K-4WUYfMV-ae-7WdycDZcA
-
-### Wädenswil, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Wädenswil, , Beichlen, Kleinweidweg 7, 8820 Wädenswil
-- Site web : https://svwaedenswil.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=_3ukwWk5PVTOZfOPtYf6pA
-
-### Rossberg Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Gehrenböckli, 8834 Schindellegi
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=dqs29-e5oAHuF3k10YHddA
-
-### Einsiedeln Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Bennau Boden 300 m, Moosstrasse 9, 8836 Bennau
-- Site web : https://www.sg-einsiedeln.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ys7jG4gACqbIMKKSG42XVg
-
-### Militärschiessverein Willerzell (club ou organisation)
-- Activités : Tir
-- Adresse : Bennau Boden 300 m, Moosstrasse 9, Willerzell
-- Site web : https://msv-willerzell.ch/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ccaAQ_ir1Mm5Fk67UFuAnQ
-
-### Willerzell Militärschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Allmeindli, Hinterwies 7.1, 8846 Willerzell
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z7GrpPqBQDEXVbuux6vXtA
-
-### Galgenen Infanterieschiessverein (club ou organisation)
-- Activités : Tir
-- Adresse : Sportschützen Lachen, Galgenen
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gZZf3YpDTnsnk5BUk-FO2A
-
-### Lachen Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Steinegg, 8853 Lachen
-- Site web : https://www.ssv-lachen.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vpUdO02zRSjxCFRATqYklQ
-
-### Lachen-Altendorf Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Steinegg, 8853 Lachen; Gramatt 6, 8862 Schübelbach
-- Site web : https://www.psla.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.altendorf.ch/freizeit-kultur/vereine.html/111 https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HmIXWk4dwhfgqfDGGYOkQg
-
-### Wangen Luftgewehrschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Schübelbach Chällen 300 m, Chälen 2, Wangen (SZ)
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.wangensz.ch/leben/vereine.html/180
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=tQT0iABJFQE2IUPVFUNobw
-
-### Weesen Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresses : Rüti, Ziegelbückstrasse, 8872 Weesen; Schützenhaus Weesen, Höfenstrasse 979, 8872 Weesen; Kruggasse 25, 8872 Weesen
-- Site web : https://sv-weesen.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://sv-weesen.ch/kontakt/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=8CiUC9m_rRm4R-VfdmTHKA
-
-### Quarten-Oberterzen Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Hofstetten, 8884 Oberterzen
-- Site web : http://www.svquarten-oberterzen.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=YTrCtmMqaw0YNxObmsVQ2A
-
-### Armbrustschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Schützenhaus Rüfi, Flums
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=T6XRTNcODr84U-0uVTfTwg
-
-### Albisrieden-Urdorf, Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Urdorf
-- Site web : https://www.xn--sportschtzen-albisrieden-2sc.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oNqpYYjBn3iN_mGue92XAQ
-
-### Birmensdorf, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Birmensdorf, Bergermoos, Schützenstrasse 17, 8902 Urdorf
-- Site web : https://www.fsvb.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JelvyKRoEWl5I0ZrlZULUw
-
-### Aesch, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Aesch, Eichholz 1, 8904 Aesch; Schützenstube, Schlieren
-- Site web : https://www.fsv-aesch.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oKrs6SvR2EzSfgUS7dcn-A
-
-### Bonstetten, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Bonstetten, Lochenfeld, 8906 Bonstetten
-- Site web : https://fsv-bonstetten.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ymD6Og1OfcPoxiPuw1JbXA
-
-### Bonstetten, Pistolen- und Revolverschützenverein (club ou organisation)
-- Activités : Tir
-- Adresses : Am Rainli 2, 8906 Bonstetten; Heumattstrasse 8, 8906 Bonstetten
-- Site web : https://www.bonstetten.ch/vereinsliste/41197
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://www.bonstetten.ch/thema-leben-zivilstand-todesfall
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=zIA4DrFx29uYP9bKKPRn_A
-
-### Wettswil a.A., Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Wettswil, Im Grüt, 8907 Wettswil
-- Site web : https://www.fsv-wettswil.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.stallikon.ch/dorfleben/vereine.html/207 https://www.fsv-wettswil.ch/kontakt
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=wFPSD1E-ZmWs9es8n8eo5g
-
-### Zürich ZKB, Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Schützenhaus Wettswil, Grütmatt 1, Wettswil am Albis
-- Site web : https://zkbsportclub.ch/schiessen/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UP4bZt1w5yeds28TgkwYtw
-
-### Hedingen, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schützenhaus Hedingen, Andresenweiherstrasse 1, Hedingen
+### Winterthur, Militärschiessverein (club ou organisation)
+- Adresse : ASV Oberwinterthur, Frauenfelderstrasse 39, Winterthur
+- Site web : http://www.msvwinterthur.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=oClL82YJXjT-f_nbE0vmcg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yqCHwYPcD8lN3CDUlDnkVA
 
-### Zwillikon, TargetSprint (club ou organisation)
-- Activités : Tir
-- Adresse : 300m Schützenhaus Zwillikermoos, Schulrain 16, 8909 Zwillikon
-- Site web : https://www.zwillikon-fsg.ch/nachwuchs/targetsprint/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://www.zwillikon-fsg.ch/verein/anfahrt/ https://www.zwillikon-fsg.ch/verein/vorstand/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=0tF6rhJ9QJ9Y1fOxCmdU9Q
-
-### Affoltern a.A., Pistolenschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Gefahrenzone 1, Affoltern am Albis
-- Site web : https://www.psgaffoltern.com/
+### Oberwinterthur, Standschützen (club ou organisation)
+- Adresse : ASV Oberwinterthur, Frauenfelderstrasse 39, 8404 Winterthur
+- Site web : https://www.stsoberi.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=II8n-cDKhakxa13hNN5I3g
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mLOP3TjWaq3yeaZiKW8Ezg
 
-### Affoltern a.A., Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Zwillikermoos, Affoltern am Albis, Schulrain 16, 8910 Zwillikon
-- Site web : http://www.sv-affoltern.ch/
+### Winterthur-Wülflingen, Schützenverein (club ou organisation)
+- Adresses : Winterthur, Ohrbühl, Seenerstr. 139, 8404 Winterthur; Chaltenriet 6, 8310 Grafstal; Schützenhaus Witerig, 1, 8442 Hettlingen
+- Site web : https://www.svwuelflingen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.svwuelflingen.ch/index.php/ueber-uns/schiessanlagen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=x_7WB0DEvp0c-JOAipt6NQ
+
+### Winterthur, Arbeiterschiessverein (club ou organisation)
+- Adresse : Winterthur, Ohrbühl, Seenerstr. 139, 8404 Winterthur
+- Site web : http://www.asv-winterthur.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vOvr7VlX4uIJW_pO3Ytolw
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V6Ok8XHbnuwIn_D9Ee1UqA
 
-### Affoltern a.A., Sportschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Gefahrenzone 1, Affoltern am Albis
-- Site web : https://sps-affoltern.ch/
+### Winterthur, Feldschützengesellschaft (club ou organisation)
+- Adresse : Winterthur, Ohrbühl, Seenerstr. 139, 8404 Winterthur
+- Site web : https://www.fsgw.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=pbZlkFHqe9eViYGBZKrRcA
+
+### Winterthur, Stadtschützen (club ou organisation)
+- Adresse : Winterthur, Ohrbühl, Seenerstr. 139, 8404 Winterthur
+- Site web : https://www.stadtsw.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9ytGn6fE3GHARqfs-iTwZw
+
+### Winterthur Stadt, Sportschützen (club ou organisation)
+- Adresse : Winterthur, Veltheim, Pfaffenstudenstrasse 14, 8407 Winterthur
+- Site web : http://www.sportschiessen.ch/new/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mfoxnO9oFZqjqJcc-34qvw
+
+### Winterthur, Polizeischützen (club ou organisation)
+- Adresse : Winterthur, Veltheim, Pfaffenstudenstrasse 14, 8407 Winterthur
+- Site web : https://ps-winterthur.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uXTkTTGjTOPO4q2wsftPXw
+
+### Neftenbach Standschützen (club ou organisation)
+- Adresse : Neftenbach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=LOtj69my-hi_m_JJGe0gnQ
+
+### Neftenbach, Standschützen (club ou organisation)
+- Adresse : Neftenbach, 8413 Neftenbach
+- Site web : https://www.stsneftenbach.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qr72TmEnQokIPw7v4ylhOA
+
+### Schützenverein Hünikon (club ou organisation)
+- Adresse : Neftenbach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=i8vYLt2PCD_I11wmZ3q9Tg
+
+### Standschützen Neftenbach (club ou organisation)
+- Adresse : Neftenbach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ddE9-C6F1O-reFbe-ZljDg
+
+### Berg am Irchel Pistolenschiessverein (club ou organisation)
+- Adresse : Berg am Irchel
+- Description : Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=1E0x6Ek7IBIyZj2BoM-DVQ
+
+### Berg am Irchel, Pistolenschützenverein (club ou organisation)
+- Adresse : Schützenhaus Buch am Irchel, Schaffhauserstrasse 2, Berg am Irchel
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=pvJa2h1fMDyYgV1y1OTp1w
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=FTMsCYhOn_YL1_xDWf8WwA
 
-### Zwillikon, Feldschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Zwillikermoos, Affoltern am Albis, Schulrain 16, 8910 Zwillikon
-- Site web : https://www.zwillikon-fsg.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.zwillikon-fsg.ch/verein/anfahrt/ https://www.zwillikon-fsg.ch/verein/vorstand/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Tm7i8QF3wJi0frJzMNR1TA
+### Berg-Buch Irchelschützen (club ou organisation)
+- Adresses : 300 m Schiessanlage, Grossenackerstr. 2, 8415 Berg am Irchel; Schützenhaus Buch am Irchel, Schaffhauserstrasse 2, 8414 Buch am Irchel
+- Site web : https://irchelschuetzen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.bergamirchel.ch/freizeit-und-kultur/vereine/ https://irchelschuetzen.ch/glarner-kantonalschuetzenfest-2027-alle-infos/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nj3FQJId19OX7X4rdaBl5A
 
-### Obfelden-Maschwanden, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Obfelden, Innere Allmend, Schützenhausstrasse, 8912 Obfelden; 50m 300m, Mettmenstetten
-- Site web : http://www.svom.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/auw/5533/86604 https://www.maschwanden.ch/de/vereinsverzeichnis/ https://www.obfelden.ch/freizeit/vereine.html/73
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UT6Xwyu1j5oMShdFdydhbg
+### Irchelschützen Berg-Buch (club ou organisation)
+- Adresse : Berg am Irchel
+- Description : Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BkbXfHKlNVrDxloo8VnZKA
 
-### Ottenbach, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Ottenbach, Joner Goom, 8913 Ottenbach
-- Site web : https://www.fsv-ottenbach.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.ottenbach.ch/directories/vereinsverzeichnis
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OKJrZPL2rSdPrrkQFWRZvQ
+### Jungschützen Flaachtal (club ou organisation)
+- Adresse : Berg am Irchel
+- Description : Sources: https://www.bergamirchel.ch/freizeit-und-kultur/vereine/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YZJuuDnjvyZV9RUg2rymAg
 
-### Rifferswil, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Ottenbach, Joner Goom, 8913 Ottenbach
+### Flaach, Militärschiessverein (club ou organisation)
+- Adresse : Flaach, Feier, Im Feier 3, 8416 Flaach
+- Site web : https://www.msv-flaach.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://msv-flaach.ch/schuetzenhaus.html
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DU7jZqlc8bhgLCxU3mxDvw
+
+### Militärschützenverein Berg am Irchel (club ou organisation)
+- Adresse : Flaach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DvMzmhXITlYXlf7mjbtyVA
+
+### Schiessverein Dickbuch (club ou organisation)
+- Adresse : Schlatt (ZH)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Pz_7U8LZYKvBAp6y_GYh0g
+
+### Schlatt b. Winterthur, Schützenverein (club ou organisation)
+- Adresses : Schlatt, 8418 Schlatt bei Winterthur; Schiessanlage, 8252 Unterschlatt; Schiessanlage Veltheim, Pfaffenstudenstrasse, 8400 Winterthur
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.schlatt.ch/gesellschaft/freizeit-/vereine.html/167
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HrupC31TeNDxS1fSLauVVw
+
+### Schützenverein Kollbrunn (club ou organisation)
+- Adresse : Schlatt (ZH)
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=NMUxIiieFXcbX0Sui2qPMw
+
+### Dättlikon Schützenverein (club ou organisation)
+- Adresse : Dättlikon
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V2d9b3P2ivkgIm_YgphF6Q
+
+### Dättlikon, Schützenverein (club ou organisation)
+- Adresse : Dättlikon, Peteracher, 8421 Dättlikon
+- Site web : https://www.svdaettlikon.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=lYA1eXIOBA8KmGqTvhZGAw
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=fybY5xhdaUdbK968qSFe-A
 
-### Hausen a.A., Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Hausen am Albis, Oberalbisstrasse, 8915 Hausen am Albis; Schiessanlage Hausen, Hausen, 3860 Meiringen; Anlagewart, Turenmattenstrasse 4e, 3860 Meiringen
-- Site web : https://www.schuetzenhausen.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/meiringen/1665/232458 https://www.localcities.ch/fr/associations/meiringen/1665/37888 https://www.schuetzenhausen.ch/vorstand
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=gk2jdKKbB-3iq5X9IydBrw
+### Schützenverein Dättlikon (club ou organisation)
+- Adresse : Dättlikon
+- Description : Sources: https://www.localcities.ch/fr/associations/dattlikon/537/159496
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=uqTZ7tNq7GkFrQ1Jo69P0g
 
-### Hausen am Albis Pistolen- & Rev.-Schiessverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Hausen am Albis, Oberalbisstrasse, 8915 Hausen am Albis
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=vrUfhd8diWhgiRLgUBq7jg
+### Armbrustschützenverein Pfungen (club ou organisation)
+- Adresse : Pfungen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dCNSXCoor0LRzfzFId668w
 
-### Oberlunkhofen Freischützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Regionale Schiessanlage Lunkhofen, Mattenried 2, 8917 Oberlunkhofen
-- Site web : https://fsgol.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/oberlunkhofen/5177/193248 https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Dhxn05CMbboIdo0SDcQZwg
+### Pfungen, Schützenverein (club ou organisation)
+- Adresse : Pfungen, Grabi, Grabistrasse 3.2, 8422 Pfungen
+- Site web : http://www.svpfungen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qlYP-LxGDIU_eKh7_WJkjw
 
-### Schlieren, Sportschützen Limmattal (club ou organisation)
-- Activités : Tir
-- Adresse : Unterlunkhofen
+### Schützenverein Pfungen (club ou organisation)
+- Adresse : Pfungen
+- Description : Sources: https://www.localcities.ch/fr/associations/pfungen/557/159580
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=M_DrLzcPuxhGsMnwPT2Ylg
+
+### Armbrustschützenverein Embrach (club ou organisation)
+- Adresse : Embrach
+- Description : Sources: https://www.localcities.ch/fr/associations/embrach/201/159672
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HhhkUtK61JDAY3x9QBG8Xw
+
+### Embrach Armbrustschützenverein (club ou organisation)
+- Adresse : Embrach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Y8d2V8UOTDQPLzp5YFWS4Q
+
+### Embrach-Lufingen Schützenverein (club ou organisation)
+- Adresse : Embrach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=bu42uAG4B46_-dxvt_iKhg
+
+### Embrach-Lufingen, Schützenverein (club ou organisation)
+- Adresse : Embrach, Warpel, 8424 Embrach
+- Site web : https://www.svel.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=r5RnpGYrM45CY00x0o8FSw
+
+### Schiessverein Lufingen (club ou organisation)
+- Adresse : Embrach
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HCGesbmJnlIMUrCzrvz0gg
+
+### Bogenschützen Sonnenbühl Oberembrach (club ou organisation)
+- Activités : Tir, Tir à l'arc
+- Adresse : Oberembrach
+- Description : Sources: https://www.localcities.ch/fr/associations/oberembrach/205/159960
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ypu7Em90guDm0K0DIHaLcw
+
+### Oberembrach, Militärschiessverein (club ou organisation)
+- Adresse : Oberembrach, Mettlen, 8425 Oberembrach
+- Site web : https://www.msv-oberembrach.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=84X40Ky-mbFjggRO0TDZUw
+
+### Jungschützen Rorbas (club ou organisation)
+- Adresse : Freienstein-Teufen
+- Description : Sources: https://www.localcities.ch/fr/associations/freienstein-teufen/177/160180
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Gmoy-Ptvr5cRiqIHJah6_A
+
+### Pistolenschützen Lufingen (club ou organisation)
+- Adresse : Freienstein-Teufen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OsDubrFFWroS0Iq6Qzk_Bg
+
+### Pistolenschützenverein Rorbas-Freienstein (club ou organisation)
+- Adresse : Freienstein-Teufen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nCfXD7PU0TzQV7p_Aj4e-A
+
+### Rorbas Schützenverein (club ou organisation)
+- Adresse : Rorbas
+- Description : Sources: https://www.rorbas.ch/schiesszeiten-schuetzenverein
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=aaPPHoCYhzYywPto6bJh1g
+
+### Rorbas-Embrach Pistolenschützen (club ou organisation)
+- Adresse : Rorbas
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8_t6OI8jJNiTGon37YCW6w
+
+### Rorbas-Embrach, Pistolenschützenverein (club ou organisation)
+- Adresse : Rorbas, 8427 Rorbas
+- Site web : https://www.psrorbas.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Z0YFHWega-0h9f4XQE9Cnw
+
+### Rorbas, Schützenverein (club ou organisation)
+- Adresse : Rorbas, 8427 Rorbas
+- Site web : https://www.svrorbas.ch/wp/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.rorbas.ch/schiesszeiten-schuetzenverein
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=ukGM3L-1K9OjQ_tMbUO6Ew
+
+### Schiessverein Teufen (club ou organisation)
+- Adresse : Freienstein-Teufen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=OMLwOrZAMsR_jAsbg6iDew
+
+### Teufen ZH Schiessverein (club ou organisation)
+- Adresse : Freienstein-Teufen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=qKrx7oHBMT3ZPt9jeRNOiw
+
+### Teufen, Schiessverein (club ou organisation)
+- Adresse : Teufen, Junkerental, 8427 Freienstein-Teufen
+- Site web : http://svteufen.ch/index.html
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=j3ANsN3yh4p2oV5ZiLULcA
+
+### Hettlingen Schützenverein (club ou organisation)
+- Adresse : Hettlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=xgnUOjGVzPKy7r4XIi_CXw
+
+### Hettlingen-Seuzach Pistolenschützen Witerig (club ou organisation)
+- Adresse : Hettlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nZ1ygdhiAximESBOJS-X0A
+
+### Hettlingen-Seuzach, Pistolenschützen Witerig (club ou organisation)
+- Adresse : Hettlingen, Witerig, Schützenhausstrasse 1, 8442 Hettlingen
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=TfA8dzeu07lIA4wsBXi01Q
+
+### Hettlingen, Schützenverein (club ou organisation)
+- Adresses : Hettlingen, Witerig, Schützenhausstrasse 1, 8442 Hettlingen; Schiblerstrasse 3, 8444 Henggart
+- Site web : https://www.schuetzenverein-hettlingen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.schuetzenverein-hettlingen.ch/über-uns/vorstand/
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=lRO_cesKXZMz_GwH4s5JaA
+
+### Seuzach, Schützenverein (club ou organisation)
+- Adresse : Hettlingen, Witerig, Schützenhausstrasse 1, 8442 Hettlingen
+- Site web : https://svseuzach.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=9SyWty0t7i_Oq4OFGc5FVg
+
+### Zehnmeter-Schützenverband Hettlingen (club ou organisation)
+- Adresse : Hettlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=AuOnfK9DKVc2-GjjJfiJHQ
+
+### Henggart Schützenverein (club ou organisation)
+- Adresse : Henggart
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wDHmUtIUvHDRJEAWFCJ3fg
+
+### Henggart, Schützenverein (club ou organisation)
+- Adresses : Henggart, Binz-Egg, 8444 Henggart; Flaachtalstrasse 15, 8444 Henggart
+- Site web : https://www.henggart.ch/vereinsliste/5335
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks http://www.henggart.ch/de/vereine/vereinsliste/?action=showverein&verein_id=5335
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=Zpkdi_kYB9KUORozJBC7BA
+
+### Armbrustschützenverein Uhwiesen (club ou organisation)
+- Adresse : Dachsen
+- Description : Sources: https://www.localcities.ch/fr/associations/dachsen/89/160532
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=8yiGIeYPtmMiuGDgDRsThA
+
+### Dachsen Schützenverein (club ou organisation)
+- Adresse : Dachsen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=6ZqqA3KZOKPQiC3LyLUbqg
+
+### Schützenverein Dachsen-Rheinau (club ou organisation)
+- Adresse : Dachsen
+- Description : Sources: https://www.localcities.ch/fr/associations/dachsen/89/160516
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=jziFm9mimsD3RfOtLNJRZw
+
+### Andelfingen Schiesssportverein (club ou organisation)
+- Adresse : Andelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=BFqe1vmBps-jAJhWiwJBIA
+
+### Armbrustschützenverein Andelfingen (club ou organisation)
+- Adresse : Andelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kleinandelfingen/109/233010 https://www.localcities.ch/fr/associations/marthalen/113/161000 https://www.localcities.ch/fr/associations/andelfingen/93/233010
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=tya4XLXaZfLw-ElToCrZIg
+
+### Humlikon-Adlikon Schützenverein (club ou organisation)
+- Adresse : Andelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=hQktMqmivedRG_JTPHA9Ng
+
+### Luftgewehrschützen Humlikon (club ou organisation)
+- Adresse : Andelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YJd8GQX2eeUlH6F2ebagzg
+
+### Militärschützenverein Humlikon (club ou organisation)
+- Adresse : Andelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=wBEv0uULW2l3DkfUWBrrig
+
+### Pistolen-Schützen Andelfingen (club ou organisation)
+- Adresse : Andelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/andelfingen/93/235546
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=zNF0yaHmNiM1VD2EtPBG5g
+
+### Schützenverein Henggart (club ou organisation)
+- Adresse : Andelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/andelfingen/93/160684
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=WousT4iaBknaOfQPWNzAjQ
+
+### Schützenverein Humlikon-Adlikon (club ou organisation)
+- Adresse : Andelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dkq-zVBblU-QzlG-ojZJSw
+
+### Alten-Marthalen Pistolenschützen (club ou organisation)
+- Adresse : Kleinandelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=dm3CeooHQ74RmPTaSBf_-g
+
+### Alten-Marthalen, Pistolenschützen (club ou organisation)
+- Adresse : Kleinandelfingen, Alten, 8451 Kleinandelfingen
+- Site web : https://www.psam.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YAptfSq7XLaJjeV5VWO6_A
+
+### Andelfingen, Pistolenschützen (club ou organisation)
+- Adresse : Kleinandelfingen, Im Riet, 8451 Kleinandelfingen
+- Site web : https://www.psa-andelfingen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=0E6NVqG5fsbRJ_Y-9rtR7w
+
+### Andelfingen, Schiesssportverein (club ou organisation)
+- Adresse : Kleinandelfingen, Im Riet, 8451 Kleinandelfingen
+- Site web : https://www.schuetzen-andelfingen.ch/
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks http://www.schuetzen-andelfingen.ch
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=__-6sY6wxWnYR-VTgsZhPQ
+
+### Kleinandelfingen Militärschützenverein (club ou organisation)
+- Adresse : Kleinandelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=q79hIPfEvIHKqROMApEu9Q
+
+### Kleinandelfingen, Militärschützenverein (club ou organisation)
+- Adresse : Kleinandelfingen, Im Riet, 8451 Kleinandelfingen
+- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=muue2YoXzpjaJxghiLFxiA
+
+### Oerlingen Feldschützengesellschaft (club ou organisation)
+- Adresse : Kleinandelfingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=DE8_FnsnT7eVok530t3WhQ
+
+### Oerlingen, Feldschützengesellschaft (club ou organisation)
+- Adresse : Kleinandelfingen
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=QQWEgdEVQ1CTZjapEwN04g
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yFIuUBBzx0byFgr1acnaHA
 
-### Kappel a.A., Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Kappel am Albis, Hauptikon, 8926 Kappel am Albis
+### Schiesssportverein Andelfingen (club ou organisation)
+- Adresse : Kleinandelfingen
+- Description : Sources: https://www.localcities.ch/fr/associations/kleinandelfingen/109/160700
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=36SdaASA1pBwqE_8y2xR8Q
+
+### Armbrustschützenverein Hüntwangen (club ou organisation)
+- Adresse : Buchberg
+- Description : Sources: https://www.wasterkingen.ch/freizeit/vereine.html/148
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=yruVb73V85pZhlh09Bhhyw
+
+### Armbrustschützenverein Hüntwangen (Buchberg) (club ou organisation)
+- Adresse : Buchberg
+- Description : Sources: https://www.localcities.ch/fr/associations/buchberg/4073/160772
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=B0o8ekHur0Px5F2sE-ckQQ
+
+### Volken, Militärschützenverein (club ou organisation)
+- Adresse : Volken, 8454 Volken
+- Site web : https://www.msv-volken.ch/
 - Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=IPy7g2ZXdEIhSfVBEHLfBA
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=mOIMNiv1qytS0o3D4oDzUw
 
-### Dachlissen-Mettmenstetten, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Mettmenstetten, Wissenbach, Schützenhausstrasse, 8932 Mettmenstetten; Anlagewart, Mühlebergstrasse 6, 8910 Affoltern am Albis; Grundrebenstrasse 111, 8932 Mettmenstetten
-- Site web : https://www.schuetzenverein-mettmenstetten.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.schuetzenverein-mettmenstetten.ch/schützenverein/vorstand/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=9-E8VSop_sbMCpFTDjdVVg
-
-### Mettmenstetten, Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Schützenhaus Mettmenstetten, 17, Mettmenstetten
-- Site web : https://psvmettmenstetten.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=OYASZa1bDmuxcbJkeUJ_UQ
-
-### Vereinigte Schützengesellschaft Mühlau (club ou organisation)
-- Activités : Tir
-- Adresse : 50m 300m, Mettmenstetten
-- Site web : https://www.vsg-muehlau-aarberg.ch/
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ZFpxZC0DooBTehBz6GM2mw
-
-### Knonau, Feldschützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Knonau, 8934 Knonau
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.knonau.ch/dorfleben/freizeit-sport/vereine.html/398
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=NOixq6pGIOfncDUKwwoXuA
-
-### Oberrieden, Schützenverein (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Oberrieden, Neuforst, Hintere Bergstrasse 57, 8942 Oberrieden
-- Site web : https://www.sv-oberrieden.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=bKpjhWmiT-COQK_GjmSHeA
-
-### Dietikon, Pistolenschützen (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Dietikon, Reppischtal, Fischerhölzliweg, 8953 Dietikon
-- Site web : https://www.ps-dietikon.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=M__xjUu4tn4hEkxrXGL9Jg
-
-### Dietikon, Schiessverein (club ou organisation)
-- Activités : Tir
-- Adresses : Schiessanlage Dietikon, Reppischtal, Fischerhölzliweg, 8953 Dietikon; Schützenstube, Schlieren; Pistolenschützen Niederwil, Niederwil (AG)
-- Site web : https://www.schiessverein-dietikon.ch/
-- Description : Sources: https://www.zhsv.ch/Links/ZHSV_Links_Vereine.htm https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=O42_1ZaZ36ylf5U-W9n4jQ
-
-### Würenlos Schützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresses : Gemeinschaftsschiessanlage Härdli, Kesselstrasse 6, 8957 Spreitenbach; Schützengesellschaft Unterengstringen, Unterengstringen
-- Site web : https://sg-wuerenlos.ch/
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/wurenlos/5129/81460 https://www.wuerenlos.ch/freizeit/vereine/ https://sg-wuerenlos.ch/about//
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=59A-nkOjgS_BkVgbMtrZwA
-
-### Rudolfstetten-Friedlisberg Feldschützengesellschaft (club ou organisation)
-- Activités : Tir
-- Adresse : Schiessanlage Chapf, 8964 Rudolfstetten
-- Description : Sources: https://vereinsverwaltung.schuetzenportal.ch/Home/ClubLinks https://www.localcities.ch/fr/associations/rudolfstetten-friedlisberg/5237/195188
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=ywtdU9upURlw4BbdBj8PuA
+### Rüdlingen Schiessverein (club ou organisation)
+- Adresse : Rüdlingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=V0NocOZOYdsit1iwUXYubg

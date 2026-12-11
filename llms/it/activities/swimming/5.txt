@@ -1,21 +1,14 @@
 # Nuoto su Ojou: Codici postali 5000-5999: Argovia
 
-> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 65 annunci, ordinati per codice postale.
+> Parte di [Nuoto su Ojou](https://ojou.ch/llms/it/activities/swimming.txt). 67 annunci, ordinati per codice postale.
 
 ### Schwimmbad Schachen, Aarau (luogo)
-- Attività: Nuoto
 - Indirizzo: Schwimmbadstrasse 6, 5000 Aarau
 - Sito web: https://www.freibadschachen.ch/
 - Descrizione: Outdoor pool. Has water slides. 5 pools: 50 m swimming pool Non-swimmer pool Paddling pool Diving pool 40 m pool Sources: https://www.badi-info.ch/a/aarau.html https://www.openstreetmap.org/relation/7886732
 - Su Ojou: https://ojou.ch/it/scheda/?id=_2sOEnFafE5MEVbtsggcZQ
 
-### Synchronschwimmverein Schönenwerd (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Freibad Aarau, Eppenberg-Wöschnau
-- Su Ojou: https://ojou.ch/it/scheda/?id=Y0e87agfgRnOxc7H6tzEQg
-
 ### Aarefisch Schwimmclub (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Sportanlage Alte Kantonsschule, Tellistrasse 80, Aarau
 - Descrizione: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=Z7ERY2Ip7uP6LSbrSiiZaw
@@ -28,7 +21,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=0LHKvIymGqxrWafT75N-kA
 
 ### Schweizerische Lebensrettungsgesellschaft (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Sportanlage Alte Kantonsschule, Tellistrasse 80, Aarau
 - Descrizione: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=As8tSEUZAGNSCug5ifeUmQ
@@ -41,33 +33,32 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=14HO9Rx0JLQ-GUYy5SRzTg
 
 ### Schwimmschule Graf (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Sportanlage Alte Kantonsschule, Tellistrasse 80, Aarau
 - Descrizione: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=goP-YksIQFeIGL9O75hpqw
 
 ### SLRG Sektion Baden-Brugg (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Sportanlage Alte Kantonsschule, Tellistrasse 80, Aarau
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/aarau/5009/69792
 - Su Ojou: https://ojou.ch/it/scheda/?id=w_bWVa4OxCGXZP_pFV-kIA
 
 ### Hallenbad Feld, Schönenwerd (luogo)
-- Attività: Nuoto
 - Indirizzo: Weihermattstrasse 52, 5012 Schönenwerd
 - Sito web: https://www.schoenenwerd.ch/sport
 - Descrizione: Indoor pool. 1 pool: Indoor: 20 m swimming pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/schoenenwerd-hallenbad.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=1qzWC3YEah5TFsoaOG27fg
 
 ### Schwimmbad Schönenwerd (luogo)
-- Attività: Nuoto
 - Indirizzo: Aarestrasse, 5012 Schönenwerd
 - Sito web: https://www.schoenenwerd.ch/sport
 - Descrizione: Outdoor pool. Has water slides. 4 pools: 50 m swimming pool Non-swimmer pool Diving pool Paddling pool Sources: https://www.badi-info.ch/a/schoenenwerd.html https://www.openstreetmap.org/way/191931168
 - Su Ojou: https://ojou.ch/it/scheda/?id=85qQYZp-LlKUAVl9b2BkBQ
 
+### Synchronschwimmverein Schönenwerd (società o organizzazione)
+- Indirizzo: Freibad Aarau, Eppenberg-Wöschnau
+- Su Ojou: https://ojou.ch/it/scheda/?id=Y0e87agfgRnOxc7H6tzEQg
+
 ### Bio Badi Biberstein (luogo)
-- Attività: Nuoto
 - Indirizzo: Schachen 257, 5023 Biberstein
 - Sito web: https://www.biberstein.ch/freizeit/biobadi.html/113
 - Descrizione: Outdoor pool. 2 pools: 25 m pool Paddling pool Sources: https://www.badi-info.ch/a/biberstein.html https://www.openstreetmap.org/relation/3721155
@@ -101,14 +92,12 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=o8noeiJsCHyxq5-bcT41UA
 
 ### Schwimmbad Schmiedrued-Walde (luogo)
-- Attività: Nuoto
 - Indirizzo: Stockacker, 5046 Walde
 - Sito web: https://www.badi-walde.ch/
 - Descrizione: Outdoor pool. 1 pool: Outdoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/schmiedrued-walde.html https://www.openstreetmap.org/way/168347236
 - Su Ojou: https://ojou.ch/it/scheda/?id=sy-uHOAUJGqqtyN4rIAQeQ
 
 ### Freibad Huebmet, Wölflinswil (luogo)
-- Attività: Nuoto
 - Indirizzo: Huebmet, 5063 Wölflinswil
 - Sito web: https://www.woelflinswil.ch/schwimmbad
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 25 m non-swimmer pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/woelflinswil.html https://www.openstreetmap.org/way/202446476
@@ -122,14 +111,12 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=FAMpXtXoKkuK51vR40bPEQ
 
 ### Gartenstrandbad Laufenburg (Baden) (luogo)
-- Attività: Nuoto
 - Indirizzo: Gartenstrandbad Laufenburg (Baden)
 - Sito web: https://www.laufenburg.de/leben-wohnen/ver-entsorgung/gartenstrandbad
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 25 m pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/laufenburg_baden.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=-Htm-nKwhjD1Kgj7b_m1OQ
 
 ### Schwimmbad Laufenburg (luogo)
-- Attività: Nuoto
 - Indirizzo: Giessenweg, 5080 Laufenburg AG
 - Sito web: https://www.laufenburg.ch/sportanlagen/6315
 - Descrizione: Outdoor pool. 4 pools: 50 m swimming pool Non-swimmer pool Diving pool Paddling pool Sources: https://www.badi-info.ch/a/laufenburg.html https://www.openstreetmap.org/way/189085667
@@ -164,7 +151,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=05PY7270x-wYX44OMSPIkQ
 
 ### Freibad Heumatten Windisch (luogo)
-- Attività: Nuoto
 - Indirizzo: Heumatten, 5210 Windisch
 - Sito web: https://www.windisch.ch/freizeit-mobilitaet/freizeit/freizeitaktivitaeten/freibad-heumatten.html/65/
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/windisch.html https://www.openstreetmap.org/way/119928102
@@ -176,42 +162,40 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=A5BoLfYTBYhD9kJgGYyXMg
 
 ### Schwimmbad Villnachern (luogo)
-- Attività: Nuoto
 - Indirizzo: Hauptstrasse 186, 5213 Villnachern
 - Sito web: https://www.brugg.ch/villnachern
 - Descrizione: Outdoor pool. 2 pools: 25 m swimming pool Paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/villnachern.html https://www.openstreetmap.org/relation/2618746
 - Su Ojou: https://ojou.ch/it/scheda/?id=MVSvH6llsquTi5d1px0hwg
 
 ### Schwimmbad Villigen (luogo)
-- Attività: Nuoto
 - Indirizzo: Badstrasse, 5234 Villigen
 - Sito web: https://www.villigen.ch/freizeit/schwimmbad/
 - Descrizione: Outdoor pool. 2 pools: Outdoor: 25 m swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/villigen.html https://www.openstreetmap.org/way/177760339
 - Su Ojou: https://ojou.ch/it/scheda/?id=_QuS_Zfb5KwQjpgnDlLFwQ
 
 ### Schwimmbad Endingen (luogo)
-- Attività: Nuoto
 - Indirizzo: Lochstrasse 11, 5304 Endingen
 - Sito web: https://www.endingen.ch/schwimmbadendingen/7875
 - Descrizione: Outdoor pool. Has water slides. 3 pools: 25 m swimming pool Paddling pool Diving pool Sources: https://www.badi-info.ch/a/endingen.html https://www.openstreetmap.org/node/7779413389
 - Su Ojou: https://ojou.ch/it/scheda/?id=Lr2dGEyt4F_HV-iFd7bxlQ
 
 ### Schwimmbad Döttingen (luogo)
-- Attività: Nuoto
 - Indirizzo: Badstrasse, 5312 Döttingen
 - Sito web: https://www.doettingen.ch/index.php?id=76
 - Descrizione: Outdoor pool. Has water slides. 4 pools: 50 m swimming pool Non-swimmer pool Diving pool Paddling pool Source: https://www.badi-info.ch/a/doettingen.html
 - Su Ojou: https://ojou.ch/it/scheda/?id=_YhdbNjMuJ0dkVkyD75P7Q
 
 ### Schwimmbad Grie Klingnau (luogo)
-- Attività: Nuoto
 - Indirizzo: Widenweg 33, 5313 Klingnau
 - Sito web: https://www.klingnau.ch/gesellschaft/schwimmbad
 - Descrizione: Outdoor pool. Has water slides. 4 pools: 50 m swimming pool Non-swimmer pool Paddling pool Diving pool Sources: https://www.badi-info.ch/a/klingnau.html https://www.openstreetmap.org/way/104542428
 - Su Ojou: https://ojou.ch/it/scheda/?id=hoPCuSW7lIiVjeep-lAtFQ
 
+### Schwimmklub SK 70, Bad Zurzach (società o organizzazione)
+- Indirizzo: Zurzach
+- Su Ojou: https://ojou.ch/it/scheda/?id=pdbv3rYkYV2Q9xVEmKPT9g
+
 ### Schwimmbad Full-Reuenthal (luogo)
-- Attività: Nuoto
 - Indirizzo: Rheinweg 199, 5324 Full-Reuenthal
 - Sito web: https://www.full-reuenthal.ch/sehenswuerdigkeiten/12134
 - Descrizione: Outdoor pool. 2 pools: Outdoor: swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/full-reuenthal.html https://www.openstreetmap.org/way/175840418
@@ -224,26 +208,13 @@
 - Descrizione: Outdoor pool. Has water slides. 3 pools: Outdoor: 50 m pool Outdoor: diving pool Outdoor: paddling pool Classes mentioned: swimming lessons, aqua fitness, and scuba diving. Sources: https://www.badi-info.ch/a/bad-zurzach.html https://www.openstreetmap.org/way/212712613
 - Su Ojou: https://ojou.ch/it/scheda/?id=YOKs-qwxc0NlkRJv0x7XpA
 
-### Schwimmklub SK 70, Bad Zurzach (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Zurzach
-- Su Ojou: https://ojou.ch/it/scheda/?id=pdbv3rYkYV2Q9xVEmKPT9g
-
 ### Hallen- und Freibad Baden – Terrassenbad (luogo)
-- Attività: Nuoto
 - Indirizzo: Pfisterstrasse 1, 5400 Baden
 - Sito web: https://www.baden.ch/hallenbad
 - Descrizione: Indoor and outdoor pools. Has water slides. 6 pools: Outdoor: 50 m swimming pool Outdoor: 60 m wave pool Outdoor: 10 m diving pool Outdoor: paddling pool Indoor: 25 m swimming pool, 28°C Indoor: paddling pool, 32°C Sources: https://www.badi-info.ch/a/baden-terrassenbad.html https://www.openstreet...
 - Su Ojou: https://ojou.ch/it/scheda/?id=ftlXn2Tt-3zpKNdV86JP4g
 
-### SC Tägi Wettingen, Schwimmclub (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Schwimmbad Baden, Pfisterstrasse 1, Wettingen
-- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80936
-- Su Ojou: https://ojou.ch/it/scheda/?id=m5KE7Mc6SQJaeCFHbHwP3g
-
 ### Schwimmclub Baden (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Schwimmbad Baden, Pfisterstrasse 1, Baden
 - Su Ojou: https://ojou.ch/it/scheda/?id=sKZHBCKTqPRNWeSs5z4gPA
 
@@ -254,6 +225,11 @@
 - Descrizione: Indoor and outdoor pools. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: paddling pool Indoor: 25 m swimming pool Indoor: non-swimmer pool Classes mentioned: aqua fitness. Sources: https://www.badi-info.ch/a/nussbaumen-obersiggenthal.html https://www.openstreetmap.org/way/1685118...
 - Su Ojou: https://ojou.ch/it/scheda/?id=dpQeXiYWZbTc3-WGp_08xg
 
+### SC Tägi Wettingen, Schwimmclub (società o organizzazione)
+- Indirizzo: Schwimmbad Baden, Pfisterstrasse 1, Wettingen
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/wettingen/5141/80936
+- Su Ojou: https://ojou.ch/it/scheda/?id=m5KE7Mc6SQJaeCFHbHwP3g
+
 ### Schwimmbad Tägi, Wettingen (luogo)
 - Attività: Nuoto, Acquagym
 - Indirizzo: Tägerhardstrasse 122, 5430 Wettingen
@@ -262,7 +238,6 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=5zxPixZma9okIS_eAu9PLQ
 
 ### Schwimmclub Tägi Wettingen (società o organizzazione)
-- Attività: Nuoto
 - Indirizzi: Hardstrasse 40b, 5430 Wettingen; Tägerhardstrasse 122, 5430 Wettingen
 - Sito web: https://www.sc-taegi.ch/
 - Descrizione: Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://www.localcities.ch/fr/associations/wettingen/5141/80936 https://www.sc-taegi.ch/de/kontakt/ http://www.sc-taegi.ch/
@@ -276,34 +251,29 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=bHxHMRJbZbKak59j-Ahmdw
 
 ### Schwimmschule Limmattal (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Schwimmbad Würenlos, Würenlos
 - Sito web: http://www.schwimmschule-limmattal.ch/
 - Descrizione: Sources: https://www.wuerenlos.ch/freizeit/vereine/
 - Su Ojou: https://ojou.ch/it/scheda/?id=c-M87KSksm31im1xVzLWMQ
 
 ### Aquazone (luogo)
-- Attività: Nuoto
 - Indirizzo: Mutschellenstrasse 2, 5454 Bellikon
 - Sito web: https://www.rehabellikon.ch/freizeitangebot/
 - Descrizione: Outdoor pool. Sources: https://www.openstreetmap.org/way/1190809077 https://www.openstreetmap.org/way/1190367959
 - Su Ojou: https://ojou.ch/it/scheda/?id=APNshZWoXJTThBEisLW6Fg
 
 ### Schwimmbad Mellikon (luogo)
-- Attività: Nuoto
 - Indirizzo: Hueb 1, 5465 Mellikon
 - Sito web: http://www.mellikon.ch/de/aktuelles/aktuellesinformationen/
 - Descrizione: Outdoor pool. 1 pool: 25 m swimming pool Sources: https://www.badi-info.ch/a/mellikon.html https://www.openstreetmap.org/node/2731039644
 - Su Ojou: https://ojou.ch/it/scheda/?id=Wdus1pV6qLwesyyvcxbAEQ
 
 ### Badi Kaiserstuhl (luogo)
-- Attività: Nuoto
 - Indirizzo: Im Gut 1, 5466 Kaiserstuhl
 - Descrizione: Outdoor pool. 1 pool: Outdoor: swimming pool Sources: https://www.badi-info.ch/a/kaiserstuhl.html https://www.openstreetmap.org/way/125311041
 - Su Ojou: https://ojou.ch/it/scheda/?id=ctRdj09PQmrWp48CrKBmtA
 
 ### Schwimmbad Fisibach (luogo)
-- Attività: Nuoto
 - Indirizzo: Hauptstrasse, 5467 Fisibach
 - Sito web: https://www.fisibach.ch/badifisibach/3311
 - Descrizione: Outdoor pool. 2 pools: 20 m swimming pool Paddling pool Sources: https://www.badi-info.ch/a/fisibach.html https://www.openstreetmap.org/way/470343705
@@ -317,27 +287,23 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=Xu2rC5K8kgiX0s3VqT-e8A
 
 ### Schwimmclub Region Bremgarten (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Hallenbad, Mellingen
 - Descrizione: Sources: https://www.mellingen.ch/freizeit/vereine-institutionen.html/173
 - Su Ojou: https://ojou.ch/it/scheda/?id=BBTu_4L73K_gRldE1WNSmA
 
 ### Schwimmbad Lenzburg (luogo)
-- Attività: Nuoto
 - Indirizzo: Seonerstrasse 25, 5600 Lenzburg
 - Sito web: https://www.lenzburg.ch/sportanlagen/31456
 - Descrizione: Outdoor pool. Has water slides. 5 pools: 50 m swimming pool Swimming pool Non-swimmer pool Diving pool Paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/lenzburg.html https://www.openstreetmap.org/way/196934673
 - Su Ojou: https://ojou.ch/it/scheda/?id=zsXd_ag36RFlkDI16JldSw
 
 ### Schüwo Park Wohlen – das Freibad (luogo)
-- Attività: Nuoto
 - Indirizzo: Sorenbühlweg 44, 5610 Wohlen
 - Sito web: https://www.schuewo-park.ch/
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 50 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Outdoor: diving pool Sources: https://www.badi-info.ch/a/wohlen.html https://www.openstreetmap.org/way/87690967
 - Su Ojou: https://ojou.ch/it/scheda/?id=hXfxix6k8IHoOfhraadydw
 
 ### Schwimmbad Villmergen (luogo)
-- Attività: Nuoto
 - Indirizzo: Dorfmattenstrasse 58, 5612 Villmergen
 - Sito web: https://www.villmergen.ch/aemter/770
 - Descrizione: Outdoor pool. Has water slides. 4 pools: Outdoor: 25 m swimming pool Outdoor: non-swimmer pool Outdoor: paddling pool Outdoor: diving pool Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/villmergen.html
@@ -351,23 +317,26 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=se9ALmGMFY1_4Jujkp9DWA
 
 ### SCRB Schwimm-Club Region Bremgarten (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Hallenbad Isenlauf, Badstrasse 7, Bremgarten (AG)
 - Su Ojou: https://ojou.ch/it/scheda/?id=mLdtvpeq4sbVoC1UpNuWwA
 
+### SLRG (Schweizerische Lebensrettungsgesellschaft) (società o organizzazione)
+- Indirizzo: Schwimmbad Muri, Boswil
+- Sito web: https://slrg-freiamt-reusstal.ch/
+- Descrizione: Sources: https://www.boswil.ch/freizeit/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=Ay9yx1SkXHg_QZnmZROamw
+
 ### Schwimmbad Muri (luogo)
-- Attività: Nuoto
 - Indirizzo: Talstrasse, Postfach 336, 5630 Muri
 - Sito web: https://www.badimuri.ch/
 - Descrizione: Outdoor pool. Has water slides. 3 pools: 50 m swimming pool 25 m pool Non-swimmer pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/muri.html https://www.openstreetmap.org/way/585980602
 - Su Ojou: https://ojou.ch/it/scheda/?id=ugMP88QloDs9J4qL23aCgg
 
-### SLRG (Schweizerische Lebensrettungsgesellschaft) (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Schwimmbad Muri, Boswil
-- Sito web: https://slrg-freiamt-reusstal.ch/
-- Descrizione: Sources: https://www.boswil.ch/freizeit/vereine
-- Su Ojou: https://ojou.ch/it/scheda/?id=Ay9yx1SkXHg_QZnmZROamw
+### SLRG Sektion Freiamt-Reusstal (società o organizzazione)
+- Indirizzo: Beinwil (Freiamt)
+- Sito web: https://slrg-freiamt-reusstal.ch/training/
+- Descrizione: Sources: https://www.beinwil.ch/kultur-und-leben/vereine
+- Su Ojou: https://ojou.ch/it/scheda/?id=831KwyUuA7KO82sela2R2g
 
 ### Hallenbad Seon (luogo)
 - Attività: Nuoto, Acquagym
@@ -377,18 +346,15 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=fMbnqR4mfaLqg64tHBqdyA
 
 ### Schweiz. Lebensrettungsgesellschaft Sektion Hallwilersee (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Strandbad Beinwil am See, Beinwil am See
 - Descrizione: Sources: https://www.beinwilamsee.ch/freizeit/vereine.html/240
 - Su Ojou: https://ojou.ch/it/scheda/?id=85PHnEWXonEiUZWUlHjocg
 
-### Schwimmen für alle Reinach (Reinach (AG) AG) (società o organizzazione)
-- Attività: Nuoto
-- Indirizzo: Strandbad Beinwil am See, Reinach (AG)
-- Su Ojou: https://ojou.ch/it/scheda/?id=Bmig3gpylG-do8s3HwGGMQ
+### SLRG Sektion Aarau (società o organizzazione)
+- Indirizzo: Gränichen
+- Su Ojou: https://ojou.ch/it/scheda/?id=FrxuXrke5T8THk06cEjxvQ
 
 ### Freibad Hofmatt Dürrenäsch (luogo)
-- Attività: Nuoto
 - Indirizzo: Hofmatt, 5724 Dürrenäsch
 - Descrizione: Outdoor pool. 2 pools: Outdoor: swimming pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/duerrenaesch.html https://www.openstreetmap.org/way/202709288
 - Su Ojou: https://ojou.ch/it/scheda/?id=bLiDCXQHS8cx5U50pkeLBg
@@ -401,16 +367,18 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=K1FOL6tlHJKE2KY1orMiYQ
 
 ### Regionales Schwimmbad (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Regionales Schwimmbad mittl. Wynental, Unterkulm
 - Sito web: https://www.badi-mittlereswynental.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=py-B_WDVPUtxoptSFAVfsQ
 
 ### SLRG Sektion Hallwilersee (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Regionales Schwimmbad mittl. Wynental, Oberkulm
 - Descrizione: Sources: https://www.localcities.ch/fr/associations/oberkulm/5385/88240
 - Su Ojou: https://ojou.ch/it/scheda/?id=uzZQTvnZK2Bk5sXkSbx3vg
+
+### Schwimmen für alle Reinach (Reinach (AG) AG) (società o organizzazione)
+- Indirizzo: Strandbad Beinwil am See, Reinach (AG)
+- Su Ojou: https://ojou.ch/it/scheda/?id=Bmig3gpylG-do8s3HwGGMQ
 
 ### Freibad und Hallenbad Menziken (luogo)
 - Attività: Nuoto, Acquagym
@@ -420,13 +388,11 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=SLqAGoTvXvJdRMU44WVF6Q
 
 ### SLRG Rettungsschwimmer, Sektion Hallwilersee (società o organizzazione)
-- Attività: Nuoto
 - Indirizzo: Schwimmbad Menziken, Menziken
 - Descrizione: Sources: https://www.menziken.ch/freizeit-dorfleben/vereine-a-z.html/238
 - Su Ojou: https://ojou.ch/it/scheda/?id=kvWNHCdmzOMcL7LW7laFcA
 
 ### Schwimmbad Kölliken (luogo)
-- Attività: Nuoto
 - Indirizzo: Risigasse 21, 5742 Kölliken
 - Sito web: https://www.koelliken.ch/freizeit/freizeit-und-sportanlagen/schwimmbad.html/66
 - Descrizione: Outdoor pool. Has water slides. 4 pools: 50 m swimming pool Diving pool Non-swimmer pool Paddling pool Sources: https://www.badi-info.ch/a/koelliken.html https://www.openstreetmap.org/way/97980792

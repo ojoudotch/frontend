@@ -1,76 +1,109 @@
 # Basketball auf Ojou: Postleitzahlen 4000-4999: Basel und Solothurn
 
-> Teil von [Basketball auf Ojou](https://ojou.ch/llms/de/activities/basketball.txt). 13 Einträge, nach Postleitzahl sortiert.
+> Teil von [Basketball auf Ojou](https://ojou.ch/llms/de/activities/basketball.txt). 23 Einträge, nach Postleitzahl sortiert.
 
 ### Basketballclub Arlesheim (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Basel
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/basel/3681/42052
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=AJbHxAF8yIz6k73cHdHU7Q
 
 ### BBC Basel-Stadt (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Basel
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SoWUKCK5iRob906iYw9sdQ
 
 ### Dudes Basketball Basel (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Basel
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=RC8kbuk1bQOTA18MpNfaCA
 
 ### SC Uni Basel Basket (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Basel
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Otm0MZZDSuw66Ykhp2o60A
 
 ### Basketball-Club Allschwil (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Allschwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/allschwil/3709/44448
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VWzfIzrG40UovnfrmghF6g
 
 ### CVJM-Birsfelden Basketball (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Sporthalle Birsfelden, Birsfelden
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/birsfelden/3697/45140
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=nWEPrPFeeuiAhrs4uBGuwA
 
 ### Starwings Basket Regio Basel (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Sporthalle Birsfelden, Birsfelden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_gHJTDlND4mL7CF-y0Qmsw
 
+### Basel Que Si (Verein oder Organisation)
+- Adresse: Muttenz
+- Beschreibung: Sources: https://www.basketplan.ch/findAllLeagueHoldings.do?seasonId=31
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=1ZTRw5f6bSWsMZVnmQhfrA
+
+### TV Muttenz Basket (Verein oder Organisation)
+- Aktivitäten: Turnen, Basketball
+- Adresse: Muttenz
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=PAaaL8ZMkF9Cmcdp4K1GeQ
+
+### Basketball-Club Pratteln (Verein oder Organisation)
+- Adresse: Pratteln
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Xd3Wgj6xy96l1EMMwvJiCA
+
+### Basketball-Club BCM (Verein oder Organisation)
+- Adresse: Münchenstein
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/munchenstein/3741/46096
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=6p69uEJlRsGrZB7Hes_W-g
+
 ### Basketballclub (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Arlesheim
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/arlesheim/3773/226830
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mhW7f7CHeFYyoxTT7fvAzw
 
 ### CVJM Riehen Basketballabteilung (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Arlesheim
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jhYpBx7EZnug9AY8MnpELw
 
-### Basketball-Club Pratteln (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Pratteln
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/pratteln/3857/45580
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Xd3Wgj6xy96l1EMMwvJiCA
+### Basketball Club Laufen (Verein oder Organisation)
+- Adresse: Laufen
+- Beschreibung: Sources: https://www.laufen-bl.ch/leben/sport-freizeit-kultur/vereine.html/252
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jdzrlPJA18hPx6AUvJn0WA
+
+### Basketballclub Laufen (Verein oder Organisation)
+- Adresse: Laufen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A4-Hb-TXbyt2ACKlYVnqPA
+
+### BBC Laufen (Verein oder Organisation)
+- Adresse: Laufen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zUE2dO1iCMcmjXLC8sGExQ
+
+### TV Magden Basketballsektion (Verein oder Organisation)
+- Aktivitäten: Turnen, Basketball
+- Adresse: Magden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cLKoVtwnTAHR-ZGZLphuww
+
+### Liestal Basket 44 (Verein oder Organisation)
+- Adresse: Liestal
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/liestal/3833/52092
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yEvCw-j_raEJTz5SoFLdjA
+
+### Basketballclub Oberdorf BL (Verein oder Organisation)
+- Adresse: Diegten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4DlNr62e14vFRw8I8L2Jag
+
+### Basketballclub Gelterkinden (Verein oder Organisation)
+- Adresse: Gelterkinden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LpjHT6erZKzR_dklT1ShPQ
 
 ### BC Olten-Zofingen (Basketball) (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Olten
 - Website: http://www.bc-olten-zofingen.ch/
 - Beschreibung: Sources: https://olten.campuscloud.ch/public/spacePublic_olten/vereinsportal/sportangebot_liste.asp
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=YKbPkk6Y6MaPqSJ69K7ryA
 
+### Basketballclub Aarburg (Verein oder Organisation)
+- Adresse: Oftringen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=E3HCZWfVVXR0nd0A-aF3bw
+
 ### Basketball-Club Olten Zofingen (Verein oder Organisation)
-- Aktivitäten: Basketball
 - Adresse: Zofingen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/zofingen/5741/65408
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mg9_avMriE8PRnqaHERUIg
-
-### Basketballclub Aarburg (Verein oder Organisation)
-- Aktivitäten: Basketball
-- Adresse: Oftringen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=E3HCZWfVVXR0nd0A-aF3bw

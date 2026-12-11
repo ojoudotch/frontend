@@ -1,159 +1,60 @@
 # Tennis auf Ojou: Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis (Teil 2 von 2)
 
-> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 89 Einträge, nach Postleitzahl sortiert.
-
-### Centre de Tennis Bulle CTB SA (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Rue du Stade 50, 1630 Bulle
-- Website: https://www.centretennisbulle.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/973/centre-de-tennis-bulle-ctb-sa.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=T8QQZhR6niSq0vpr2B80Kg
-
-### TC Bulle (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Bulle
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Y2q4pwEmjGC0Xq_LGKsvkg
-
-### TC Broc (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Plaine des Marches, 1636 Broc
-- Website: https://www.tcbroc.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1157/tc-broc.html https://www.localcities.ch/fr/associations/broc/2885/3916
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=lntwGPxNdnfSWNh_kHGYZw
-
-### Tennis-club de Broc (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Broc
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/broc/2885/3916
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=KCiWbf9Jr2n0IDyif-GPhg
-
-### TC Charmey (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Riau de la Maula 1, 1637 Charmey
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/437/tc-charmey.html https://val-de-charmey.ch/loisirs-et-sports/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=3P97vZaoEq6UNrhOBVSR8g
-
-### Tennis Club Chamey (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Val-de-Charmey
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=fAgtgC0CYBdi5NdnENWSqw
-
-### Tennis Club Charmey (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Val-de-Charmey
-- Website: https://tccharmey.com/tarifs/
-- Beschreibung: Sources: https://val-de-charmey.ch/loisirs-et-sports/societes-locales/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=HAmVbYPoAUlEq_kiUfVsTA
-
-### Tennis-Club Corbières (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Corbières
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2lxs0g_O32kIspcdA1aKCA
-
-### TC Château-d Oex (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Château-d'Oex
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=X6nHrZz7-XVH0a6ksWJrxg
-
-### Tennis Club Glâne Sud (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Ursy
-- Website: http://www.tcglanesud.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/ursy/2821/289970 https://www.ursy.ch/vie-locale/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=1et_uW-5VJ6ixNsbjeP-Tw
-
-### Centre Tennis Romont (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Route de Masssonnens 3, 1680 Romont
-- Website: https://tennis-romont.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/47/centre-tennis-romont.html http://www.tennis-romont.ch
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=G5jQz1X79fTw2DL0J3kn-g
+> Teil von [Tennis auf Ojou](https://ojou.ch/llms/de/activities/tennis.txt). 85 Einträge, nach Postleitzahl sortiert.
 
 ### TC Romont FR (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: La Vignetta 1, 1680 Romont FR
 - Website: http://www.tennisclubromont.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/752/tc-romont-fr.html https://www.localcities.ch/fr/associations/romont-fr/2805/4736
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dUX_KwOnh4eE6H3KqrUQwQ
 
+### Tennis Club Romont - TCR (membre USR) (Verein oder Organisation)
+- Adresse: Romont (FR)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/romont-fr/2805/4736
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=HEZIYjTSywjSAXUke1Z-pA
+
 ### TC Groupe E (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: Promenade du Barrage 4, 1700 Fribourg; Padel Parc, Granges-Paccot
 - Website: https://tcgroupe-e.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1134/tc-groupe-e.html http://www.tcgroupe-e.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=N_WlKYfnDlzohTD0_XJWCw
 
 ### TC Ste-Croix/Fribourg (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Antoine-de-Saint-Exupéry 4, 1700 Fribourg
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/882/tc-ste-croix-fribourg.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=fARiL9OxHRIVBj5PtoVuIw
 
 ### Tennis club Groupe E (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis-club Groupe E, Fribourg
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qgm59Ys7gXpv2IXRo2ZbUQ
 
-### Tennis club Givisiez (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Avenue Jean-Paul II 11, Givisiez
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0IT9IrGwhuR-Ks9eKdAN_w
-
-### Tennis-Club Givisiez (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Avenue Jean-Paul II 11, Givisiez
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=J5GOsJVmp5I20Iycni9zjQ
+### Tennisklub Plasselb (Verein oder Organisation)
+- Adresse: Plaffeien
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/plaffeien/3161/5744
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zBvq4kvtWqV0tVw5pIQmww
 
 ### Tennis-Club Verdilloud (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Corminboeuf
 - Website: http://www.tcverdilloud.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/corminboeuf/2969/5948 https://corminboeuf.ch/loisirs-securite/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6qDOKmYmxS00U3KNwOZRZg
 
 ### Tennis Club Marly TCM (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Pro Tennis Marly, Route de Corbaroche 60, Marly
 - Website: https://www.tennismarly.ch/
 - Beschreibung: Sources: https://www.marly.ch/sports
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=TEX-RG9XC2p4dqgExvJdlQ
 
 ### TC Plasselb und Umgebung (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sageboden 60, 1737 Plasselb
 - Website: https://www.tcplasselb.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1214/tc-plasselb-und-umgebung.html https://www.localcities.ch/fr/associations/plaffeien/3161/5744
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iC8o3TlJjl9yMhRV1mF6NA
 
-### Footballtennis Villars-sur-Glâne (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Villars-sur-Glâne
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2st4NAta3YtDqfKiavUnew
-
-### TC Aiglon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Villars-sur-Glâne
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xds3qF0Njn8oK6WHcQxgLQ
-
 ### TC Neyruz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Centre sports et loisirs "Les Simon", Neyruz (FR)
 - Beschreibung: Sources: https://www.neyruz.ch/vivre-a-neyruz/societes-sportives
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jlvCN10XKtFHHLa-OMRGOw
-
-### TC Givisiez (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Rte de l'Epinay 5, 1762 Givisiez
-- Website: https://www.tcgivisiez.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/94/tc-givisiez.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-Jngv95YZBsJEkLrrzs6Lw
-
-### Centre Tennis Agy (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Route des Grives 1, 1763 Granges-Paccot
-- Website: https://tennis-agy.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/45/centre-tennis-agy.html https://tennis-agy.ch/location-materiel/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=_wx39LXM5rtNHIxraoGUlQ
 
 ### Foot-Tennis Club Piamont (Verein oder Organisation)
 - Aktivitäten: Fussball, Tennis
@@ -166,75 +67,95 @@
 - Adresse: Prez
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oo7sUlEe2tXxcTx6Z2v27A
 
+### Footballtennis Villars-sur-Glâne (Verein oder Organisation)
+- Adresse: Villars-sur-Glâne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2st4NAta3YtDqfKiavUnew
+
+### TC Aiglon (Verein oder Organisation)
+- Adresse: Villars-sur-Glâne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xds3qF0Njn8oK6WHcQxgLQ
+
+### TC Givisiez (Verein oder Organisation)
+- Adresse: Rte de l'Epinay 5, 1762 Givisiez
+- Website: https://www.tcgivisiez.ch/
+- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/94/tc-givisiez.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-Jngv95YZBsJEkLrrzs6Lw
+
+### Tennis club Givisiez (Verein oder Organisation)
+- Adresse: Avenue Jean-Paul II 11, Givisiez
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0IT9IrGwhuR-Ks9eKdAN_w
+
+### Tennis-Club Givisiez (Verein oder Organisation)
+- Adresse: Avenue Jean-Paul II 11, Givisiez
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=J5GOsJVmp5I20Iycni9zjQ
+
+### Centre Tennis Agy (Verein oder Organisation)
+- Adresse: Route des Grives 1, 1763 Granges-Paccot
+- Website: https://tennis-agy.ch/
+- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/45/centre-tennis-agy.html https://tennis-agy.ch/location-materiel/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_wx39LXM5rtNHIxraoGUlQ
+
 ### TC Grolley (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: 1772 Grolley
 - Website: http://www.tcgrolley.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/916/tc-grolley.html https://www.localcities.ch/fr/associations/grolley-ponthaux/8973/224162 http://www.tcgrolley.ch/contact
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SyWxu5d30VQFp7IkEtv27Q
 
 ### Tennis Club Grolley (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Grolley, Grolley-Ponthaux
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/grolley-ponthaux/8973/224162
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=z3664Fv6n4YOnOQ35QDsOg
 
+### TC Valeyres sous Montagny (Verein oder Organisation)
+- Adresse: Montagny (FR)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=XeJFLqLL25VXVIkvVkmCtA
+
+### TC Nestlé (Verein oder Organisation)
+- Adresse: Chardonne
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=J_BBCRg_uTnRS46lnc857Q
+
 ### Club Veveysan de Tennis/C.V.T (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: La Veyre-Derey, 1806 St-Légier
 - Website: http://cvtennis.ch/club/le-club/bienvenue
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/691/club-veveysan-de-tennis-cvt.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=I0ev14ZlXFLsO1gqxSNX_g
 
 ### TC Bellaria (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Bellaria, La Tour-de-Peilz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1ZkF1b-KWxa55fMSqVNlVQ
 
 ### TC Desa La-Tour-de-Peilz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Bellaria, La Tour-de-Peilz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=x6uA2xYsOD8DF3LaOdjIyg
 
-### TC Nestlé (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Chardonne
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=J_BBCRg_uTnRS46lnc857Q
-
 ### Montreux Tennis-Club (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: 1820 Montreux
 - Website: https://montreux-tennis-club.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1109/montreux-tennis-club.html https://montreux-tennis-club.ch/le-club
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qEQJ_WGzf5Z5FUvFw3Hkbg
 
 ### Montreux Tennis-Club MTC (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Montreux
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vzT7R4IUXELp-ZMtsiJLNw
 
 ### TC Villeneuve (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Villeneuve (VD)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ME2FLF6ZCpdeORD0wTDD8g
 
-### TC Aigle (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Aigle
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=pedFcCLM0BAngMYINcyQFQ
-
 ### TC Leysin (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Route de la Cité 27, 1854 Leysin
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/144/tc-leysin.html https://leysin.ch/local/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=uyFOPSSEkgKlUqsTtUSEjQ
 
 ### Tennis club Leysin (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Leysin
 - Website: http://www.tcleysin.com/
 - Beschreibung: Sources: https://leysin.ch/local/societes-locales/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=V755I-jbCwLFuvBxs_0EIg
+
+### TC Aigle (Verein oder Organisation)
+- Adresse: Aigle
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pedFcCLM0BAngMYINcyQFQ
 
 ### Tennis Padel Club Aigle (Verein oder Organisation)
 - Aktivitäten: Tennis, Padel
@@ -243,76 +164,20 @@
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1209/tennis-padel-club-aigle.html https://tcaigle.ch/contact/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=UaQKTPSktPI4awVovzWpzA
 
+### Tennis-club de La Forclaz (Verein oder Organisation)
+- Adresse: Ormont-Dessous
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=hTwaCngyppPYB-YPfXE44g
+
+### Tennis club Les Diablerets (Verein oder Organisation)
+- Adresse: Ormont-Dessus
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NMdkEtLXJiwZszmGlnNcvQ
+
 ### TC Les Diablerets (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Parc des Sports, 1865 Les Diablerets
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/809/tc-les-diablerets.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=scf1eM33K6e3UlN0qvFKTQ
 
-### Tennis club Les Diablerets (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Ormont-Dessus
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=NMdkEtLXJiwZszmGlnNcvQ
-
-### Tennis-club de La Forclaz (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Ormont-Dessous
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=hTwaCngyppPYB-YPfXE44g
-
-### TC Monthey (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennis Club Monthey, Avenue du Simplon 28, Monthey
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/monthey/8085/290730
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=N9aqYjw-m7hZy5igXoh6nA
-
-### TC Val d'Illiez (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Val-d'Illiez
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=xqTa64pgbizADjJa5zgaAg
-
-### TC Champéry (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Palladium, 1874 Champéry
-- Website: http://tc-champery.ch/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1053/tc-champery.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=cdldUgfCg55-rzZLQoOoGw
-
-### Tennis club Champéry (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Champéry
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SBKeYWmmPbwbUmWKHYO7rw
-
-### TC Morgins (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: TC Morgins, Route de France 35, Troistorrents
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0e3nvTo7RSp1baOWHOxqig
-
-### TC Bex (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Chemin du Pré de la Cible, Bex
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=DdKMTf9LPM4pG6gs8p_4Eg
-
-### Centre des Sports de Villars SA (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Rte du Col de la Croix, 1884 Villars/Ollon
-- Website: https://www.alpesvaudoises.ch/fr/Z70/villars/centre-des-sports-villars
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/754/centre-des-sports-de-villars-sa.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=z7L841nZ28Ua0bonH5K0iA
-
-### TC Villars-Gryon (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Tennis de Villars, Les Rochegrises 2, Gryon
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IaeKICQX2Jj_B6If8yGZ7g
-
-### TC St-Maurice (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Chemin des Marais, 1890 St-Maurice
-- Website: https://www.tcst-maurice.com/
-- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/658/tc-st-maurice.html https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5f_t0w8hHXZg_NafbzLvWQ
-
 ### TC Collombey-Muraz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis Club Collombey-Muraz, Collombey-Muraz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=xjZd_HnB-LoXU3WxiSJeag
 
@@ -322,201 +187,226 @@
 - Beschreibung: Sources: https://www.collombey-muraz.ch/commune/clubs-sportifs-166.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=FVg7DEG6BaxK9DFnlTPbWw
 
+### TC Monthey (Verein oder Organisation)
+- Adresse: Tennis Club Monthey, Avenue du Simplon 28, Monthey
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/monthey/8085/290730
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=N9aqYjw-m7hZy5igXoh6nA
+
+### TC Morgins (Verein oder Organisation)
+- Adresse: TC Morgins, Route de France 35, Troistorrents
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0e3nvTo7RSp1baOWHOxqig
+
+### TC Val d'Illiez (Verein oder Organisation)
+- Adresse: Val-d'Illiez
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=xqTa64pgbizADjJa5zgaAg
+
+### TC Champéry (Verein oder Organisation)
+- Adresse: Palladium, 1874 Champéry
+- Website: http://tc-champery.ch/
+- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1053/tc-champery.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cdldUgfCg55-rzZLQoOoGw
+
+### Tennis club Champéry (Verein oder Organisation)
+- Adresse: Champéry
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SBKeYWmmPbwbUmWKHYO7rw
+
+### TC Bex (Verein oder Organisation)
+- Adresse: Chemin du Pré de la Cible, Bex
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=DdKMTf9LPM4pG6gs8p_4Eg
+
+### TC Villars-Gryon (Verein oder Organisation)
+- Adresse: Tennis de Villars, Les Rochegrises 2, Gryon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IaeKICQX2Jj_B6If8yGZ7g
+
+### Centre des Sports de Villars SA (Verein oder Organisation)
+- Adresse: Rte du Col de la Croix, 1884 Villars/Ollon
+- Website: https://www.alpesvaudoises.ch/fr/Z70/villars/centre-des-sports-villars
+- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/754/centre-des-sports-de-villars-sa.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=z7L841nZ28Ua0bonH5K0iA
+
+### TC St-Maurice (Verein oder Organisation)
+- Adresse: Chemin des Marais, 1890 St-Maurice
+- Website: https://www.tcst-maurice.com/
+- Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/658/tc-st-maurice.html https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5f_t0w8hHXZg_NafbzLvWQ
+
+### Tennis-Club St-Maurice (Verein oder Organisation)
+- Adresse: Saint-Maurice
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/saint-maurice/8197/290858 https://www.saint-maurice.ch/tourisme/societes-locales-1130.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=P_RygdBKDB27AjKK7jA-Fw
+
 ### TC Vouvry (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Vouvry
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jnzGUvCTo7Ey2VECEk1fKg
 
 ### TC Port-Valais (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Port-Valais
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/port-valais/8097/290906
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2tDISh_f_NG6cpyhY1oDDA
 
 ### Tennis-Club Port-Valais (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Port-Valais
 - Beschreibung: Sources: https://www.port-valais.ch/fr/societes-locales-1904.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=akfCHBTfD4Kr34gUf8xJDg
 
 ### Tennis Club (Dorénaz) (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Dorénaz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0asJ1y2eAy6fl4iYzscIkQ
 
-### TC Chamoson (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Chamoson
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=19hBdxhqnuvgQVLbyrFMYA
-
 ### TC Martigny (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Tennis-Club Martigny, Martigny
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=no7FzZS6NGEGlE4ZgmS5VQ
 
-### Tennis Club Bovernier (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Bovernier
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bovernier/8041/305091
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2OMyU1836URC3D773Odxzg
-
 ### TC Fully (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: Rue des sports 3, 1926 Fully; Rue Saint-Ours 35, 1926 Fully
 - Website: http://www.tcfully.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/344/tc-fully.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mNfVIpY09VT3BZfkfl9PUA
 
 ### Tennis club Fully (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Fully
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pozGbgRnNOVDGq7MVwxQkw
 
+### Tennis Club Bovernier (Verein oder Organisation)
+- Adresse: Bovernier
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bovernier/8041/305091
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2OMyU1836URC3D773Odxzg
+
+### TC Verbier-Bagnes (Verein oder Organisation)
+- Adresse: Centre Sportif de Verbier, Val de Bagnes
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QmWhp3nKox9u9ZWoUFF1sA
+
 ### TC Val de Bagnes (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Rue du centre sportif 34, 1936 Verbier
 - Website: https://tcvb.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/275/tc-val-de-bagnes.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pI-tQd_zY_4yYvxXxz6vrg
 
-### TC Verbier-Bagnes (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Centre Sportif de Verbier, Val de Bagnes
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=QmWhp3nKox9u9ZWoUFF1sA
+### TC Orsières (Verein oder Organisation)
+- Adresse: Orsières
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vNhg-6lfKFy0HYQhs0OkYA
+
+### Tennis-Club Orsières (Verein oder Organisation)
+- Adresse: Orsières
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JxqTGMPV5xYXU_1vOSeMiA
 
 ### Centre de Sports et Loisirs les Iles Sàrl (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adressen: 1950 Sion; les Iles Sàrl, 1950 Sion
 - Website: http://www.loisiles.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1057/centre-de-sports-et-loisirs-les-iles-sarl.html https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/346/tc-les-iles.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4sexI_S4kpYjZb_yYiOhNQ
 
 ### TC Bramois (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sion
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EpfjaZ4c8an8Pp7pjmjobQ
 
 ### TC Gravelone (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Ch. de l´Agasse 11, 1950 Sion
 - Website: https://www.tcgravelone.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/78/tc-gravelone.html https://www.tcgravelone.ch/terrains
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QLN30ZLpjyd89pOVeCHz2w
 
 ### TC Valère Sion (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sion
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9tsQgBWJZNHH_dwgNZxupA
 
 ### TC Veyras (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sion
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zN3byNUyWviRIpv2r_gbGw
 
 ### Tennis Club Gravelone Sion (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sion
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/sion/8261/290006
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=tsVQ7_VdgqedKSqwOhkTgA
 
 ### Tennis club Les Iles (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Sion
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=K8RFB-zjFX-3YNI5DotrJQ
 
+### TC Chamoson (Verein oder Organisation)
+- Adresse: Chamoson
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=19hBdxhqnuvgQVLbyrFMYA
+
 ### TC Ardon (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Rue des Collonges, 1957 Ardon
 - Website: http://www.tcardon.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/857/tc-ardon.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LzEsxEDdDtlnraoVfVdTtQ
 
 ### Tennis-Club d'Ardon (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Ardon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_Jg0N06bojVMbfZI0NN-8Q
 
+### TC St-Léonard (Verein oder Organisation)
+- Adresse: Saint-Léonard
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0umAIqf_cc2dYGRFQTf_yA
+
+### TC Nax (Verein oder Organisation)
+- Adresse: Mont-Noble
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vbmLIPjMoNDuHKgtyUJtEQ
+
+### Tennis Club Nax (Verein oder Organisation)
+- Adresse: Mont-Noble
+- Website: http://www.tcnax.ch/
+- Beschreibung: Sources: https://www.mont-noble.ch/vie-locale/societes-locales
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=k3R4SEc0ohntgpRXSdgI8g
+
 ### TC Châteauneuf Conthey (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Chateauneuf Conthey, 1964 Conthey
 - Website: https://www.tccc.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/804/tc-chateauneuf-conthey.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=9ZOdViI-sxerTR9Ja9Xvog
 
 ### Tennis club Châteauneuf Conthey (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Conthey
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_DTY50oS8AT1Atou_1BSRQ
 
 ### TC Savièse (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Savièse
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=6hfNAtPby_ZTRbysy0RHqQ
 
-### Tennis Club (Grimisuat) (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Grimisuat
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=izgVNbzePeFLzkARWGlBmg
-
 ### TC Anzère-Ayent (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Ayent
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eST9s469RMYP0Fm6aSuoGQ
 
-### TC Nax (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Mont-Noble
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vbmLIPjMoNDuHKgtyUJtEQ
-
-### TC St-Léonard (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Saint-Léonard
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0umAIqf_cc2dYGRFQTf_yA
-
-### Tennis Club Nax (Verein oder Organisation)
-- Aktivitäten: Tennis
-- Adresse: Mont-Noble
-- Website: http://www.tcnax.ch/
-- Beschreibung: Sources: https://www.mont-noble.ch/vie-locale/societes-locales
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=k3R4SEc0ohntgpRXSdgI8g
+### Tennis Club (Grimisuat) (Verein oder Organisation)
+- Adresse: Grimisuat
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=izgVNbzePeFLzkARWGlBmg
 
 ### TC Arbaz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: route d'Anzère 92, 1974 Arbaz
 - Website: https://tc-arbaz.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/280/tc-arbaz.html http://tc-arbaz.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VsbpYarS3PpG1uBHxt2kVw
 
 ### Tennis Club Arbaz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Arbaz
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rJh50Dc567irr_1WLizwew
 
 ### TC Lens (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Rte d'Icogne 39, 1978 Lens
 - Website: https://www.tclens.ch/
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/396/tc-lens.html http://www.tclens.ch
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=vuJlynd27InzDBE8AdRnwg
 
 ### Tennis club Lens (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Lens
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kGvE4imhDFLpAoBI7h57wg
 
+### TC Roc Vieux (Verein oder Organisation)
+- Adresse: Terrain de Tennis et patinoire des Haudères, Evolène
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QXpFavcphoR6HLKLCV0DUQ
+
 ### TC Hérémence (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Les Masses, 1987 Heremence
 - Beschreibung: Sources: https://www.swisstennis.ch/de/verband/ueber-uns/clubs-center/clubsuche/find-club-details/1152/tc-heremence.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=M-cGyInLUxmaiM-V6DYNMg
 
 ### Tennis-Club Hérémence (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Hérémence
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Pml9kaLKjOZAzdX1sh8zFg
 
 ### Tennis-club Veysonnaz (Verein oder Organisation)
-- Aktivitäten: Tennis
 - Adresse: Veysonnaz
 - Beschreibung: Sources: https://veysonnaz.org/vie-locale/societes-locales
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=r85W2lnMyIrmbV_RiPLm-Q

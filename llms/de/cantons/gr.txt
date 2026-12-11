@@ -1,0 +1,80 @@
+# Graubünden (GR, Grisons, Grigioni) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/gr/adaptive-sports.txt): 1 Eintrag
+- [Aikido](https://ojou.ch/llms/de/cantons/gr/aikido.txt): 1 Eintrag
+- [Aquafit](https://ojou.ch/llms/de/cantons/gr/aqua-fitness.txt): 3 Einträge
+- [Art](https://ojou.ch/llms/de/cantons/gr/art.txt): 1 Eintrag
+- [Badminton](https://ojou.ch/llms/de/cantons/gr/badminton.txt): 6 Einträge
+- [Basketball](https://ojou.ch/llms/de/cantons/gr/basketball.txt): 4 Einträge
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/gr/mountaineering.txt): 15 Einträge
+- [Billard](https://ojou.ch/llms/de/cantons/gr/billiards.txt): 5 Einträge
+- [Bob und Rodeln](https://ojou.ch/llms/de/cantons/gr/bobsleigh.txt): 4 Einträge
+- [Boccia](https://ojou.ch/llms/de/cantons/gr/petanque.txt): 4 Einträge
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/gr/archery.txt): 2 Einträge
+- [Bowling](https://ojou.ch/llms/de/cantons/gr/bowling.txt): 7 Einträge
+- [Boxen](https://ojou.ch/llms/de/cantons/gr/boxing.txt): 1 Eintrag
+- [Circus](https://ojou.ch/llms/de/cantons/gr/circus.txt): 3 Einträge
+- [Cricket](https://ojou.ch/llms/de/cantons/gr/cricket.txt): 2 Einträge
+- [Curling](https://ojou.ch/llms/de/cantons/gr/curling.txt): 32 Einträge
+- [Darts](https://ojou.ch/llms/de/cantons/gr/darts.txt): 6 Einträge
+- [Eisbahn](https://ojou.ch/llms/de/cantons/gr/ice-rink.txt): 23 Einträge
+- [Eishockey](https://ojou.ch/llms/de/cantons/gr/ice-hockey.txt): 89 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/gr/ice-skating.txt): 20 Einträge
+- [Faustball](https://ojou.ch/llms/de/cantons/gr/fistball.txt): 2 Einträge
+- [Fechten](https://ojou.ch/llms/de/cantons/gr/fencing.txt): 1 Eintrag
+- [Fischen](https://ojou.ch/llms/de/cantons/gr/fishing.txt): 41 Einträge
+- [Fitness](https://ojou.ch/llms/de/cantons/gr/fitness.txt): 8 Einträge
+- [Fitnessparcours](https://ojou.ch/llms/de/cantons/gr/health-parcours.txt): 7 Einträge
+- [Flugsport](https://ojou.ch/llms/de/cantons/gr/air-sports.txt): 4 Einträge
+- [Fussball](https://ojou.ch/llms/de/cantons/gr/football.txt): 43 Einträge
+- [Golf](https://ojou.ch/llms/de/cantons/gr/golf.txt): 13 Einträge
+- [Handball](https://ojou.ch/llms/de/cantons/gr/handball.txt): 3 Einträge
+- [Hornussen](https://ojou.ch/llms/de/cantons/gr/hornussen.txt): 2 Einträge
+- [Hunting](https://ojou.ch/llms/de/cantons/gr/hunting.txt): 15 Einträge
+- [Indiaca](https://ojou.ch/llms/de/cantons/gr/indiaca.txt): 1 Eintrag
+- [Judo](https://ojou.ch/llms/de/cantons/gr/judo.txt): 12 Einträge
+- [Kanu](https://ojou.ch/llms/de/cantons/gr/canoeing.txt): 2 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/gr/karate.txt): 9 Einträge
+- [Klettern](https://ojou.ch/llms/de/cantons/gr/climbing.txt): 2 Einträge
+- [Lacrosse](https://ojou.ch/llms/de/cantons/gr/lacrosse.txt): 2 Einträge
+- [Langlauf](https://ojou.ch/llms/de/cantons/gr/cross-country-skiing.txt): 6 Einträge
+- [Laufen](https://ojou.ch/llms/de/cantons/gr/running.txt): 4 Einträge
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/gr/athletics.txt): 10 Einträge
+- [Martial arts](https://ojou.ch/llms/de/cantons/gr/martial-arts.txt): 10 Einträge
+- [Minigolf](https://ojou.ch/llms/de/cantons/gr/minigolf.txt): 2 Einträge
+- [Mountainbike](https://ojou.ch/llms/de/cantons/gr/mountain-biking.txt): 7 Einträge
+- [Musik](https://ojou.ch/llms/de/cantons/gr/music.txt): 471 Einträge
+- [Nordic Walking](https://ojou.ch/llms/de/cantons/gr/nordic-walking.txt): 3 Einträge
+- [Orientierungslauf](https://ojou.ch/llms/de/cantons/gr/orienteering.txt): 2 Einträge
+- [Outdoor-Fitness](https://ojou.ch/llms/de/cantons/gr/outdoor-gym.txt): 12 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/gr/scouts.txt): 26 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/gr/pump-track.txt): 8 Einträge
+- [Radsport](https://ojou.ch/llms/de/cantons/gr/cycling.txt): 17 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/gr/equestrian.txt): 11 Einträge
+- [Rhönrad](https://ojou.ch/llms/de/cantons/gr/wheel-gymnastics.txt): 1 Eintrag
+- [Ringen](https://ojou.ch/llms/de/cantons/gr/wrestling.txt): 19 Einträge
+- [Rudern](https://ojou.ch/llms/de/cantons/gr/rowing.txt): 2 Einträge
+- [Schach](https://ojou.ch/llms/de/cantons/gr/chess.txt): 8 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/gr/shooting.txt): 247 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/gr/swimming.txt): 43 Einträge
+- [Segeln](https://ojou.ch/llms/de/cantons/gr/sailing.txt): 6 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/gr/skate-park.txt): 2 Einträge
+- [Ski](https://ojou.ch/llms/de/cantons/gr/skiing.txt): 138 Einträge
+- [Snowboard](https://ojou.ch/llms/de/cantons/gr/snowboarding.txt): 13 Einträge
+- [Squash and padel](https://ojou.ch/llms/de/cantons/gr/squash-and-padel.txt): 4 Einträge
+- [Tai Chi](https://ojou.ch/llms/de/cantons/gr/tai-chi.txt): 1 Eintrag
+- [Tanz](https://ojou.ch/llms/de/cantons/gr/dance.txt): 33 Einträge
+- [Tauchen](https://ojou.ch/llms/de/cantons/gr/scuba-diving.txt): 1 Eintrag
+- [Tennis](https://ojou.ch/llms/de/cantons/gr/tennis.txt): 83 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/gr/theatre.txt): 51 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/gr/table-tennis.txt): 5 Einträge
+- [Turnen](https://ojou.ch/llms/de/cantons/gr/gymnastics.txt): 323 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/gr/floorball.txt): 45 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/gr/volleyball.txt): 42 Einträge
+- [Wandern](https://ojou.ch/llms/de/cantons/gr/hiking.txt): 3 Einträge
+- [Wasserspringen](https://ojou.ch/llms/de/cantons/gr/diving.txt): 10 Einträge
+- [Water sports](https://ojou.ch/llms/de/cantons/gr/water-sports.txt): 4 Einträge
+- [Yoga](https://ojou.ch/llms/de/cantons/gr/yoga.txt): 2 Einträge
+- [Zeichnen und Malen](https://ojou.ch/llms/de/cantons/gr/art.txt): 1 Eintrag

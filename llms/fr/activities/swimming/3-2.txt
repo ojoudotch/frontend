@@ -1,33 +1,6 @@
 # Natation sur Ojou : Codes postaux 3000-3999 : Berne et Haut-Valais (partie 2 sur 2)
 
-> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 18 annonces, triées par code postal.
-
-### Freibad Bammatta Naters (lieu)
-- Activités : Natation, Aquagym
-- Adresse : Weingartenstrasse 15, 3904 Naters
-- Description : Outdoor pool. Has water slides. 4 pools: Outdoor: 25 m swimming pool Outdoor: non-swimmer pool Outdoor: diving pool Outdoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Source: https://www.badi-info.ch/a/naters.html
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=Vt5gcAc7MDfvIRHcC39Sng
-
-### AQUA ALLALIN Saas Fee – Hallenbad & Wellness (lieu)
-- Activités : Natation, Aquagym
-- Adresse : Panoramaweg 1, 3906 Saas-Fee
-- Site web : https://www.youthhostel.ch/de/aqua-allalin-wellnesshostel-saas-fee
-- Description : Indoor pool. Has water slides. 2 pools: Indoor: 25 m swimming pool Indoor: paddling pool Classes mentioned: swimming lessons and aqua fitness. Sources: https://www.badi-info.ch/a/saas-fee.html https://www.openstreetmap.org/way/305418155
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=HzqFYP6dLG6YSxDOgfoVvg
-
-### Freibad Mühleye Visp (lieu)
-- Activités : Natation
-- Adresse : Mühleye, 3930 Visp
-- Site web : https://camping-visp.ch/schwimmbad/
-- Description : Outdoor pool. Has water slides. 2 pools: Outdoor: 50 m swimming pool, 22°C Outdoor: paddling pool Classes mentioned: swimming lessons. Sources: https://www.badi-info.ch/a/visp.html https://www.openstreetmap.org/way/281360898
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=UnJzroilm4qoWVE3XZ_KXg
-
-### SLRG Sektion Oberwallis (Visp) (club ou organisation)
-- Activités : Natation
-- Adresse : Schwimmbad Mühleye, Visp
-- Site web : http://www.slrgo.ch/
-- Description : Sources: https://www.visp.ch/de/freizeit-kultur/vereine
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=279OGI2STQiONQSaVTnCWA
+> Fait partie de [Natation sur Ojou](https://ojou.ch/llms/fr/activities/swimming.txt). 15 annonces, triées par code postal.
 
 ### Hallenbad Steg (lieu)
 - Activités : Natation, Aquagym
@@ -37,21 +10,23 @@
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ie_AlSAB8ooFmXIVtYPThg
 
 ### Hallenbad St. Niklaus (lieu)
-- Activités : Natation
 - Adresse : Talstrasse 23, 3942 St. Niklaus
 - Site web : https://st-niklaus.ch/de/schwimmbad
 - Description : Indoor pool. 1 pool: Indoor: 20 m swimming pool, 29.4°C Classes mentioned: swimming lessons. Source: https://www.badi-info.ch/a/st-niklaus.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=4iTCVnnqTYoHCgxtw5MNuw
 
+### Club de Natation de Sierre (club ou organisation)
+- Adresse : Sierre
+- Description : Sources: https://www.localcities.ch/fr/associations/sierre/8249/277685 https://www.localcities.ch/fr/associations/anniviers/8269/277685 https://www.localcities.ch/fr/associations/crans-montana/8273/277685
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=nw7Tdepn3NLa5wIBnLsGcw
+
 ### Club de Natation Sierre (club ou organisation)
-- Activités : Natation
 - Adresse : piscine, Rue de Guillamo 3, 3960 Sierre
 - Site web : https://new.cnsierre.ch/
 - Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine https://new.cnsierre.ch/product-category/accessoires/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=r0s8TL060HEmNlCXovbpiQ
 
 ### Freibad Géronde ◦◦◦ Gerundensee, Sierre (lieu)
-- Activités : Natation
 - Adresse : Chemin du Grand Lac 14, 3960 Sierre/Siders
 - Site web : https://www.sierre.ch/loisirs-et-decouvertes/sport/bains-de-geronde/
 - Description : Outdoor pool. Has water slides. 4 pools: Outdoor: non-swimmer pool Outdoor: paddling pool Outdoor: 25 m swimming pool, 26°C Outdoor: pool, 28°C Sources: https://www.badi-info.ch/a/sierre-gerundensee.html https://www.badi-info.ch/a/sierre-plage.html
@@ -65,21 +40,18 @@
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=-d7Fh5xEtw801e4fygV1BA
 
 ### Piscine en plein air de Vissoie (lieu)
-- Activités : Natation
 - Adresse : Route des Landoux 18, 3961 Vissoie
 - Site web : https://www.anniviers.org/fr/piscine-vissoie-339.html
 - Description : Outdoor pool. 1 pool: Outdoor: 20 m pool Source: https://www.badi-info.ch/a/vissoie.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=XPVelJdoxWnwyc4PvzOZvg
 
 ### Piscine et Spa de Zinal (lieu)
-- Activités : Natation
 - Adresse : Immeuble les Erables, Route des Liddes 9, 3961 Zinal
 - Site web : https://www.anniviers.org/fr/piscine-centre-bien-etre-zinal-338.html
 - Description : Indoor pool. 1 pool: Indoor: 19 m pool, 29°C Source: https://www.badi-info.ch/a/zinal.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=3201NKNecgsjTOGFtOcPXg
 
 ### Piscine Le Sporting Crans-Montana (lieu)
-- Activités : Natation
 - Adresse : Rue du Prado 20, 3963 Crans-Montana
 - Description : Outdoor pool. Has water slides. 1 pool: Outdoor: pool Sources: https://www.badi-info.ch/a/crans-montana.html https://www.openstreetmap.org/way/216267488
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FXa7ishsld6moWdK4PqmMA
@@ -92,7 +64,6 @@
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Fus4cHPXJ9Fk7xnsJ1a2gw
 
 ### Eagleye Academy GmbH (club ou organisation)
-- Activités : Natation
 - Adresse : Hallenbad Sport Resort, Feriendorf 12, 3984 Fiesch
 - Site web : https://eagleye.ch/
 - Description : Sources: https://www.swiss-aquatics.ch/de/verband/mitglieder/alle-mitgliedvereine
@@ -106,19 +77,16 @@
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=FOyfToBeqfqr6c2u1d4LmA
 
 ### Schwimmschule Eagleye Fiesch (club ou organisation)
-- Activités : Natation
 - Adresse : Hallenbad Sport Resort, Feriendorf 12, Fiesch
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Hl7GKCPzUeP-NIYGQU-MaQ
 
 ### Hallenbad Bachtla, Bettmeralp (lieu)
-- Activités : Natation
 - Adresse : Tanzbodenstrasse 4, 3992 Bettmeralp
 - Site web : https://www.sportzentrum-bachtla.com/
 - Description : Indoor pool. Has water slides. 2 pools: Indoor: swimming pool, 27°C Indoor: paddling pool Sources: https://www.badi-info.ch/a/bettmeralp.html https://www.openstreetmap.org/way/271283961
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=SHVJo0TM12ojuyomv_a6mw
 
 ### Schwimmbad Reckingen (lieu)
-- Activités : Natation
 - Adresse : Rottenweg 183, 3998 Reckingen
 - Site web : https://www.gemeinde-goms.ch/freizeit/sport/schwimmbad-reckingen
 - Description : Outdoor pool. Has water slides. 3 pools: Outdoor: 18 m swimming pool Outdoor: 12 m pool Outdoor: paddling pool Sources: https://www.badi-info.ch/a/reckingen.html https://www.openstreetmap.org/way/1315559569

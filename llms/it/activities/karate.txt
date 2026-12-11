@@ -8,13 +8,13 @@ Vedi anche: [Taekwondo](https://ojou.ch/llms/it/activities/taekwondo.txt), [Judo
 
 ## Per regione
 
-- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/karate/1.txt): 23 annunci
-- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/karate/2.txt): 12 annunci
-- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/karate/3.txt): 32 annunci
-- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/karate/4.txt): 18 annunci
-- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/karate/5.txt): 3 annunci
-- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/karate/6.txt): 16 annunci
-- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/karate/8.txt): 89 annunci
-- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/karate/9.txt): 13 annunci
-- [Senza indirizzo (parte 1 di 2)](https://ojou.ch/llms/it/activities/karate/no-address-1.txt): 228 annunci
-- [Senza indirizzo (parte 2 di 2)](https://ojou.ch/llms/it/activities/karate/no-address-2.txt): 159 annunci
+- [Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese](https://ojou.ch/llms/it/activities/karate/1.txt): 70 annunci
+- [Codici postali 2000-2999: Neuchâtel, Giura, Giura bernese e Bienne](https://ojou.ch/llms/it/activities/karate/2.txt): 23 annunci
+- [Codici postali 3000-3999: Berna e Alto Vallese](https://ojou.ch/llms/it/activities/karate/3.txt): 81 annunci
+- [Codici postali 4000-4999: Basilea e Soletta](https://ojou.ch/llms/it/activities/karate/4.txt): 58 annunci
+- [Codici postali 5000-5999: Argovia](https://ojou.ch/llms/it/activities/karate/5.txt): 52 annunci
+- [Codici postali 6000-6999: Svizzera centrale e Ticino](https://ojou.ch/llms/it/activities/karate/6.txt): 56 annunci
+- [Codici postali 7000-7999: Grigioni](https://ojou.ch/llms/it/activities/karate/7.txt): 10 annunci
+- [Codici postali 8000-8999: Zurigo, Sciaffusa e Turgovia](https://ojou.ch/llms/it/activities/karate/8.txt): 186 annunci
+- [Codici postali 9000-9999: San Gallo, Appenzello e Svizzera orientale](https://ojou.ch/llms/it/activities/karate/9.txt): 48 annunci
+- [Senza indirizzo](https://ojou.ch/llms/it/activities/karate/no-address.txt): 9 annunci

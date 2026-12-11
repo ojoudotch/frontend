@@ -1,0 +1,57 @@
+# Obvaldo (OW, Obwalden, Obwald) su Ojou
+
+> Le attività con annunci su Ojou in questo cantone, e quanti ne ha ognuna. Ognuna porta ai suoi annunci qui. Annunci pubblicati al 2026-12-11.
+
+- [Acquagym](https://ojou.ch/llms/it/cantons/ow/aqua-fitness.txt): 2 annunci
+- [Adaptive sports](https://ojou.ch/llms/it/cantons/ow/adaptive-sports.txt): 1 annuncio
+- [Aikido](https://ojou.ch/llms/it/cantons/ow/aikido.txt): 1 annuncio
+- [Alpinismo](https://ojou.ch/llms/it/cantons/ow/mountaineering.txt): 3 annunci
+- [Atletica leggera](https://ojou.ch/llms/it/cantons/ow/athletics.txt): 6 annunci
+- [Badminton](https://ojou.ch/llms/it/cantons/ow/badminton.txt): 2 annunci
+- [Biliardo](https://ojou.ch/llms/it/cantons/ow/billiards.txt): 3 annunci
+- [Bob e slittino](https://ojou.ch/llms/it/cantons/ow/bobsleigh.txt): 1 annuncio
+- [Bowling](https://ojou.ch/llms/it/cantons/ow/bowling.txt): 4 annunci
+- [Calcio](https://ojou.ch/llms/it/cantons/ow/football.txt): 6 annunci
+- [Canoa](https://ojou.ch/llms/it/cantons/ow/canoeing.txt): 2 annunci
+- [Canottaggio](https://ojou.ch/llms/it/cantons/ow/rowing.txt): 9 annunci
+- [Ciclismo](https://ojou.ch/llms/it/cantons/ow/cycling.txt): 5 annunci
+- [Curling](https://ojou.ch/llms/it/cantons/ow/curling.txt): 2 annunci
+- [Danza](https://ojou.ch/llms/it/cantons/ow/dance.txt): 10 annunci
+- [Equitazione](https://ojou.ch/llms/it/cantons/ow/equestrian.txt): 1 annuncio
+- [Escursionismo](https://ojou.ch/llms/it/cantons/ow/hiking.txt): 5 annunci
+- [Faustball](https://ojou.ch/llms/it/cantons/ow/fistball.txt): 3 annunci
+- [Fitness](https://ojou.ch/llms/it/cantons/ow/fitness.txt): 1 annuncio
+- [Freccette](https://ojou.ch/llms/it/cantons/ow/darts.txt): 1 annuncio
+- [Ginnastica](https://ojou.ch/llms/it/cantons/ow/gymnastics.txt): 57 annunci
+- [Golf](https://ojou.ch/llms/it/cantons/ow/golf.txt): 1 annuncio
+- [Hockey su ghiaccio](https://ojou.ch/llms/it/cantons/ow/ice-hockey.txt): 5 annunci
+- [Hornussen](https://ojou.ch/llms/it/cantons/ow/hornussen.txt): 1 annuncio
+- [Judo](https://ojou.ch/llms/it/cantons/ow/judo.txt): 2 annunci
+- [Karate](https://ojou.ch/llms/it/cantons/ow/karate.txt): 6 annunci
+- [Lotta](https://ojou.ch/llms/it/cantons/ow/wrestling.txt): 9 annunci
+- [Martial arts](https://ojou.ch/llms/it/cantons/ow/martial-arts.txt): 1 annuncio
+- [Mountain bike](https://ojou.ch/llms/it/cantons/ow/mountain-biking.txt): 3 annunci
+- [Musica](https://ojou.ch/llms/it/cantons/ow/music.txt): 73 annunci
+- [Nuoto](https://ojou.ch/llms/it/cantons/ow/swimming.txt): 6 annunci
+- [Pallacanestro](https://ojou.ch/llms/it/cantons/ow/basketball.txt): 1 annuncio
+- [Pallamano](https://ojou.ch/llms/it/cantons/ow/handball.txt): 1 annuncio
+- [Pallavolo](https://ojou.ch/llms/it/cantons/ow/volleyball.txt): 5 annunci
+- [Pattinaggio](https://ojou.ch/llms/it/cantons/ow/ice-skating.txt): 1 annuncio
+- [Percorso fitness](https://ojou.ch/llms/it/cantons/ow/health-parcours.txt): 3 annunci
+- [Pesca](https://ojou.ch/llms/it/cantons/ow/fishing.txt): 2 annunci
+- [Pista di ghiaccio](https://ojou.ch/llms/it/cantons/ow/ice-rink.txt): 1 annuncio
+- [Pumptrack](https://ojou.ch/llms/it/cantons/ow/pump-track.txt): 2 annunci
+- [Roller sports](https://ojou.ch/llms/it/cantons/ow/roller-sports.txt): 1 annuncio
+- [Sci](https://ojou.ch/llms/it/cantons/ow/skiing.txt): 23 annunci
+- [Sci di fondo](https://ojou.ch/llms/it/cantons/ow/cross-country-skiing.txt): 1 annuncio
+- [Scout](https://ojou.ch/llms/it/cantons/ow/scouts.txt): 16 annunci
+- [Skatepark](https://ojou.ch/llms/it/cantons/ow/skate-park.txt): 1 annuncio
+- [Sport aerei](https://ojou.ch/llms/it/cantons/ow/air-sports.txt): 4 annunci
+- [Teatro](https://ojou.ch/llms/it/cantons/ow/theatre.txt): 9 annunci
+- [Tennis](https://ojou.ch/llms/it/cantons/ow/tennis.txt): 14 annunci
+- [Tennis da tavolo](https://ojou.ch/llms/it/cantons/ow/table-tennis.txt): 4 annunci
+- [Tiro](https://ojou.ch/llms/it/cantons/ow/shooting.txt): 34 annunci
+- [Tiro con l'arco](https://ojou.ch/llms/it/cantons/ow/archery.txt): 1 annuncio
+- [Triathlon](https://ojou.ch/llms/it/cantons/ow/triathlon.txt): 1 annuncio
+- [Unihockey](https://ojou.ch/llms/it/cantons/ow/floorball.txt): 6 annunci
+- [Water sports](https://ojou.ch/llms/it/cantons/ow/water-sports.txt): 1 annuncio

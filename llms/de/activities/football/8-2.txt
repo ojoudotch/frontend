@@ -1,391 +1,348 @@
 # Fussball auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 2)
 
-> Teil von [Fussball auf Ojou](https://ojou.ch/llms/de/activities/football.txt). 70 Einträge, nach Postleitzahl sortiert.
+> Teil von [Fussball auf Ojou](https://ojou.ch/llms/de/activities/football.txt). 76 Einträge, nach Postleitzahl sortiert.
+
+### FC Uznach (Verein oder Organisation)
+- Adresse: Uznach
+- Beschreibung: Sources: https://www.uznach.ch/leben/vereine.html/222
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4_anSqvIdlKgRdFl4ZiZcw
+
+### Fussballclub Schmerikon (Verein oder Organisation)
+- Adresse: Uznach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8FlLO6JIPy1LhT5VHWyZhQ
+
+### Fussballclub Uznach (Verein oder Organisation)
+- Adresse: Uznach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uznach/4453/180744
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8gqLYUmhGdaREMxC9DOBBQ
+
+### FC Rüeti (Verein oder Organisation)
+- Adresse: Eschenbach (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=VMNCeesHdAXmq-GHZ4wXDA
+
+### Fussballclub Eschenbach (Eschenbach (SG) SG) (Verein oder Organisation)
+- Adresse: Eschenbach (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZoCs2DU-oOgXxfyBivhVPw
+
+### FC Gommiswald (Verein oder Organisation)
+- Adresse: Gommiswald
+- Beschreibung: Sources: https://gommiswald.ch/gemeinde/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QtaH0WBcGr-tSce9jB-WMw
+
+### Mitteilungsblatt «über üs» (Verein oder Organisation)
+- Adresse: Gommiswald
+- Beschreibung: Sources: https://gommiswald.ch/gemeinde/freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WHp3mWG2FywwQL0O6L_HSQ
+
+### Fussballclub Glarus (Verein oder Organisation)
+- Adresse: Glarus
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus/2661/181688
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ezXLBNc5Dd98HXQj08xlvw
+
+### Dienstagfussballer (Verein oder Organisation)
+- Adresse: Glarus Nord
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fAbxL6FyiAOflWvs7mB79Q
 
 ### FC Linth 04 (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Glarus Nord
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Qg94voPedXvGvQcXRBdbaA
 
 ### Fussballclub Linth 04 (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Glarus Nord
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/189944
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jx0JwZR41OL_FCMP5qI3NA
 
 ### US Car Friends Glarnerland (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Glarus Nord
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7ecU7CAnne--XCE9h0u9eg
 
-### Fussballclub Glarus (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Glarus
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus/2661/181688
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ezXLBNc5Dd98HXQj08xlvw
-
 ### FC Rüti GL (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Glarus Süd
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yjAjNU4XB-fuchDUkCTKCQ
 
 ### Fussballclub Schwanden (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Glarus Süd
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-sud/2665/182808
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=B0QyEjAeVcfrDK1TpZRadg
 
 ### FC Thalwil (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Brand, Bodenstrasse 15, Thalwil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_mz8f85mpeFH081XLddSDQ
 
 ### Fussballclub Thalwil (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Brand, Bodenstrasse 15, Thalwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/183424
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=c8PMSWaLSw2zC-3yuVT-Jg
 
 ### Fussballclub Thalwil Junioren (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Brand, Bodenstrasse 15, Thalwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/141932
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w3wfe1I-6RydS4R50j9UAQ
 
 ### Fussballclub Thalwil Senioren (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Brand, Bodenstrasse 15, Thalwil
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/thalwil/397/183400
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=v1Dz-iNQDYH5yw8WLAeJQw
 
 ### FC Kilchberg Rüschlikon (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adressen: Sportanlage Brunnenmoos, Brunnenmoosstrasse 15, 8802 Kilchberg ZH; Sportanlage Hochweid, Hochweidstrasse 13, 8802 Kilchberg ZH; Sportplatz Moos, Wettswil am Albis
 - Website: https://www.fckr.ch/
 - Beschreibung: Sources: https://www.kilchberg.ch/themen/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=BYsWFm7by3nAranMo0iggg
 
 ### FC Kilchberg-Rüschlikon (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportanlage Brunnenmoos, Brunnenmoosstrasse 15, Kilchberg (ZH)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/kilchberg-zh/393/183792 https://www.kilchberg.ch/themen/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zJ8WTqbjzg92wW6kqbl6Nw
 
+### FC Richterswil (Verein oder Organisation)
+- Adresse: FC Wädenswil, Sportplatzweg 19, Richterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0BmFTKvFcVuCxFM7R6DIOA
+
+### TFR Tischfussball Richterswil (Verein oder Organisation)
+- Adresse: FC Wädenswil, Sportplatzweg 19, Richterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=D8YtWJiUComDRM_4cEfidw
+
 ### FC Freienbach (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q5SAAZxsq2QFBAuxy3huOg
 
 ### Fussball Club Rapperswil-Jona (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/176912
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1vmAbHLoOfMLH2YIX2QNww
 
 ### Fussballclub Freienbach (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/184540
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iGv01KngdzUEfI6EClXJgg
 
 ### Fussballclub Wagen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=XzGFpPbBl3joHaV-kl6AeQ
 
 ### Fussballclub Wollerau (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/freienbach/2449/186236
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=yCjxmMXCV4tntvuiqGW1gA
 
 ### Sportverein Rapperswil (Fussball) (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Rasenspielfeld 2, Freienbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=v9K7QT6g7SHthZac3zNFjQ
 
 ### Fussball-Club Dow Europe SA (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Horgen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=bcAistFTRv3GOva_dlaxqA
 
 ### Fussball-Club Feller AG Horgen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Horgen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=C2-iJGB4Dx-3ZwuB6gz8RA
 
 ### Fussballclub Horgen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Horgen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/horgen/625/220209
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZaR5YKpw56_s5Yq478rpEA
 
 ### FC Morava Wädenswil (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=NAUDfmPMXG9QKiw4f3eQ6w
 
-### FC Richterswil (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: FC Wädenswil, Sportplatzweg 19, Richterswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0BmFTKvFcVuCxFM7R6DIOA
-
 ### FC Wädenswil (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MitOVIbgR6Xf9Z6P4_kJ_w
 
 ### Fussballclub Wädenswil (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=c10kD8Eerk_rZYPb-dIQqQ
 
 ### Tamil United FC (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Wädenswil
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=SPc0W3mNv5Ws43bYl89DrA
 
-### TFR Tischfussball Richterswil (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: FC Wädenswil, Sportplatzweg 19, Richterswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=D8YtWJiUComDRM_4cEfidw
-
 ### Fussballclub Feusisberg-Schindellegi (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Feusisberg
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/feusisberg/2477/186724 https://www.feusisberg.ch/leben/vereine.html/47
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=dRKN1exwP9RWUQdI8tuyoQ
 
 ### Fussballclub Einsiedeln (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Einsiedeln
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=W40Sf90VdQylDx2M5zLyyQ
 
 ### Oberiberger Fussballverein (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Oberiberg
 - Beschreibung: Sources: https://www.oberiberg.ch/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=90m1HBe714Cd1GScaDxHgg
 
 ### Dieci calcio (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Altendorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=IDtUk1ZOLKyZplS74_7edA
 
 ### FC Lachen/Altendorf (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Altendorf
 - Beschreibung: Sources: https://www.altendorf.ch/freizeit-kultur/vereine.html/111
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5ILLiKxwa_l5miCERs1Rwg
 
-### Fussballclub Buttikon (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Schübelbach
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schubelbach/2497/189412
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=nXjDGR43cY84ZoI-edrU4A
-
 ### FC Lachen/Altendorf (FCLA) (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Lachen
 - Beschreibung: Sources: https://www.lachen.ch/laebe-lache-gnuesse/gnuesse/freizeit-kultur/vereinsliste.html/25
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=3mRhKFyIBJ7oqnRKkijFXA
 
 ### FC Tuggen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: FC Tuggen, Tuggen
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ha-bnetVJWO4LD75LeiCFQ
 
 ### Fussballclub Tuggen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: FC Tuggen, Tuggen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/tuggen/2505/189052
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Bj74zbXcF0alvpHy_MS9Dg
 
 ### Fussballclub Tuggen - Senioren/Veteranen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: FC Tuggen, Tuggen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/tuggen/2505/189088
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8us03Kb7M8Em_UwawbotKg
 
+### Fussballclub Buttikon (Verein oder Organisation)
+- Adresse: Schübelbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schubelbach/2497/189412
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nXjDGR43cY84ZoI-edrU4A
+
 ### FC Weesen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Weesen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/weesen/4445/190016
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=mO1l0oghtzM7JMoymoIHgg
 
 ### Fussballclub Walenstadt (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Walenstadt
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/walenstadt/4417/190356
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=P9PXZLsr54Ev2M475lZfcg
 
+### Fussballclub Mels (Verein oder Organisation)
+- Adresse: Mels
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190900
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ghoSrCoXyRDRuKxmsqOYeg
+
 ### Fussballclub Flums (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Juniorenplatz, Flums
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rLBWPJ64QuqQH22dNXr1Qg
 
 ### FC Birmensdorf (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Geren - FC Birmensdorf, Birmensdorf (ZH)
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/birmensdorf-zh/597/191480
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=liFW27K2oxUwhRiNKAzAvw
 
 ### Fussballclub Aesch ZH (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Sportplatz Breite - FC Birmensdorf, Aesch (ZH)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=N0rFFjTSnK99Ppa5gGMMfA
 
-### FC Wettswil-Bonstetten (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Wettswil am Albis
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ug5Vj-MbyPCo-KYdy8BNfw
-
-### Fussballclub Wettswil-Bonstetten (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adressen: Stallikon; Wettswil am Albis
-- Beschreibung: Sources: https://www.stallikon.ch/dorfleben/vereine.html/207
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iNYp4oPNU06hVBDLAeKHLg
-
 ### Fussballclub Schlieren (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Arni (AG)
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1oBQa3xEyS4mBPPb9-JP1w
 
 ### KFC (Kellerämter Fussball-Club) (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adressen: Arni (AG); Jonen
 - Beschreibung: Sources: https://www.arni-ag.ch/gesellschaft/sport-freizeit-kultur/vereine.html/180
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=wFtc0BIyrJ9aID3LTERbmg
 
-### FC Aeugst (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Aeugst am Albis
-- Beschreibung: Sources: https://www.aeugst-albis.ch/leben/vereine.html/25
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=MlDEUcrwirTR_8CjGMqXIw
+### FC Wettswil-Bonstetten (Verein oder Organisation)
+- Adresse: Wettswil am Albis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ug5Vj-MbyPCo-KYdy8BNfw
+
+### Fussballclub Affoltern am Albis (Verein oder Organisation)
+- Adresse: Affoltern am Albis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Or3Jz05YRvHPwRdUtenh1Q
 
 ### FC Knonau-Mettmenstetten-Obfelden (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Obfelden
 - Beschreibung: Sources: https://www.obfelden.ch/freizeit/vereine.html/73
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rms9_jddI7RM4rkWnLo_3g
 
+### FC Aeugst (Verein oder Organisation)
+- Adresse: Aeugst am Albis
+- Beschreibung: Sources: https://www.aeugst-albis.ch/leben/vereine.html/25
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=MlDEUcrwirTR_8CjGMqXIw
+
 ### Fussballclub Aeugst (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Aeugst am Albis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=oyJkEK6ZZ7YaBYPWBAIX_Q
 
-### Fussballclub Affoltern am Albis (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Affoltern am Albis
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Or3Jz05YRvHPwRdUtenh1Q
-
 ### Fussballclub Hausen a. Albis (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Fussballplätze Jonentäli, Hausen am Albis
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eoJf215YzHJZaml1VZBS-w
 
-### Kellerämter FC (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adressen: Oberlunkhofen; Oberwil-Lieli; Unterlunkhofen
-- Beschreibung: Sources: https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782 https://www.oberwil-lieli.ch/wohnen-leben/vereine https://www.unterlunkhofen.ch/dorfleben/vereine-parteien-kultur-kirche/vereine.html/460
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=RTo8y8UhZ3H3D-uV4aF2WA
-
 ### KFC Kellerämter Fussballclub (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Jonen
 - Beschreibung: Sources: https://www.jonen.ch/freizeit/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PwFUI6U9HT39DyHfe641aw
 
+### Kellerämter FC (Verein oder Organisation)
+- Adressen: Oberlunkhofen; Oberwil-Lieli; Unterlunkhofen
+- Beschreibung: Sources: https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782 https://www.oberwil-lieli.ch/wohnen-leben/vereine https://www.unterlunkhofen.ch/dorfleben/vereine-parteien-kultur-kirche/vereine.html/460
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=RTo8y8UhZ3H3D-uV4aF2WA
+
 ### FC KMO (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adressen: Knonau; Mettmenstetten; Obfelden
 - Beschreibung: Sources: https://www.knonau.ch/dorfleben/freizeit-sport/vereine.html/398 https://www.mettmenstetten.ch/themen-a-z/vereinsverzeichnis.html/91 https://www.obfelden.ch/freizeit/vereine.html/73
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OzAOjCHG98_JAOPBe0VgwA
 
 ### FC Knonau-Mettmenstetten (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Knonau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=VzR-33KMslL44LZs3rtJOA
 
 ### AC Oberrieden (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Oberrieden
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=EtMymnrT1ApAv2jR8FvgVA
 
 ### FC Oberrieden (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Oberrieden
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberrieden/385/185024
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=omFtfEcYvxjozIaFKjuKEQ
 
-### FC Dietikon 1908 (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Dornau Sandplatz, Geroldswil
-- Website: https://www.fcdietikon.ch/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=N_EBBgmxrznLIzKGpAImEg
-
-### FC Fischer Baugewerbe Dietikon (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Dornau Platz 3, Geroldswil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=wWIy1IQdc5o5ouwKOnRpsA
-
-### FC Oetwil-Geroldswil (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Dornau Platz 3, Geroldswil
-- Beschreibung: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0O7zv-FjLs1867n1jf6ePA
-
-### The Blues FC (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Zelgli, Würenlos
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=0vFb7NaEz8D61LRl3bTVMw
-
-### FC "NK Dragovoljac" Dietikon (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Dietikon
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZWsCghL4N6Xz_6j0bQDf1g
-
 ### FC Bosna (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Schlieren
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-BqQfLwvRSzziIfLTD-nIQ
 
+### FC "NK Dragovoljac" Dietikon (Verein oder Organisation)
+- Adresse: Dietikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZWsCghL4N6Xz_6j0bQDf1g
+
 ### Fussballclub Dietikon (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Dietikon
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/dietikon/629/82136
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pODKKWvTN1fmBAg-oweW0A
 
 ### Stars FC (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Dietikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=esSklwf6BVxxkiwaOc_cUw
 
+### FC Dietikon 1908 (Verein oder Organisation)
+- Adresse: Dornau Sandplatz, Geroldswil
+- Website: https://www.fcdietikon.ch/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=N_EBBgmxrznLIzKGpAImEg
+
+### FC Fischer Baugewerbe Dietikon (Verein oder Organisation)
+- Adresse: Dornau Platz 3, Geroldswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=wWIy1IQdc5o5ouwKOnRpsA
+
+### FC Oetwil-Geroldswil (Verein oder Organisation)
+- Adresse: Dornau Platz 3, Geroldswil
+- Beschreibung: Sources: https://www.geroldswil.ch/freizeit-und-kultur/freizeit/vereine.html/72
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0O7zv-FjLs1867n1jf6ePA
+
 ### Fussball-Club Urdorf (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Oetwil an der Limmat
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/oetwil-an-der-limmat/645/194840
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eJMe_5wbliqt8uKs26220w
 
-### FC Fussballclub Rohrdorferberg (Verein oder Organisation)
-- Aktivitäten: Fussball
-- Adresse: Remetschwil
-- Beschreibung: Sources: https://www.remetschwil.ch/leben/vereine/ https://www.remetschwil.ch/leben/kultur-freizeit/vereine/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=q_wHK0FQlmtHMMiERZn_Cw
-
 ### FC Spreitenbach – ein Verein, eine Familie! (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Spreitenbach
 - Beschreibung: Sources: https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OMXzVFVZMYyauZlbR2YV1Q
 
 ### Fussballclub Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adresse: Spreitenbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eDzhWjUcCCs0kj1boj2wQA
 
 ### Fussballclub Mutschellen (Verein oder Organisation)
-- Aktivitäten: Fussball
 - Adressen: Berikon; Widen
 - Beschreibung: Sources: https://www.widen.ch/freizeit/vereinsverzeichnis.html/269
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ZRtdZznNBe2nMwphDASQVQ

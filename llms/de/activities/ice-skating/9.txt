@@ -1,9 +1,8 @@
 # Eislaufen auf Ojou: Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz
 
-> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 9 Einträge, nach Postleitzahl sortiert.
+> Teil von [Eislaufen auf Ojou](https://ojou.ch/llms/de/activities/ice-skating.txt). 15 Einträge, nach Postleitzahl sortiert.
 
 ### Eisclub St. Gallen (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eishalle Lerchenfeld, Zürcher Strasse 152, St. Gallen
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/st-gallen/4261/196684
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=q2H3w35OtmoKbPX6LPBgLA
@@ -28,10 +27,14 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1YtGeLNl1kaq3W7kRjI4vQ
 
 ### Eislaufverein Herisau (Verein oder Organisation)
-- Aktivitäten: Eislaufen
 - Adresse: Eishalle herisau, Herisau
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/herisau/4141/199652
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=iO1FpAe8GtMEEUMwX7IFoA
+
+### Eisclub Uzwil (Verein oder Organisation)
+- Adresse: Oberuzwil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberuzwil/4541/203572
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jIHqGazv_VZ0ZmfDcCa4IA
 
 ### Kunsteisbahn Uzehalle (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey, Curling
@@ -39,17 +42,39 @@
 - Beschreibung: Indoor rink. Home rink of EHC Uzwil. Sources: https://www.sihf.ch/de/game-center/club/teams/101079 https://www.openstreetmap.org/way/29267506 https://www.openstreetmap.org/way/448945119 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=I2OL25DSG0jiUIGH257eIw
 
+### Eislauf-Club Rorschach (Verein oder Organisation)
+- Adresse: Rorschacherberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=85nnVnVj9qxrxw7LKzV9DQ
+
+### Eislaufverein Widnau (Verein oder Organisation)
+- Adresse: Widnau
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=4Q2yOGAhaqPCp8Dhjk7Czw
+
 ### Sportanlagen Aegeten Rheintal (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Aegetenstrasse 62, 9443 Widnau
 - Beschreibung: Indoor rink. Home rink of Rheintal Future, Schlittschuhclub Rheintal. Sources: https://www.sihf.ch/de/game-center/club/teams/101052 https://www.openstreetmap.org/way/49810879 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=woAa-1uOVuNn2a7FwVELwQ
 
+### Eisclub Wil (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=43QQxmLrpxgOFpVxDKjnNg
+
+### Eisclub Wil SG (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wil-sg/4561/213344
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rTt3xHCBDk1BVbn9Veb_CQ
+
 ### Eishalle Wil (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Eishockey
 - Adresse: Feldstrasse 40, 9500 Wil
 - Beschreibung: Indoor rink. Home rink of Eisclub Wil, HC Bandits, HC Hinterthurgau. Sources: https://www.sihf.ch/de/game-center/club/teams/101084 https://skateconnect.ch/patinoires.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4HGiFYcnj79vrHV7U1wzxQ
+
+### Eislaufclub-Wil SG (Verein oder Organisation)
+- Adresse: Wil (SG)
+- Beschreibung: Sources: https://www.stadtwil.ch/directories/vereinsverzeichnis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=l2zjZEWGfRAt9Apv4FKdNA
 
 ### Curlingzentrum Wildhaus (Ort)
 - Aktivitäten: Eisbahn, Eislaufen, Curling

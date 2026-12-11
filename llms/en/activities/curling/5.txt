@@ -1,18 +1,6 @@
 # Curling on Ojou: Postal codes 5000-5999: Aargau
 
-> Part of [Curling on Ojou](https://ojou.ch/llms/en/activities/curling.txt). 5 listings, sorted by postal code.
-
-### Curling Club Aarau (club or organization)
-- Activities: Curling
-- Address: Curling Halle Aarau, Aarau
-- About: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
-- On Ojou: https://ojou.ch/en/listing/?id=uf-ZKpMtLviuUkezF6ujXg
-
-### Curlingclub Aarau (club or organization)
-- Activities: Curling
-- Address: Curling Halle Aarau, Aarau
-- About: Sources: https://www.localcities.ch/fr/associations/aarau/5009/70032
-- On Ojou: https://ojou.ch/en/listing/?id=oebkbevqfu8ubSCX51BVOg
+> Part of [Curling on Ojou](https://ojou.ch/llms/en/activities/curling.txt). 6 listings, sorted by postal code.
 
 ### Kunsteisbahn Region Aarau (place)
 - Activities: Ice rink, Ice skating, Ice hockey, Curling
@@ -20,15 +8,27 @@
 - About: Indoor rink. Home rink of Argovia Stars, EHC Kleindöttingen. Sources: https://www.sihf.ch/de/game-center/club/teams/102039 https://www.openstreetmap.org/node/12374005841 https://www.openstreetmap.org/node/12374005842 https://skateconnect.ch/patinoires.html
 - On Ojou: https://ojou.ch/en/listing/?id=ng_ktUVePtY-alQ6DRaygg
 
-### CC Baden Regio (place)
-- Activities: Curling
-- Address: Zelgweg 15, 5405 Dättwil AG
-- About: Indoor rink. Source: https://www.openstreetmap.org/way/34426088
-- On Ojou: https://ojou.ch/en/listing/?id=PPMLl5khrWitrt_dI993QQ
+### Curling Club Aarau (club or organization)
+- Address: Curling Halle Aarau, Aarau
+- About: Sources: https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- On Ojou: https://ojou.ch/en/listing/?id=uf-ZKpMtLviuUkezF6ujXg
+
+### Curlingclub Aarau (club or organization)
+- Address: Curling Halle Aarau, Aarau
+- About: Sources: https://www.localcities.ch/fr/associations/aarau/5009/70032
+- On Ojou: https://ojou.ch/en/listing/?id=oebkbevqfu8ubSCX51BVOg
+
+### Curling-Club Klosters (club or organization)
+- Address: Leuggern
+- On Ojou: https://ojou.ch/en/listing/?id=vZ8LuUaM-neR4_v0IIwx0w
 
 ### Curling Club Baden Regio (club or organization)
-- Activities: Curling
 - Address: CC Baden Regio, Zelgweg 15, Baden
 - Website: http://www.ccbadenregio.ch/
 - About: Sources: https://www.localcities.ch/fr/associations/baden/5057/79240 https://www.ehrendingen.ch/leben-kultur/vereine-parteien/
 - On Ojou: https://ojou.ch/en/listing/?id=EJd7joyU-4TMlQnWj3PO5w
+
+### CC Baden Regio (place)
+- Address: Zelgweg 15, 5405 Dättwil AG
+- About: Indoor rink. Source: https://www.openstreetmap.org/way/34426088
+- On Ojou: https://ojou.ch/en/listing/?id=PPMLl5khrWitrt_dI993QQ

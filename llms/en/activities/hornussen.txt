@@ -8,11 +8,12 @@ Swiss team game in which one side strikes a puck down a field and the other stop
 
 ## By region
 
-- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/hornussen/2.txt): 4 listings
-- [Postal codes 3000-3999: Bern and Upper Valais](https://ojou.ch/llms/en/activities/hornussen/3.txt): 106 listings
-- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/hornussen/4.txt): 32 listings
-- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/hornussen/5.txt): 4 listings
-- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/hornussen/6.txt): 2 listings
-- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/hornussen/8.txt): 4 listings
-- [No address (part 1 of 2)](https://ojou.ch/llms/en/activities/hornussen/no-address-1.txt): 208 listings
-- [No address (part 2 of 2)](https://ojou.ch/llms/en/activities/hornussen/no-address-2.txt): 63 listings
+- [Postal codes 1000-1999: Geneva, Vaud, Fribourg, and western Valais](https://ojou.ch/llms/en/activities/hornussen/1.txt): 1 listing
+- [Postal codes 2000-2999: Neuchâtel, Jura, the Bernese Jura, and Biel](https://ojou.ch/llms/en/activities/hornussen/2.txt): 9 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 1 of 2)](https://ojou.ch/llms/en/activities/hornussen/3-1.txt): 213 listings
+- [Postal codes 3000-3999: Bern and Upper Valais (part 2 of 2)](https://ojou.ch/llms/en/activities/hornussen/3-2.txt): 59 listings
+- [Postal codes 4000-4999: Basel and Solothurn](https://ojou.ch/llms/en/activities/hornussen/4.txt): 91 listings
+- [Postal codes 5000-5999: Aargau](https://ojou.ch/llms/en/activities/hornussen/5.txt): 28 listings
+- [Postal codes 6000-6999: Central Switzerland and Ticino](https://ojou.ch/llms/en/activities/hornussen/6.txt): 8 listings
+- [Postal codes 7000-7999: Graubünden](https://ojou.ch/llms/en/activities/hornussen/7.txt): 2 listings
+- [Postal codes 8000-8999: Zurich, Schaffhausen, and Thurgau](https://ojou.ch/llms/en/activities/hornussen/8.txt): 12 listings

@@ -1,0 +1,81 @@
+# Valais (VS, Wallis, Vallese) sur Ojou
+
+> Les activités qui ont des annonces sur Ojou dans ce canton, et combien chacune en a. Chacune renvoie à ses annonces ici. Annonces publiées au 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/fr/cantons/vs/adaptive-sports.txt) : 6 annonces
+- [Aïkido](https://ojou.ch/llms/fr/cantons/vs/aikido.txt) : 4 annonces
+- [Alpinisme](https://ojou.ch/llms/fr/cantons/vs/mountaineering.txt) : 23 annonces
+- [Aquagym](https://ojou.ch/llms/fr/cantons/vs/aqua-fitness.txt) : 12 annonces
+- [Athlétisme](https://ojou.ch/llms/fr/cantons/vs/athletics.txt) : 9 annonces
+- [Aviron](https://ojou.ch/llms/fr/cantons/vs/rowing.txt) : 7 annonces
+- [Badminton](https://ojou.ch/llms/fr/cantons/vs/badminton.txt) : 21 annonces
+- [Balle au poing](https://ojou.ch/llms/fr/cantons/vs/fistball.txt) : 2 annonces
+- [Baseball](https://ojou.ch/llms/fr/cantons/vs/baseball.txt) : 2 annonces
+- [Basketball](https://ojou.ch/llms/fr/cantons/vs/basketball.txt) : 26 annonces
+- [Billard](https://ojou.ch/llms/fr/cantons/vs/billiards.txt) : 5 annonces
+- [Bowling](https://ojou.ch/llms/fr/cantons/vs/bowling.txt) : 19 annonces
+- [Boxe](https://ojou.ch/llms/fr/cantons/vs/boxing.txt) : 2 annonces
+- [Circus](https://ojou.ch/llms/fr/cantons/vs/circus.txt) : 1 annonce
+- [Course à pied](https://ojou.ch/llms/fr/cantons/vs/running.txt) : 7 annonces
+- [Course d'orientation](https://ojou.ch/llms/fr/cantons/vs/orienteering.txt) : 1 annonce
+- [Curling](https://ojou.ch/llms/fr/cantons/vs/curling.txt) : 26 annonces
+- [Cyclisme](https://ojou.ch/llms/fr/cantons/vs/cycling.txt) : 19 annonces
+- [Danse](https://ojou.ch/llms/fr/cantons/vs/dance.txt) : 59 annonces
+- [Échecs](https://ojou.ch/llms/fr/cantons/vs/chess.txt) : 11 annonces
+- [Équitation](https://ojou.ch/llms/fr/cantons/vs/equestrian.txt) : 5 annonces
+- [Escalade](https://ojou.ch/llms/fr/cantons/vs/climbing.txt) : 4 annonces
+- [Escrime](https://ojou.ch/llms/fr/cantons/vs/fencing.txt) : 2 annonces
+- [Fitness](https://ojou.ch/llms/fr/cantons/vs/fitness.txt) : 3 annonces
+- [Fitness en plein air](https://ojou.ch/llms/fr/cantons/vs/outdoor-gym.txt) : 20 annonces
+- [Fléchettes](https://ojou.ch/llms/fr/cantons/vs/darts.txt) : 6 annonces
+- [Football](https://ojou.ch/llms/fr/cantons/vs/football.txt) : 97 annonces
+- [Football américain](https://ojou.ch/llms/fr/cantons/vs/american-football.txt) : 2 annonces
+- [Golf](https://ojou.ch/llms/fr/cantons/vs/golf.txt) : 8 annonces
+- [Gymnastique](https://ojou.ch/llms/fr/cantons/vs/gymnastics.txt) : 206 annonces
+- [Handball](https://ojou.ch/llms/fr/cantons/vs/handball.txt) : 6 annonces
+- [Hockey inline](https://ojou.ch/llms/fr/cantons/vs/inline-hockey.txt) : 5 annonces
+- [Hockey sur glace](https://ojou.ch/llms/fr/cantons/vs/ice-hockey.txt) : 67 annonces
+- [Hunting](https://ojou.ch/llms/fr/cantons/vs/hunting.txt) : 33 annonces
+- [Jeunesse](https://ojou.ch/llms/fr/cantons/vs/youth-society.txt) : 45 annonces
+- [Judo](https://ojou.ch/llms/fr/cantons/vs/judo.txt) : 12 annonces
+- [Karaté](https://ojou.ch/llms/fr/cantons/vs/karate.txt) : 34 annonces
+- [Kick-boxing](https://ojou.ch/llms/fr/cantons/vs/kickboxing.txt) : 1 annonce
+- [Lutte](https://ojou.ch/llms/fr/cantons/vs/wrestling.txt) : 8 annonces
+- [Martial arts](https://ojou.ch/llms/fr/cantons/vs/martial-arts.txt) : 3 annonces
+- [Minigolf](https://ojou.ch/llms/fr/cantons/vs/minigolf.txt) : 4 annonces
+- [Motocross](https://ojou.ch/llms/fr/cantons/vs/motocross.txt) : 2 annonces
+- [Musique](https://ojou.ch/llms/fr/cantons/vs/music.txt) : 686 annonces
+- [Natation](https://ojou.ch/llms/fr/cantons/vs/swimming.txt) : 59 annonces
+- [Natation artistique](https://ojou.ch/llms/fr/cantons/vs/artistic-swimming.txt) : 1 annonce
+- [Parcours Santé](https://ojou.ch/llms/fr/cantons/vs/health-parcours.txt) : 6 annonces
+- [Patinage](https://ojou.ch/llms/fr/cantons/vs/ice-skating.txt) : 24 annonces
+- [Patinoire](https://ojou.ch/llms/fr/cantons/vs/ice-rink.txt) : 21 annonces
+- [Pêche](https://ojou.ch/llms/fr/cantons/vs/fishing.txt) : 26 annonces
+- [Pétanque](https://ojou.ch/llms/fr/cantons/vs/petanque.txt) : 23 annonces
+- [Photographie](https://ojou.ch/llms/fr/cantons/vs/photography.txt) : 3 annonces
+- [Plongée](https://ojou.ch/llms/fr/cantons/vs/scuba-diving.txt) : 1 annonce
+- [Plongeon](https://ojou.ch/llms/fr/cantons/vs/diving.txt) : 3 annonces
+- [Pumptrack](https://ojou.ch/llms/fr/cantons/vs/pump-track.txt) : 6 annonces
+- [Randonnée](https://ojou.ch/llms/fr/cantons/vs/hiking.txt) : 4 annonces
+- [Roller sports](https://ojou.ch/llms/fr/cantons/vs/roller-sports.txt) : 1 annonce
+- [Rugby](https://ojou.ch/llms/fr/cantons/vs/rugby.txt) : 2 annonces
+- [Scouts](https://ojou.ch/llms/fr/cantons/vs/scouts.txt) : 60 annonces
+- [Skatepark](https://ojou.ch/llms/fr/cantons/vs/skate-park.txt) : 9 annonces
+- [Ski](https://ojou.ch/llms/fr/cantons/vs/skiing.txt) : 189 annonces
+- [Ski de fond](https://ojou.ch/llms/fr/cantons/vs/cross-country-skiing.txt) : 2 annonces
+- [Snowboard](https://ojou.ch/llms/fr/cantons/vs/snowboarding.txt) : 11 annonces
+- [Sports aériens](https://ojou.ch/llms/fr/cantons/vs/air-sports.txt) : 8 annonces
+- [Squash and padel](https://ojou.ch/llms/fr/cantons/vs/squash-and-padel.txt) : 3 annonces
+- [Taekwondo](https://ojou.ch/llms/fr/cantons/vs/taekwondo.txt) : 1 annonce
+- [Tennis](https://ojou.ch/llms/fr/cantons/vs/tennis.txt) : 86 annonces
+- [Tennis de table](https://ojou.ch/llms/fr/cantons/vs/table-tennis.txt) : 24 annonces
+- [Théâtre](https://ojou.ch/llms/fr/cantons/vs/theatre.txt) : 31 annonces
+- [Tir](https://ojou.ch/llms/fr/cantons/vs/shooting.txt) : 159 annonces
+- [Tir à l'arc](https://ojou.ch/llms/fr/cantons/vs/archery.txt) : 8 annonces
+- [Triathlon](https://ojou.ch/llms/fr/cantons/vs/triathlon.txt) : 2 annonces
+- [Unihockey](https://ojou.ch/llms/fr/cantons/vs/floorball.txt) : 30 annonces
+- [Volleyball](https://ojou.ch/llms/fr/cantons/vs/volleyball.txt) : 51 annonces
+- [VTT](https://ojou.ch/llms/fr/cantons/vs/mountain-biking.txt) : 8 annonces
+- [Water sports](https://ojou.ch/llms/fr/cantons/vs/water-sports.txt) : 3 annonces
+- [Water-polo](https://ojou.ch/llms/fr/cantons/vs/water-polo.txt) : 1 annonce
+- [Yoga](https://ojou.ch/llms/fr/cantons/vs/yoga.txt) : 1 annonce

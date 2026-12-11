@@ -1,80 +1,28 @@
 # Karate auf Ojou: Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau
 
-> Teil von [Karate auf Ojou](https://ojou.ch/llms/de/activities/karate.txt). 89 Einträge, nach Postleitzahl sortiert.
-
-### Traditionelles Shotokan Karate (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Sihlstrasse 71, 8001 Zürich
-- Website: https://www.kim-dojo.ch/
-- Beschreibung: Sources: https://www.kim-dojo.ch/unsere-trainingszeiten/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=o2PoIUCrPxIW58HA47JqoQ
-
-### Asia Sport Center, Dein Kampfsport- und Fitnesscenter (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Culmannstrasse 56, 8006 Zürich
-- Website: https://www.asc.ch/
-- Beschreibung: Sources: https://www.asc.ch/trainingsplan.html
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=9nA_VqGJYa2agd4uJW2CQQ
-
-### Karate Akademie (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Karate Akademie Zürich, Zürichbergstrasse 22, Zürich
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=A40OA2vTkvrNxUw1VFb9jg
-
-### Karate Akademie Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Zürichbergstrasse 22, 8032 Zürich
-- Website: http://www.karate-akademie.ch/
-- Beschreibung: Sources: http://www.karate-akademie.ch/training/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=-PxMyVNeax1hR5NuwifuZg
-
-### Shukokai Seikenkan Karate Do Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Landenbergstrasse 10, 8037 Zürich
-- Website: https://www.karate-zuerich.ch/
-- Beschreibung: Sources: https://www.karate-zuerich.ch/contact
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=bXqj927V9C4B3ybEuulxfA
-
-### Indonesian Karate Kilchberg (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Kimura Schukokai, Kilchberg (ZH)
-- Website: http://www.indonesiankarate.clubdesk.com/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kilchberg-zh/393/183832 https://www.kilchberg.ch/themen/vereine
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vSLfFHyaDvwdfjD8aFM7Jg
-
-### Karate-Sport-Schule Hombu Dojo Rüschlikon (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Kimura Schukokai, Rüschlikon
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=FJEfM6JkuucGSEU898CGJA
-
-### Kimura Shukokai Karate Adliswil (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Kimura Schukokai, Adliswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/adliswil/361/141492
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=rTsHTSmddO9pkfhFUi9jyQ
+> Teil von [Karate auf Ojou](https://ojou.ch/llms/de/activities/karate.txt). 186 Einträge, nach Postleitzahl sortiert.
 
 ### Goju Ryu Karate Do Shoenkai (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kS0cen-mnO1nYvU_-27I5Q
 
+### Karate Akademie (Verein oder Organisation)
+- Adresse: Karate Akademie Zürich, Zürichbergstrasse 22, Zürich
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=A40OA2vTkvrNxUw1VFb9jg
+
 ### Karate Do Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=U82vV87KlBXslXMzS_XRFg
 
 ### Karate-Do Zürich-Affoltern (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pFL5gE0lACvUVs1FE9dVbg
 
 ### Karateschule Zürich Affoltern (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5Y_xREOMydiMsnYF33epvg
 
 ### Karateschule Zürich Affoltern - Goju-Ryu (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2wJby8Ao-WeS2uEy1oDVCQ
 
@@ -90,48 +38,63 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=C-0yizmkidiSeg8jKSeOZw
 
 ### Rinshinkan Wadokai Karate (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PmiTuSfBAu1cgiROPyL5wg
 
 ### RYUEI-RYU Karateschule Zürich-Affoltern (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/zurich/609/272357
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=hP4rvBeJh7xX6g4VPXIMBQ
 
 ### Seikukan Karate Do Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=I8JdKIu_xj0sbLsONSvuSw
 
 ### Shito-Ryu Karate-Do Kofukan Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1K_f7NPWQnDz9oldd3ENIg
 
 ### Shobukan Karate Club Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=feHYrePBafdtJaECxHf2Rg
 
 ### Shotokan Karateschule Zürich Ag (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1zTKcWUlYXTMZn9400rjNg
 
 ### Shukokai Karate Do Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QOZcNGhejE0eNrgaHtROUw
 
 ### Shukokai Karate Tao Dojo Landenberg Zürich (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Karateverein Tora Kai, In der Ey 20, Zürich
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KcyM9gQbu8MmlhZ7-Jxmnw
 
+### Traditionelles Shotokan Karate (Verein oder Organisation)
+- Adresse: Sihlstrasse 71, 8001 Zürich
+- Website: https://www.kim-dojo.ch/
+- Beschreibung: Sources: https://www.kim-dojo.ch/unsere-trainingszeiten/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=o2PoIUCrPxIW58HA47JqoQ
+
+### Asia Sport Center, Dein Kampfsport- und Fitnesscenter (Verein oder Organisation)
+- Adresse: Culmannstrasse 56, 8006 Zürich
+- Website: https://www.asc.ch/
+- Beschreibung: Sources: https://www.asc.ch/trainingsplan.html
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9nA_VqGJYa2agd4uJW2CQQ
+
+### Karate Akademie Zürich (Verein oder Organisation)
+- Adresse: Zürichbergstrasse 22, 8032 Zürich
+- Website: http://www.karate-akademie.ch/
+- Beschreibung: Sources: http://www.karate-akademie.ch/training/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-PxMyVNeax1hR5NuwifuZg
+
+### Shukokai Seikenkan Karate Do Zürich (Verein oder Organisation)
+- Adresse: Landenbergstrasse 10, 8037 Zürich
+- Website: https://www.karate-zuerich.ch/
+- Beschreibung: Sources: https://www.karate-zuerich.ch/contact
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bXqj927V9C4B3ybEuulxfA
+
 ### Gojuryu Karate Do Shoenkai (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Dojoleiter, Neunbrunnenstrasse 110, 8050 Zürich; Schulhausanlage Buhnrain, Buhnrain 40, 8052 Zürich
 - Website: https://www.shoenkai.ch/
 - Beschreibung: Sources: https://www.shoenkai.ch/dojo
@@ -143,83 +106,238 @@
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/regensdorf/277/248466
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ejxqlNAX71beWWvA5rB0MA
 
+### Karateschule - Goju-Ryu Kenpo Seibukan Karate Zürich (Verein oder Organisation)
+- Adresse: Otelfingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=QDX_DTnaZ3FT49ANFF6VtQ
+
+### Karateverein Dänikon (Verein oder Organisation)
+- Adresse: Dänikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0NFwpdAnEnURqpIPcnYCFw
+
+### Ikigaido Karate - Shitokai (Verein oder Organisation)
+- Adresse: Fällanden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=dm8CUII2yqB9M6fZPnX_gw
+
 ### Karate und Judo in Fällanden (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Dojo Fällanden, Industriestrasse 20, 8117 Fällanden; FGZ Freies Gymnasium Zürich, Arbenzstrasse 19, 8008 Zürich
 - Website: https://www.ikigaido.ch/
 - Beschreibung: Sources: https://www.ikigaido.ch/training/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=zxLaDwVjyD2E_FCqZLLeAw
 
+### Shitokai Karate-Do Glattal Fällanden (Verein oder Organisation)
+- Adresse: Fällanden
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=U4sg7ujL7EO0g1q4KQo1UQ
+
 ### Shitokai Karatedo Glattal (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Unser eigenes Dojo, Tämperlistrasse 3, 8117 Fällanden
 - Website: https://www.shito.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=WID91UpeWd-ED9PjqNhO1A
 
+### Shitokai-Karate-Do Glattal (Verein oder Organisation)
+- Adresse: Fällanden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fallanden/485/140484
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=s4RON74Ckn3TI-3hQ7PJqg
+
+### Ikigaido Karate (Verein oder Organisation)
+- Adresse: Maur
+- Beschreibung: Sources: https://www.maur.ch/themen/freizeit-mobilitaet/vereine.html/402
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bJrSc73zm4Ya-WaZ_G3S_w
+
+### Ikigaido Karate (Maur) (Verein oder Organisation)
+- Adressen: Maur; Excellent Martial Arts Dübendorf/Wallisellen, 12, Dübendorf; Fällanden; Schwerzenbach; Volketswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/maur/509/273977 https://www.maur.ch/themen/freizeit-mobilitaet/vereine.html/402 https://www.localcities.ch/fr/associations/dubendorf/497/273977 https://www.localcities.ch/fr/associations/fallanden/485/273977 https://www.localcities.ch/fr/associa...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=EO4NbIZrKKfk-x6xu_ZiGw
+
+### Tai Jutsu Do Karate Adliswil (Verein oder Organisation)
+- Adresse: Maur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_lJzlBz9BLwkpWD_78F8XA
+
+### Ikigaido Karate (Zumikon) (Verein oder Organisation)
+- Adressen: Zumikon; Zollikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/zumikon/441/273977 https://www.localcities.ch/fr/associations/zollikon/477/273977
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jdzeR_Gvuc8IBsUQ5iU0kg
+
+### SHOTOKAN KARATE JAFFNA (Verein oder Organisation)
+- Adresse: Zumikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SkTk8H8x_Vc5TzJFl1ogYA
+
 ### Zumikon, Zürich, Zürichberg, Switzerland (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Dojo/Trainingslokal, Dorfstrasse 43, 8126 Zumikon; Schulhaus Werd, Schönauweg 10, 8134 Adliswil; BBI Züri West, Zürich
 - Website: https://www.ken-jin-kai.ch/
 - Beschreibung: Sources: https://www.ken-jin-kai.ch/kontakt
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=C5XNkKD0WhMcPJjLL37OrA
 
+### Kimura Shukokai Karate Adliswil (Verein oder Organisation)
+- Adresse: Kimura Schukokai, Adliswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/adliswil/361/141492
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rTsHTSmddO9pkfhFUi9jyQ
+
 ### Imanari Jiu-Jitsu Switzerland (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Schaffhauserstrasse 131, 8152 Glattbrugg
 - Website: https://www.akatsuki.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=1OXflgKgPZiQmyRZp3SKHQ
 
+### Karate- & Judoschule Dällikon (Verein oder Organisation)
+- Aktivitäten: Judo, Karate
+- Adresse: Rümlang
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ja8kJOihbeR-iU5lYlIdZg
+
+### Karate- und Judoschule Rümlang (Verein oder Organisation)
+- Aktivitäten: Judo, Karate
+- Adresse: Rümlang
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fMjFUWdY2cV7Q1fno8Sj3Q
+
 ### Zanshin Do Karate Regensberg (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Schule - Stiftung Schloss Regensberg, Oberburg 22, 8158 Regensberg
 - Website: https://www.zanshindokarate.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=to39uaALryeMEOR8BBgjlQ
 
+### Karate-Club Oberglatt (Verein oder Organisation)
+- Adresse: Niederglatt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kxk_XsLArnZEJZyaWXQxbg
+
+### Kyokushinkai Karate Zürich (Bülach) (Verein oder Organisation)
+- Aktivitäten: Karate, Martial arts
+- Adressen: Bülach; Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulach/149/248466 https://www.localcities.ch/fr/associations/wallisellen/233/248466
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SjS_7L5yiiYX_V3nYEwBMQ
+
+### Shotokan Karate-Do Club Höri (Verein oder Organisation)
+- Adresse: Glattfelden
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glattfelden/197/144760
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=j6FXhYjO1F3prF6iINH41g
+
+### Karateclub Eglisau (Verein oder Organisation)
+- Adresse: Wil (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bij4JyK_9LcIw5NY6g1J5g
+
 ### Shotokan Karate Club Schaffhausen (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Schaffhausen
 - Website: https://www.karate-schaffhausen.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Qusj4r7AB4nagF_IJNYD9w
 
+### Karate Mijo (Verein oder Organisation)
+- Adresse: Wilchingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bB7FU4QmRqCKjhd-Nkx12Q
+
+### Elson Sport & Karate (Verein oder Organisation)
+- Adresse: Kreuzlingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d05iLFskk5OX2TSG358-Lg
+
+### Karate Do Sportschule Kreuzlingen (Verein oder Organisation)
+- Adresse: Kreuzlingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=nGxc7rBl4Mji7JRaE_WcmQ
+
+### Karatecenter (Verein oder Organisation)
+- Adresse: Kreuzlingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lWS2Q4Wi14Um-0UJN7CQEQ
+
 ### Willkommen bei ELSON in Kreuzlingen: ELSON Sport, Fitness & Karate Kre (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Romanshornerstrasse 122, 8280 Kreuzlingen
 - Website: https://www.elson.ch/
 - Beschreibung: Sources: https://www.elson.ch/personal-training.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kyfGz83_rGHpiwS_BbV02Q
 
+### Shorin-Ryu Karate-Do Kloten (Verein oder Organisation)
+- Adresse: Kloten
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=eZVeWHvFwXlPgm-KRUzdqw
+
+### KAISHO KARATE BASSERSDORF (Verein oder Organisation)
+- Adresse: Bassersdorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bassersdorf/153/273577 https://www.bassersdorf.ch/leben-standort/lebenslagen/vereine-und-interessengruppen.html/90
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Neynvuak8ry0vMxpwN7ccQ
+
+### Shotokan Karateschule Wallisellen (Verein oder Organisation)
+- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=10cs-YEk78Wl6n3lqYL2Ew
+
+### Tomokai Karate (Verein oder Organisation)
+- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h6bexCJnWLz7PuWCOryAbQ
+
+### KARATESCHULE RENSHINKAI (Dietlikon) (Verein oder Organisation)
+- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Dietlikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=WagnJIZl7BLvTl18PJnSIg
+
+### Karate Dietlikon (Verein oder Organisation)
+- Adresse: Wangen-Brüttisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Uhfm4piJrZiNDoxh4zJHOA
+
+### Karate-Kai Frauenfeld (Wangen-Brüttisellen) (Verein oder Organisation)
+- Adresse: Wangen-Brüttisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TtmQmVOLS_R54O3AD64KTw
+
+### Karate-Kai Wiesendangen (Wangen-Brüttisellen) (Verein oder Organisation)
+- Adresse: Wangen-Brüttisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7pbwHJ77MJT3NE-3W4iUkA
+
+### SHITOKAI KARATE-DO GLATTAL (Verein oder Organisation)
+- Adresse: Wangen-Brüttisellen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=bJ68fxcbOVmizrjOHYBX0w
+
+### Karate-Do Basilisk (Verein oder Organisation)
+- Adresse: Illnau-Effretikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=h7XaTHsBQze5oWDHa_cr4w
+
+### Shinku Karate Fehraltorf (Verein oder Organisation)
+- Adresse: Fehraltorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/fehraltorf/449/272313
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=3hhqIIo6vm3zfo27XcB23A
+
+### Karate-Club Thalwil (Verein oder Organisation)
+- Adresse: Pfäffikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OT5i5K52rYKSsc5lHcT5lw
+
+### Karate-Kai Pfäffikon (Verein oder Organisation)
+- Adresse: Pfäffikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kw5zHmTM-5mkI_XThuAShA
+
+### Karate Kai Aadorf (Elgg) (Verein oder Organisation)
+- Adresse: Elgg
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/elgg/653/223674
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=yMzkTEkV8gNc__7JfAbJwQ
+
+### Karate Club Okinawa Goju-Ryu Frauenfeld (Verein oder Organisation)
+- Adresse: Aadorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/155156
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aSbixJbpWt_YhSho4q5Grw
+
+### Karate Kai Aadorf (Verein oder Organisation)
+- Adresse: Aadorf
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/aadorf/5969/223674 https://www.localcities.ch/fr/associations/bichelsee-balterswil/6037/223674 https://www.localcities.ch/fr/associations/eschlikon/6045/223674 https://www.localcities.ch/fr/associations/lommis/6033/223674 https://www.localcities...
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lLjsQb2r_MI5pgbd8-pu2A
+
 ### Friedfertiger Karate-Stil zur Entwicklung von Körper und Persönlichkei (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo, Tösstalstrasse 14, 8360 Wallenwil
 - Website: https://www.karate-thurgau.ch/
 - Beschreibung: Sources: https://www.karate-thurgau.ch/?page_id=64
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0T04Qmj-qHa97SzfEnqwww
 
+### Shozindo Karate Wallenwil (Verein oder Organisation)
+- Adresse: Eschlikon
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/eschlikon/6045/155608 https://www.eschlikon.ch/leben/freizeitangebote/vereine.html/338-253-360-235
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_g1eqWq6XzIaqmebr_bojg
+
+### Karate Kai Töss (Verein oder Organisation)
+- Adresse: Dojo Winti, Im Hölderli 26, Winterthur
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=x7NnS85L0-5CxMid1LX2_A
+
 ### Karate-Club 3K (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Turnhalle Lind Nord, St.-Georgen-Strasse 69, 8400 Winterthur
 - Website: https://kc3k.ch/
 - Beschreibung: Sources: https://www.kc3k.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Iao_1mSR9wKN87m-HKymcg
 
-### Karate Kai Töss (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Dojo Winti, Im Hölderli 26, Winterthur
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=x7NnS85L0-5CxMid1LX2_A
-
 ### KARATE-KAI FRAUENFELD (Winterthur) (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/271893
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8XqwsQesm6fXw6Ld99lk9w
 
 ### Karateclub 3K (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=-ktzkrVRztpq2YgQoPV8RQ
 
 ### Karateclub Shotokan Winterthur (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=4m8NAtyXlEgjwtXCRCoQQg
 
@@ -236,91 +354,116 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=aWsfbuYbxQUxdpf3XTFinQ
 
 ### RYUEI-RYU Karateschule Zürich-Affoltern (Winterthur) (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/272357
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=70B9pYDx9C6BqrVODq96ew
 
 ### Shotokan Karateclub Winterthur (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=je4av_AwVUvgu9X6uog3mw
 
 ### Shukokai Karate Wetzikon-Volketswil - Winterthur (Winterthur ZH) (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Dojo Winti, Im Hölderli 26, Winterthur
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/winterthur/585/174488
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=PrMgyGuGMJ0HxtphFUX2PA
 
+### Karate Club Wyland (Verein oder Organisation)
+- Adressen: Benken (ZH); Dachsen; Laufen-Uhwiesen; Ossingen
+- Website: http://www.karateclub-wyland.ch/
+- Beschreibung: Sources: https://www.benken-zh.ch/dorfleben/vereine.html/122 https://www.localcities.ch/fr/associations/dachsen/89/160492 https://www.uhwiesen.ch/vereine/vereine.html/9 https://www.ossingen.ch/leben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ycAnf78jG3FrnD69m2zdgg
+
+### Karate Kai Uster (Stammheim) (Verein oder Organisation)
+- Adresse: Stammheim
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=85yvZSP3jAt40MVFyYMoiw
+
 ### Yowajuku Karate Dojo Seuzach (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Weidstrasse 16, 8472 Seuzach
 - Website: https://www.yowajuku.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=eppD7_KziuHGHjP_EwwCog
 
+### Shotokan Karate Kyburg (Verein oder Organisation)
+- Adresse: Weisslingen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mCITMS6ve6FRk4qEKaP9Hw
+
 ### Karate Center Frauenfeld (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Yong Wu Academy, Zürcherstrasse 270, 8500 Frauenfeld
 - Website: https://www.karate-frauenfeld.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=8RYg6fozZ9tcvT8vz4ptRQ
 
 ### Karate Shukokai Frauenfeld (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Yong Wu Academy, Zürcherstrasse 270, Frauenfeld
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/163868
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=MRUq-EYDnpCZPcZilwGfeA
 
 ### Karate-Kai Frauenfeld (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Yong Wu Academy, Zürcherstrasse 270, Frauenfeld
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/frauenfeld/5941/271893
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=g1oAScbgapypBCOmervpsg
 
 ### Shukokai Karate Frauenfeld (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Yong Wu Academy, Zürcherstrasse 270, Frauenfeld
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=izF-CW4Lqk6dzGEQnbOLYg
 
+### Karateclub Eschenz (Verein oder Organisation)
+- Adresse: Hüttwilen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Gcpg0ki1znhdINTjky5HWA
+
+### Karate-Kai Wiesendangen (Verein oder Organisation)
+- Adresse: Wiesendangen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Q9OO978X5B8mEW0JO7T4XA
+
+### Goju-Ryu-Karate Verein Müllheim (Verein oder Organisation)
+- Adresse: Müllheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mullheim/6129/166512 https://www.muellheim.ch/kultur-und-freizeit/vereine/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2SmRVawtIrDSB7X13EJhoQ
+
+### Indonesian Karate Weinfelden (Verein oder Organisation)
+- Adresse: Müllheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mullheim/6129/166468
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7M8vA3WVcCqfbIbqpsrTtg
+
+### Ren Shin Kan Karateschule Weinfelden (Müllheim) (Verein oder Organisation)
+- Adresse: Müllheim
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mullheim/6129/275377
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=q3uxoerGD_JebDVxAFf8ww
+
 ### Renshin Kan (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Karateschule Renshin Kan, Mühlfangstrasse 1, 8570 Weinfelden; Studacherstrasse 15, 5416 Kirchdorf AG
 - Website: https://www.renshinkan.ch/
 - Beschreibung: Sources: https://www.renshinkan.ch/kontakt/ https://www.renshinkan.ch/trainingszeiten/termine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=b6UTo1m6_Gtn4k-igFBljA
 
+### Wado Ryu Karate Amriswil (Verein oder Organisation)
+- Adresse: Amriswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9j5gtvbzmvAIrDlDV4-WkQ
+
 ### Wado Ryu Karateschule Amriswil (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Weinfelderstrasse 30a, 8580 Amriswil; Im Grund, Romanshorn
 - Website: https://www.karate-amriswil.ch/
 - Beschreibung: Sources: https://www.karate-amriswil.ch/trainingszeiten
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=b2tRN1CSjX54BamTEq2gNw
 
-### Ikigaido Karate (Maur) (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adressen: Maur; Excellent Martial Arts Dübendorf/Wallisellen, 12, Dübendorf; Fällanden; Schwerzenbach; Volketswil
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/maur/509/273977 https://www.maur.ch/themen/freizeit-mobilitaet/vereine.html/402 https://www.localcities.ch/fr/associations/dubendorf/497/273977 https://www.localcities.ch/fr/associations/fallanden/485/273977 https://www.localcities.ch/fr/associa...
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=EO4NbIZrKKfk-x6xu_ZiGw
+### Ren Shin Kan Karateschule Weinfelden (Verein oder Organisation)
+- Adresse: Erlen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=SGMfnrl7BKYQeQI1lriIug
+
+### Ren Shin Kan Karateschule Weinfelden (Erlen) (Verein oder Organisation)
+- Adressen: Erlen; Kradolf-Schönenberg; Sulgen; Bürglen (TG); Märstetten; Wigoltingen
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/erlen/5901/275377 https://www.localcities.ch/fr/associations/kradolf-schonenberg/5929/275377 https://www.localcities.ch/fr/associations/sulgen/5909/275377 https://www.localcities.ch/fr/associations/burglen-tg/6141/275377 https://www.localcities....
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=O92v_g_grqSzO0X3bic-9Q
+
+### Karate-Schule Romanshorn (Verein oder Organisation)
+- Adresse: Romanshorn
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0CGgELbbYa0C6f3EKrL5yw
 
 ### Karate und Kyusho Dübendorf (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Dübendorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=kz-7y-rBbBTInyZEXBvlQw
 
 ### Karate-Kai Winterthur (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Dübendorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=rZJzz4_IYmgnJ8reaLY7YA
-
-### KARATESCHULE RENSHINKAI (Dietlikon) (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Dietlikon
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=WagnJIZl7BLvTl18PJnSIg
-
-### Kyokushinkai Karate Zürich (Bülach) (Verein oder Organisation)
-- Aktivitäten: Karate, Martial arts
-- Adressen: Bülach; Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/bulach/149/248466 https://www.localcities.ch/fr/associations/wallisellen/233/248466
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=SjS_7L5yiiYX_V3nYEwBMQ
 
 ### Kyokushinkai Karate Zürich (Dübendorf) (Verein oder Organisation)
 - Aktivitäten: Karate, Martial arts
@@ -329,154 +472,351 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HnExzeA03Gx1QmrJwyqa1Q
 
 ### Shitokai Karate-Do Glattal Dübendorf (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Dübendorf
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=HT2-Yrb8ZpbdduOS7NEigA
 
-### Shotokan Karateschule Wallisellen (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=10cs-YEk78Wl6n3lqYL2Ew
+### Karate Kai Schwerzenbach (Verein oder Organisation)
+- Adresse: Schwerzenbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=qveDhKSC6N5nMrdwSij3QA
 
-### Tomokai Karate (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Excellent Martial Arts Dübendorf/Wallisellen, 12, Wallisellen
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=h6bexCJnWLz7PuWCOryAbQ
+### Karate-Kai Schwerzenbach (Verein oder Organisation)
+- Adresse: Schwerzenbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cWpQvNQXuG5bmCIg3mRExw
 
-### Der Internetauftritt vom Karate Club Rüti ZH (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adressen: Trainingsort: Turnhalle Schwarz, Schwarz 8, 8630 Rüti ZH; Swiss Golf Bubikon, Bubikon; Sporthalle (einfach), Rapperswilerstrasse 18, 8733 Eschenbach SG
-- Website: https://karate-rueti-zh.ch/
-- Beschreibung: Sources: https://karate-rueti-zh.ch/training/schnuppertraining-karate-zum-anfassen/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=2apaIBfVYfNXGUVrSc6ydQ
+### Combat Karate-Do, Swiss TSDS Association (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Bl2CqP0NeG_q_WitgEayJg
 
-### Karate-Club Wald Soo Bahk Do (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Shuyukan Karate Rüti, Schwarz 4, Wald (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=7zi8ftcYNljfQBJsZ8icBA
+### Kokyu Karate Do Interlaken (Volketswil) (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=fQNOXWFY43ySYNxIst_3-w
 
-### Karateclub TANG SOO DO Hinwil (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Shuyukan Karate Rüti, Schwarz 4, Wald (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=LqY7p4PB1S0xT2P_w-rwDg
+### Kokyu Shotokan-Karate-Schule (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=101YnnBppBD37R6eeKouVg
 
-### Karateschule Rüti (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Shuyukan Karate Rüti, Schwarz 4, Rüti (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=iSqhi34GehEnOLZ-IFJVRg
+### Shukokai Karate Wetzikon-Volketswil - Winterthur (Volketswil ZH) (Verein oder Organisation)
+- Adresse: Volketswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/volketswil/529/174488 https://www.volketswil.ch/freizeit-und-kultur/vereine-und-organisationen.html/69
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0WV8PSbGnfTP60Unq2k6TQ
 
-### Shuyukan Karate Dojo Rüti (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Shuyukan Karate Rüti, Schwarz 4, Rüti (ZH)
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=5lm9FggMhuMkEX-0YCh_rQ
+### Shuyukan Karateschule Uster (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=IKS77emYJWILckYa6RGfjg
+
+### Tomokai Aarau- Combat Karate -Do (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mPsJCDtdIRnWoO97qO2yTg
+
+### Tomokai Volketswil, Combat Karate-Do (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=0cx0VZWjXQoVMBMpF3Z76Q
+
+### Tomokai Wallisellen, Combat Karate-Do (Verein oder Organisation)
+- Adresse: Volketswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jT1XfDohGX-l-fUrLwOnog
 
 ### Budokai Bubikon, Karate und Ju-Jitsu Kampfkunstschule (Verein oder Organisation)
 - Aktivitäten: Art, Karate, Martial arts
 - Adresse: Kampfsport-Center Hombrechtikon, Bubikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=KErElc5HlyP3qEJIbnkO2A
 
-### Karateschule Stäfa (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Kampfsport-Center Hombrechtikon, Stäfa
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dx3w6FUrK9yKvk5R9ro-vQ
+### Indonesian Karate Uster (Verein oder Organisation)
+- Adresse: Uster
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/uster/513/162912
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AQjYHSVT53rShpwrSTERgQ
 
-### Karatecenter Rapperswil-Uznach (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Rütistrasse 6, 8645 Jona
-- Website: https://karate-rapperswil.ch/
-- Beschreibung: Sources: https://karate-rapperswil.ch/dojo-rapperswil/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=8vprW-Kk3VGgSfNKdmU_eg
+### Karate Club Rüti (Verein oder Organisation)
+- Adresse: Uster
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mHBLxHsC2PT-vh4CHaGTCw
+
+### Karate Kai Oetwil Am See (Uster) (Verein oder Organisation)
+- Adresse: Uster
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NRhhJhPoTYLI-uq1PaOHHQ
+
+### Karate Kai Uster (Verein oder Organisation)
+- Adresse: Uster
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ksGLvj2N9AS3utm1gByLuA
+
+### Karate Kai Oetwil am See (Verein oder Organisation)
+- Adresse: Oetwil am See
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oetwil-am-see/421/174080
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=cy3WmCfH8vXJpNGseWE9HQ
+
+### Karate Oberland (Verein oder Organisation)
+- Adresse: Wetzikon (ZH)
+- Beschreibung: Sources: https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=755902755902 https://www.wetzikon.ch/de/vereinsverzeichnis/?navid=286225286225
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=jqMPBEaop-sHPG-zExI8MA
+
+### Kyokushinkai Karate Zürich (Wetzikon (ZH)) (Verein oder Organisation)
+- Aktivitäten: Karate, Martial arts
+- Adresse: Wetzikon (ZH)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/248466
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b88p-dXl1vIo125RkqKjdg
+
+### Shitokai-Karate Wetzikon (Verein oder Organisation)
+- Adresse: Wetzikon (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=weHkCmi-lvB_onmMSZcBXA
+
+### Shukokai Karate Wetzikon-Volketswil - Winterthur (Wetzikon (ZH) ZH) (Verein oder Organisation)
+- Adresse: Wetzikon (ZH)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wetzikon-zh/373/174488
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=d3yNLTz1VEml9PsWpH_cLA
+
+### Der Internetauftritt vom Karate Club Rüti ZH (Verein oder Organisation)
+- Adressen: Trainingsort: Turnhalle Schwarz, Schwarz 8, 8630 Rüti ZH; Swiss Golf Bubikon, Bubikon; Sporthalle (einfach), Rapperswilerstrasse 18, 8733 Eschenbach SG
+- Website: https://karate-rueti-zh.ch/
+- Beschreibung: Sources: https://karate-rueti-zh.ch/training/schnuppertraining-karate-zum-anfassen/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=2apaIBfVYfNXGUVrSc6ydQ
+
+### Karateschule Rüti (Verein oder Organisation)
+- Adresse: Shuyukan Karate Rüti, Schwarz 4, Rüti (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iSqhi34GehEnOLZ-IFJVRg
+
+### Shuyukan Karate Dojo Rüti (Verein oder Organisation)
+- Adresse: Shuyukan Karate Rüti, Schwarz 4, Rüti (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5lm9FggMhuMkEX-0YCh_rQ
+
+### Karate-Club Wald Soo Bahk Do (Verein oder Organisation)
+- Adresse: Shuyukan Karate Rüti, Schwarz 4, Wald (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=7zi8ftcYNljfQBJsZ8icBA
+
+### Karateclub TANG SOO DO Hinwil (Verein oder Organisation)
+- Adresse: Shuyukan Karate Rüti, Schwarz 4, Wald (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=LqY7p4PB1S0xT2P_w-rwDg
 
 ### Karateschule-Kimura Shukokai (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Shukokai Karate Jona, Schachenstrasse 82, Rapperswil-Jona
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/rapperswil-jona/4433/177428
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=emdD6R1-8fkorDAvkF2qKQ
 
 ### SHUKOKAI KARATE RAPPERSWIL (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Shukokai Karate Jona, Schachenstrasse 82, Rapperswil-Jona
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=OancNn9TYdiJFgn5jgt4zw
 
+### Karatecenter Rapperswil-Uznach (Verein oder Organisation)
+- Adresse: Rütistrasse 6, 8645 Jona
+- Website: https://karate-rapperswil.ch/
+- Beschreibung: Sources: https://karate-rapperswil.ch/dojo-rapperswil/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8vprW-Kk3VGgSfNKdmU_eg
+
+### Lakeside Karate (Verein oder Organisation)
+- Adresse: Küsnacht (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=5F0TfhJTN3w3xNUhern7nA
+
+### Shitokai Karate-Do Glattal Küsnacht (Verein oder Organisation)
+- Adresse: Küsnacht (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=pY3zCc3kgpVwnbFkEJcLow
+
+### Karateclub Herrliberg (Verein oder Organisation)
+- Adresse: Herrliberg
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=kmIOKxpabzg0pCO9M7sBzQ
+
+### Shitokai Karate Männedorf (Verein oder Organisation)
+- Adresse: Meilen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=p9wT-EmfvOZFIa8szGc3cg
+
+### Shitokai Karate Stäfa (Verein oder Organisation)
+- Adresse: Meilen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NBV1fuwNB5TRSKUv-rjdwg
+
+### Karateschule Stäfa (Verein oder Organisation)
+- Adresse: Kampfsport-Center Hombrechtikon, Stäfa
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Dx3w6FUrK9yKvk5R9ro-vQ
+
+### Shukokai Karate Uznach (Verein oder Organisation)
+- Adresse: Uznach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=8m6qgqLy04cYsXfkDDhqXQ
+
 ### 50 Jahre Karateschule Glarus (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Landstrasse 41, 8750 Glarus
 - Website: https://kc-glarus.ch/
 - Beschreibung: Sources: https://kc-glarus.ch/?page_id=24
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=26lX91o_W0soUK8cPhQm_A
 
+### Karate-Club Glarus (Verein oder Organisation)
+- Adresse: Glarus
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=NCZ16gC5XN0V2SxWSvoigw
+
+### Karateschule Glarus (Verein oder Organisation)
+- Adresse: Glarus
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9hzuwD__QjIVSkYJ68OYYg
+
 ### Der Internetauftritt vom Karate Club Glarus Nord (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Näfels
 - Website: https://www.karate-glarus-nord.ch/
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/271477
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=2zkYVtUx7yefLiJDM8Z1nQ
 
+### KARATE CLUB GLARUS NORD (Verein oder Organisation)
+- Adresse: Glarus Nord
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/glarus-nord/2653/271477
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rCfmTip-QaC6eHM7BkqX9g
+
+### Indonesian Karate Kilchberg (Verein oder Organisation)
+- Adresse: Kimura Schukokai, Kilchberg (ZH)
+- Website: http://www.indonesiankarate.clubdesk.com/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/kilchberg-zh/393/183832 https://www.kilchberg.ch/themen/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vSLfFHyaDvwdfjD8aFM7Jg
+
+### Karate-Sport-Schule Hombu Dojo Rüschlikon (Verein oder Organisation)
+- Adresse: Kimura Schukokai, Rüschlikon
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FJEfM6JkuucGSEU898CGJA
+
 ### Der Internetauftritt vom Karate Club Richterswil (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Turnhalle Boden, Göldistrasse 19, 8805 Richterswil; Turnhalle Feld II, Feldstrasse 9, 8805 Richterswil; Schulhaus Töss, Kirchstrasse 29, 8805 Richterswil
 - Website: https://jka-richterswil.ch/
 - Beschreibung: Sources: https://jka-richterswil.ch/training/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ROC_Vypyt7CcMFsOlbclqA
 
+### Karate-Club Richterswil (Verein oder Organisation)
+- Adresse: Richterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=L-sq-4wBQeq3-0APKsDBzw
+
+### Karateclub Richterswil (Verein oder Organisation)
+- Adresse: Richterswil
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/richterswil/409/184220
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=aHzW65Z_9ztZ5AXu5kw9hw
+
+### Karateschule Renshinkai (Verein oder Organisation)
+- Adresse: Richterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=vtUPzwuV4XwwLGI-PT1Fmw
+
+### Karateschule Renshinkai (Richterswil) (Verein oder Organisation)
+- Adresse: Richterswil
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=JQR3pvDCkgOQBwaVVzl3Kw
+
+### ASVZ Shotokan Karate (Verein oder Organisation)
+- Adresse: Freienbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=zogbWan5PrSYDzPuuHry0Q
+
+### ASVZ Shotokan Karate (Freienbach) (Verein oder Organisation)
+- Adresse: Freienbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=9u_wd6MjjiBEVRmBf5PykA
+
+### Seibukan Karate Club (Verein oder Organisation)
+- Adresse: Freienbach
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=Pm7DGImuVVnyzJthpOWq4Q
+
+### Golden Cobra Karate Club Horgen (Verein oder Organisation)
+- Adresse: Horgen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=ZS4u3lCKVZ9K6zpmyiuOFQ
+
 ### KARATE-KAI OETWIL AM SEE (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Klostermühlematte 6, 8840 Einsiedeln; Vordergasse 57, 8615 Wermatswil; Turnhalle Dörfli, Chilenrain 6, 8618 Oetwil am See
 - Website: https://karatekai-oetwil.ch/
 - Beschreibung: Sources: https://karatekai-oetwil.ch/trainingszeiten/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=E_aEoQhdZm8wVyrp_TdEnw
 
+### Karateclub Einsiedeln (Verein oder Organisation)
+- Adresse: Einsiedeln
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/einsiedeln/2481/187780
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=AnoqwpyrZY9WiG4_RA9_UA
+
 ### Willkommen : Karateclub Einsiedeln (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Einsiedeln
 - Website: https://www.kce.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=w94XzRMkdsNQJLIfAYIDbw
 
+### Karateverein Tuggen (Verein oder Organisation)
+- Adresse: Tuggen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=lUsQNbYgkXRuXdL5_pKPPA
+
+### Shukokai Karate-Club March (Verein oder Organisation)
+- Adresse: Schübelbach
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/schubelbach/2497/189364
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rv57sXQREi4AW6bPEOlxRw
+
+### Karateclub Walenstadt (Verein oder Organisation)
+- Adresse: Walenstadt
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=-ZfsfFexFmbQhQkPP6UVLA
+
+### Karate-do Walensee (Verein oder Organisation)
+- Adresse: Quarten
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/quarten/4405/190400
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=YBf-P3txEcStc8BAMF6SAw
+
+### Karate Schule Mels Tatsu Ryu Karate Do (Verein oder Organisation)
+- Adresse: Mels
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rZKIVoCAN-zVvBQObJUCLQ
+
+### Karate- und Selbstverteidigungsclub Heiligkreuz (Verein oder Organisation)
+- Aktivitäten: Karate, Martial arts
+- Adresse: Mels
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/mels/4389/190696
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=G_GhXp41oA_tyNb5RsMUgw
+
+### Karateclub Dojo Flums (Verein oder Organisation)
+- Adresse: Mels
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=f4B6ml4cdNDSKomiGDBX-Q
+
+### Keiko Kan Karate Birmensdorf (Verein oder Organisation)
+- Adresse: Birmensdorf (ZH)
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=iSyUhav8z3XGPSMf5yBjog
+
+### Wado Karate Birmensdorf (Verein oder Organisation)
+- Adresse: Birmensdorf (ZH)
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/birmensdorf-zh/597/191596
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rmLSDkZrDB-CVoHL5PJZyg
+
+### KARATE-DO ZÜRICH-AFFOLTERN (Affoltern am Albis) (Verein oder Organisation)
+- Adresse: Affoltern am Albis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=_QDxGzSQF_0EUrpM-waz1A
+
+### Kyokushinkai Karate Zürich (Affoltern am Albis) (Verein oder Organisation)
+- Aktivitäten: Karate, Martial arts
+- Adresse: Affoltern am Albis
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/affoltern-am-albis/1/248466
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=gJGY3VTH3Bt7Ws1eCtbOXg
+
+### Shito Ryu Karate Center Albis (Verein oder Organisation)
+- Adresse: Affoltern am Albis
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=mw3cV5x6CoZB52-CyPWu9w
+
+### KEN WA KAI Goju-Ryu Karate-Do (Verein oder Organisation)
+- Adresse: Jonen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=rg2HXCg7Xyms5TmSC55LzA
+
+### Karate Verein Kaizen Lunkhofen (Verein oder Organisation)
+- Adressen: Oberlunkhofen; Unterlunkhofen
+- Beschreibung: Sources: https://www.oberlunkhofen.ch/freizeit/vereine-organisierte-gruppen.html/782 https://www.unterlunkhofen.ch/dorfleben/vereine-parteien-kultur-kirche/vereine.html/460
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=FUJWss1LfhqWEsQak1euIg
+
+### TAIHO-BUKAN Shotokan Karateschule Cham/JKS (Knonau) (Verein oder Organisation)
+- Adresse: Knonau
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/knonau/17/109580
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=uhAweMXiak2LEWGRwTJrFw
+
+### Fudokan Karate-Do Limmattal (Verein oder Organisation)
+- Adresse: Schlieren
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=u8k8rUbPapi90ML407RSzw
+
 ### Karate-Do Dietikon (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Schulhaus Reitmen, Badenerstrasse 82, 8952 Schlieren; Schule Steinmürli, Dietikon
 - Website: https://karate-dietikon.ch/
 - Beschreibung: Sources: https://karate-dietikon.ch/trainingszeiten/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=t2VV5Zb9mZ9ZIJ_78m2Z4Q
 
+### Karate-Do Schule Schlieren (Verein oder Organisation)
+- Adresse: Schlieren
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=OEjTzKI6PBBye_G4jWRzmA
+
 ### karatedos (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Turnhalle Schulhaus Grabenstrasse, Schulstrasse 16, 8952 Schlieren; Heilpädagogische Schule Limmattal, Vogelaustrasse 30, 8953 Dietikon; Schulhaus Hofacker, Hofackerstrasse 2, 8952 Schlieren
 - Website: https://www.karatedos.ch/
 - Beschreibung: Sources: https://www.karatedos.ch/training
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0DOJ4NC8etYxqJ6II2s7PQ
 
 ### Kampfsport und Crosstraining (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adressen: Silbernstrasse 10, 8953 Dietikon; Birmensdorferstrasse 136, 8902 Urdorf
 - Website: https://haris.ch/kampfsport/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ylCVl1sDNrjcZYvZac_LKw
 
 ### Karate Do Shotokan Dietikon (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Dietikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=5H7OWMwqxEs3vJGi4GbMSg
 
-### Karate Kyokushinkai Wettingen (Verein oder Organisation)
-- Aktivitäten: Karate, Martial arts
-- Adresse: Nippon Training, Würenlos
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/wurenlos/5129/81364
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=ed-IZdddz6WawCKMkTnpNA
-
-### Karate Nippon (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adressen: Nippon Training, Remetschwil; Wettingen
-- Website: http://www.nippon.ch/
-- Beschreibung: Sources: https://www.localcities.ch/fr/associations/remetschwil/5093/273009 https://www.remetschwil.ch/leben/vereine/ https://www.remetschwil.ch/leben/kultur-freizeit/vereine/ https://www.localcities.ch/fr/associations/wettingen/5141/273009
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=vj_lInHJknHik_Klvw03_g
-
-### Karate-Do Nippon (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Nippon Training, Remetschwil
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=l2Ev-hsaRRJFIW0IU36Kwg
-
 ### Karateschule Samurai Dietikon (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Dietikon
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=7qIwdTEksTiaouDW2gz_zg
 
@@ -487,36 +827,39 @@
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=d95g-tuMdyqtwVSGtUC1QA
 
 ### RYUEI-RYU Karateschule Zürich-Affoltern (Dietikon) (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Dietikon
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/dietikon/629/272357
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=0fq20Sn8eMaP7FRuSIIfaQ
 
+### Karateclub Goshin-Ryu Dietikon (Verein oder Organisation)
+- Adresse: Killwangen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=b3DPz7s-SKr6ueQGM7lgIg
+
+### Karateclub Goshin-Ryu Spreitenbach (Verein oder Organisation)
+- Adresse: Killwangen
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=oaC7z-YaOopczPMcmfmppQ
+
 ### Shukokai Karate Limmattal (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, 8957 Spreitenbach
 - Website: https://karatelimmattal.ch/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=_xgZtIOlE1b_8XFW3MyACA
 
 ### Wado Kai Karate-Club Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Spreitenbach
 - Beschreibung: Sources: https://www.localcities.ch/fr/associations/spreitenbach/5101/195184
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=LIja0vO4PMu9wlLJZP51Nw
 
 ### Wado Kai Karateclub Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Spreitenbach
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=21Q4pD0_AN0XVe84EKo1lg
 
 ### Wadokai Karateclub Spreitenbach (Verein oder Organisation)
-- Aktivitäten: Karate
 - Adresse: Nippon Training, Spreitenbach
 - Beschreibung: Sources: https://www.spreitenbach.ch/leben/freizeit/vereine/
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=QszVsPUnZ_y0R77MYPepfw
 
-### Yuishinkan Karate-Do (CH) (Verein oder Organisation)
-- Aktivitäten: Karate
-- Adresse: Martial Arts Academy, Eggenwil
-- Beschreibung: Sources: https://www.eggenwil.ch/gesellschaft/vereine-freizeit-kultur/vereine-org-gruppen.html/191
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=IutSTSQG459lDsov_Uueqg
+### Karate - Do Oberwil - Lieli (Verein oder Organisation)
+- Adresse: Oberwil-Lieli
+- Website: http://www.kdol.ch/
+- Beschreibung: Sources: https://www.localcities.ch/fr/associations/oberwil-lieli/5185/195436 https://www.oberwil-lieli.ch/wohnen-leben/vereine
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=TMkDjtZagZHRlLD3jNHm_g

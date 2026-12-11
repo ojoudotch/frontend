@@ -1,0 +1,81 @@
+# Wallis (VS, Valais, Vallese) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/vs/adaptive-sports.txt): 6 Einträge
+- [Aikido](https://ojou.ch/llms/de/cantons/vs/aikido.txt): 4 Einträge
+- [American Football](https://ojou.ch/llms/de/cantons/vs/american-football.txt): 2 Einträge
+- [Aquafit](https://ojou.ch/llms/de/cantons/vs/aqua-fitness.txt): 12 Einträge
+- [Badminton](https://ojou.ch/llms/de/cantons/vs/badminton.txt): 21 Einträge
+- [Baseball](https://ojou.ch/llms/de/cantons/vs/baseball.txt): 2 Einträge
+- [Basketball](https://ojou.ch/llms/de/cantons/vs/basketball.txt): 26 Einträge
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/vs/mountaineering.txt): 23 Einträge
+- [Billard](https://ojou.ch/llms/de/cantons/vs/billiards.txt): 5 Einträge
+- [Boccia](https://ojou.ch/llms/de/cantons/vs/petanque.txt): 23 Einträge
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/vs/archery.txt): 8 Einträge
+- [Bowling](https://ojou.ch/llms/de/cantons/vs/bowling.txt): 19 Einträge
+- [Boxen](https://ojou.ch/llms/de/cantons/vs/boxing.txt): 2 Einträge
+- [Circus](https://ojou.ch/llms/de/cantons/vs/circus.txt): 1 Eintrag
+- [Curling](https://ojou.ch/llms/de/cantons/vs/curling.txt): 26 Einträge
+- [Darts](https://ojou.ch/llms/de/cantons/vs/darts.txt): 6 Einträge
+- [Eisbahn](https://ojou.ch/llms/de/cantons/vs/ice-rink.txt): 21 Einträge
+- [Eishockey](https://ojou.ch/llms/de/cantons/vs/ice-hockey.txt): 67 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/vs/ice-skating.txt): 24 Einträge
+- [Faustball](https://ojou.ch/llms/de/cantons/vs/fistball.txt): 2 Einträge
+- [Fechten](https://ojou.ch/llms/de/cantons/vs/fencing.txt): 2 Einträge
+- [Fischen](https://ojou.ch/llms/de/cantons/vs/fishing.txt): 26 Einträge
+- [Fitness](https://ojou.ch/llms/de/cantons/vs/fitness.txt): 3 Einträge
+- [Fitnessparcours](https://ojou.ch/llms/de/cantons/vs/health-parcours.txt): 6 Einträge
+- [Flugsport](https://ojou.ch/llms/de/cantons/vs/air-sports.txt): 8 Einträge
+- [Fotografie](https://ojou.ch/llms/de/cantons/vs/photography.txt): 3 Einträge
+- [Fussball](https://ojou.ch/llms/de/cantons/vs/football.txt): 97 Einträge
+- [Golf](https://ojou.ch/llms/de/cantons/vs/golf.txt): 8 Einträge
+- [Handball](https://ojou.ch/llms/de/cantons/vs/handball.txt): 6 Einträge
+- [Hunting](https://ojou.ch/llms/de/cantons/vs/hunting.txt): 33 Einträge
+- [Inlinehockey](https://ojou.ch/llms/de/cantons/vs/inline-hockey.txt): 5 Einträge
+- [Judo](https://ojou.ch/llms/de/cantons/vs/judo.txt): 12 Einträge
+- [Jugendverein](https://ojou.ch/llms/de/cantons/vs/youth-society.txt): 45 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/vs/karate.txt): 34 Einträge
+- [Kickboxen](https://ojou.ch/llms/de/cantons/vs/kickboxing.txt): 1 Eintrag
+- [Klettern](https://ojou.ch/llms/de/cantons/vs/climbing.txt): 4 Einträge
+- [Langlauf](https://ojou.ch/llms/de/cantons/vs/cross-country-skiing.txt): 2 Einträge
+- [Laufen](https://ojou.ch/llms/de/cantons/vs/running.txt): 7 Einträge
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/vs/athletics.txt): 9 Einträge
+- [Martial arts](https://ojou.ch/llms/de/cantons/vs/martial-arts.txt): 3 Einträge
+- [Minigolf](https://ojou.ch/llms/de/cantons/vs/minigolf.txt): 4 Einträge
+- [Motocross](https://ojou.ch/llms/de/cantons/vs/motocross.txt): 2 Einträge
+- [Mountainbike](https://ojou.ch/llms/de/cantons/vs/mountain-biking.txt): 8 Einträge
+- [Musik](https://ojou.ch/llms/de/cantons/vs/music.txt): 686 Einträge
+- [Orientierungslauf](https://ojou.ch/llms/de/cantons/vs/orienteering.txt): 1 Eintrag
+- [Outdoor-Fitness](https://ojou.ch/llms/de/cantons/vs/outdoor-gym.txt): 20 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/vs/scouts.txt): 60 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/vs/pump-track.txt): 6 Einträge
+- [Radsport](https://ojou.ch/llms/de/cantons/vs/cycling.txt): 19 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/vs/equestrian.txt): 5 Einträge
+- [Ringen](https://ojou.ch/llms/de/cantons/vs/wrestling.txt): 8 Einträge
+- [Roller sports](https://ojou.ch/llms/de/cantons/vs/roller-sports.txt): 1 Eintrag
+- [Rudern](https://ojou.ch/llms/de/cantons/vs/rowing.txt): 7 Einträge
+- [Rugby](https://ojou.ch/llms/de/cantons/vs/rugby.txt): 2 Einträge
+- [Schach](https://ojou.ch/llms/de/cantons/vs/chess.txt): 11 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/vs/shooting.txt): 159 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/vs/swimming.txt): 59 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/vs/skate-park.txt): 9 Einträge
+- [Ski](https://ojou.ch/llms/de/cantons/vs/skiing.txt): 189 Einträge
+- [Snowboard](https://ojou.ch/llms/de/cantons/vs/snowboarding.txt): 11 Einträge
+- [Squash and padel](https://ojou.ch/llms/de/cantons/vs/squash-and-padel.txt): 3 Einträge
+- [Synchronschwimmen](https://ojou.ch/llms/de/cantons/vs/artistic-swimming.txt): 1 Eintrag
+- [Taekwondo](https://ojou.ch/llms/de/cantons/vs/taekwondo.txt): 1 Eintrag
+- [Tanz](https://ojou.ch/llms/de/cantons/vs/dance.txt): 59 Einträge
+- [Tauchen](https://ojou.ch/llms/de/cantons/vs/scuba-diving.txt): 1 Eintrag
+- [Tennis](https://ojou.ch/llms/de/cantons/vs/tennis.txt): 86 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/vs/theatre.txt): 31 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/vs/table-tennis.txt): 24 Einträge
+- [Triathlon](https://ojou.ch/llms/de/cantons/vs/triathlon.txt): 2 Einträge
+- [Turnen](https://ojou.ch/llms/de/cantons/vs/gymnastics.txt): 206 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/vs/floorball.txt): 30 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/vs/volleyball.txt): 51 Einträge
+- [Wandern](https://ojou.ch/llms/de/cantons/vs/hiking.txt): 4 Einträge
+- [Wasserball](https://ojou.ch/llms/de/cantons/vs/water-polo.txt): 1 Eintrag
+- [Wasserspringen](https://ojou.ch/llms/de/cantons/vs/diving.txt): 3 Einträge
+- [Water sports](https://ojou.ch/llms/de/cantons/vs/water-sports.txt): 3 Einträge
+- [Yoga](https://ojou.ch/llms/de/cantons/vs/yoga.txt): 1 Eintrag

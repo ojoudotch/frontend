@@ -8,14 +8,12 @@ Siehe auch: [Musik](https://ojou.ch/llms/de/activities/music.txt), [Tanz](https:
 
 ## Nach Region
 
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/theatre/3.txt): 4 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/theatre/4.txt): 1 Eintrag
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/theatre/5.txt): 2 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/theatre/6.txt): 3 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/theatre/8.txt): 3 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/theatre/9.txt): 1 Eintrag
-- [Ohne Adresse (Teil 1 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-1.txt): 205 Einträge
-- [Ohne Adresse (Teil 2 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-2.txt): 208 Einträge
-- [Ohne Adresse (Teil 3 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-3.txt): 206 Einträge
-- [Ohne Adresse (Teil 4 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-4.txt): 204 Einträge
-- [Ohne Adresse (Teil 5 von 5)](https://ojou.ch/llms/de/activities/theatre/no-address-5.txt): 41 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/theatre/1.txt): 75 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/theatre/2.txt): 24 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/theatre/3.txt): 120 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/theatre/4.txt): 97 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/theatre/5.txt): 76 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/theatre/6.txt): 166 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/theatre/7.txt): 53 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/theatre/8.txt): 198 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/theatre/9.txt): 69 Einträge

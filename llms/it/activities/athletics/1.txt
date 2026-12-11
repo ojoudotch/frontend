@@ -1,16 +1,18 @@
 # Atletica leggera su Ojou: Codici postali 1000-1999: Ginevra, Vaud, Friburgo e Basso Vallese
 
-> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 22 annunci, ordinati per codice postale.
+> Parte di [Atletica leggera su Ojou](https://ojou.ch/llms/it/activities/athletics.txt). 27 annunci, ordinati per codice postale.
 
 ### European Athletics (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Lausanne
 - Su Ojou: https://ojou.ch/it/scheda/?id=sUs-hqAsZ5N8NnwlToCYPg
 
 ### Lausanne-Sports Athlétisme (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Lausanne
 - Su Ojou: https://ojou.ch/it/scheda/?id=fB_0KSfWFoukk4UVHtHeIA
+
+### Stade-Lausanne Athlétisme (società o organizzazione)
+- Indirizzo: Stade des Marroniers, Lausanne
+- Su Ojou: https://ojou.ch/it/scheda/?id=UwqNdrEC7mnc8K5ZnCLGCg
 
 ### gymPully (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
@@ -25,58 +27,46 @@
 - Descrizione: Sources: https://www.epalinges.ch/vivre-a-epalinges/societes-locales-et-benevolat/
 - Su Ojou: https://ojou.ch/it/scheda/?id=tLRgEGYh2MLTayGFluR9hw
 
-### Stade-Lausanne Athlétisme (società o organizzazione)
-- Attività: Atletica leggera
-- Indirizzo: Stade des Marroniers, Lausanne
-- Su Ojou: https://ojou.ch/it/scheda/?id=UwqNdrEC7mnc8K5ZnCLGCg
-
 ### Rolle Sté de gym FSG (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
 - Indirizzo: Site sportif du Collège du Martinet, 1180 Rolle
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=85&cHash=0d2690a15a576f56e376e1310767931e
 - Su Ojou: https://ojou.ch/it/scheda/?id=yR2J0ECW4PdI8tvy2RQJNw
 
-### Athlétisme Viseu Genève (società o organizzazione)
-- Attività: Atletica leggera
-- Indirizzo: Centre sportif du Bout-du-Monde—, Route de Vessy 12, 1206 Genève
-- Sito web: https://www.avgeneve.com/
-- Su Ojou: https://ojou.ch/it/scheda/?id=3N-PvzoIk1ojsYSCTFYmww
-
-### Stade Genève Athlétisme (società o organizzazione)
-- Attività: Atletica leggera
-- Indirizzo: Piste du Bout-du-Monde, Veyrier
-- Sito web: https://stadegeneve.ch/
-- Su Ojou: https://ojou.ch/it/scheda/?id=7l1lt8vIAbQUNUjiaK9GMw
-
-### Association Les Foulées automnales de Meyrin (società o organizzazione)
-- Attività: Atletica leggera
-- Indirizzo: Stade d'athlétisme des Champs-Fréchets, Meyrin
-- Sito web: https://www.meyrinrun.ch/
-- Su Ojou: https://ojou.ch/it/scheda/?id=IC6pwqlRo2lRhxsgUeDOPQ
-
-### Vernier Club Athlétique (società o organizzazione)
-- Attività: Atletica leggera
-- Indirizzo: Vernier
-- Su Ojou: https://ojou.ch/it/scheda/?id=Quz6nUBomljoRiDSy9L2SQ
-
 ### Genève-Athletisme SATUS (società o organizzazione)
 - Attività: Ginnastica, Atletica leggera
 - Indirizzo: Genève
 - Su Ojou: https://ojou.ch/it/scheda/?id=jpFEWBc-oRuzGys-MkNJsQ
 
+### Athlétisme Viseu Genève (società o organizzazione)
+- Indirizzo: Centre sportif du Bout-du-Monde—, Route de Vessy 12, 1206 Genève
+- Sito web: https://www.avgeneve.com/
+- Su Ojou: https://ojou.ch/it/scheda/?id=3N-PvzoIk1ojsYSCTFYmww
+
+### Vernier Club Athlétique (società o organizzazione)
+- Indirizzo: Vernier
+- Su Ojou: https://ojou.ch/it/scheda/?id=Quz6nUBomljoRiDSy9L2SQ
+
+### Association Les Foulées automnales de Meyrin (società o organizzazione)
+- Indirizzo: Stade d'athlétisme des Champs-Fréchets, Meyrin
+- Sito web: https://www.meyrinrun.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=IC6pwqlRo2lRhxsgUeDOPQ
+
 ### RunninGeneva (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: 1227 Carouge
 - Sito web: https://runningeneva.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=drfj7rSF7kyAv4uOVWgWUQ
 
 ### Club Athlétique de Vernier (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Cartigny
 - Su Ojou: https://ojou.ch/it/scheda/?id=xMe7TDJsTsIXNKft8Hd07Q
 
+### Stade Genève Athlétisme (società o organizzazione)
+- Indirizzo: Piste du Bout-du-Monde, Veyrier
+- Sito web: https://stadegeneve.ch/
+- Su Ojou: https://ojou.ch/it/scheda/?id=7l1lt8vIAbQUNUjiaK9GMw
+
 ### Centre Ouest-vaudois d'athlétisme (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Centre sportif de Colovray, Nyon
 - Sito web: https://www.cova.ch/
 - Descrizione: Sources: https://www.nyon.ch/participer/associations-et-fondations-nyonnaises-893
@@ -95,14 +85,21 @@
 - Descrizione: Sources: https://www.stv-fsg.ch/mitglieder-vereine/fuer-mitglieder/turnverein-finder/?tx_kochclubfinder_clublist%5Baction%5D=filterlist&tx_kochclubfinder_clublist%5Bcontroller%5D=Club&tx_kochclubfinder_clublist%5BcurrentPage%5D=98&cHash=e2dad3490b41cee947e3f4682a9daf6d https://www.localcities.ch/...
 - Su Ojou: https://ojou.ch/it/scheda/?id=FJnYqJRR4soRwK7SQPPX5Q
 
+### Running Collonge-Bellerive (società o organizzazione)
+- Indirizzo: Vully-les-Lacs
+- Sito web: https://running-cb.com/
+- Su Ojou: https://ojou.ch/it/scheda/?id=Zpp3HLjxWo_FiGEH7zbHUA
+
 ### AthleticaVeveyse (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Châtel-St-Denis
 - Sito web: https://athleticaveveyse.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=7HVKt4SUpA1uyBf-Gj6r0A
 
+### Club Athlétique Marly (società o organizzazione)
+- Indirizzo: Fribourg
+- Su Ojou: https://ojou.ch/it/scheda/?id=YqhrKIbIiUTlShBqJ-wdog
+
 ### Club Athlétique Marly CA (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Marly
 - Descrizione: Sources: https://www.marly.ch/sports
 - Su Ojou: https://ojou.ch/it/scheda/?id=clbr8_9hlSCFP2kcJL6aAg
@@ -115,19 +112,31 @@
 - Su Ojou: https://ojou.ch/it/scheda/?id=azx7uok1S3ZN7UMMt_4ULg
 
 ### Club athlétique de Belfaux (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: La Sonnaz
 - Sito web: https://www.cabelfaux.ch/
 - Descrizione: Sources: https://lasonnaz.ch/societes-locales/
 - Su Ojou: https://ojou.ch/it/scheda/?id=BjqB7AgF4RtHFRvw9faCdQ
 
 ### Club athlétique de Montreux (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Montreux
 - Su Ojou: https://ojou.ch/it/scheda/?id=3if6ddorOG6igvE9r3tnVg
 
+### Club d’athlétisme Vétroz-Chamoson-Isérables (Isérables VS) (società o organizzazione)
+- Indirizzo: Isérables
+- Sito web: http://www.cavetroz.ch/
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/iserables/8025/225642 https://iserables.ch/societes_et_associations/
+- Su Ojou: https://ojou.ch/it/scheda/?id=yOH4skcipKhRYmW68Yktiw
+
 ### Académie Trail Running Valais (società o organizzazione)
-- Attività: Atletica leggera
 - Indirizzo: Stade d'Octodure, Martigny
 - Sito web: https://www.atrv.ch/
 - Su Ojou: https://ojou.ch/it/scheda/?id=CaWm2JXwJPw2Uf3Y1yN3WQ
+
+### Club d’athlétisme Vétroz-Chamoson-Isérables (Chamoson VS) (società o organizzazione)
+- Indirizzi: Chamoson; Vétroz
+- Descrizione: Sources: https://www.localcities.ch/fr/associations/chamoson/7901/225642 https://www.localcities.ch/fr/associations/vetroz/7913/225642
+- Su Ojou: https://ojou.ch/it/scheda/?id=vvY9m19tcsSpBu9flrzknA
+
+### Club d'athlétisme de Vétroz CAV (società o organizzazione)
+- Indirizzo: Vétroz
+- Su Ojou: https://ojou.ch/it/scheda/?id=pgt4O3fKyq8gkZbT0YDXZw

@@ -1,0 +1,62 @@
+# Basel-Stadt (BS, Bâle-Ville, Basilea Città) auf Ojou
+
+> Die Aktivitäten mit Einträgen auf Ojou in diesem Kanton, und wie viele jede hat. Jede führt zu ihren Einträgen hier. Veröffentlichte Einträge, Stand 2026-12-11.
+
+- [Adaptive sports](https://ojou.ch/llms/de/cantons/bs/adaptive-sports.txt): 1 Eintrag
+- [Aikido](https://ojou.ch/llms/de/cantons/bs/aikido.txt): 2 Einträge
+- [Badminton](https://ojou.ch/llms/de/cantons/bs/badminton.txt): 2 Einträge
+- [Basketball](https://ojou.ch/llms/de/cantons/bs/basketball.txt): 4 Einträge
+- [Bergsteigen](https://ojou.ch/llms/de/cantons/bs/mountaineering.txt): 3 Einträge
+- [Billard](https://ojou.ch/llms/de/cantons/bs/billiards.txt): 2 Einträge
+- [Bogenschiessen](https://ojou.ch/llms/de/cantons/bs/archery.txt): 1 Eintrag
+- [Boxen](https://ojou.ch/llms/de/cantons/bs/boxing.txt): 4 Einträge
+- [Circus](https://ojou.ch/llms/de/cantons/bs/circus.txt): 1 Eintrag
+- [Cricket](https://ojou.ch/llms/de/cantons/bs/cricket.txt): 3 Einträge
+- [Curling](https://ojou.ch/llms/de/cantons/bs/curling.txt): 2 Einträge
+- [Darts](https://ojou.ch/llms/de/cantons/bs/darts.txt): 1 Eintrag
+- [Eisbahn](https://ojou.ch/llms/de/cantons/bs/ice-rink.txt): 3 Einträge
+- [Eishockey](https://ojou.ch/llms/de/cantons/bs/ice-hockey.txt): 10 Einträge
+- [Eislaufen](https://ojou.ch/llms/de/cantons/bs/ice-skating.txt): 8 Einträge
+- [Faustball](https://ojou.ch/llms/de/cantons/bs/fistball.txt): 1 Eintrag
+- [Fechten](https://ojou.ch/llms/de/cantons/bs/fencing.txt): 3 Einträge
+- [Fischen](https://ojou.ch/llms/de/cantons/bs/fishing.txt): 2 Einträge
+- [Flugsport](https://ojou.ch/llms/de/cantons/bs/air-sports.txt): 2 Einträge
+- [Fussball](https://ojou.ch/llms/de/cantons/bs/football.txt): 20 Einträge
+- [Golf](https://ojou.ch/llms/de/cantons/bs/golf.txt): 1 Eintrag
+- [Handball](https://ojou.ch/llms/de/cantons/bs/handball.txt): 1 Eintrag
+- [Judo](https://ojou.ch/llms/de/cantons/bs/judo.txt): 4 Einträge
+- [Kanu](https://ojou.ch/llms/de/cantons/bs/canoeing.txt): 5 Einträge
+- [Karate](https://ojou.ch/llms/de/cantons/bs/karate.txt): 11 Einträge
+- [Laufen](https://ojou.ch/llms/de/cantons/bs/running.txt): 3 Einträge
+- [Leichtathletik](https://ojou.ch/llms/de/cantons/bs/athletics.txt): 2 Einträge
+- [Martial arts](https://ojou.ch/llms/de/cantons/bs/martial-arts.txt): 4 Einträge
+- [Minigolf](https://ojou.ch/llms/de/cantons/bs/minigolf.txt): 1 Eintrag
+- [Mountainbike](https://ojou.ch/llms/de/cantons/bs/mountain-biking.txt): 1 Eintrag
+- [Musik](https://ojou.ch/llms/de/cantons/bs/music.txt): 78 Einträge
+- [Pfadi](https://ojou.ch/llms/de/cantons/bs/scouts.txt): 29 Einträge
+- [Pontoniers](https://ojou.ch/llms/de/cantons/bs/pontoniers.txt): 3 Einträge
+- [Pumptrack](https://ojou.ch/llms/de/cantons/bs/pump-track.txt): 1 Eintrag
+- [Radsport](https://ojou.ch/llms/de/cantons/bs/cycling.txt): 10 Einträge
+- [Reiten](https://ojou.ch/llms/de/cantons/bs/equestrian.txt): 2 Einträge
+- [Ringen](https://ojou.ch/llms/de/cantons/bs/wrestling.txt): 1 Eintrag
+- [Roller sports](https://ojou.ch/llms/de/cantons/bs/roller-sports.txt): 3 Einträge
+- [Rudern](https://ojou.ch/llms/de/cantons/bs/rowing.txt): 4 Einträge
+- [Rugby](https://ojou.ch/llms/de/cantons/bs/rugby.txt): 3 Einträge
+- [Schach](https://ojou.ch/llms/de/cantons/bs/chess.txt): 7 Einträge
+- [Schiessen](https://ojou.ch/llms/de/cantons/bs/shooting.txt): 20 Einträge
+- [Schwimmen](https://ojou.ch/llms/de/cantons/bs/swimming.txt): 14 Einträge
+- [Segeln](https://ojou.ch/llms/de/cantons/bs/sailing.txt): 2 Einträge
+- [Skatepark](https://ojou.ch/llms/de/cantons/bs/skate-park.txt): 6 Einträge
+- [Ski](https://ojou.ch/llms/de/cantons/bs/skiing.txt): 7 Einträge
+- [Squash and padel](https://ojou.ch/llms/de/cantons/bs/squash-and-padel.txt): 1 Eintrag
+- [Taekwondo](https://ojou.ch/llms/de/cantons/bs/taekwondo.txt): 3 Einträge
+- [Tanz](https://ojou.ch/llms/de/cantons/bs/dance.txt): 12 Einträge
+- [Tennis](https://ojou.ch/llms/de/cantons/bs/tennis.txt): 19 Einträge
+- [Theater](https://ojou.ch/llms/de/cantons/bs/theatre.txt): 4 Einträge
+- [Tischtennis](https://ojou.ch/llms/de/cantons/bs/table-tennis.txt): 4 Einträge
+- [Turnen](https://ojou.ch/llms/de/cantons/bs/gymnastics.txt): 48 Einträge
+- [Unihockey](https://ojou.ch/llms/de/cantons/bs/floorball.txt): 6 Einträge
+- [Volleyball](https://ojou.ch/llms/de/cantons/bs/volleyball.txt): 12 Einträge
+- [Wasserball](https://ojou.ch/llms/de/cantons/bs/water-polo.txt): 1 Eintrag
+- [Wasserspringen](https://ojou.ch/llms/de/cantons/bs/diving.txt): 5 Einträge
+- [Water sports](https://ojou.ch/llms/de/cantons/bs/water-sports.txt): 1 Eintrag

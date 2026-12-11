@@ -8,20 +8,18 @@ Siehe auch: [Wandern](https://ojou.ch/llms/de/activities/hiking.txt).
 
 ## Nach Region
 
-- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/scouts/1.txt): 24 Einträge
-- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/scouts/2.txt): 11 Einträge
-- [Postleitzahlen 3000-3999: Bern und Oberwallis](https://ojou.ch/llms/de/activities/scouts/3.txt): 21 Einträge
-- [Postleitzahlen 4000-4999: Basel und Solothurn](https://ojou.ch/llms/de/activities/scouts/4.txt): 20 Einträge
-- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/scouts/5.txt): 11 Einträge
-- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin](https://ojou.ch/llms/de/activities/scouts/6.txt): 22 Einträge
-- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau](https://ojou.ch/llms/de/activities/scouts/8.txt): 27 Einträge
-- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/scouts/9.txt): 11 Einträge
-- [Ohne Adresse (Teil 1 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-1.txt): 221 Einträge
-- [Ohne Adresse (Teil 2 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-2.txt): 209 Einträge
-- [Ohne Adresse (Teil 3 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-3.txt): 198 Einträge
-- [Ohne Adresse (Teil 4 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-4.txt): 224 Einträge
-- [Ohne Adresse (Teil 5 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-5.txt): 211 Einträge
-- [Ohne Adresse (Teil 6 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-6.txt): 197 Einträge
-- [Ohne Adresse (Teil 7 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-7.txt): 193 Einträge
-- [Ohne Adresse (Teil 8 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-8.txt): 200 Einträge
-- [Ohne Adresse (Teil 9 von 9)](https://ojou.ch/llms/de/activities/scouts/no-address-9.txt): 152 Einträge
+- [Postleitzahlen 1000-1999: Genf, Waadt, Freiburg und Unterwallis](https://ojou.ch/llms/de/activities/scouts/1.txt): 86 Einträge
+- [Postleitzahlen 2000-2999: Neuenburg, Jura, Berner Jura und Biel](https://ojou.ch/llms/de/activities/scouts/2.txt): 42 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 1 von 2)](https://ojou.ch/llms/de/activities/scouts/3-1.txt): 198 Einträge
+- [Postleitzahlen 3000-3999: Bern und Oberwallis (Teil 2 von 2)](https://ojou.ch/llms/de/activities/scouts/3-2.txt): 8 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 1 von 2)](https://ojou.ch/llms/de/activities/scouts/4-1.txt): 215 Einträge
+- [Postleitzahlen 4000-4999: Basel und Solothurn (Teil 2 von 2)](https://ojou.ch/llms/de/activities/scouts/4-2.txt): 10 Einträge
+- [Postleitzahlen 5000-5999: Aargau](https://ojou.ch/llms/de/activities/scouts/5.txt): 186 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 1 von 2)](https://ojou.ch/llms/de/activities/scouts/6-1.txt): 240 Einträge
+- [Postleitzahlen 6000-6999: Zentralschweiz und Tessin (Teil 2 von 2)](https://ojou.ch/llms/de/activities/scouts/6-2.txt): 104 Einträge
+- [Postleitzahlen 7000-7999: Graubünden](https://ojou.ch/llms/de/activities/scouts/7.txt): 37 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 1 von 3)](https://ojou.ch/llms/de/activities/scouts/8-1.txt): 230 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 2 von 3)](https://ojou.ch/llms/de/activities/scouts/8-2.txt): 214 Einträge
+- [Postleitzahlen 8000-8999: Zürich, Schaffhausen und Thurgau (Teil 3 von 3)](https://ojou.ch/llms/de/activities/scouts/8-3.txt): 31 Einträge
+- [Postleitzahlen 9000-9999: St. Gallen, Appenzell und Ostschweiz](https://ojou.ch/llms/de/activities/scouts/9.txt): 222 Einträge
+- [Ohne Adresse](https://ojou.ch/llms/de/activities/scouts/no-address.txt): 129 Einträge

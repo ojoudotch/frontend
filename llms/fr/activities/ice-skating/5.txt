@@ -1,6 +1,6 @@
 # Patinage sur Ojou : Codes postaux 5000-5999 : Argovie
 
-> Fait partie de [Patinage sur Ojou](https://ojou.ch/llms/fr/activities/ice-skating.txt). 7 annonces, triées par code postal.
+> Fait partie de [Patinage sur Ojou](https://ojou.ch/llms/fr/activities/ice-skating.txt). 11 annonces, triées par code postal.
 
 ### Kunsteisbahn Region Aarau (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace, Curling
@@ -8,17 +8,39 @@
 - Description : Indoor rink. Home rink of Argovia Stars, EHC Kleindöttingen. Sources: https://www.sihf.ch/de/game-center/club/teams/102039 https://www.openstreetmap.org/node/12374005841 https://www.openstreetmap.org/node/12374005842 https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ng_ktUVePtY-alQ6DRaygg
 
+### Eislauf Club Aarau (club ou organisation)
+- Adresse : Aarau
+- Description : Sources: https://www.localcities.ch/fr/associations/aarau/5009/69984 https://www.aarau.ch/kultur-freizeit/vereine/vereinssuche.html/173
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=G7CaeTBkbRSfPjZWph6DRg
+
+### Eislaufclub Aarau (club ou organisation)
+- Adresse : Aarau
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=HJlguvguAiV81qbb7CTQkg
+
+### CP Brugg (club ou organisation)
+- Adresse : Brugg
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=H9mvAYsU44uoZAUYmA4fTg
+
 ### KEBA Baden (lieu)
 - Activités : Patinoire, Patinage
 - Adresse : 5400 Baden
 - Description : Indoor rink. Source: https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Ygu_tMniWh4jtTaJ7KSw0w
 
+### Eislaufclub Wettingen (club ou organisation)
+- Adresse : Wettingen
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=YHHS-213lvuefUVi2FIvtg
+
 ### Kunsteisbahn Tägerhard (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
 - Adresse : Tägerhardstrasse 122, 5430 Wettingen
 - Description : Home rink of HC Limmattal Wings. Sources: https://www.sihf.ch/de/game-center/club/teams/101019 https://www.myswitzerland.com/en-ch/experiences/eisbahn-taegi-wettingen/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=Z0kX3qHaf-ZLaCjyJ0s5NA
+
+### Eislaufclub Wohlen (club ou organisation)
+- Adresses : Hägglingen; Schüwo Park, Sorenbühlweg 44, Wohlen (AG)
+- Description : Sources: https://www.localcities.ch/fr/associations/hagglingen/5181/83820
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=orJV62dhSVv4OtUfvrejtA
 
 ### Eishalle Schüwo Park (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
@@ -27,19 +49,12 @@
 - Description : Indoor rink. Home rink of Full Flash Rangers, HC Fischbach-Göslikon, HC Wohlen Freiamt. Sources: https://www.sihf.ch/de/game-center/club/teams/102027 https://www.zshl.ch/ https://www.openstreetmap.org/way/651603007 https://skateconnect.ch/patinoires.html
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=ZMO7O8QTTaUPNOv_ncEaOw
 
-### Eislaufclub Wohlen (club ou organisation)
-- Activités : Patinage
-- Adresses : Hägglingen; Schüwo Park, Sorenbühlweg 44, Wohlen (AG)
-- Description : Sources: https://www.localcities.ch/fr/associations/hagglingen/5181/83820
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=orJV62dhSVv4OtUfvrejtA
-
-### Eislaufclub Mittelland Reinach AG (club ou organisation)
-- Activités : Patinage
-- Adresse : Kunsteisbahn Oberwynental, Unterwerkstrasse 9a, Menziken
-- Sur Ojou : https://ojou.ch/fr/fiche/?id=JhEJ0vkvYxdLBgdZ3455xQ
-
 ### Kunsteisbahn Oberwynental (lieu)
 - Activités : Patinoire, Patinage, Hockey sur glace
 - Adresse : Im Moos, 5734 Reinach
 - Description : Indoor rink. Home rink of Hockey Innerschwyz HCI, Hockey Reinach, SC Reinach. Sources: https://www.sihf.ch/de/game-center/club/teams/101179 https://www.openstreetmap.org/way/206318294 https://skateconnect.ch/patinoires.html https://www.myswitzerland.com/en-ch/experiences/kunsteisbahn-oberwynental/
 - Sur Ojou : https://ojou.ch/fr/fiche/?id=6GejiP6fF1CO-fG8kG3VEQ
+
+### Eislaufclub Mittelland Reinach AG (club ou organisation)
+- Adresse : Kunsteisbahn Oberwynental, Unterwerkstrasse 9a, Menziken
+- Sur Ojou : https://ojou.ch/fr/fiche/?id=JhEJ0vkvYxdLBgdZ3455xQ

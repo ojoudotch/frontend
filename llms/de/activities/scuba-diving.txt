@@ -6,12 +6,6 @@ Tauchclubs und Tauchkurse mit Gerät, im See und im Hallenbad.
 
 Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 
-### Tauchclub Redfish (Verein oder Organisation)
-- Aktivitäten: Tauchen
-- Adresse: Arboldswil
-- Beschreibung: Sources: https://www.arlesheim.ch/de/vereinsverzeichnis/
-- Auf Ojou: https://ojou.ch/de/eintrag/?id=GOQM2EfuPAhU8MDbJLMAeQ
-
 ### Piscine de Mon-Repos, Lausanne (Ort)
 - Aktivitäten: Schwimmen, Tauchen
 - Adresse: Avenue du Tribunal fédéral 1, 1003 Lausanne
@@ -62,7 +56,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=ECAIR4e7Lb_Pw-bWiXKE5Q
 
 ### Club de plongée de Delley-Portalban (Verein oder Organisation)
-- Aktivitäten: Tauchen
 - Adresse: la motte, Delley-Portalban
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=jv7dYk4GxiracmL2TpM98w
 
@@ -93,6 +86,11 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Website: https://www.kuba-rheinfelden.ch/strandbad.60de.html
 - Beschreibung: Outdoor pool. Has water slides. 3 pools: Outdoor: swimming pool, 23°C Outdoor: non-swimmer pool Outdoor: paddling pool Classes mentioned: aqua fitness and scuba diving. Source: https://www.badi-info.ch/a/rheinfelden-strandbad.html
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qpw3tM9ZNtm5N0RU09MDXw
+
+### Tauchclub Redfish (Verein oder Organisation)
+- Adresse: Arboldswil
+- Beschreibung: Sources: https://www.arlesheim.ch/de/vereinsverzeichnis/
+- Auf Ojou: https://ojou.ch/de/eintrag/?id=GOQM2EfuPAhU8MDbJLMAeQ
 
 ### Hallenbad Telli, Aarau (Ort)
 - Aktivitäten: Schwimmen, Aquafit, Tauchen
@@ -150,7 +148,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=Xu2rC5K8kgiX0s3VqT-e8A
 
 ### Tauchclub Hallwilersee (Verein oder Organisation)
-- Aktivitäten: Tauchen
 - Adresse: Landungssteg Aesch, Schongau
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=59z-QFlI9zlWqObb74V8Pw
 
@@ -190,7 +187,6 @@ Siehe auch: [Schwimmen](https://ojou.ch/llms/de/activities/swimming.txt).
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=pWwVdILWRYWrp4Fqgn_zNQ
 
 ### Der Tauchclub am Zürichsee (Verein oder Organisation)
-- Aktivitäten: Tauchen
 - Adresse: Schoggiwand, Kilchberg (ZH)
 - Beschreibung: Sources: https://www.kilchberg.ch/themen/vereine
 - Auf Ojou: https://ojou.ch/de/eintrag/?id=qfTEXBBAM4WqDXyHd9cYSg
